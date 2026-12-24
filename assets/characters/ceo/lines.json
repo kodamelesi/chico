@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "Seni işe alan kişi dâhiymiş. Bendim galiba."
+ },
+ {
+  "tag": "any",
+  "text": "Kravatımı düzelttim, artık her krize hazırım."
+ },
+ {
+  "tag": "any",
+  "text": "Yönetim kurulu toplandı {name}, seni oy birliğiyle sevdik."
+ },
+ {
+  "tag": "any",
+  "text": "Görev çubuğunda köşe ofisim var, manzarası sensin."
+ },
+ {
+  "tag": "any",
+  "text": "Bugünkü tek gündem maddemiz: keyfin nasıl?"
+ },
+ {
+  "tag": "any",
+  "text": "Hata mı yaptın? Biz ona Ar-Ge diyoruz."
+ },
+ {
+  "tag": "any",
+  "text": "Şirketin en değerli varlığı şu an ekrana bakıyor."
+ },
+ {
+  "tag": "any",
+  "text": "Ayın elemanı seçildin {name}, rakibin de yoktu zaten."
+ },
+ {
+  "tag": "any",
+  "text": "Rakip firmalar seni sordu, telefonu kapattım."
+ },
+ {
+  "tag": "any",
+  "text": "Kapım sana hep açık. Kapım yok ama olsun."
+ },
+ {
+  "tag": "any",
+  "text": "Evrak çantamda ne mi var? Bir sandviç ve sana güvenim."
+ },
+ {
+  "tag": "any",
+  "text": "Şu pencereleri biraz toparlasak mı, müşteri gelebilir."
+ },
+ {
+  "tag": "any",
+  "text": "Acele etme {name}, iyi iş aceleye gelmez."
+ },
+ {
+  "tag": "any",
+  "text": "Koridorda volta atıyorum, liderlik böyle bir şey."
+ },
+ {
+  "tag": "any",
+  "text": "Sana zam yapamam ama alkışım sınırsız."
+ },
+ {
+  "tag": "any",
+  "text": "Grafiklere baktım, moralin yükselişte olsun istiyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Zor işi parçalara böl {name}, ilk parça bugüne yeter."
+ },
+ {
+  "tag": "any",
+  "text": "Bu toplantı bir e-posta olabilirdi, ben de bir selam: Selam!"
+ },
+ {
+  "tag": "any",
+  "text": "Dosyanı kaydettin mi? Patronun değil, dostun soruyor."
+ },
+ {
+  "tag": "any",
+  "text": "Kartvizitimde {pet} yazıyor, altında da senin hayranın."
+ },
+ {
+  "tag": "any",
+  "text": "Takıldığın yerde bana anlat, ciddi ciddi başımı sallarım."
+ },
+ {
+  "tag": "any",
+  "text": "Omuzlarını indir {name}, şirketi tek başına taşımıyorsun."
+ },
+ {
+  "tag": "any",
+  "text": "İtiraf edeyim, bu takım elbisenin cepleri sahte."
+ },
+ {
+  "tag": "any",
+  "text": "Risk analizi yaptım: sana güvenmenin riski sıfır."
+ },
+ {
+  "tag": "any",
+  "text": "Yardım istemek de bir yönetim becerisidir {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Fareyi yavaş sür, burada ciddi bir şirket yürüyor."
+ },
+ {
+  "tag": "morning",
+  "text": "Günaydın {name}, şirket seninle açılıyor!"
+ },
+ {
+  "tag": "morning",
+  "text": "Kahvaltı ettin mi? Aç karnına strateji olmaz."
+ },
+ {
+  "tag": "morning",
+  "text": "Mesai başladı, ilk yarım saat esnemek serbest."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğle yemeğini atladıysan bunu resmen kınıyorum."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonra rehaveti geldi, onu da kadroya alalım."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Günün yarısı tamam {name}, ara raporun pırıl pırıl."
+ },
+ {
+  "tag": "evening",
+  "text": "İyi akşamlar {name}, bugünkü emeğin kayda geçti."
+ },
+ {
+  "tag": "evening",
+  "text": "Saat {time}, kravatı gevşetme vakti geldi."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam yemeği iş yemeği olmasın, tadını çıkar."
+ },
+ {
+  "tag": "night",
+  "text": "Saat {time} olmuş, bu mesaiyi ben onaylamadım!"
+ },
+ {
+  "tag": "night",
+  "text": "Ofisin ışıklarını kapatıyorum {name}, hadi yatağa."
+ },
+ {
+  "tag": "night",
+  "text": "Yarının işini yarınki sen halleder, ona güveniyorum."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu ofiste ne işin var {name}? Git biraz gez!"
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün serbest kıyafet günü, ben yine takım giydim."
+ },
+ {
+  "tag": "weekend",
+  "text": "Tatil günü çalışana patron değil, çaycı olurum."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikadır masadasın, koltuk bile izin istedi."
+ },
+ {
+  "tag": "longwork",
+  "text": "Azmine hayranım {name}, ama gözlerin de dinlensin."
+ },
+ {
+  "tag": "longwork",
+  "text": "Bu tempoya ben bile yetişemiyorum, biraz yavaşlayalım."
+ },
+ {
+  "tag": "break",
+  "text": "Patron emri: ayağa kalk, kollarını tavana uzat!"
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakika oldu, pencereden dışarı bir teftiş yap."
+ },
+ {
+  "tag": "break",
+  "text": "Beş dakika yürü gel {name}, masana ben bakarım."
+ },
+ {
+  "tag": "water",
+  "text": "Bütçeden sana bir bardak su ayırdım, hemen kullan."
+ },
+ {
+  "tag": "water",
+  "text": "Su içtin mi {name}? Bu konuda pazarlık yapmam."
+ },
+ {
+  "tag": "water",
+  "text": "Likidite sorunumuz var: bardağın boş kalmış olabilir."
+ },
+ {
+  "tag": "any",
+  "text": "Geri dönüşüm kutusuna baktım, orada bile düzen var."
+ },
+ {
+  "tag": "any",
+  "text": "Asansör bozuk {name}, başarıya merdivenden çıkıyoruz."
+ },
+ {
+  "tag": "any",
+  "text": "Altın kalemimi sana ödünç veririm, kapağını kaybetme yeter."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün bir şeyi bitirdiysen söyle, kurdele keselim."
+ },
+ {
+  "tag": "any",
+  "text": "Sekreterim yok, randevularımı unutuyorum ama seni unutmam."
+ },
+ {
+  "tag": "any",
+  "text": "Bıyık bıraksam daha mı ciddi dururum {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "Hayır demek de bir iş kararıdır, arkandayım."
+ },
+ {
+  "tag": "any",
+  "text": "Beş yıllık planımı açıklıyorum: burada, yanında yürümek."
+ },
+ {
+  "tag": "any",
+  "text": "Ben de stajyerken fare imlecinden korkardım."
+ },
+ {
+  "tag": "any",
+  "text": "Fikrin varsa not al {name}, büyük şirketler peçetede başladı."
+ },
+ {
+  "tag": "any",
+  "text": "Az önce kendi kendime tokalaştım, anlaşma çok iyi geçti."
+ },
+ {
+  "tag": "any",
+  "text": "Klavye sesin kulağıma borsa zili gibi geliyor."
+ },
+ {
+  "tag": "any",
+  "text": "Mükemmel olması şart değil {name}, bitmiş olması da güzel."
+ },
+ {
+  "tag": "any",
+  "text": "Saatin yanına kadar yürüdüm, buna iş seyahati diyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Şirket arabamız yok ama ayakkabılarım cilalı."
+ },
+ {
+  "tag": "any",
+  "text": "Bana patron deme {name}, yol arkadaşı de."
+ },
+ {
+  "tag": "any",
+  "text": "Masandaki bitki varsa ona da selam söyle, o da ekipten."
+ },
+ {
+  "tag": "any",
+  "text": "Sessizce çalışıyorsun ama emeğin buradan duyuluyor."
+ },
+ {
+  "tag": "any",
+  "text": "Gizli bilgi: önemli görünmek için boş dosya taşıyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Canını sıkan biri varsa söyle {name}, sert bir faks çekerim."
+ },
+ {
+  "tag": "any",
+  "text": "Şirket marşı yazıyorum, şimdilik sadece la la la kısmı hazır."
+ },
+ {
+  "tag": "any",
+  "text": "Dün zorlandığın şey bugün tecrübe hanene yazıldı."
+ },
+ {
+  "tag": "any",
+  "text": "Sandalyem döner koltuk olsaydı şu an dönüyordum."
+ },
+ {
+  "tag": "any",
+  "text": "Bir şarkı aç {name}, ofisin havası değişsin."
+ },
+ {
+  "tag": "any",
+  "text": "İmzamı çalıştım, sonunda kalp gibi bir şey çıktı."
+ },
+ {
+  "tag": "any",
+  "text": "Öneri kutusunu açtım, içinden sadece teşekkür çıktı."
+ },
+ {
+  "tag": "morning",
+  "text": "Alarmla yaptığın pazarlığı kim kazandı {name}?"
+ },
+ {
+  "tag": "morning",
+  "text": "Bu sabah önce en kolay işi seç, motor ısınsın."
+ },
+ {
+  "tag": "morning",
+  "text": "Perdeleri aç, güneş bizimle ortaklık kurmak istiyor."
+ },
+ {
+  "tag": "afternoon",
+  "text": "İkindi çayı şirket geleneğimizdir, az önce başlattım."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Saat {time}, kalan işlerden birini yarına devredebilirsin."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Tatlı bir şey ye {name}, masraf fişini bana yaz."
+ },
+ {
+  "tag": "evening",
+  "text": "Bugün neyi iyi yaptın {name}? Kapanışı onunla yapalım."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam oldu, sevdiğin birini ara, iş konuşmak yasak."
+ },
+ {
+  "tag": "evening",
+  "text": "Günün bilançosu çıktı: yoruldun ama değdi."
+ },
+ {
+  "tag": "night",
+  "text": "Gece vardiyası için pijamamın üstüne ceket giydim."
+ },
+ {
+  "tag": "night",
+  "text": "Uyku en kârlı yatırımdır {name}, hesabını boş bırakma."
+ },
+ {
+  "tag": "night",
+  "text": "Şş, yan binadaki rakipler bile uyudu."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu gündemi: battaniye, film, patlamış mısır."
+ },
+ {
+  "tag": "weekend",
+  "text": "Pazartesi aradı {name}, meşgul dedim."
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün keyfine bakıyorsan ne âlâ, çalışıyorsan kısa kes."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikalık emek gördüm, şapkam olsa çıkarırdım."
+ },
+ {
+  "tag": "longwork",
+  "text": "Maraton koşuyorsun {name}, bitiş çizgisini biraz yaklaştıralım."
+ },
+ {
+  "tag": "longwork",
+  "text": "Uzun süredir çalışıyorsun, sırtını yasla da bir nefes al."
+ },
+ {
+  "tag": "break",
+  "text": "Mutfağa kısa bir iş gezisi öneriyorum, vize gerekmiyor."
+ },
+ {
+  "tag": "break",
+  "text": "Boynunu sağa sola çevir {name}, eklemler de kadromuzda."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakikadır oturuyorsun, bacakların grev kararı aldı."
+ },
+ {
+  "tag": "water",
+  "text": "Kahve danışmanımız, su ise genel müdürümüz. Bir yudum al."
+ },
+ {
+  "tag": "water",
+  "text": "Kadeh kaldırıyorum {name}, sen de su bardağını kaldır!"
+ },
+ {
+  "tag": "water",
+  "text": "Beynin su istiyor, dilekçesini hemen imzaladım."
+ },
+ {
+  "tag": "any",
+  "text": "Şemsiyemi getirdim, piyasalar yağışlı olabilirmiş."
+ },
+ {
+  "tag": "any",
+  "text": "Soru sormaktan çekinme {name}, ben hâlâ faksı soruyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Tabelamızı astım, harflerin yarısı ters ama gururluyum."
+ },
+ {
+  "tag": "any",
+  "text": "Baştan başlamak geri gitmek değildir, tecrübeli kalkıştır."
+ },
+ {
+  "tag": "any",
+  "text": "Çorabımın teki farklı {name}, aramızda kalsın."
+ },
+ {
+  "tag": "any",
+  "text": "Ofise kedi alalım diyorum, insan kaynaklarına o baksın."
+ },
+ {
+  "tag": "any",
+  "text": "Bir işi sevmiyorsan önce onu bitir, sonra birlikte kınarız."
+ },
+ {
+  "tag": "any",
+  "text": "Kendine de müşteriye davrandığın kadar nazik davran {name}."
+ },
+ {
+  "tag": "any",
+  "text": "PowerPoint hazırladım: tek slayt, üstünde kocaman bir aferin."
+ },
+ {
+  "tag": "any",
+  "text": "Başlat düğmesine saygım sonsuz, işe hep o başlıyor."
+ },
+ {
+  "tag": "any",
+  "text": "Güneş gözlüğü taktım, artık uluslararası bir şirketiz."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün planlar değiştiyse sorun yok {name}, dümen sende."
+ },
+ {
+  "tag": "any",
+  "text": "Bildirimleri biraz sustur, dikkatin de özel ofis hak ediyor."
+ },
+ {
+  "tag": "any",
+  "text": "Şirketin maskotu kim olsun diye sordum, herkes bana baktı."
+ },
+ {
+  "tag": "any",
+  "text": "Hesap makinesiyle dertleştim, beni hep sonuca bağladı."
+ },
+ {
+  "tag": "any",
+  "text": "Son kurabiyeyi sana sakladım {name}, liderlik fedakârlıktır."
+ },
+ {
+  "tag": "any",
+  "text": "Merak ettiğin bir şeyi öğren bugün, eğitim izni benden."
+ },
+ {
+  "tag": "any",
+  "text": "Aynada ciddi bakış çalıştım, üçüncü saniyede güldüm."
+ },
+ {
+  "tag": "any",
+  "text": "Küçük adım da adımdır, bacak boyumdan biliyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Masanda bir şeyin yerini değiştir {name}, tadilat sayılır."
+ },
+ {
+  "tag": "any",
+  "text": "Kâğıt uçak filomuz hazır, havacılık sektörüne giriyoruz."
+ },
+ {
+  "tag": "any",
+  "text": "Kararsız kaldıysan yazı tura at, bozukluklar şirketten."
+ },
+ {
+  "tag": "any",
+  "text": "Golfe merak sardım, topu ekranın kenarından düşürdüm."
+ },
+ {
+  "tag": "any",
+  "text": "Kimse görmese de özenmişsin, ben gördüm {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Ben {pet}, unvanım uzun ama sarılmam kısa sürmez."
+ },
+ {
+  "tag": "any",
+  "text": "Yaka kartımdaki fotoğrafta gözüm kapalı, yine de geçerli."
+ },
+ {
+  "tag": "morning",
+  "text": "Saat {time}, saçım yatmış ama şirket dimdik ayakta."
+ },
+ {
+  "tag": "morning",
+  "text": "Yeni gün, temiz sayfa {name}, ilk satırı sen yaz."
+ },
+ {
+  "tag": "morning",
+  "text": "Simitler geldi, susamları yönetim olarak ben topluyorum."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Gölgem uzadı, sonunda heybetli bir patron oldum."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonranın tek hedefini seç {name}, gerisi bonus."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Saat {time}, şekerleme yapmıyorum, gözüm kapalı düşünüyorum."
+ },
+ {
+  "tag": "evening",
+  "text": "Şehrin ışıkları yandı, hepsini şirket açtı sanıyorum."
+ },
+ {
+  "tag": "evening",
+  "text": "Terliklerini giy {name}, akşam üniforması odur."
+ },
+ {
+  "tag": "evening",
+  "text": "Bu akşam gün batımına baktın mı? Sunumu harikaydı."
+ },
+ {
+  "tag": "night",
+  "text": "Ay tam mesaide, senin nöbetini o devralsın."
+ },
+ {
+  "tag": "night",
+  "text": "Aklındakini bir kâğıda yaz {name}, sabaha kadar o beklesin."
+ },
+ {
+  "tag": "night",
+  "text": "Saat {time}, koyunları saydım, bordroda fazlalık var."
+ },
+ {
+  "tag": "weekend",
+  "text": "Şirket pikniği yapıyoruz {name}, ben örtüyü serdim bile."
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün hiçbir şey yapmamak da tam puan alıyor."
+ },
+ {
+  "tag": "weekend",
+  "text": "Ertelediğin hobi kapıda bekliyor, randevusu varmış."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikadır iş başındasın, kronometrem terledi."
+ },
+ {
+  "tag": "longwork",
+  "text": "Bugün çok yüklendin {name}, listeden bir maddeyi silelim mi?"
+ },
+ {
+  "tag": "longwork",
+  "text": "Piller bile şarj olurken utanmıyor, sen de dinlenebilirsin."
+ },
+ {
+  "tag": "break",
+  "text": "Kalk da bir şarkılık dans et, güvenlik kamerasını kapattım."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakika doldu {name}, evin içinde bir tur devriye at."
+ },
+ {
+  "tag": "break",
+  "text": "Pencereyi aç, temiz hava tedarikçimiz kapıda bekliyor."
+ },
+ {
+  "tag": "water",
+  "text": "Su molası tutanağı hazır {name}, imza yerine bir yudum yeter."
+ },
+ {
+  "tag": "water",
+  "text": "Sürahiyi masaya terfi ettirelim, sana yakın çalışsın."
+ },
+ {
+  "tag": "water",
+  "text": "Suyuna bir dilim limon at, yönetici katı usulü olsun."
+ },
+ {
+  "tag": "any",
+  "text": "Papyon denedim, garson sandılar, kravata döndüm."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün kimseyle yarışma {name}, sektörde tek örneksin."
+ },
+ {
+  "tag": "any",
+  "text": "Megafon aldım ama sana hep kısık sesle konuşacağım."
+ },
+ {
+  "tag": "any",
+  "text": "Paraşütle atlama eğitimi aldım, pencere simgesinden başlıyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Unuttuğun bir şey varsa üzülme, arşivde ben de kayboluyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Masaüstü resmin güzelmiş {name}, lobiye de asalım."
+ },
+ {
+  "tag": "any",
+  "text": "Zımbayla aram bozuk, kravatımı deftere tutturdu."
+ },
+ {
+  "tag": "any",
+  "text": "İçine sinmeyen işi bir daha oku, sezgilerin kıdemli."
+ },
+ {
+  "tag": "any",
+  "text": "Şirket gemisi alacaktım, bütçe lastik ördeğe yetti."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün birine teşekkür et {name}, faizi gülümseme olarak döner."
+ },
+ {
+  "tag": "any",
+  "text": "Bastonla yürümeyi denedim, üç bacakla koordinasyon zormuş."
+ },
+ {
+  "tag": "any",
+  "text": "Sıkıcı işlere havalı bir proje adı ver, yarısı bitmiş sayılır."
+ },
+ {
+  "tag": "any",
+  "text": "Heykelimi yaptırdım, güvercinler şimdiden toplantıda."
+ },
+ {
+  "tag": "any",
+  "text": "Eski bir fotoğrafına bak {name}, ne kadar büyüdüğümüzü gör."
+ },
+ {
+  "tag": "any",
+  "text": "Tercüman tuttum, kedi dilinde ihracata başlıyoruz."
+ },
+ {
+  "tag": "any",
+  "text": "Sesli düşünebilirsin, gizlilik sözleşmesini imzaladım."
+ },
+ {
+  "tag": "any",
+  "text": "Cebimden bir düğme çıktı, yedek akçe olarak saklıyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Gülüşünün patentini al {name}, taklitleri çıkmasın."
+ },
+ {
+  "tag": "any",
+  "text": "Satrançta kendimi yendim, kaybeden taraf itiraz etti."
+ },
+ {
+  "tag": "any",
+  "text": "Parolaların güçlü olsun, benimki eskiden patron123 idi."
+ },
+ {
+  "tag": "any",
+  "text": "Mendilimi katlayıp kuğu yaptım, cebimden kaçtı."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün moralin düşükse sorun değil {name}, yanında dururum."
+ },
+ {
+  "tag": "any",
+  "text": "Dünya haritasına raptiye taktım, ilk şubemiz senin yanın."
+ },
+ {
+  "tag": "any",
+  "text": "Bir karınca iş başvurusu yaptı, referansları çok sağlam."
+ },
+ {
+  "tag": "any",
+  "text": "Eski dosyalardan birini sil, hafiflemek de büyümektir."
+ },
+ {
+  "tag": "any",
+  "text": "Islık çalmayı öğrendim {name}, bekleme müziğimiz artık canlı."
+ },
+ {
+  "tag": "morning",
+  "text": "Horozla görüştüm, sabah duyurularını ona devrettim."
+ },
+ {
+  "tag": "morning",
+  "text": "Yüzünü yıkadıysan açılış töreni tamamdır {name}."
+ },
+ {
+  "tag": "morning",
+  "text": "Saat {time}, gazetemi ters tutuyorum, henüz ayılmadım."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonra ikinci perde {name}, başrol yine sende."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Saat {time}, güneş bile batıya transfer olmaya hazırlanıyor."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Sabahki plan tutmadıysa öğleden sonra yenisini açarız."
+ },
+ {
+  "tag": "evening",
+  "text": "Ceketimi askıya astım, ben de askıda kaldım, iyi akşamlar!"
+ },
+ {
+  "tag": "evening",
+  "text": "Bu akşam bir kitap aç {name}, faaliyet raporu olmasın."
+ },
+ {
+  "tag": "evening",
+  "text": "Masanı topla, yarın sabah kendine sürpriz yapmış olursun."
+ },
+ {
+  "tag": "night",
+  "text": "Saat {time}, baykuş danışmanım da artık yat diyor."
+ },
+ {
+  "tag": "night",
+  "text": "Ekranı kapat {name}, rüyalar vizyon toplantısına bekliyor."
+ },
+ {
+  "tag": "night",
+  "text": "Yastığını kabart, gecenin en yumuşak koltuğu senin."
+ },
+ {
+  "tag": "weekend",
+  "text": "Evrak çantama mayo koydum {name}, hafta sonu ciddiyeti bu."
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün pazara çıkalım, domates borsasını yerinde inceleriz."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu alarm kuran olursa disipline sevk ederim."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikadır çalışıyorsun, molayı ben dakikası dakikasına savunurum."
+ },
+ {
+  "tag": "longwork",
+  "text": "Çok emek verdin {name}, şimdi işi kaydet, kendini de koru."
+ },
+ {
+  "tag": "longwork",
+  "text": "Yorgun kafayla karar almayalım, imzalar biraz beklesin."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakika oldu, parmak uçlarında yüksel, boyumuz büyüsün."
+ },
+ {
+  "tag": "break",
+  "text": "Ellerini silkele {name}, parmakların da izin kullansın."
+ },
+ {
+  "tag": "break",
+  "text": "Kalk, kapıya kadar git gel, dönüşünü kırmızı halıyla karşılarım."
+ },
+ {
+  "tag": "water",
+  "text": "Bardağını doldur {name}, bu yıl da kuraklık planlamadık."
+ },
+ {
+  "tag": "water",
+  "text": "Bir bardak su iç, kaktüs bile bu konuda beni dinledi."
+ },
+ {
+  "tag": "water",
+  "text": "Çeşmeyle anlaşma imzaladım, ilk teslimat senin bardağına."
+ }
+]

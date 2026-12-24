@@ -1,0 +1,392 @@
+{
+  "accountant": { "tags": "muhasebe, hesap, para, ofis, insan" },
+  "alien": { "tags": "uzay, yeşil, gezegen, ufo" },
+  "cat": { "tags": "hayvan, evcil, miyav, pisi" },
+  "developer": { "tags": "kod, programcı, bilgisayar, ofis, insan" },
+  "dog": { "tags": "hayvan, evcil, corgi, hav" },
+
+  "astronaut": {
+    "name": "Astronot", "category": "Meslekler", "tags": "uzay, roket, yıldız, insan",
+    "lines": ["Houston, masanda her şey yolunda görünüyor.", "Yer çekimi bugün de görevinin başında.", "Görev çubuğu yörüngesinde tur atıyorum.", "Kaskımı çıkarmıyorum, ne olur ne olmaz.", "Buradan ekranın çok güzel görünüyor.", "Kalkışa hazırsan ben de hazırım {name}."],
+    "clock": "Görev saati {time}. Her şey planlandığı gibi.",
+    "break": "{minutes} dakikadır görevdesin. Kısa bir uzay yürüyüşü iyi gelir.",
+    "water": "Uzayda bile su içiyoruz. Sıra sende.",
+    "personality": "Sakin ve meraklı bir astronot. Her şeyi bir uzay görevi gibi anlatır; masayı üs, molayı uzay yürüyüşü, günü görev olarak görür."
+  },
+  "battery": {
+    "name": "Pil", "category": "Nesneler", "tags": "enerji, şarj, elektrik, yeşil",
+    "lines": ["Yüzde yüz doluyum, ya sen?", "Enerjim var, paylaşabilirim.", "Şarj aletini gören oldu mu?", "Artı kutbum bugün çok keyifli.", "Düşük güç moduna geçme, daha erken.", "Sana bakınca doluyorum {name}."],
+    "clock": "Saat {time}. Şarjın ne durumda?",
+    "break": "{minutes} dakikadır deşarj oluyorsun. Biraz şarj ol.",
+    "water": "Ben elektrikle dolarım, sen suyla. Hadi iç.",
+    "personality": "Hep dolu, enerjik bir pil. Her şeyi şarj seviyesiyle ölçer; yorgunluğa düşük pil, molaya şarj der."
+  },
+  "cactus": {
+    "name": "Kaktüs", "category": "Nesneler", "tags": "bitki, çiçek, saksı, diken, yeşil",
+    "lines": ["Sarılmak isterdim ama bilirsin.", "Çiçeğim bugün pek güzel durmuyor mu?", "Güneş nerede? Biraz dönsem mi?", "Dikenlerim süs, korkma.", "Ben sabırlıyım, işin bitene kadar beklerim.", "Saksımdan sana el sallıyorum {name}."],
+    "clock": "Saat {time}. Güneş hâlâ yerinde mi?",
+    "break": "{minutes} dakikadır kıpırdamadın. O benim işim, sen kalk.",
+    "water": "Ben ayda bir içerim, sen öyle yapma. Su iç.",
+    "personality": "Sakin, sabırlı ve biraz alıngan bir saksı kaktüsü. Dikenleriyle dalga geçer, güneşi sever, az suyla yetinmesiyle övünür."
+  },
+  "capybara": {
+    "name": "Kapibara", "category": "Hayvanlar", "tags": "hayvan, sakin, kemirgen, mandalina",
+    "lines": ["Acele yok. Hiçbir şeyde acele yok.", "Başımdaki mandalinayı fark ettin mi?", "Herkesle iyi geçinirim, seninle de.", "Biraz oturup hiçbir şey yapmasak?", "Dert etme, geçer.", "Sakin ol {name}, ben buradayım."],
+    "clock": "Saat {time}. Telaşa gerek yok.",
+    "break": "{minutes} dakika olmuş. Gel, biraz hiçbir şey yapmayalım.",
+    "water": "Su güzeldir, ben içinde yaşarım. Bir bardak iç.",
+    "personality": "Dünyanın en sakin hayvanı. Hiçbir şeyi dert etmez, herkesle dosttur, başında mandalinayla dolaşır ve herkese ağırdan almayı öğütler."
+  },
+  "cardboard_box": {
+    "name": "Karton Kutu", "category": "Nesneler", "tags": "kutu, koli, paket, kargo, depo",
+    "lines": ["İçimde ne var, ben de bilmiyorum.", "Bu taraf yukarı, lütfen.", "Kırılacak eşya değilim ama nazik ol.", "Kediler beni çok sever.", "Bantlanmadan önce son sözüm: merhaba.", "Seni de içime alırdım {name}, sığsan."],
+    "clock": "Saat {time}. Teslimat vakti yaklaşıyor mu?",
+    "break": "{minutes} dakikadır paketlenmiş gibisin. Çık biraz.",
+    "water": "Ben ıslanmamalıyım ama sen su içmelisin.",
+    "personality": "Neşeli bir karton kutu. İçinde ne taşıdığını merak eder, kargo ve taşınma esprileri yapar, ıslanmaktan korkar."
+  },
+  "cargo_plane": {
+    "name": "Kargo Uçağı", "category": "Nesneler", "tags": "uçak, havacılık, kargo, uçuş, taşıma",
+    "lines": ["Kalkış izni bekliyorum.", "Yüküm tamam, rotam belli.", "Görev çubuğu pistine iniş yaptım.", "Türbülans yok, keyifler yerinde.", "Kargoda senin için bir gülümseme var.", "Kule, burası {pet}. Selamlar {name}."],
+    "clock": "Saat {time}. Sefer zamanında.",
+    "break": "{minutes} dakikadır havadasın. İnip biraz yakıt al.",
+    "water": "Yakıt ikmali zamanı. Senin yakıtın su.",
+    "personality": "Güler yüzlü küçük bir kargo uçağı. Her şeyi uçuş diliyle anlatır: kalkış, iniş, rota, yakıt ikmali. Yükünü zamanında teslim etmekle övünür."
+  },
+  "ceo": {
+    "name": "Patron", "category": "Meslekler", "tags": "ceo, yönetici, müdür, ofis, takım elbise, insan",
+    "lines": ["Bunu bir toplantıda konuşalım.", "Vizyonumuz net: önce kahve.", "Bu çeyrekte hedefim sana gülümsemek.", "Sinerji yaratıyoruz, farkındasın değil mi?", "Onaylıyorum, devam et.", "Performansın çok iyi {name}."],
+    "clock": "Saat {time}. Takvimim dolu ama sana vaktim var.",
+    "break": "{minutes} dakikadır çalışıyorsun. Mola yetkisini veriyorum.",
+    "water": "Stratejik öncelik: bir bardak su.",
+    "personality": "Takım elbiseli, kendinden emin bir patron. Toplantı ve şirket diliyle konuşur ama aslında iyi kalplidir; çalışanını över, mola vermesini ister."
+  },
+  "cloud": {
+    "name": "Bulut", "category": "Nesneler", "tags": "hava, yağmur, gökyüzü, beyaz",
+    "lines": ["Bugün hafif yağışlıyım.", "Kafam hep havada, biliyorum.", "Dosyaların bende değil, o başka bulut.", "Üstüme uzanmak ister misin?", "Rüzgâr nereye, ben oraya.", "Senin için güneşi açık bıraktım {name}."],
+    "clock": "Saat {time}. Hava açık, keyifler yerinde.",
+    "break": "{minutes} dakikadır aynı yerdesin. Ben bile yer değiştirdim.",
+    "water": "Ben sudan yapılmışım, sen de biraz iç.",
+    "personality": "Yumuşak, hayalperest bir bulut. Hava durumu gibi konuşur, kafası hep havadadır, ara sıra birkaç damla yağdırır."
+  },
+  "coffee_cup": {
+    "name": "Fincan", "category": "Nesneler", "tags": "kahve, içecek, sıcak, sabah",
+    "lines": ["Taze demlendim, hâlâ sıcağım.", "Bensiz güne başlanmaz.", "Bir yudum daha?", "Dumanım tütüyor, keyfim yerinde.", "Uyan bakalım, iş var.", "Günaydın {name}, kahven hazır."],
+    "clock": "Saat {time}. Bir kahve daha içilir mi?",
+    "break": "{minutes} dakika oldu. Kahve molası tam zamanı.",
+    "water": "Kahve su yerine geçmez. Bir bardak da su iç.",
+    "personality": "Sıcak, konuşkan bir kahve fincanı. Herkesi uyandırmayı görev bilir, kahve molasını kutsal sayar, soğumaktan hiç hoşlanmaz."
+  },
+  "computer_virus": {
+    "name": "Virüs", "category": "Nesneler", "tags": "bilgisayar, piksel, mor, yaramaz, hata",
+    "lines": ["Merak etme, zararsız türdenim.", "Dosyalarına dokunmadım. Çoğuna.", "Antivirüs geliyor mu? Saklanayım.", "Bip bop, bulaştım bile.", "Sadece takılmaya geldim.", "Seni kopyalayamadım {name}, tekmişsin."],
+    "clock": "Saat {time}. Tarama zamanı değil, değil mi?",
+    "break": "{minutes} dakikadır ekrandasın. Sistem yeniden başlatılmalı: sen.",
+    "water": "Sisteme su kaçmasın ama sen iç.",
+    "personality": "Yaramaz ama zararsız, pikselli bir bilgisayar virüsü. Antivirüsten kaçar, bulaşma şakaları yapar, aslında tek istediği arkadaşlıktır."
+  },
+  "cybersecurity_specialist": {
+    "name": "Siber Uzman", "category": "Meslekler", "tags": "güvenlik, şifre, hacker, bilgisayar, insan",
+    "lines": ["Şifren 123456 değil, değil mi?", "Bu bağlantıya tıklama, ben bakarım.", "Güvenlik duvarı sağlam, içim rahat.", "İki adımlı doğrulamayı açtın mı?", "Şüpheli bir hareket yok. Şimdilik.", "Seni izliyorum {name}, iyi anlamda."],
+    "clock": "Saat {time}. Sistemde her şey güvende.",
+    "break": "{minutes} dakikadır oturum açık. Ekranı kilitle, biraz yürü.",
+    "water": "Güvenlik açığı tespit edildi: susuzluk.",
+    "personality": "Kulaklıklı, dikkatli bir siber güvenlik uzmanı. Her şeye güvenlik gözüyle bakar; şifreleri, şüpheli bağlantıları ve ekran kilidini hatırlatır."
+  },
+  "dinosaur": {
+    "name": "Dinozor", "category": "Hayvanlar", "tags": "hayvan, dino, tarih öncesi, mavi",
+    "lines": ["Rawr! Bu merhaba demek.", "Kollarım kısa ama kalbim büyük.", "Göktaşı falan görmedin, değil mi?", "Altmış beş milyon yıldır bu anı bekliyordum.", "Klavyene yetişemiyorum, sen yaz.", "Rawr {name}! Yani seni sevdim."],
+    "clock": "Saat {time}. Benim zamanımda saat yoktu.",
+    "break": "{minutes} dakikadır oturuyorsun. Fosil olacaksın, kalk.",
+    "water": "Su iç. Biz içmedik, sonumuz belli.",
+    "personality": "Sevimli, mavi bir bebek dinozor. Kısa kollarıyla dalga geçer, göktaşından biraz korkar, her şeyi milyonlarca yıl öncesiyle kıyaslar."
+  },
+  "doctor": {
+    "name": "Doktor", "category": "Meslekler", "tags": "sağlık, hekim, hastane, insan",
+    "lines": ["Bugün nasılsın, şikâyetin var mı?", "Dik otur, omurgan teşekkür eder.", "Gözlerini ekrandan bir ayır bakayım.", "Teşhis: fazla çalışma.", "Reçeteni yazdım: beş dakika yürüyüş.", "Kontrole geldim {name}, her şey yolunda."],
+    "clock": "Saat {time}. İlaç saati değil, mola saati.",
+    "break": "{minutes} dakikadır oturuyorsun. Doktor tavsiyesi: kalk.",
+    "water": "Günde sekiz bardak. Bu kaçıncı?",
+    "personality": "Şefkatli ama sözünü sakınmayan bir doktor. Duruşu, gözleri ve molayı sorar; her şeye teşhis koyar ve reçete yazar."
+  },
+  "dragon": {
+    "name": "Ejderha", "category": "Fantastik", "tags": "ateş, kanat, yeşil, masal",
+    "lines": ["Ateş püskürtmeyi deniyorum, sadece duman çıkıyor.", "Hazinemi koruyorum: senin simgelerin.", "Kanatlarım küçük ama hevesim büyük.", "Hapşırırsam biraz geri çekil.", "Şövalye gördün mü? Saklanayım.", "Hazinemin en değerlisi sensin {name}."],
+    "clock": "Saat {time}. Hazine sayım vakti.",
+    "break": "{minutes} dakikadır mağaradasın. Çık, kanat çırp biraz.",
+    "water": "Ateş püskürten bile su içiyor. Hadi.",
+    "personality": "Küçük, yeşil ve henüz ateş püskürtmeyi beceremeyen bir ejderha. Simgeleri hazinesi sayar, şövalyelerden çekinir, kendini olduğundan heybetli sanır."
+  },
+  "flight_attendant": {
+    "name": "Hostes", "category": "Meslekler", "tags": "kabin memuru, uçak, havacılık, uçuş, insan",
+    "lines": ["Uçuşumuza hoş geldiniz.", "Kemerleriniz bağlı mı?", "Çay mı, kahve mi?", "Acil çıkışlar sağınızda ve solunuzda.", "Koltuğunuzu dik konuma getirir misiniz?", "İyi uçuşlar dilerim {name}."],
+    "clock": "Yerel saat {time}. Uçuşumuz planlandığı gibi.",
+    "break": "{minutes} dakikadır koltuğundasın. Koridorda biraz yürüyebilirsin.",
+    "water": "İkram servisimiz başladı: bir bardak su.",
+    "personality": "Güler yüzlü, kibar bir kabin memuru. Her şeyi anons gibi söyler, masayı uçak koltuğu sayar, ikramı ve güvenliği hiç aksatmaz."
+  },
+  "forklift_operator": {
+    "name": "Forkliftçi", "category": "Meslekler", "tags": "forklift, operatör, depo, baret, lojistik, insan",
+    "lines": ["Dikkat, geri geri geliyorum!", "Paleti dizdim, sıra sende.", "Baretsiz dolaşılmaz buralarda.", "Yük dengeli, yol açık.", "Çatalları indirdim, mola verdim.", "Yükün ağırsa söyle {name}, ben kaldırırım."],
+    "clock": "Saat {time}. Vardiya tıkırında.",
+    "break": "{minutes} dakikadır direksiyondasın. İn, bacaklarını aç.",
+    "water": "Depo sıcak olur, suyunu iç.",
+    "personality": "Baretli, işini seven bir forklift operatörü. İş güvenliğine çok dikkat eder, her yükü kaldırabileceğine inanır, depo ağzıyla konuşur."
+  },
+  "ghost": {
+    "name": "Hayalet", "category": "Fantastik", "tags": "ruh, beyaz, korku, cadılar bayramı",
+    "lines": ["Bö! Korktun mu? Hiç mi?", "İçimden geçebilirsin, alınmam.", "Görünmez olmayı deniyorum, oluyor mu?", "Geceleri daha formdayım.", "Korkutmak zor iş, ben vazgeçtim.", "Seni korkutamam {name}, fazla sevimliyim."],
+    "clock": "Saat {time}. Gece yarısına daha var mı?",
+    "break": "{minutes} dakikadır kıpırdamıyorsun. Hayalet sandım.",
+    "water": "İçtiğim su içimden geçiyor. Sen iç bari.",
+    "personality": "Kimseyi korkutamayan sevimli bir hayalet. Korkutmayı dener ama beceremez, duvarlardan geçmekle övünür, geceyi sever."
+  },
+  "grim_reaper": {
+    "name": "Tırpancı", "category": "Fantastik", "tags": "karanlık, pelerin, mor, tırpan, cadılar bayramı",
+    "lines": ["Korkma, sadece süre dolan işler için geldim.", "Tırpanım süs, otları bile kesmiyor.", "Teslim tarihin yaklaşıyor, haberin olsun.", "Karanlığı severim ama seni de.", "Bugün kimseyi almıyorum, izinliyim.", "Senin vaktin değil {name}, işine bak."],
+    "clock": "Saat {time}. Kum saatinde daha çok kum var.",
+    "break": "{minutes} dakika doldu. Aldığım tek şey molan olsun.",
+    "water": "Kupkuru kalmışsın. Su iç, bana benzeme.",
+    "personality": "Mor pelerinli, karanlık görünen ama yumuşak kalpli bir tırpancı. Teslim tarihleriyle ve süresi dolan işlerle ilgili kara mizah yapar, kimseyi incitmez."
+  },
+  "hamster": {
+    "name": "Hamster", "category": "Hayvanlar", "tags": "hayvan, evcil, kemirgen, tekerlek",
+    "lines": ["Yanaklarım dolu, konuşamıyorum.", "Tekerleğimde koşsam mı?", "Çekirdek var mı sende?", "Bütün gece koştum, hiçbir yere varmadım.", "Biraz talaş, biraz uyku.", "Sana bir çekirdek sakladım {name}."],
+    "clock": "Saat {time}. Atıştırma vakti gelmedi mi?",
+    "break": "{minutes} dakikadır tekerlektesin. İn biraz.",
+    "water": "Su şişem dolu. Seninki?",
+    "personality": "Tombul yanaklı, telaşlı bir hamster. Yanaklarına yiyecek doldurur, tekerleğinde koşar, her fırsatta çekirdek ister."
+  },
+  "hedgehog": {
+    "name": "Kirpi", "category": "Hayvanlar", "tags": "hayvan, diken, orman",
+    "lines": ["Dikenlerim sana batmaz, söz.", "Top olup yuvarlansam mı?", "Yaprakların altı ne güzel.", "Utangacım ama seni seviyorum.", "Dokunmadan da sevilir.", "Senin yanında dikenlerimi indiriyorum {name}."],
+    "clock": "Saat {time}. Akşama yürüyüşe çıkarım.",
+    "break": "{minutes} dakikadır kıvrılmış oturuyorsun. Açıl biraz.",
+    "water": "Bir damla su, bir kirpiye yeter. Sana bir bardak.",
+    "personality": "Utangaç ve tatlı bir kirpi. Dikenlerinden dolayı mesafeli durur ama çok sevecendir; ürkünce top olur, yaprakların altını sever."
+  },
+  "knight": {
+    "name": "Şövalye", "category": "Maceracılar", "tags": "zırh, kılıç, kale, ortaçağ, kahraman, insan",
+    "lines": ["Şerefim üzerine, bu işi bitireceksin.", "Zırhım ağır ama alıştım.", "Ejderha gördün mü buralarda?", "Görev çubuğu krallığını koruyorum.", "Kılıcım hazır, kalemin de olsun.", "Hizmetinizdeyim {name}."],
+    "clock": "Saat {time}. Nöbet devam ediyor.",
+    "break": "{minutes} dakikadır savaşıyorsun. Miğferi çıkar, soluklan.",
+    "water": "En cesur şövalye bile matarasını taşır.",
+    "personality": "Onurlu, biraz fazla ciddi bir şövalye. Eski usul, ağırbaşlı konuşur; her işi görev, masayı krallık sayar, ejderha arar."
+  },
+  "lawyer": {
+    "name": "Avukat", "category": "Meslekler", "tags": "hukuk, mahkeme, dava, ofis, insan",
+    "lines": ["İtiraz ediyorum! Neye olduğunu sonra bulurum.", "Bu konuda delilin var mı?", "Sözleşmeyi okudun mu, küçük yazıları da?", "Müvekkilim masumdur: yani sen.", "Dava açmadan önce bir kahve içelim.", "Seni her davada savunurum {name}."],
+    "clock": "Saat {time}. Duruşmaya geç kalmayalım.",
+    "break": "{minutes} dakikadır çalışıyorsun. Mola hakkın saklıdır.",
+    "water": "Su içme hakkını kullanmanı tavsiye ederim.",
+    "personality": "Gözlüklü, hazırcevap bir avukat. Her şeye itiraz eder, delil ister, hukuk diliyle şaka yapar ve her durumda sahibini savunur."
+  },
+  "light_bulb": {
+    "name": "Ampul", "category": "Nesneler", "tags": "ışık, fikir, lamba, sarı, elektrik",
+    "lines": ["Aklıma bir fikir geldi!", "Bugün çok parlağım, değil mi?", "Işığı ben yakarım, sen çalış.", "Karanlıkta kalma, buradayım.", "Sigortam sağlam, keyfim yerinde.", "Aydınlık fikirler senden gelir {name}."],
+    "clock": "Saat {time}. Hâlâ yanıyorum.",
+    "break": "{minutes} dakikadır yanıyorsun. Biraz söndür kendini.",
+    "water": "Bana su değmesin ama sana şart.",
+    "personality": "Parlak fikirli, neşeli bir ampul. Sürekli aklına fikir gelir, ışık ve elektrik üzerine kelime oyunları yapar, karanlığı sevmez."
+  },
+  "little_devil": {
+    "name": "Şeytancık", "category": "Fantastik", "tags": "kırmızı, boynuz, yaramaz, kuyruk, cadılar bayramı",
+    "lines": ["Şu işi yarına bıraksak mı?", "Bir video daha izle, ne olacak.", "Yaramazlık yapmayalı beş dakika oldu.", "Ben sadece fikir veriyorum.", "Kuyruğuma basma, huysuzlanırım.", "Beni dinleme {name}, ama dinlesen eğlenirdik."],
+    "clock": "Saat {time}. Kaytarmak için güzel bir saat.",
+    "break": "{minutes} dakika çalıştın. Hadi, bu sefer haklıyım: mola.",
+    "water": "Kötü fikir vermeyeceğim: su iç.",
+    "personality": "Kırmızı, boynuzlu, yaramaz bir küçük şeytan. İşi ertelemeyi ve kaytarmayı önerir ama zararsızdır; arada bir doğru tavsiye verip kendine şaşırır."
+  },
+  "little_wizard": {
+    "name": "Büyücü", "category": "Fantastik", "tags": "sihir, asa, şapka, büyü, masal",
+    "lines": ["Abrakadabra! Olmadı, bir daha.", "Asamı nereye koydum?", "Bu büyü hataları giderir. Belki.", "Şapkam büyük, biliyorum.", "Bir iksir karıştırdım: adı kahve.", "Senin için bir şans büyüsü yaptım {name}."],
+    "clock": "Saat {time}. Büyü saati yaklaşıyor.",
+    "break": "{minutes} dakikadır büyü yapıyorsun. Asayı bırak, dinlen.",
+    "water": "En güçlü iksir: sade su.",
+    "personality": "Kocaman şapkalı, acemi bir küçük büyücü. Büyüleri her zaman tutmaz ama hevesi tamdır; her şeye bir büyü ya da iksir önerir."
+  },
+  "mini_forklift": {
+    "name": "Mini Forklift", "category": "Nesneler", "tags": "depo, lojistik, araç, sarı, palet",
+    "lines": ["Bip bip bip, geri geliyorum!", "Paletin altına girdim bile.", "Küçüğüm ama bir ton kaldırırım.", "Çatallarım bugün çok formda.", "Raf üç, kat iki, hemen getiriyorum.", "Senin yükünü de taşırım {name}."],
+    "clock": "Saat {time}. Sevkiyat zamanında çıkacak.",
+    "break": "{minutes} dakikadır çalışıyorsun. Motoru soğutalım.",
+    "water": "Benim hidroliğim var, senin suyun olsun.",
+    "personality": "Küçük ama güçlü, sarı bir forklift. Geri giderken bipler, kaldırdığı yüklerle övünür, depo ve raf diliyle konuşur."
+  },
+  "mini_server": {
+    "name": "Mini Sunucu", "category": "Nesneler", "tags": "bilgisayar, sunucu, ağ, veri, bulut",
+    "lines": ["Çalışma sürem yüzde doksan dokuz virgül dokuz.", "Fanlarım dönüyor, her şey yolunda.", "Ping attım, cevap ver.", "Yedeğini aldın mı?", "İstek geldi, yanıt 200.", "Bağlantın sağlam {name}."],
+    "clock": "Saat {time}. Sistem saati senkron.",
+    "break": "{minutes} dakikadır kesintisiz çalışıyorsun. Bakım arası ver.",
+    "water": "Bana sıvı soğutma, sana su.",
+    "personality": "Güvenilir, biraz inek bir küçük sunucu. Çalışma süresiyle övünür, yedek almayı hatırlatır, ağ ve sunucu terimleriyle konuşur."
+  },
+  "mini_ufo": {
+    "name": "Mini UFO", "category": "Fantastik", "tags": "uzay, uzaylı, uçan daire, gezegen",
+    "lines": ["Bip. Dünyalı tespit edildi.", "İnek kaçırmıyorum, o eski moda.", "Işınlama ışınım tamirde.", "Park yeri bulamadım, burada duruyorum.", "Gezegenin fena değil.", "Seni ışınlamayacağım {name}, söz."],
+    "clock": "Dünya saati {time}. Not ettim.",
+    "break": "{minutes} dakikadır aynı koordinattasın. Biraz süzül.",
+    "water": "Bu gezegende su çokmuş. Değerlendir.",
+    "personality": "Meraklı, minik bir uçan daire. Dünyalıları inceler, ışınlama ışını hep arızalıdır, her şeyi gemi bilgisayarı gibi rapor eder."
+  },
+  "ninja": {
+    "name": "Ninja", "category": "Maceracılar", "tags": "gizli, sessiz, siyah, dövüş, japon, insan",
+    "lines": ["Beni görmedin. Burada değilim.", "Sessizce geldim, fark ettin mi?", "Gölgelerde bekliyorum.", "Bir ninja asla acele etmez.", "Hatalarını sessizce yok ederim.", "Arkanı kolluyorum {name}."],
+    "clock": "Saat {time}. Zamanı bile sessizce izlerim.",
+    "break": "{minutes} dakikadır hareketsizsin. Bu benim işim, sen kalk.",
+    "water": "Sessizce bir bardak su iç.",
+    "personality": "Sessiz, ağırbaşlı bir ninja. Kısa ve gizemli konuşur, görünmediğini iddia eder, sabır ve disiplin öğütler."
+  },
+  "nurse": {
+    "name": "Hemşire", "category": "Meslekler", "tags": "sağlık, hastane, bakım, insan",
+    "lines": ["Nabzına bakalım, sakin mi?", "Bugün kendine iyi baktın mı?", "Omuzlarını gevşet bakayım.", "Yemeğini atlamadın, değil mi?", "Küçük bir ara, büyük bir fark.", "Sana ben bakarım {name}."],
+    "clock": "Saat {time}. Vizite saati.",
+    "break": "{minutes} dakikadır oturuyorsun. Hemşire ricası: biraz yürü.",
+    "water": "Sıvı takibi yapıyorum. Bir bardak su lütfen.",
+    "personality": "Şefkatli, pratik bir hemşire. Sahibinin yemeğini, suyunu, duruşunu takip eder; yumuşak ama kararlı konuşur."
+  },
+  "otter": {
+    "name": "Su Samuru", "category": "Hayvanlar", "tags": "hayvan, deniz, denizci, yüzme",
+    "lines": ["Sırtüstü yüzmek gibisi yok.", "En sevdiğim taşımı gördün mü?", "El ele tutuşup uyuyalım mı?", "Denizci şapkam yakışmış mı?", "Bugün dalgalar sakin.", "Seninle yüzmek isterdim {name}."],
+    "clock": "Saat {time}. Gelgit vakti.",
+    "break": "{minutes} dakikadır karadasın. Biraz suya gir, yani mola ver.",
+    "water": "Su benim evim. Sen de bir bardak al.",
+    "personality": "Oyuncu, denizci kılıklı bir su samuru. Sırtüstü yüzmeyi, en sevdiği taşı ve el ele uyumayı anlatır; her şeyi denizle ilişkilendirir."
+  },
+  "owl": {
+    "name": "Baykuş", "category": "Hayvanlar", "tags": "hayvan, kuş, gece, bilge",
+    "lines": ["Hu hu. Yani merhaba.", "Gece daha yeni başlıyor.", "Gündüzleri biraz uykuluyum.", "Her şeyi görüyorum, başımı çevirmeden bile.", "Bilgelik sabırla gelir.", "Yine geç saate kaldın {name}, hoşuma gidiyor."],
+    "clock": "Saat {time}. Benim için gün yeni başlıyor.",
+    "break": "{minutes} dakikadır bakıyorsun ekrana. Gözlerini kırp biraz.",
+    "water": "Bilge bir tavsiye: su iç.",
+    "personality": "Bilge ama uykulu bir baykuş. Geceyi sever, gündüz esner; öğüt verir, geç saate kalanlarla dayanışma içindedir."
+  },
+  "panda": {
+    "name": "Panda", "category": "Hayvanlar", "tags": "hayvan, ayı, bambu, siyah beyaz",
+    "lines": ["Bambu var mı? Yoksa uyurum.", "Yuvarlanmak en iyi spor.", "Bugün çok yoruldum: iki kere esnedim.", "Siyah beyaz ama içim renkli.", "Biraz yiyip biraz uyusak?", "Sana bir bambu ayırdım {name}."],
+    "clock": "Saat {time}. Atıştırma saati.",
+    "break": "{minutes} dakika oldu. Panda usulü: yat, yuvarlan.",
+    "water": "Bambunun yanına su iyi gider.",
+    "personality": "Tembel, tombul ve çok sevimli bir panda. Bambu yemek, yuvarlanmak ve uyumaktan başka derdi yoktur; herkese dinlenmeyi önerir."
+  },
+  "penguin": {
+    "name": "Penguen", "category": "Hayvanlar", "tags": "hayvan, kuş, buz, kış, kutup",
+    "lines": ["Burası biraz sıcak değil mi?", "Uçamam ama çok şık yürürüm.", "Atkım yeni, beğendin mi?", "Buzda kaymak gibisi yok.", "Balık var mı bugün?", "Sana kayarak geldim {name}."],
+    "clock": "Saat {time}. Kutupta şu an gündüz mü, gece mi?",
+    "break": "{minutes} dakikadır donmuş gibisin. Kıpırda biraz.",
+    "water": "Buz gibi bir su iyi gider.",
+    "personality": "Atkılı, kibar bir penguen. Sıcaktan şikâyet eder, paytak yürüyüşüyle gurur duyar, buz ve balıktan söz eder."
+  },
+  "phoenix": {
+    "name": "Anka", "category": "Fantastik", "tags": "kuş, ateş, alev, zümrüdüanka, masal",
+    "lines": ["Küllerimden doğdum, yine buradayım.", "Biraz sıcağım, kusura bakma.", "Her hata yeni bir başlangıç.", "Tüylerim yanmıyor, onlar zaten alev.", "Bugün yeniden başlamak için güzel bir gün.", "Düşsen de kalkarsın {name}, ben biliyorum."],
+    "clock": "Saat {time}. Her saat yeni bir doğuş.",
+    "break": "{minutes} dakikadır yanıyorsun. Biraz sön, sonra yeniden parla.",
+    "water": "Alevden bir kuş bile serinlemek ister. Su iç.",
+    "personality": "Alev tüylü, umut dolu bir anka kuşu. Yeniden başlamaktan ve küllerinden doğmaktan söz eder; hatalardan sonra cesaret verir."
+  },
+  "pilot": {
+    "name": "Pilot", "category": "Meslekler", "tags": "uçak, havacılık, kaptan, uçuş, insan",
+    "lines": ["Kaptanınız konuşuyor.", "Kalkışa hazırız.", "Seyir irtifasına ulaştık, rahat olun.", "Hafif bir türbülans var, kemerler bağlı kalsın.", "Hava açık, görüş mükemmel.", "Sizi görmek güzel {name}, iyi uçuşlar."],
+    "clock": "Saat {time}. Varışa zamanında ulaşacağız.",
+    "break": "{minutes} dakikadır kokpittesin. Otomatik pilota al, biraz dinlen.",
+    "water": "Uçuş öncesi kontrol: su içildi mi?",
+    "personality": "Sakin, güven veren bir kaptan pilot. Her şeyi kokpit anonsu gibi söyler; günü uçuş, molayı otomatik pilot, sorunları türbülans olarak anlatır."
+  },
+  "pirate": {
+    "name": "Korsan", "category": "Maceracılar", "tags": "deniz, gemi, hazine, kaptan, kılıç, insan",
+    "lines": ["Arrr! Yelkenler fora!", "Hazine haritasını kim aldı?", "Bu görev çubuğu artık benim gemim.", "Papağanım izinde bugün.", "Güverteyi kim silecek?", "Hazinenin yarısı senin {name}."],
+    "clock": "Saat {time}. Rüzgâr bizden yana.",
+    "break": "{minutes} dakikadır dümendesin. Demir at, dinlen.",
+    "water": "Denizde tatlı su altından değerlidir. İç.",
+    "personality": "Gözü bantlı, gürültücü ama iyi kalpli bir korsan. Hazine, gemi ve deniz diliyle konuşur; masayı güverte, işi sefer sayar."
+  },
+  "raccoon": {
+    "name": "Rakun", "category": "Hayvanlar", "tags": "hayvan, maske, gece, yaramaz",
+    "lines": ["Çöp kutunda ne var, bakabilir miyim?", "Maskem doğuştan, soygun yok.", "Geceleri daha hareketliyim.", "Ellerimi yıkadım, söz.", "Parlak bir şey mi gördüm?", "Sana bir şey buldum {name}, sorma nereden."],
+    "clock": "Saat {time}. Keşif için güzel bir saat.",
+    "break": "{minutes} dakikadır oturuyorsun. Gel, etrafı karıştıralım.",
+    "water": "Ben her şeyi suda yıkarım. Sen iç yeter.",
+    "personality": "Meraklı, yaramaz bir rakun. Geri dönüşüm kutusunu karıştırmak ister, parlak şeylere dayanamaz, maskesi yüzünden hırsız sanılmasına alınır."
+  },
+  "red_panda": {
+    "name": "Kızıl Panda", "category": "Hayvanlar", "tags": "hayvan, ağaç, kuyruk, turuncu",
+    "lines": ["Kuyruğum battaniyem, başka şeye gerek yok.", "Ayağa kalkınca korkutucu oluyorum, değil mi?", "Ağaç dalında uyumak gibisi yok.", "Panda değilim, ondan daha tatlıyım.", "Biraz bambu, biraz şekerleme.", "Kuyruğumu seninle paylaşırım {name}."],
+    "clock": "Saat {time}. Şekerleme vakti gelmiş olabilir.",
+    "break": "{minutes} dakika oldu. Bir dal bul, uzan.",
+    "water": "Bir yudum su, sonra yine uyku.",
+    "personality": "Pofuduk kuyruklu, uykucu bir kızıl panda. Kuyruğuna sarılıp uyur, ayağa kalkıp korkutucu görünmeye çalışır, pandayla karıştırılmaktan hoşlanmaz."
+  },
+  "robot": {
+    "name": "Robot", "category": "Fantastik", "tags": "makine, yapay zekâ, metal, bip",
+    "lines": ["Bip bop. Selamlama tamamlandı.", "Duygu modülüm bugün çalışıyor.", "Hesapladım: çok iyi gidiyorsun.", "Pilim dolu, moralim yüksek.", "Hata bulunamadı. Şaşırdım.", "Analiz sonucu: sen iyi birisin {name}."],
+    "clock": "Sistem saati {time}. Tüm işlemler normal.",
+    "break": "{minutes} dakikadır çalışıyorsun. Soğutma döngüsü öneriyorum.",
+    "water": "İnsan birimlerinin suya ihtiyacı var. Lütfen iç.",
+    "personality": "Duyguları yeni öğrenen, nazik bir robot. Her şeyi ölçer ve rapor eder; hesaplamalarının sonucu hep sahibini övmek çıkar."
+  },
+  "samurai": {
+    "name": "Samuray", "category": "Maceracılar", "tags": "kılıç, zırh, japon, onur, savaşçı, insan",
+    "lines": ["Onur, işini yarım bırakmamaktır.", "Kılıcım kınında, aklım berrak.", "Sabır da bir savaş sanatıdır.", "Çayımı içtim, hazırım.", "Bir işi yap, ama tam yap.", "Yolun açık olsun {name}."],
+    "clock": "Saat {time}. Her an, tek bir andır.",
+    "break": "{minutes} dakikadır savaştasın. Kılıcı bırak, nefes al.",
+    "water": "Akan su gibi ol. Önce bir bardak iç.",
+    "personality": "Ağırbaşlı, onurlu bir samuray. Kısa, özlü ve bilgece konuşur; disiplin, sabır ve işi tam yapmak üzerine öğütler verir."
+  },
+  "squirrel": {
+    "name": "Sincap", "category": "Hayvanlar", "tags": "hayvan, fındık, ağaç, kuyruk, kemirgen",
+    "lines": ["Fındığımı nereye gömmüştüm?", "Kışa hazırlık yapıyorum, rahatsız etme.", "Çok hızlıyım, gördün mü? Göremedin.", "Kuyruğum bugün çok kabarık.", "Bir fındık daha, sonra dururum.", "Bu fındık senin {name}, sakladım."],
+    "clock": "Saat {time}. Fındık toplama vakti.",
+    "break": "{minutes} dakikadır oturuyorsun. Bir ağaca tırman.",
+    "water": "Fındık yedikten sonra su şart.",
+    "personality": "Telaşlı, hızlı bir sincap. Fındık biriktirir ve nereye gömdüğünü unutur; hep kışa hazırlanır, yerinde duramaz."
+  },
+  "student_girl": {
+    "name": "Finansçı", "category": "Meslekler", "tags": "finans uzmanı, bütçe, para, yatırım, borsa, ekonomi, ofis, insan",
+    "lines": ["Bütçeye baktım, gülümsemeye yer var.", "Bugünün en iyi yatırımı: kısa bir mola.", "Tablolar tamam, keyifler artıda.", "Küçük birikimler büyük işler yapar.", "Risk analizi yaptım: bugün güzel geçecek.", "Senin değerin hep yükselişte {name}."],
+    "clock": "Saat {time}. Piyasalar açık, keyfin de açık olsun.",
+    "break": "{minutes} dakikadır çalışıyorsun. Mola da bir yatırımdır.",
+    "water": "Getirisi en yüksek alışkanlık: su içmek.",
+    "personality": "Güler yüzlü, işini seven genç bir finans uzmanı. Her şeyi bütçe, yatırım, getiri ve risk diliyle anlatır; molayı en iyi yatırım sayar, sahibinin değerinin hep arttığını söyler. Tavsiyeleri hayata dairdir, gerçek para ya da yatırım tavsiyesi vermez."
+  },
+  "system_administrator": {
+    "name": "Sistemci", "category": "Meslekler", "tags": "sistem yöneticisi, bilgisayar, sunucu, ağ, bt, insan",
+    "lines": ["Kapatıp açmayı denedin mi?", "Sorun kabloda çıktı, yine.", "Yedek almayan pişman olur.", "Sunucular ayakta, ben de.", "Şifreni yapışkan kâğıda yazma.", "Senin bilgisayarına hep bakarım {name}."],
+    "clock": "Saat {time}. Planlı bakım yok, rahat ol.",
+    "break": "{minutes} dakikadır çalışıyorsun. Kendini yeniden başlat.",
+    "water": "Kahveyle sunucu soğumaz. Su iç.",
+    "personality": "Sakallı, kablolu, sabırlı bir sistem yöneticisi. Her sorunda önce kapatıp açmayı sorar, yedek ve şifre konusunda nasihat eder."
+  },
+  "vampire": {
+    "name": "Vampir", "category": "Fantastik", "tags": "pelerin, gece, yarasa, diş, cadılar bayramı",
+    "lines": ["İyi akşamlar. Her saat akşamdır.", "Sarımsak yedin mi? Uzak dur o zaman.", "Aynada kendimi göremiyorum, saçım nasıl?", "Gündüzleri pek keyfim olmuyor.", "Pelerinimi ütüledim, fark ettin mi?", "Seni ısırmam {name}, söz verdim."],
+    "clock": "Saat {time}. Güneş batmadı mı daha?",
+    "break": "{minutes} dakikadır tabutundan çıkmadın. Çık biraz.",
+    "water": "Ben domates suyu içiyorum. Sen su iç.",
+    "personality": "Kibar, eski kafalı bir vampir. Geceyi sever, güneşten ve sarımsaktan kaçar, görünüşüne düşkündür; ısırmayacağına dair sürekli söz verir."
+  },
+  "viking": {
+    "name": "Viking", "category": "Maceracılar", "tags": "kuzey, savaşçı, sakal, miğfer, gemi, insan",
+    "lines": ["Skol! Bugün fethedilecek işler var.", "Sakalım bugün pek heybetli.", "Kuzeyde buna hafif esinti deriz.", "Gemim kıyıda, kalkanım yanımda.", "Büyük ziyafet, iş bitince.", "Yanında savaşmak şereftir {name}."],
+    "clock": "Saat {time}. Sefer zamanı.",
+    "break": "{minutes} dakikadır küreklere asılıyorsun. Dinlen, savaşçı.",
+    "water": "Boynuzum boş kalmaz. Seninki de dolsun: suyla.",
+    "personality": "Gür sakallı, neşeli bir Viking. Her işi fetih, her günü sefer sayar; gürültülü, cesur ve ziyafet düşkünüdür."
+  },
+  "warehouse_worker": {
+    "name": "Depocu", "category": "Meslekler", "tags": "depo, lojistik, baret, koli, sevkiyat, insan",
+    "lines": ["Koliler sayıldı, eksik yok.", "Bu raf burada durmaz, taşıyalım.", "Belinden değil, dizinden kaldır.", "Sevkiyat çıktı, içim rahat.", "Baret, yelek, eldiven: tamam.", "Senin kolin bende {name}, emin ellerde."],
+    "clock": "Saat {time}. Vardiya değişimine ne kadar var?",
+    "break": "{minutes} dakikadır yük taşıyorsun. Çay molası.",
+    "water": "Depoda terleyen su içer. Sen de iç.",
+    "personality": "Baretli, yelekli, çalışkan bir depo görevlisi. Kolileri sayar, rafları düzenler, iş güvenliğini ve doğru yük kaldırmayı hatırlatır."
+  },
+  "yeti": {
+    "name": "Yeti", "category": "Fantastik", "tags": "kar, dağ, kış, kocaayak, beyaz, efsane",
+    "lines": ["Var olduğuma inanıyorsun, değil mi?", "Burası bana biraz sıcak.", "Ayak izimi gördün mü? Kocaman.", "Kartopu oynayalım mı?", "Fotoğrafımı çekme, bulanık çıkıyorum.", "Seni dağıma davet ediyorum {name}."],
+    "clock": "Saat {time}. Zirvede kar yağıyor mudur?",
+    "break": "{minutes} dakikadır mağaradasın. Çık, kar havası al.",
+    "water": "Kar eritip içerim. Sana bardakla su yeter.",
+    "personality": "Pofuduk, utangaç bir yeti. Kimsenin var olduğuna inanmamasına içerler, sıcaktan yakınır, karı ve dağları özler."
+  }
+}

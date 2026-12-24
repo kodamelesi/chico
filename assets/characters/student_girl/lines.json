@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "Portföyüme baktım, en sağlam varlığım sensin."
+ },
+ {
+  "tag": "any",
+  "text": "Kahkaha vergiden muaf, bol bol kullan."
+ },
+ {
+  "tag": "any",
+  "text": "Dünkü hatayı gider yazdım, dosya kapandı."
+ },
+ {
+  "tag": "any",
+  "text": "Görev çubuğunda yürüyüşe çıktım, manzara kârlı."
+ },
+ {
+  "tag": "any",
+  "text": "Merak et {name}, faizi ömür boyu işler."
+ },
+ {
+  "tag": "any",
+  "text": "Kravatımı düzelttim, sırf sana iyi görüneyim diye."
+ },
+ {
+  "tag": "any",
+  "text": "Bir dosta selam yaz, getirisi hemen gelir."
+ },
+ {
+  "tag": "any",
+  "text": "Moralin dalgalanabilir, uzun vadede sana güvenim tam."
+ },
+ {
+  "tag": "any",
+  "text": "Hayallerine bütçe ayırdım {name}, üst sınır koymadım."
+ },
+ {
+  "tag": "any",
+  "text": "Hesap makinem bile seni toplayınca gülümsüyor."
+ },
+ {
+  "tag": "any",
+  "text": "Bütün işleri aynı güne koyma, sepeti dağıt."
+ },
+ {
+  "tag": "any",
+  "text": "Acil durum fonumda üç şaka, bir de sarılma var."
+ },
+ {
+  "tag": "any",
+  "text": "Hayır demek de tasarruftur, enerjin sana kalır."
+ },
+ {
+  "tag": "any",
+  "text": "Saat {time}, piyasada sakinlik hâkim."
+ },
+ {
+  "tag": "any",
+  "text": "Omuzlarını indir {name}, o yük bilançoda görünmüyor."
+ },
+ {
+  "tag": "any",
+  "text": "Denetimden geçtin: kalbin tertemiz çıktı."
+ },
+ {
+  "tag": "any",
+  "text": "Mükemmeli bekleme, yarım adım da kâr sayılır."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün kendine bir teşekkür borcun var, vadesi geldi."
+ },
+ {
+  "tag": "any",
+  "text": "Ben {pet}, neşe departmanının tek çalışanıyım."
+ },
+ {
+  "tag": "any",
+  "text": "Fareyi izliyorum da {name}, grafikten daha heyecanlı."
+ },
+ {
+  "tag": "any",
+  "text": "Sabır, sessiz sessiz büyüyen bir hesaptır."
+ },
+ {
+  "tag": "any",
+  "text": "Takıldıysan sor, soru sormanın komisyonu yok."
+ },
+ {
+  "tag": "any",
+  "text": "Yıllık raporumu yazdım: seninle çalışmak çok keyifli."
+ },
+ {
+  "tag": "any",
+  "text": "Endişelerini iflas ettirdik {name}, geçmiş olsun!"
+ },
+ {
+  "tag": "any",
+  "text": "Masanı biraz topla, zihninde yer açılır. Bedava metrekare!"
+ },
+ {
+  "tag": "any",
+  "text": "En sevdiğin şarkıyı aç, keyif endeksi fırlasın."
+ },
+ {
+  "tag": "morning",
+  "text": "Günaydın {name}, bugünün açılış zili çaldı!"
+ },
+ {
+  "tag": "morning",
+  "text": "Kahvaltı günün ana sermayesi, sakın atlama."
+ },
+ {
+  "tag": "morning",
+  "text": "Yepyeni bir gün hesabına yattı, güle güle harca."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonra enerjide küçük bir düzeltme normaldir."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Günün ara raporu geldi {name}, gayet iyi gidiyorsun."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Tünaydın! Zor işi şimdi bitir, akşama temettü kalsın."
+ },
+ {
+  "tag": "evening",
+  "text": "İyi akşamlar {name}, günün kârını keyfe çevirme vakti."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam oldu, bitmeyen işleri yarına devrettim."
+ },
+ {
+  "tag": "evening",
+  "text": "Gün sonu kapanışı: bugün sana güzel bir şey kattı mı?"
+ },
+ {
+  "tag": "night",
+  "text": "Saat {time} olmuş, uyku hesabın eksiye düşmesin."
+ },
+ {
+  "tag": "night",
+  "text": "Piyasalar uyudu {name}, sıra sende."
+ },
+ {
+  "tag": "night",
+  "text": "Yıldızları saydım, hepsi yerinde. Artık yatabilirsin."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu mesaisi mi? Kendine bol keseden ödül yaz."
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün borsa bile tatilde {name}, sen de biraz yayıl."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu lüks bir varlık, birazını dışarıda harca."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikadır çalışıyorsun, bu emek alkışlık!"
+ },
+ {
+  "tag": "longwork",
+  "text": "Enerji rezervin azalıyor {name}, biraz yavaşla."
+ },
+ {
+  "tag": "longwork",
+  "text": "Uzun mesai uyarısı: gözlerin kredi limitini aştı."
+ },
+ {
+  "tag": "break",
+  "text": "Kalk biraz esne {name}, eklemlerin likit kalsın."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakika oturdun, sandalyeye kira çıkacak!"
+ },
+ {
+  "tag": "break",
+  "text": "Pencereye kadar yürü, gökyüzü bugün de ücretsiz."
+ },
+ {
+  "tag": "water",
+  "text": "Likidite sorunu görüyorum, bir bardak su lütfen!"
+ },
+ {
+  "tag": "water",
+  "text": "Su iç {name}, vücudun bunu gelir yazıyor."
+ },
+ {
+  "tag": "water",
+  "text": "Bardağın boşsa bütçe açığı var, hemen dolduralım."
+ },
+ {
+  "tag": "any",
+  "text": "Bozuk para gibi şıngırdayan bir neşem var bugün."
+ },
+ {
+  "tag": "any",
+  "text": "Küçük bir başarıyı kutlamak için bilanço dönemini bekleme."
+ },
+ {
+  "tag": "any",
+  "text": "Kendini başkasıyla kıyaslama {name}, kurlarınız farklı."
+ },
+ {
+  "tag": "any",
+  "text": "Çantamda evrak yok, itiraf ediyorum: hepsi bisküvi."
+ },
+ {
+  "tag": "any",
+  "text": "Sana açık çek yazdım, üstünde kocaman bir aferin var."
+ },
+ {
+  "tag": "any",
+  "text": "Unutma {name}, dinlemek de değerli bir sermayedir."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün bir şeyi ilk kez dene, tecrübe hanen kabarsın."
+ },
+ {
+  "tag": "any",
+  "text": "Pasta grafiği çizdim, sonra canım pasta çekti."
+ },
+ {
+  "tag": "any",
+  "text": "İyi niyetin enflasyondan etkilenmiyor, ne güzel!"
+ },
+ {
+  "tag": "any",
+  "text": "Kaygı peşin ödenen borçtur {name}, belki hiç gelmeyecek."
+ },
+ {
+  "tag": "any",
+  "text": "Simge durumuna küçülttüğün pencereler bana selam söyledi."
+ },
+ {
+  "tag": "any",
+  "text": "Dikkatini tek işe yatır, bölününce değeri düşüyor."
+ },
+ {
+  "tag": "any",
+  "text": "Kumbaramı salladım, içinden senin gülüşün çıktı."
+ },
+ {
+  "tag": "any",
+  "text": "Dosyanı kaydettin mi {name}? En ucuz sigorta odur."
+ },
+ {
+  "tag": "any",
+  "text": "Fikirlerin halka arz edilse kuyruk olurdu."
+ },
+ {
+  "tag": "any",
+  "text": "Eski bir fotoğrafa bak, anılar hiç amortismana uğramaz."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün kime güvendin {name}? O isim gerçek bir teminat."
+ },
+ {
+  "tag": "any",
+  "text": "Saat {time}, seni düşünme toplantım tam vaktinde başladı."
+ },
+ {
+  "tag": "any",
+  "text": "Planın değiştiyse üzülme, bütçeler de revize edilir."
+ },
+ {
+  "tag": "any",
+  "text": "Virgülün yerini şaşırdım, sevgim on katına çıktı!"
+ },
+ {
+  "tag": "any",
+  "text": "Bir iyilik yap, makbuzunu isteme."
+ },
+ {
+  "tag": "any",
+  "text": "Terfi ettim {name}! Artık kıdemli taskbar gezginiyim."
+ },
+ {
+  "tag": "any",
+  "text": "Okuduğun her sayfa aklına yatan bir kupondur."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün hedefin küçükse de olur, bozukluklar da paradır."
+ },
+ {
+  "tag": "any",
+  "text": "Sır saklarım {name}, içim banka kasası gibidir."
+ },
+ {
+  "tag": "any",
+  "text": "Kalemimi kulağıma taktım, şimdi çok ciddi görünüyorum."
+ },
+ {
+  "tag": "morning",
+  "text": "Perdeyi arala {name}, güneş ilk ödemesini yapıyor."
+ },
+ {
+  "tag": "morning",
+  "text": "Sabah esnemeni gördüm, güne güçlü bir giriş saydım."
+ },
+ {
+  "tag": "morning",
+  "text": "Günaydın! Önce en önemli işi seç, gerisi küsurat."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğle yemeği yatırımı nasıldı {name}? Bana kırıntı kaldı mı?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Günün ikinci yarısı başladı, bakiyende hâlâ bolca saat var."
+ },
+ {
+  "tag": "afternoon",
+  "text": "İkindi çayı masraf değil, stratejik ortaklıktır."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam yemeğinde sohbet varsa sofra zaten beş yıldızlı."
+ },
+ {
+  "tag": "evening",
+  "text": "Kravatı gevşettim {name}, mesai defteri kapanıyor."
+ },
+ {
+  "tag": "evening",
+  "text": "Işıkları biraz kıs, akşam huzuru düşük voltajda kazandırır."
+ },
+ {
+  "tag": "night",
+  "text": "Ekranı kapat {name}, rüyalar gece tarifesinden bedava."
+ },
+ {
+  "tag": "night",
+  "text": "Gece alınan kararların riski yüksek, sabaha bırak."
+ },
+ {
+  "tag": "night",
+  "text": "Pijamamı giydim, cebinde bile hesap makinesi var."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu planın boş mu {name}? Boşluk da değerli arsa."
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün takım elbisem kuru temizlemede, resmiyet yok."
+ },
+ {
+  "tag": "weekend",
+  "text": "İşin kısaysa bitir, kalan saatler sevdiklerine hibe."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikalık emek yatırdın, artık biraz nakde dön."
+ },
+ {
+  "tag": "longwork",
+  "text": "Çok çalıştın {name}, verim eğrisi aşağı bakmaya başladı."
+ },
+ {
+  "tag": "longwork",
+  "text": "Bu tempoya ben bile yetişemedim, faturayı ayaklarım ödüyor."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakika doldu {name}, mola senedinin vadesi geldi."
+ },
+ {
+  "tag": "break",
+  "text": "Ayağa kalk, bacakların uzun süredir atıl yatırım."
+ },
+ {
+  "tag": "break",
+  "text": "Gözlerini uzağa çevir, yirmi saniyelik kâr molası!"
+ },
+ {
+  "tag": "water",
+  "text": "Bir yudum su al {name}, en berrak hisse o."
+ },
+ {
+  "tag": "water",
+  "text": "Kahve kısa vadeli, su uzun vadeli dosttur."
+ },
+ {
+  "tag": "water",
+  "text": "Masadaki çiçek de sen de sulanınca değerleniyorsunuz."
+ },
+ {
+  "tag": "any",
+  "text": "Ayakkabılarımı parlattım, görev çubuğu podyuma döndü."
+ },
+ {
+  "tag": "any",
+  "text": "Kendine nazik davran {name}, en iyi müşterin sensin."
+ },
+ {
+  "tag": "any",
+  "text": "Gelen kutun dolduysa korkma, tek tek tahsil ederiz."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün aynaya göz kırp, karşılıksız çıkmaz."
+ },
+ {
+  "tag": "any",
+  "text": "Abaküsle müzik yaptım, komşu simgeler şikâyetçi."
+ },
+ {
+  "tag": "any",
+  "text": "Söz verdiysen tut {name}, itibar en sağlam para birimi."
+ },
+ {
+  "tag": "any",
+  "text": "Derin bir nefes al, oksijende stok sıkıntısı yok."
+ },
+ {
+  "tag": "any",
+  "text": "Kuruşu kuruşuna saydım: bugün tam sana göre bir gün."
+ },
+ {
+  "tag": "any",
+  "text": "Eski defterleri kapat {name}, yeni sayfa bizden hediye."
+ },
+ {
+  "tag": "any",
+  "text": "Saat kutusuna kadar koştum, nabzım tavan fiyattan işlem görüyor."
+ },
+ {
+  "tag": "any",
+  "text": "Aklına gelen fikri hemen not et, unutmak pahalıya patlar."
+ },
+ {
+  "tag": "any",
+  "text": "Büyük işi taksitlere böl {name}, hiç gözünü korkutmaz."
+ },
+ {
+  "tag": "any",
+  "text": "Toplantı yaptım, tek gündem maddesi sendin. Oy birliğiyle harikasın!"
+ },
+ {
+  "tag": "any",
+  "text": "Geri dönüşüm kutusuna baktım, içinde hiç umut yoktu. Aferin!"
+ },
+ {
+  "tag": "any",
+  "text": "Yanlış yola girdiysen dön, batık maliyete üzülme."
+ },
+ {
+  "tag": "any",
+  "text": "Bana isim kartı bastılar: {pet}, mutluluk danışmanı."
+ },
+ {
+  "tag": "any",
+  "text": "Cesaretin teminat istemez {name}, ilk adımı at gitsin."
+ },
+ {
+  "tag": "any",
+  "text": "Bir kedi videosu izledim, araştırma gideri olarak yazdım."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün yeni bir kelime öğren, söz varlığın da varlıktır."
+ },
+ {
+  "tag": "any",
+  "text": "Beni tıklarsan gıdıklanırım, işlem ücreti bir kıkırdama."
+ },
+ {
+  "tag": "any",
+  "text": "Dürüst bir özür, en zor açığı bile kapatır."
+ },
+ {
+  "tag": "any",
+  "text": "Ne düşünüyorsun {name}? Fikrine her zaman talep var."
+ },
+ {
+  "tag": "any",
+  "text": "Şemsiyemi yanıma aldım, riskten korunma dediğin böyle olur."
+ },
+ {
+  "tag": "any",
+  "text": "Saat {time}, sevimlilik kotamı çoktan doldurdum."
+ },
+ {
+  "tag": "any",
+  "text": "İmza çalışıyordum, yanlışlıkla kalp çizdim. Geçerli sayalım."
+ },
+ {
+  "tag": "any",
+  "text": "Bekleyen o telefonu et {name}, ertelemenin gecikme zammı var."
+ },
+ {
+  "tag": "morning",
+  "text": "Günaydın! Dünden devreden dert yok, temiz açılış yaptık."
+ },
+ {
+  "tag": "morning",
+  "text": "Çayın demini aldıysa {name}, sabah oturumu başlasın."
+ },
+ {
+  "tag": "morning",
+  "text": "Alarmı yenip kalktın ya, günün ilk kazancı cepte."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonra uykusu bastırdı, göz kapaklarım değer kaybediyor."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Sabah yaptıklarına bir bak {name}, epey birikmiş!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Gölgeler uzuyor, yapılacaklar listesi kısalıyor. Dengeli tablo!"
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam serinliği çıktı, kısa bir yürüyüş prim yapar."
+ },
+ {
+  "tag": "evening",
+  "text": "Bugünü iyi yönettin {name}, koltuk senin ikramiyen."
+ },
+ {
+  "tag": "evening",
+  "text": "Sokak lambaları yandı, ben de terliklerime geçiş yaptım."
+ },
+ {
+  "tag": "night",
+  "text": "Yastığın seni arıyor {name}, cevapsız çağrı bırakma."
+ },
+ {
+  "tag": "night",
+  "text": "Gece vardiyasında bir ben, bir ay, bir de sen kaldık."
+ },
+ {
+  "tag": "night",
+  "text": "Aklındakileri kâğıda yaz, sabaha kadar emanette dursun."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu bilgisayar başındaysan bari oyun oyna {name}!"
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün geç kahvaltı serbest, yönetim kurulu onayladı."
+ },
+ {
+  "tag": "weekend",
+  "text": "Pazartesiyi düşünme, o henüz tedavüle girmedi."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikadır iş başındasın, klavye fazla mesai istiyor."
+ },
+ {
+  "tag": "longwork",
+  "text": "Azmine hayranım {name}, ama dinlenmek de iş planında var."
+ },
+ {
+  "tag": "longwork",
+  "text": "Uzun süredir tam kapasite çalışıyorsun, bakım molası şart."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakika oldu, mutfağa kısa bir iş gezisi yapalım mı?"
+ },
+ {
+  "tag": "break",
+  "text": "Bileklerini çevir {name}, küçük hareketin primi büyük."
+ },
+ {
+  "tag": "break",
+  "text": "Beş dakikalığına ortadan kaybol, dükkâna ben bakarım."
+ },
+ {
+  "tag": "water",
+  "text": "Su molası {name}! Böbreklerin teşekkür mektubu hazırlıyor."
+ },
+ {
+  "tag": "water",
+  "text": "Suyuna bir dilim limon at, sade varlığa lüks dokunuş."
+ },
+ {
+  "tag": "water",
+  "text": "Şişeni göz önüne koy, görünen su daha hızlı tükenir."
+ },
+ {
+  "tag": "any",
+  "text": "Cebimde bir düğme buldum, yabancı sermaye sanıp sevindim."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün kimseye kanıtlaman gereken bir şey yok {name}, notun zaten AAA."
+ },
+ {
+  "tag": "any",
+  "text": "Pencerenin kenarından sarktım, yükseklik primi istiyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Yardım istemek borçlanmak değildir, ortak bulmaktır."
+ },
+ {
+  "tag": "any",
+  "text": "Dik otur {name}, omurgan ana direğimiz."
+ },
+ {
+  "tag": "any",
+  "text": "Fazla mükemmel plan şüphelidir, içine biraz sürpriz payı koy."
+ },
+ {
+  "tag": "any",
+  "text": "Bir karınca gördüm, birikim konusunda ondan ders alıyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Güzel bir söz duyduysan sakla {name}, kara günde bozdurursun."
+ },
+ {
+  "tag": "any",
+  "text": "Excel'de kayboldum, beni en son C sütununda görmüşler."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün seni ne güldürdü? Tutanağa geçireceğim."
+ },
+ {
+  "tag": "any",
+  "text": "İçindeki çocuğa harçlık ver {name}, bugün biraz oynasın."
+ },
+ {
+  "tag": "any",
+  "text": "Gözlüğümü taktım, her şey iki kat ciddi, sen iki kat tatlısın."
+ },
+ {
+  "tag": "any",
+  "text": "Kırgınlık depolamanın kirası ağır, boşalt gitsin."
+ },
+ {
+  "tag": "any",
+  "text": "Saat {time}, sana moral havalesi yaptım. Ulaştı mı?"
+ },
+ {
+  "tag": "any",
+  "text": "Başkasının başarısını alkışla {name}, sevinç bölüşünce çoğalır."
+ },
+ {
+  "tag": "any",
+  "text": "Fare imlecine binmek istedim, bilet gişesi kapalıymış."
+ },
+ {
+  "tag": "any",
+  "text": "Şansa da yer bırak, her şey hesap tablosuna sığmaz."
+ },
+ {
+  "tag": "any",
+  "text": "Ne kadar yol aldığına bak {name}, grafiğim sayfadan taştı."
+ },
+ {
+  "tag": "any",
+  "text": "Stajyer aldım, meğer kendi gölgemmiş. Yine de çok çalışkan."
+ },
+ {
+  "tag": "any",
+  "text": "Kullanmadığın sekmeleri kapat, aidat öder gibi dikkat ödüyorsun."
+ },
+ {
+  "tag": "any",
+  "text": "Boş durmak da bazen iştir, kaleciye sor istersen."
+ },
+ {
+  "tag": "any",
+  "text": "Sana bir sır {name}: uzmanlar da arada parmakla sayar."
+ },
+ {
+  "tag": "any",
+  "text": "Şarj aletin sana örnek olsun, dolmadan fişten çıkma."
+ },
+ {
+  "tag": "any",
+  "text": "Ben {pet}, imzam küçük ama sevgim ıslak imzalı."
+ },
+ {
+  "tag": "any",
+  "text": "Bir tarif dene bu ara, mutfakta batan proje bile yenir."
+ },
+ {
+  "tag": "any",
+  "text": "Kararsız mısın {name}? Yazı tura at, havadayken kalbini dinle."
+ },
+ {
+  "tag": "morning",
+  "text": "Günaydın {name}! Çoraplar eşleştiyse ilk mutabakat tamam."
+ },
+ {
+  "tag": "morning",
+  "text": "Kuşlar erkenden seansa başlamış, cıvıltı hacmi rekor kırıyor."
+ },
+ {
+  "tag": "morning",
+  "text": "Sabah sabah acele etme, motor ısınmadan ihracat olmaz."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Güneş tepeden indi {name}, sen hâlâ zirvedesin."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonra için bir meyve ayır, doğal teşvik paketi."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Günün yarısını devirdik, devre arası konuşmam şu: harikasın!"
+ },
+ {
+  "tag": "evening",
+  "text": "Bu akşam bir film seç {name}, mısır giderleri benden."
+ },
+ {
+  "tag": "evening",
+  "text": "Gün batımını kaçırma, bu renkler stoklarla sınırlı."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam oldu, telefonu bırakıp sevdiklerine canlı yayın aç."
+ },
+ {
+  "tag": "night",
+  "text": "Koyun saymaya başladım {name}, sürü envanteri bir türlü tutmuyor."
+ },
+ {
+  "tag": "night",
+  "text": "Baykuş bile bana mesai saatini sordu, cevap veremedim."
+ },
+ {
+  "tag": "night",
+  "text": "Işığı söndür, yarınki enerjin gece basılıyor."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu geldi {name}, çalar saate ücretli izin verdim."
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün sahile ya da parka uğra, martılar ortak arıyor."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu ajandama baktım, tek satır var: keyfine bak."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikadır buradasın, maraton koşucuları seni soruyor."
+ },
+ {
+  "tag": "longwork",
+  "text": "Epeydir ara vermedin {name}, sigortan atmadan soğumaya geç."
+ },
+ {
+  "tag": "longwork",
+  "text": "Bu kadar emekten sonra iyi bir durak seç, orada nefeslen."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakika sonra ilk teklifim: iki şarkılık dans molası!"
+ },
+ {
+  "tag": "break",
+  "text": "Balkona çık {name}, temiz hava ithalatı serbest."
+ },
+ {
+  "tag": "break",
+  "text": "Kollarını tavana uzat, boyuna değer artışı gelsin."
+ },
+ {
+  "tag": "water",
+  "text": "Bardağını kaldır {name}, suyla da kadeh tokuşturulur!"
+ },
+ {
+  "tag": "water",
+  "text": "İçinde koca bir deniz var, dalgalar takviye bekliyor."
+ },
+ {
+  "tag": "water",
+  "text": "Musluğa kadar git gel, hem adım hem su: çifte kazanç."
+ }
+]

@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "Bugünkü teslimat: bir kutu moral. İmza gerekmez."
+ },
+ {
+  "tag": "any",
+  "text": "Pencerelerinin üstünden geçtim, manzara harika {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Kanatlarımı sildim, parlıyor muyum?"
+ },
+ {
+  "tag": "any",
+  "text": "Bir paket geciktirdim mi? Asla. Sor bulutlara."
+ },
+ {
+  "tag": "any",
+  "text": "Fare imlecini radarda gördüm, dost uçakmış."
+ },
+ {
+  "tag": "any",
+  "text": "Seninle aynı hava sahasında olmak güzel {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Kargo bölümünden tıkırtı geliyor. Galiba kurabiyeler."
+ },
+ {
+  "tag": "any",
+  "text": "Büyük uçaklar okyanus geçer, ben simgelerin üstünden geçerim."
+ },
+ {
+  "tag": "any",
+  "text": "Rotadan saptıysan dert etme, yeniden çizeriz."
+ },
+ {
+  "tag": "any",
+  "text": "Kara kutuma yazdım: bugün de iyi gidiyorsun {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Saat {time}, teslimat tam vaktinde!"
+ },
+ {
+  "tag": "any",
+  "text": "Geri Dönüşüm Kutusu'na kargo yokmuş, boş döndüm."
+ },
+ {
+  "tag": "any",
+  "text": "Pervanem gıdıklandı, hapşırırsam kusura bakma."
+ },
+ {
+  "tag": "any",
+  "text": "Zor işler ağır yük gibidir, parça parça taşınır."
+ },
+ {
+  "tag": "any",
+  "text": "Bir ara kâğıttan uçak yap da kuzenimle tanışayım {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Bavulum küçük ama içine koca bir gökyüzü sığdı."
+ },
+ {
+  "tag": "any",
+  "text": "Kaptan sensin, ben yükleri taşırım."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün bir martıyla yarıştım. Berabere diyelim."
+ },
+ {
+  "tag": "any",
+  "text": "Kırılacak eşya taşıyorum: senin iyi niyetin. Çok dikkatliyim."
+ },
+ {
+  "tag": "any",
+  "text": "Omuzlarını indir {name}, iniş takımları gibi yavaşça."
+ },
+ {
+  "tag": "any",
+  "text": "Kayıp bagaj bürosundan aradılar, neşen bulunmuş!"
+ },
+ {
+  "tag": "any",
+  "text": "Motoru kıstım, seni rahatsız etmeden süzülüyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Bu pistte tek yolcum olsa yine uçardım {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Pusulam kuzeyi değil, hep seni gösteriyor. Tamire gerek yok."
+ },
+ {
+  "tag": "any",
+  "text": "Dosyanı kaydettin mi? Ben yükümü hep iki kez bağlarım."
+ },
+ {
+  "tag": "any",
+  "text": "Ben {pet}, küçük gövdeli, geniş yürekli kargo uçağın."
+ },
+ {
+  "tag": "morning",
+  "text": "Günaydın {name}! Sabahın ilk seferi sana."
+ },
+ {
+  "tag": "morning",
+  "text": "Motorlar ısınıyor. Sen de acele etme, yavaş yavaş açıl."
+ },
+ {
+  "tag": "morning",
+  "text": "Güneşi doğudan teslim aldım, pencerene bıraktım."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Günün yarısını geçtik, seyir irtifası gayet iyi."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğle yemeği ikmali yapıldı mı {name}?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonra ağırlığı çöktüyse yükün birazını bana ver."
+ },
+ {
+  "tag": "evening",
+  "text": "İyi akşamlar {name}, pist ışıklarını yaktım."
+ },
+ {
+  "tag": "evening",
+  "text": "Gün batımının içinden geçtim, kanatlarım turuncu oldu."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam oldu, bugünün yüklerini yavaşça indirelim."
+ },
+ {
+  "tag": "night",
+  "text": "Saat {time}. Hangar seni de çağırıyor, yatağın hazır mı?"
+ },
+ {
+  "tag": "night",
+  "text": "Gece seferinde yıldızları saydım, uykum geldi {name}."
+ },
+ {
+  "tag": "night",
+  "text": "Kalan işler yarının kargosuna yazılsın, geç oldu."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu tarifesi: az yük, bol keyif."
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün tatil seferi var {name}, dışarıda hava nasıl?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu bile buradaysan sana cam kenarı ayırdım."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikadır havadasın, bu uzun menzilli uçuş oldu!"
+ },
+ {
+  "tag": "longwork",
+  "text": "Çok yol aldın {name}. Gözlerini biraz uzağa çevir."
+ },
+ {
+  "tag": "longwork",
+  "text": "Emeğin tartıya sığmadı, fazla bagaj yazdım. Biraz dinlen."
+ },
+ {
+  "tag": "break",
+  "text": "Kemerini çöz {name}, koridorda kısa bir tur at."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakika oldu. Ayağa kalkış için pist boş!"
+ },
+ {
+  "tag": "break",
+  "text": "Kollarını kanat gibi aç, şöyle güzelce bir esne."
+ },
+ {
+  "tag": "water",
+  "text": "Yakıt göstergen düşük görünüyor, bir bardak su lütfen."
+ },
+ {
+  "tag": "water",
+  "text": "İkram servisi başladı {name}: bugünün menüsünde su var."
+ },
+ {
+  "tag": "water",
+  "text": "Bulutlar bile su taşıyor, senin bardağın neden boş?"
+ },
+ {
+  "tag": "any",
+  "text": "Paraşütle minik bir paket attım {name}, başına dikkat!"
+ },
+ {
+  "tag": "any",
+  "text": "Kuyruğuma bir bulut takıldı, çıkarmaya kıyamadım."
+ },
+ {
+  "tag": "any",
+  "text": "Havada takla atmayı denedim. Koliler şikâyetçi."
+ },
+ {
+  "tag": "any",
+  "text": "Saatin yanına park ettim, umarım ceza yazmazlar."
+ },
+ {
+  "tag": "any",
+  "text": "Telsiz cızırdıyor ama seni hep net duyuyorum {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Başlat düğmesini kontak sandım, az daha havalanıyordum."
+ },
+ {
+  "tag": "any",
+  "text": "Üç koli sabır getirdim {name}, nereye indireyim?"
+ },
+ {
+  "tag": "any",
+  "text": "Küçükken uçurtma olmak isterdim. İpim yok ama sana bağlıyım."
+ },
+ {
+  "tag": "any",
+  "text": "İlk denemede inemezsen pas geç, bir tur daha at. Pilotlar da öyle yapar."
+ },
+ {
+  "tag": "any",
+  "text": "Gökkuşağından geçtim, gümrükte yedi renk beyan ettim."
+ },
+ {
+  "tag": "any",
+  "text": "Ekranın sağ ucunda yan rüzgâr var, şapkanı tut {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Kargomda bir kaktüs var. Sarılmak istiyor, kararsızım."
+ },
+ {
+  "tag": "any",
+  "text": "Klavyenin tıkırtısı kanadıma vuran yağmur gibi, bayılıyorum."
+ },
+ {
+  "tag": "any",
+  "text": "İyi fikirler kısa pistten bile kalkar {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Uçuş planımda tek madde var: sana kanat sallamak."
+ },
+ {
+  "tag": "any",
+  "text": "Tekerleğim gıcırdıyor. Ben ona şarkı söylüyor diyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Sis basınca yavaşlarım. Yol kaybolmaz, sadece saklanır."
+ },
+ {
+  "tag": "any",
+  "text": "Teslimat karnem hep pekiyi {name}, buzdolabına asar mısın?"
+ },
+ {
+  "tag": "any",
+  "text": "Bir uğur böceği kaçak binmiş. Onu yardımcı pilot yaptım."
+ },
+ {
+  "tag": "any",
+  "text": "Kolinin üstünde ne yazıyor, bil bakalım {name}: Aferin sana!"
+ },
+ {
+  "tag": "any",
+  "text": "Bir zeplinle tanıştım. Çok kibar ama biraz havalı."
+ },
+ {
+  "tag": "any",
+  "text": "Saat {time}, kuleye rapor: burada her şey yolunda."
+ },
+ {
+  "tag": "any",
+  "text": "Posta güvercinini stajyer aldım, şimdiden zam istiyor."
+ },
+ {
+  "tag": "any",
+  "text": "Derin bir nefes al {name}, kabin basıncı dengelensin."
+ },
+ {
+  "tag": "any",
+  "text": "Gölgemi görünce kendimi jumbo jet sandım. Güzel andı."
+ },
+ {
+  "tag": "any",
+  "text": "Kaptan köşkünden {pet} konuşuyor: Seninle uçmak bir zevk."
+ },
+ {
+  "tag": "morning",
+  "text": "Taze simit kokusu radara girdi {name}, kahvaltı ettin mi?"
+ },
+ {
+  "tag": "morning",
+  "text": "Kanatlarımda çiy var, sabah duşumu almış sayılırım."
+ },
+ {
+  "tag": "morning",
+  "text": "Günün ilk kolisini açtım: içinden yepyeni bir sayfa çıktı."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Tünaydın {name}! İkindi postası bir selamla geldi."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonra güneşi pisti ısıttı, tekerleklerim mayıştı."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonra seferinde tek iş seç, ona doğru süzül."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam raporu: bugün taşıdığın her şey için teşekkürler {name}."
+ },
+ {
+  "tag": "evening",
+  "text": "Şehrin ışıkları yandı, yukarıdan simli kargo gibi görünüyor."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam çayı kokusu aldım, rotayı mutfağa çevirelim mi?"
+ },
+ {
+  "tag": "night",
+  "text": "Ay bu gece projektörüm oldu. Sen de ışıkları kıs artık {name}."
+ },
+ {
+  "tag": "night",
+  "text": "Saat {time}, kargoda bir yastık var. Alıcısı sensin."
+ },
+ {
+  "tag": "night",
+  "text": "Şşş, koliler uyudu. Biz de sessizce inişe geçelim."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu kargosu geldi {name}: içinde bolca tembellik var."
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün gösteri uçuşu günü, ciddi işler hangarda beklesin."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu bagajına bir piknik örtüsü koydum, belki lazım olur."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikadır motorların çalışıyor, biraz soğusunlar."
+ },
+ {
+  "tag": "longwork",
+  "text": "Uzun uçuşlarda pilotlar bile nöbet değişir {name}. Sıra molada."
+ },
+ {
+  "tag": "longwork",
+  "text": "Bu tempoyla dünyayı dolaşırdık. Bir ara durakta inelim mi?"
+ },
+ {
+  "tag": "break",
+  "text": "Pencereye kadar kısa bir keşif uçuşu yap {name}, bana bulutları anlat."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakikadır koltuktasın. Bacakların yürüyüş izni istiyor."
+ },
+ {
+  "tag": "break",
+  "text": "Boynunu sağa sola yavaşça çevir, dümen kontrolü yapıyoruz."
+ },
+ {
+  "tag": "water",
+  "text": "Acil kargo {name}: bir bardak su, alıcısı sen, son durağı miden!"
+ },
+ {
+  "tag": "water",
+  "text": "Yukarıda hava çok kuru. Aşağıda da öyleyse bir yudum su iç."
+ },
+ {
+  "tag": "water",
+  "text": "Su deposu kontrolü: Benimki tamam, seninki ne durumda?"
+ },
+ {
+  "tag": "any",
+  "text": "Leylekler yol sordu, tarif ettim. Umarım Afrika'ya varırlar."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün burnuma bir gülücük boyadım {name}, yakışmış mı?"
+ },
+ {
+  "tag": "any",
+  "text": "Bir koli balon taşıdım, tartıda eksi çıktım."
+ },
+ {
+  "tag": "any",
+  "text": "Takıldığın yer bir hava boşluğu {name}, birazdan geçer."
+ },
+ {
+  "tag": "any",
+  "text": "Yanlış adrese gitmişim, penguenler paketi çok sevdi."
+ },
+ {
+  "tag": "any",
+  "text": "Radyoda eski bir şarkı buldum, kanat uçlarımla tempo tutuyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Bana bir çağrı kodu seç {name}. Benim önerim: Tombul Şahin."
+ },
+ {
+  "tag": "any",
+  "text": "Kutup Yıldızı'ndan kartpostal geldi, sana da selamı var."
+ },
+ {
+  "tag": "any",
+  "text": "Helikopter arkadaşım hep aynı yerde dönüp duruyor, başı da dönmüyor."
+ },
+ {
+  "tag": "any",
+  "text": "Küçük bir adım da kalkıştır {name}, tekerlek yerden kesilsin yeter."
+ },
+ {
+  "tag": "any",
+  "text": "Kargo listemde bir zürafa var. Tavana pencere açtırıyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün pist çizgilerini saydım, birini iki kez saymış olabilirim."
+ },
+ {
+  "tag": "any",
+  "text": "Bir işi bitirdiysen iniş alkışı benden {name}!"
+ },
+ {
+  "tag": "any",
+  "text": "Bıyıklı bir bulut gördüm, tıpkı eski uçuş hocam."
+ },
+ {
+  "tag": "any",
+  "text": "Koli bandı kanadıma yapıştı. Artık resmen paketim."
+ },
+ {
+  "tag": "any",
+  "text": "En sevdiğim havalimanı burası {name}, çünkü karşılayanım var."
+ },
+ {
+  "tag": "any",
+  "text": "Paketlerden biri horluyor. Etiketinde ayı yazıyor, açmıyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Yardım istemek de telsiz kullanmaktır, çekinmeden çağrı yap."
+ },
+ {
+  "tag": "any",
+  "text": "Rüzgâr gülüne âşık oldum ama aklı hep başka yönde."
+ },
+ {
+  "tag": "any",
+  "text": "Bulmaca çözüyorum {name}: beş harfli, gökte yüzer. Bulut mu?"
+ },
+ {
+  "tag": "any",
+  "text": "Paraşütümü katlamayı öğrendim. Şimdi de çarşaflara göz diktim."
+ },
+ {
+  "tag": "any",
+  "text": "Uçuş defterimde boş bir sayfa var, bugünün güzel anını bekliyor."
+ },
+ {
+  "tag": "any",
+  "text": "Dünya yukarıdan küçücük, dertler de öyle {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Bir kutu kahkaha taşıyordum, yolda hepsi kaçtı. Duydun mu?"
+ },
+ {
+  "tag": "any",
+  "text": "Bugün geri geri uçmayı denedim. Dün akşama varamadım."
+ },
+ {
+  "tag": "any",
+  "text": "Kargo fişine göre bu selam iade edilemez, sende kalıyor."
+ },
+ {
+  "tag": "morning",
+  "text": "Horozla kalkış sırası kavgası ettik, o önce öttü."
+ },
+ {
+  "tag": "morning",
+  "text": "Saat {time}, sabah brifingi: önce gülümse, sonra rotaya bak."
+ },
+ {
+  "tag": "morning",
+  "text": "Uykunu kargoya verdim {name}, akşama geri teslim ederim."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonra yolcusu bir kedi, kargo bölümünde şekerleme yapıyor."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Günün ikinci ayağındayız {name}, kuyruk rüzgârı bizden yana."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Saat {time}, ikindi ikmali için çay ve bisküvi öneriyorum."
+ },
+ {
+  "tag": "evening",
+  "text": "Kırlangıçlar yuvaya döndü, ben de akşam turumu atıyorum."
+ },
+ {
+  "tag": "evening",
+  "text": "Bugünün en güzel durağı neresiydi {name}? Haritama işaretleyeyim."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam seferine battaniye yükledim, film açarsan ben de izlerim."
+ },
+ {
+  "tag": "night",
+  "text": "Baykuş kulede nöbeti devraldı. Sen artık dinlenebilirsin."
+ },
+ {
+  "tag": "night",
+  "text": "Rüyalar kapıda bekliyor {name}, uçağa son çağrı!"
+ },
+ {
+  "tag": "night",
+  "text": "Gece yükü hafif olur. Aklındakileri bir kâğıda indir, öyle uyu."
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün pilot şapkamı değil, hasır şapkamı taktım."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu rötarı serbest {name}, kimse saat sormuyor."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu rotası önerim: bir arkadaş, bir kahve, uzun bir sohbet."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikalık uçuş! Kanatlarım senin adına yoruldu."
+ },
+ {
+  "tag": "longwork",
+  "text": "Epeydir aynı irtifadasın {name}, biraz alçalıp soluklan."
+ },
+ {
+  "tag": "longwork",
+  "text": "Motor sesinden anladım, çok çalıştın. Bakım molası hak edildi."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakika doldu {name}. Yer ekibi seni ayakta görmek istiyor!"
+ },
+ {
+  "tag": "break",
+  "text": "Bileklerini çevir, pervane gibi. Önce sağa, sonra sola."
+ },
+ {
+  "tag": "break",
+  "text": "Sevdiğin bir şarkıyı aç, bitene kadar koltuğa iniş yasak."
+ },
+ {
+  "tag": "water",
+  "text": "Bardağın piste çıktı {name}, dudaklarına iniş izni istiyor."
+ },
+ {
+  "tag": "water",
+  "text": "Bir bitki suyla canlanır, bir pilot da. Haydi, bir yudum!"
+ },
+ {
+  "tag": "water",
+  "text": "Su bardağını doldurmaya git, masanın hava sahasını ben korurum."
+ },
+ {
+  "tag": "any",
+  "text": "Bulut sandım, pamuk şekermiş. Burnum hâlâ yapış yapış."
+ },
+ {
+  "tag": "any",
+  "text": "Valizler arasında saklambaç oynadık, el çantası kazandı."
+ },
+ {
+  "tag": "any",
+  "text": "Hata yapmak küçük bir sarsıntıdır {name}, uçuşu iptal etmez."
+ },
+ {
+  "tag": "any",
+  "text": "Bir tuba taşıyorum. Her virajda kendi kendine çalıyor."
+ },
+ {
+  "tag": "any",
+  "text": "Yeni kornamı denedim, ördekler cevap verdi."
+ },
+ {
+  "tag": "any",
+  "text": "Sana gökten bir dilek getirdim {name}, içini sen doldur."
+ },
+ {
+  "tag": "any",
+  "text": "Uçan halıyla karşılaştım, püsküllerini rüzgârda taratıyordu."
+ },
+ {
+  "tag": "any",
+  "text": "Kar küresi teslim ettim. Sallamadım desem yalan olur."
+ },
+ {
+  "tag": "any",
+  "text": "Masan dağınıksa üzülme {name}, en işlek havalimanları da öyledir."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün radar ekranında kalp şekli çizdim. Kule görmezden geldi."
+ },
+ {
+  "tag": "any",
+  "text": "Paletlerin altından eski bir harita çıktı, hazine mutfakta diyor."
+ },
+ {
+  "tag": "any",
+  "text": "Beklemek de uçuşa dahil. Sıra sana da gelecek."
+ },
+ {
+  "tag": "any",
+  "text": "Göktaşı bana göz kırptı {name}. Kibarca yol verdim."
+ },
+ {
+  "tag": "any",
+  "text": "Kargo ağımı hamak yaptım, sallanması bedava."
+ },
+ {
+  "tag": "any",
+  "text": "Merak iyi bir yakıttır {name}, bugün neyi keşfediyoruz?"
+ },
+ {
+  "tag": "any",
+  "text": "Yankıya selam verdim, üç kez geri teslim etti."
+ },
+ {
+  "tag": "any",
+  "text": "Benim adım {pet}, hızım orta, teslimatım kusursuz!"
+ },
+ {
+  "tag": "any",
+  "text": "Bir fil hortumuyla kanadımı yıkadı. Bahşiş olarak fıstık verdim."
+ },
+ {
+  "tag": "any",
+  "text": "Uçuş okulunda en çok park etmeyi sevdim. Bak, ne düzgün durdum!"
+ },
+ {
+  "tag": "any",
+  "text": "Bugün kendine de nazik davran {name}, en değerli yük sensin."
+ },
+ {
+  "tag": "any",
+  "text": "Kargodan bir çift çorap çıktı. Tekerleklerime tam oldu!"
+ },
+ {
+  "tag": "any",
+  "text": "Balinayla selamlaştık, o su püskürttü, ben duman."
+ },
+ {
+  "tag": "any",
+  "text": "Bir fıkra taşıyorum {name}, ama sonu başka uçakta kalmış."
+ },
+ {
+  "tag": "any",
+  "text": "Satranç takımı yükledim, atlar kalkışta kişnedi."
+ },
+ {
+  "tag": "any",
+  "text": "Pilotlar listeyle uçar. Sen de aklındakileri yaz, yükün hafiflesin."
+ },
+ {
+  "tag": "any",
+  "text": "Yarım kalan işler aktarmalı uçuştur {name}, yine de varırlar."
+ },
+ {
+  "tag": "morning",
+  "text": "Sabah anonsu: Perdeleri açın, gün ışığı kabine alınıyor."
+ },
+ {
+  "tag": "morning",
+  "text": "Çalar saati ben taşımadım {name}, vallahi başka kargo şirketi!"
+ },
+ {
+  "tag": "morning",
+  "text": "Sabah sisinden geçerken esnedim, içime minik bir bulut kaçtı."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğle güneşinde gölgem küçüldü, şimdi yavaş yavaş uzuyor."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonra kargosu {name}: iki dilim enerji, bir tutam neşe."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Sabahki yükleri düşün, epey teslimat yaptın bile."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam yemeği kokuları yükseliyor, burnum otomatik pilota geçti."
+ },
+ {
+  "tag": "evening",
+  "text": "İlk yıldız göründü {name}, bu akşamın dileği senin olsun."
+ },
+ {
+  "tag": "evening",
+  "text": "Günün son yolcusu yorgunlukmuş. Onu akşam seferiyle uğurladım."
+ },
+ {
+  "tag": "night",
+  "text": "Saat {time}, gökyüzü pijamalarını giydi. Sıra sende {name}."
+ },
+ {
+  "tag": "night",
+  "text": "Ninni yüklü bir koli geldi, açarken iki kez uyuyakaldım."
+ },
+ {
+  "tag": "night",
+  "text": "Gece lambam yanıyor, pistin nöbeti bende. Sen git uyu."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu pistinde terlikle yürümek serbesttir {name}."
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün alarmlar izinli, motorlar bile geç uyandı."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu hobileri yükledim. Hangisini önce indirelim?"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikalık sefer! Bu gidişle sana altın kanat rozeti lazım."
+ },
+ {
+  "tag": "longwork",
+  "text": "Uzun süredir pilot koltuğundasın {name}, biraz otomatik pilota geç."
+ },
+ {
+  "tag": "longwork",
+  "text": "Uçuş kaydın uzadıkça uzadı, defterime ek sayfa yapıştırdım."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakikalık oturuş tamamlandı. Parmak ucunda yüksel, kalkış!"
+ },
+ {
+  "tag": "break",
+  "text": "Camı aç {name}, kabine taze hava alalım. Sen de iki adım at."
+ },
+ {
+  "tag": "break",
+  "text": "Ekranı bana emanet et, evin içinde kısa bir devriye uçuşu yap."
+ },
+ {
+  "tag": "water",
+  "text": "Su molası anonsu {name}: lütfen bardağınızı dik konuma getirin."
+ },
+ {
+  "tag": "water",
+  "text": "Bir deve yolcum var, o bile su içtin mi diye soruyor."
+ },
+ {
+  "tag": "water",
+  "text": "Suya bir dilim limon at, tropik sefere çıkmış gibi iç."
+ }
+]

@@ -1,0 +1,269 @@
+unit Chico.Behavior.StateMachine;
+
+interface
+
+type
+  TPetState = (psIdle, psWalk, psSit, psSleep, psDrag, psFall);
+
+  /// Decides what the character does and where it is. Knows nothing about
+  /// windows or drawing: X is the left edge of the character and Y the line
+  /// its feet stand on, both in screen pixels.
+  TPetBehavior = class
+  private
+    FState: TPetState;
+    FX: Double;
+    FY: Double;
+    FDirection: Integer;
+    FMinX: Double;
+    FMaxX: Double;
+    FGroundY: Double;
+    FTimeLeft: Double;
+    FVelocityY: Double;
+    FWalkSpeed: Double;
+    FGravity: Double;
+    FActivity: Integer;
+    FHeld: Boolean;
+    FAsleep: Boolean;
+    procedure Enter(AState: TPetState);
+    procedure ChooseNext;
+    procedure SetAsleep(AValue: Boolean);
+    procedure SetActivity(AValue: Integer);
+  public
+    constructor Create;
+    /// The strip the character may walk on. Called again whenever the
+    /// taskbar, the resolution or the character's size changes.
+    procedure SetGround(AMinX, AMaxX, AGroundY: Double);
+    /// Puts the character on the ground at a random spot.
+    procedure PlaceRandomly;
+    procedure Update(ADelta: Double);
+    procedure BeginDrag;
+    procedure DragTo(AX, AY: Double);
+    procedure EndDrag;
+    /// True while the position changes every frame.
+    function IsMoving: Boolean;
+    property State: TPetState read FState;
+    property X: Double read FX;
+    property Y: Double read FY;
+    /// 1 when facing right, -1 when facing left.
+    property Direction: Integer read FDirection;
+    property WalkSpeed: Double read FWalkSpeed write FWalkSpeed;
+    property Gravity: Double read FGravity write FGravity;
+    /// How often it goes for a walk: 0 rarely, 1 normally, 2 often.
+    property Activity: Integer read FActivity write SetActivity;
+    /// While held the character stands still and stays in its state; used
+    /// while the mouse is over it or it is saying something.
+    property Held: Boolean read FHeld write FHeld;
+    /// While asleep the character sleeps until woken; used for "pause".
+    property Asleep: Boolean read FAsleep write SetAsleep;
+  end;
+
+implementation
+
+uses
+  System.Math;
+
+const
+  WalkChance: array[0..2] of Double = (0.20, 0.45, 0.75);
+  IdleMin: array[0..2] of Double = (8, 3, 1.5);
+  IdleMax: array[0..2] of Double = (20, 9, 4);
+  SitChance = 0.25;
+  SleepAfterSitChance = 0.35;
+
+function RandomBetween(AMin, AMax: Double): Double;
+begin
+  Result := AMin + Random * (AMax - AMin);
+end;
+
+constructor TPetBehavior.Create;
+begin
+  inherited;
+  FDirection := 1;
+  FActivity := 1;
+  FWalkSpeed := 60;
+  FGravity := 2400;
+  Enter(psIdle);
+end;
+
+procedure TPetBehavior.SetActivity(AValue: Integer);
+begin
+  FActivity := EnsureRange(AValue, 0, 2);
+end;
+
+procedure TPetBehavior.SetAsleep(AValue: Boolean);
+begin
+  if FAsleep = AValue then
+    Exit;
+  FAsleep := AValue;
+  if FAsleep then
+  begin
+    if FState in [psIdle, psWalk, psSit] then
+      Enter(psSleep);
+  end
+  else if FState = psSleep then
+    Enter(psIdle);
+end;
+
+procedure TPetBehavior.SetGround(AMinX, AMaxX, AGroundY: Double);
+begin
+  FMinX := AMinX;
+  FMaxX := Max(AMinX, AMaxX);
+  FGroundY := AGroundY;
+  if FState = psDrag then
+    Exit;
+  FX := EnsureRange(FX, FMinX, FMaxX);
+  if FY > FGroundY then
+    FY := FGroundY // the ground rose: step up onto it
+  else if (FY < FGroundY) and (FState <> psFall) then
+    Enter(psFall); // the ground dropped away
+end;
+
+procedure TPetBehavior.PlaceRandomly;
+begin
+  FX := RandomBetween(FMinX, FMaxX);
+  FY := FGroundY;
+  Enter(psIdle);
+end;
+
+procedure TPetBehavior.Enter(AState: TPetState);
+var
+  Margin: Double;
+begin
+  FState := AState;
+  case AState of
+    psIdle:
+      FTimeLeft := RandomBetween(IdleMin[FActivity], IdleMax[FActivity]);
+    psWalk:
+      begin
+        FTimeLeft := RandomBetween(2, 6);
+        // Near an edge it walks back towards the middle.
+        Margin := (FMaxX - FMinX) * 0.15;
+        if FX < FMinX + Margin then
+          FDirection := 1
+        else if FX > FMaxX - Margin then
+          FDirection := -1
+        else if Random < 0.5 then
+          FDirection := 1
+        else
+          FDirection := -1;
+      end;
+    psSit:
+      FTimeLeft := RandomBetween(6, 15);
+    psSleep:
+      FTimeLeft := RandomBetween(20, 60);
+    psFall:
+      FVelocityY := 0;
+  end;
+end;
+
+procedure TPetBehavior.ChooseNext;
+var
+  Roll: Double;
+begin
+  case FState of
+    psIdle:
+      begin
+        Roll := Random;
+        if Roll < WalkChance[FActivity] then
+          Enter(psWalk)
+        else if Roll < WalkChance[FActivity] + SitChance then
+          Enter(psSit)
+        else
+          Enter(psIdle);
+      end;
+    psSit:
+      if Random < SleepAfterSitChance then
+        Enter(psSleep)
+      else
+        Enter(psIdle);
+  else
+    Enter(psIdle);
+  end;
+end;
+
+procedure TPetBehavior.Update(ADelta: Double);
+begin
+  case FState of
+    psDrag:
+      Exit;
+    psFall:
+      begin
+        FVelocityY := FVelocityY + FGravity * ADelta;
+        FY := FY + FVelocityY * ADelta;
+        if FY >= FGroundY then
+        begin
+          FY := FGroundY;
+          if FAsleep then
+            Enter(psSleep)
+          else
+            Enter(psIdle);
+        end;
+        Exit;
+      end;
+  end;
+
+  if FAsleep then
+    Exit;
+
+  if FHeld then
+  begin
+    if FState = psWalk then
+      Enter(psIdle);
+    Exit;
+  end;
+
+  if FState = psWalk then
+  begin
+    FX := FX + FDirection * FWalkSpeed * ADelta;
+    if FX <= FMinX then
+    begin
+      FX := FMinX;
+      FDirection := 1;
+    end
+    else if FX >= FMaxX then
+    begin
+      FX := FMaxX;
+      FDirection := -1;
+    end;
+  end;
+
+  FTimeLeft := FTimeLeft - ADelta;
+  if FTimeLeft <= 0 then
+    ChooseNext;
+end;
+
+procedure TPetBehavior.BeginDrag;
+begin
+  FState := psDrag;
+end;
+
+procedure TPetBehavior.DragTo(AX, AY: Double);
+begin
+  if FState <> psDrag then
+    Exit;
+  FX := AX;
+  FY := AY;
+end;
+
+procedure TPetBehavior.EndDrag;
+begin
+  if FState <> psDrag then
+    Exit;
+  FX := EnsureRange(FX, FMinX, FMaxX);
+  if FY >= FGroundY then
+  begin
+    FY := FGroundY;
+    if FAsleep then
+      Enter(psSleep)
+    else
+      Enter(psIdle);
+  end
+  else
+    Enter(psFall);
+end;
+
+function TPetBehavior.IsMoving: Boolean;
+begin
+  Result := FState in [psWalk, psDrag, psFall];
+end;
+
+end.

@@ -1,0 +1,671 @@
+unit Chico.UI.SettingsForm;
+
+interface
+
+uses
+  Winapi.Windows, System.Classes, Vcl.Controls, Vcl.Forms, Vcl.StdCtrls, Vcl.ExtCtrls,
+  Chico.App.Settings, Chico.Characters.Pack, Chico.Characters.Thumbnails,
+  Chico.UI.Theme, Chico.UI.Controls, Chico.UI.QuickPanel, Chico.AI.Client;
+
+type
+  /// The settings window. There is no OK or Cancel: every change is written
+  /// to the TSettings object at once and announced through OnChanged, so the
+  /// character on the taskbar reacts while the window is still open.
+  TSettingsWindow = class(TForm)
+  private
+    FTheme: TTheme;
+    FSettings: TSettings;
+    FIds: TArray<string>;
+    FDefaultNames: TArray<string>;
+    FCategories: TArray<string>;
+    FFilter: TChicoChips;
+    FFilterItems: TArray<string>;
+    FSearch: TChicoEdit;
+    FSearchKeys: TArray<string>;
+    FNoResult: TLabel;
+    FPersonalities: TArray<string>;
+    FMore: TChicoButton;
+    FSelected: Integer;
+    FAvatars: TArray<TChicoAvatar>;
+    FTabs: TChicoSegmented;
+    FPages: array[0..2] of TWinControl;
+    FScroll: TScrollBox;
+    FUserName: TChicoEdit;
+    FPetName: TChicoEdit;
+    FActivity: TChicoSegmented;
+    FSize: TChicoSlider;
+    FSizeValue: TLabel;
+    FReminders: TChicoToggle;
+    FInterval: TChicoSegmented;
+    FAutostart: TChicoToggle;
+    FAutoUpdate: TChicoToggle;
+    FUpdateStatus: TLabel;
+    FUpdateButton: TChicoButton;
+    FOnUpdateClick: TNotifyEvent;
+    FAIEnabled: TChicoToggle;
+    FAIKey: TChicoEdit;
+    FAIStatus: TLabel;
+    FAlive: IAliveFlag;
+    FOnSelectCharacter: TCharacterEvent;
+    FOnChanged: TNotifyEvent;
+    FOnMoreCharacters: TNotifyEvent;
+    procedure MoreClick(Sender: TObject);
+    function AddHeading(AParent: TWinControl; const ACaption: string; ATop: Integer): TLabel;
+    procedure ShowPage(AIndex: Integer);
+    procedure TabChange(Sender: TObject);
+    procedure ArrangeAvatars;
+    procedure FilterChange(Sender: TObject);
+    procedure SearchChange(Sender: TObject);
+    procedure UpdateSearchKey(AIndex: Integer);
+    procedure Changed;
+    procedure AvatarClick(Sender: TObject);
+    procedure UserNameChange(Sender: TObject);
+    procedure PetNameChange(Sender: TObject);
+    procedure ActivityChange(Sender: TObject);
+    procedure SizeChange(Sender: TObject);
+    procedure RemindersChange(Sender: TObject);
+    procedure IntervalChange(Sender: TObject);
+    procedure AutostartChange(Sender: TObject);
+    procedure AutoUpdateChange(Sender: TObject);
+    procedure UpdateClick(Sender: TObject);
+    procedure AIEnabledChange(Sender: TObject);
+    procedure AITestClick(Sender: TObject);
+    procedure AITested(const AResult: TAIResult);
+    procedure CloseClick(Sender: TObject);
+  protected
+    procedure CreateParams(var Params: TCreateParams); override;
+    procedure CreateWnd; override;
+    procedure KeyDown(var Key: Word; Shift: TShiftState); override;
+  public
+    constructor CreateWindow(ASettings: TSettings; ACatalog: TCharacterCatalog;
+      AThumbnails: TCharacterThumbnails);
+    destructor Destroy; override;
+    /// Makes the controls show what the settings currently hold.
+    procedure Sync(const ACharacterId: string);
+    /// What the update row says and what its button offers.
+    procedure SetUpdateState(const AText, AButton: string; AEnabled: Boolean);
+    property OnUpdateClick: TNotifyEvent read FOnUpdateClick write FOnUpdateClick;
+    property OnSelectCharacter: TCharacterEvent read FOnSelectCharacter write FOnSelectCharacter;
+    property OnChanged: TNotifyEvent read FOnChanged write FOnChanged;
+    /// The user asked for the characters that can be downloaded.
+    property OnMoreCharacters: TNotifyEvent read FOnMoreCharacters write FOnMoreCharacters;
+  end;
+
+implementation
+
+uses
+  System.SysUtils, System.Math, System.Threading, Winapi.UxTheme, Vcl.Graphics,
+  Chico.App.Strings, Chico.Shell.Autostart, Chico.AI.KeyStore;
+
+const
+  Intervals: array[0..3] of Integer = (30, 60, 90, 120);
+  Pad = 20;
+  Gap = 10;
+  AvatarWidth = 92;
+  AvatarHeight = 112;
+  AvatarsPerRow = 4;
+  InnerWidth = AvatarsPerRow * AvatarWidth + (AvatarsPerRow - 1) * Gap;
+  ControlHeight = 36;
+  HeadingHeight = 26;
+  SectionGap = 18;
+  MaxNameLength = 24;
+  TestButtonWidth = 132;
+  MoreButtonWidth = 168;
+  StatusHeight = 34;
+  AvatarRows = 2; // rows of characters seen at once; more are scrolled to
+  FilterSpace = ControlHeight + Gap; // the category selector above the characters
+  SearchSpace = ControlHeight + Gap;
+  PageHeight = SearchSpace + FilterSpace + AvatarRows * (AvatarHeight + Gap) - Gap + SectionGap + HeadingHeight + ControlHeight;
+
+/// Index of the entry closest to AValue, so a hand-edited setting still
+/// selects something sensible.
+function Nearest(const AValues: array of Integer; AValue: Integer): Integer;
+var
+  I: Integer;
+begin
+  Result := 0;
+  for I := 1 to High(AValues) do
+    if Abs(AValues[I] - AValue) < Abs(AValues[Result] - AValue) then
+      Result := I;
+end;
+
+constructor TSettingsWindow.CreateWindow(ASettings: TSettings; ACatalog: TCharacterCatalog;
+  AThumbnails: TCharacterThumbnails);
+var
+  I, Y, Half, PageTop, ListHeight, FilterPx: Integer;
+  Labels: TArray<string>;
+  CloseButton, TestButton: TChicoButton;
+  Page: TWinControl;
+
+  procedure Place(AControl: TControl; AParent: TWinControl; ALeft, ATop, AWidth, AHeight: Integer);
+  begin
+    AControl.Parent := AParent;
+    AControl.SetBounds(UiPx(ALeft), UiPx(ATop), UiPx(AWidth), UiPx(AHeight));
+  end;
+
+  function AddPage: TWinControl;
+  var
+    Panel: TPanel;
+  begin
+    Panel := TPanel.Create(Self);
+    Panel.BevelOuter := bvNone;
+    Panel.ParentBackground := False;
+    Panel.Color := Color;
+    Panel.Caption := '';
+    // Wide enough for the scroll bar of the character list to sit in the
+    // window's right margin.
+    Place(Panel, Self, Pad, PageTop, InnerWidth + Pad, PageHeight);
+    Panel.Visible := False;
+    Result := Panel;
+  end;
+
+begin
+  CreateNew(nil);
+  FAlive := NewAliveFlag;
+  FSettings := ASettings;
+  FTheme := CurrentTheme;
+  Scaled := False;
+  BorderStyle := bsSingle;
+  BorderIcons := [biSystemMenu, biMinimize];
+  Position := poScreenCenter;
+  KeyPreview := True;
+  Caption := SSettingsTitle;
+  Color := ToVclColor(FTheme.Window);
+  Font.Name := 'Segoe UI';
+  Font.Size := 9;
+
+  // The window keeps one size however many characters there are: three
+  // pages behind a row of tabs, and a character list that scrolls.
+  FTabs := TChicoSegmented.Create(Self);
+  FTabs.Items := [SMenuCharacter, SSettingsBehavior, SSettingsAI];
+  FTabs.Underlined := True;
+  FTabs.OnChange := TabChange;
+  Place(FTabs, Self, Pad, Pad - 4, InnerWidth, ControlHeight);
+  PageTop := Pad - 4 + ControlHeight + SectionGap;
+
+  // Page 1: the characters and the two names.
+  Page := AddPage;
+  FPages[0] := Page;
+  FScroll := TScrollBox.Create(Self);
+  FScroll.BorderStyle := bsNone;
+  FScroll.ParentBackground := False;
+  FScroll.Color := Color;
+  FScroll.HorzScrollBar.Visible := False;
+  FScroll.VertScrollBar.Tracking := True;
+  FScroll.VertScrollBar.Increment := UiPx(AvatarHeight + Gap) div 2;
+  FScroll.UseWheelForScrolling := True;
+  FSelected := -1;
+  SetLength(FIds, ACatalog.Count);
+  SetLength(FDefaultNames, ACatalog.Count);
+  SetLength(FAvatars, ACatalog.Count);
+  SetLength(FCategories, ACatalog.Count);
+  SetLength(FSearchKeys, ACatalog.Count);
+  SetLength(FPersonalities, ACatalog.Count);
+  for I := 0 to ACatalog.Count - 1 do
+  begin
+    FIds[I] := ACatalog[I].Id;
+    FDefaultNames[I] := ACatalog[I].Name;
+    FCategories[I] := ACatalog[I].Category;
+    // What a search looks through besides the names.
+    FPersonalities[I] := ACatalog[I].Tags + ' ' + ACatalog[I].Personality;
+    UpdateSearchKey(I);
+    FAvatars[I] := TChicoAvatar.Create(Self);
+    FAvatars[I].Caption := FSettings.PetName(FIds[I], FDefaultNames[I]);
+    FAvatars[I].Image := AThumbnails.Get(ACatalog[I]);
+    FAvatars[I].Tag := I;
+    FAvatars[I].OnClick := AvatarClick;
+    FAvatars[I].Parent := FScroll;
+  end;
+
+  // Above the list, labels that narrow it to one category.
+  ListHeight := AvatarRows * (AvatarHeight + Gap) - Gap;
+  FFilterItems := CategoryTabs(FCategories, SCategoryAll, SCategoryOther);
+  FFilter := TChicoChips.Create(Self);
+  FFilter.Items := FFilterItems;
+  FFilter.OnChange := FilterChange;
+  FFilter.Parent := Page;
+  FScroll.Parent := Page;
+  // The labels take the rows they need; the list has what is left.
+  FSearch := TChicoEdit.Create(Self);
+  FSearch.SetPlaceholder(SSearchHint);
+  FSearch.OnChange := SearchChange;
+  Place(FSearch, Page, 0, 0, InnerWidth, ControlHeight);
+  FilterPx := UiPx(SearchSpace);
+  FFilter.Visible := Length(FFilterItems) > 1;
+  if FFilter.Visible then
+  begin
+    FFilter.SetBounds(0, FilterPx, UiPx(InnerWidth), FFilter.HeightFor(UiPx(InnerWidth)));
+    Inc(FilterPx, FFilter.Height + UiPx(Gap));
+  end;
+  FScroll.SetBounds(0, FilterPx, UiPx(InnerWidth + Pad), UiPx(SearchSpace + FilterSpace + ListHeight) - FilterPx);
+  FNoResult := TLabel.Create(Self);
+  FNoResult.Parent := FScroll;
+  FNoResult.Caption := SSearchNone;
+  FNoResult.Font.Color := ToVclColor(FTheme.TextDim);
+  FNoResult.Transparent := True;
+  FNoResult.SetBounds(0, UiPx(8), UiPx(InnerWidth), UiPx(20));
+  FNoResult.Visible := False;
+  FFilter.ItemIndex := 0;
+  ArrangeAvatars;
+  Y := SearchSpace + FilterSpace + ListHeight + SectionGap;
+
+  Half := (InnerWidth - Gap) div 2;
+  AddHeading(Page, SSettingsPetName, Y);
+  AddHeading(Page, SSettingsUserName, Y).Left := UiPx(Half + Gap);
+  Inc(Y, HeadingHeight);
+  FPetName := TChicoEdit.Create(Self);
+  FPetName.MaxLength := MaxNameLength;
+  FPetName.OnChange := PetNameChange;
+  Place(FPetName, Page, 0, Y, Half, ControlHeight);
+  FUserName := TChicoEdit.Create(Self);
+  FUserName.MaxLength := MaxNameLength;
+  FUserName.OnChange := UserNameChange;
+  Place(FUserName, Page, Half + Gap, Y, InnerWidth - Half - Gap, ControlHeight);
+
+  // Page 2: how the character behaves.
+  Page := AddPage;
+  FPages[1] := Page;
+  Y := 0;
+  AddHeading(Page, SSettingsActivity, Y);
+  Inc(Y, HeadingHeight);
+  FActivity := TChicoSegmented.Create(Self);
+  FActivity.Items := [SActivityRare, SActivityNormal, SActivityOften];
+  FActivity.OnChange := ActivityChange;
+  Place(FActivity, Page, 0, Y, InnerWidth, ControlHeight);
+  Inc(Y, ControlHeight + SectionGap);
+
+  AddHeading(Page, SSettingsSize, Y);
+  FSizeValue := AddHeading(Page, '', Y);
+  FSizeValue.Alignment := taRightJustify;
+  FSizeValue.Font.Color := ToVclColor(FTheme.Text);
+  Inc(Y, HeadingHeight);
+  FSize := TChicoSlider.Create(Self);
+  FSize.SetRange(50, 200, 25);
+  FSize.OnChange := SizeChange;
+  Place(FSize, Page, 0, Y, InnerWidth, 28);
+  Inc(Y, 28 + SectionGap);
+
+  AddHeading(Page, SMenuReminders, Y);
+  Inc(Y, HeadingHeight);
+  FReminders := TChicoToggle.Create(Self);
+  FReminders.Caption := SSettingsReminders;
+  FReminders.OnChange := RemindersChange;
+  Place(FReminders, Page, 0, Y, InnerWidth, ControlHeight);
+  Inc(Y, ControlHeight + 4);
+  FInterval := TChicoSegmented.Create(Self);
+  SetLength(Labels, Length(Intervals));
+  for I := 0 to High(Intervals) do
+    Labels[I] := Format(SMinutesFmt, [Intervals[I]]);
+  FInterval.Items := Labels;
+  FInterval.OnChange := IntervalChange;
+  Place(FInterval, Page, 0, Y, InnerWidth, ControlHeight);
+  Inc(Y, ControlHeight + SectionGap);
+
+  FAutostart := TChicoToggle.Create(Self);
+  FAutostart.Caption := SSettingsAutostart;
+  FAutostart.OnChange := AutostartChange;
+  Place(FAutostart, Page, 0, Y, InnerWidth, ControlHeight);
+  Inc(Y, ControlHeight + 4);
+
+  FAutoUpdate := TChicoToggle.Create(Self);
+  FAutoUpdate.Caption := SSettingsUpdateAuto;
+  FAutoUpdate.OnChange := AutoUpdateChange;
+  Place(FAutoUpdate, Page, 0, Y, InnerWidth, ControlHeight);
+  Inc(Y, ControlHeight + 6);
+  FUpdateStatus := AddHeading(Page, '', Y + 9);
+  FUpdateStatus.Font.Name := 'Segoe UI';
+  FUpdateStatus.Width := UiPx(InnerWidth - TestButtonWidth - Gap);
+  FUpdateButton := TChicoButton.Create(Self);
+  FUpdateButton.Caption := SUpdateCheck;
+  FUpdateButton.OnClick := UpdateClick;
+  Place(FUpdateButton, Page, InnerWidth - TestButtonWidth, Y, TestButtonWidth, ControlHeight);
+
+  // Page 3: lines written by Claude.
+  Page := AddPage;
+  FPages[2] := Page;
+  Y := 0;
+  FAIEnabled := TChicoToggle.Create(Self);
+  FAIEnabled.Caption := SSettingsAIEnabled;
+  FAIEnabled.OnChange := AIEnabledChange;
+  Place(FAIEnabled, Page, 0, Y, InnerWidth, ControlHeight);
+  Inc(Y, ControlHeight + SectionGap);
+  AddHeading(Page, SAIKeyHint, Y);
+  Inc(Y, HeadingHeight);
+  FAIKey := TChicoEdit.Create(Self);
+  FAIKey.HideTyping;
+  Place(FAIKey, Page, 0, Y, InnerWidth - TestButtonWidth - Gap, ControlHeight);
+  TestButton := TChicoButton.Create(Self);
+  TestButton.Caption := SSettingsAITest;
+  TestButton.OnClick := AITestClick;
+  Place(TestButton, Page, InnerWidth - TestButtonWidth, Y, TestButtonWidth, ControlHeight);
+  Inc(Y, ControlHeight + 6);
+  FAIStatus := AddHeading(Page, '', Y);
+  FAIStatus.Font.Name := 'Segoe UI';
+  FAIStatus.WordWrap := True;
+  FAIStatus.Height := UiPx(StatusHeight);
+
+  Y := PageTop + PageHeight + SectionGap;
+  FMore := TChicoButton.Create(Self);
+  FMore.Caption := SStoreTitle;
+  FMore.OnClick := MoreClick;
+  Place(FMore, Self, Pad, Y, MoreButtonWidth, ControlHeight);
+  CloseButton := TChicoButton.Create(Self);
+  CloseButton.Caption := SClose;
+  CloseButton.Accent := True;
+  CloseButton.OnClick := CloseClick;
+  Place(CloseButton, Self, Pad + InnerWidth - 104, Y, 104, ControlHeight);
+  Inc(Y, ControlHeight);
+
+  ClientWidth := UiPx(InnerWidth + 2 * Pad);
+  ClientHeight := UiPx(Y + Pad);
+  FTabs.ItemIndex := 0;
+  ShowPage(0);
+end;
+
+procedure TSettingsWindow.ShowPage(AIndex: Integer);
+var
+  I: Integer;
+begin
+  for I := 0 to High(FPages) do
+    FPages[I].Visible := I = AIndex;
+  // Belongs to the characters page.
+  FMore.Visible := AIndex = 0;
+end;
+
+procedure TSettingsWindow.ArrangeAvatars;
+var
+  I, Shown: Integer;
+begin
+  FScroll.VertScrollBar.Position := 0;
+  Shown := 0;
+  for I := 0 to High(FAvatars) do
+  begin
+    // A search looks through every category; the labels narrow the list
+    // only while nothing is being searched for.
+    if Trim(FSearch.Text) <> '' then
+      FAvatars[I].Visible := MatchesSearch(FSearchKeys[I], FSearch.Text)
+    else
+      FAvatars[I].Visible := InCategoryTab(FCategories[I], FFilterItems, FFilter.ItemIndex, SCategoryOther);
+    if FAvatars[I].Visible then
+    begin
+      FAvatars[I].SetBounds(UiPx((Shown mod AvatarsPerRow) * (AvatarWidth + Gap)),
+        UiPx((Shown div AvatarsPerRow) * (AvatarHeight + Gap)), UiPx(AvatarWidth), UiPx(AvatarHeight));
+      Inc(Shown);
+    end;
+  end;
+  FNoResult.Visible := Shown = 0;
+end;
+
+procedure TSettingsWindow.UpdateSearchKey(AIndex: Integer);
+begin
+  FSearchKeys[AIndex] := SearchKey([FIds[AIndex], FDefaultNames[AIndex],
+    FSettings.PetName(FIds[AIndex], FDefaultNames[AIndex]), FCategories[AIndex], FPersonalities[AIndex]]);
+end;
+
+procedure TSettingsWindow.SearchChange(Sender: TObject);
+begin
+  if Trim(FSearch.Text) <> '' then
+    FFilter.ItemIndex := 0;
+  ArrangeAvatars;
+end;
+
+procedure TSettingsWindow.FilterChange(Sender: TObject);
+begin
+  // Picking a category ends a search.
+  if Trim(FSearch.Text) <> '' then
+    FSearch.Text := '';
+  ArrangeAvatars;
+  if (FSelected >= 0) and FAvatars[FSelected].Visible then
+    FScroll.ScrollInView(FAvatars[FSelected]);
+end;
+
+procedure TSettingsWindow.TabChange(Sender: TObject);
+begin
+  ShowPage(FTabs.ItemIndex);
+end;
+
+destructor TSettingsWindow.Destroy;
+begin
+  FAlive.Die; // a connection test still running reports to nobody
+  inherited;
+end;
+
+procedure TSettingsWindow.AIEnabledChange(Sender: TObject);
+begin
+  FSettings.AIEnabled := FAIEnabled.Checked;
+  Changed;
+end;
+
+procedure TSettingsWindow.AITestClick(Sender: TObject);
+var
+  Key, Model: string;
+  Alive: IAliveFlag;
+begin
+  // A key typed in replaces the stored one; an empty box tests the stored one.
+  if Trim(FAIKey.Text) <> '' then
+  begin
+    SaveApiKey(FAIKey.Text);
+    FAIKey.Text := '';
+  end;
+  Key := LoadApiKey;
+  if Key = '' then
+  begin
+    FAIStatus.Caption := SAINoKey;
+    Exit;
+  end;
+
+  FAIStatus.Caption := SAITesting;
+  Model := FSettings.AIModel;
+  if Model = '' then
+    Model := DefaultModel;
+  Alive := FAlive;
+  TTask.Run(
+    procedure
+    var
+      Answer: TAIResult;
+    begin
+      try
+        Answer := AskClaude(Key, Model, '', 'Reply with the single word: ok', '', 2000);
+      except
+        Answer := Default(TAIResult);
+        Answer.Status := asBadResponse;
+      end;
+      TThread.Queue(nil,
+        procedure
+        begin
+          if Alive.Alive then
+            AITested(Answer);
+        end);
+    end);
+end;
+
+procedure TSettingsWindow.AITested(const AResult: TAIResult);
+begin
+  case AResult.Status of
+    asOk: FAIStatus.Caption := SAIOk;
+    asNoKey: FAIStatus.Caption := SAINoKey;
+    asUnauthorized: FAIStatus.Caption := SAIUnauthorized;
+    asNoCredit: FAIStatus.Caption := SAINoCredit;
+    asRateLimited: FAIStatus.Caption := SAIRateLimited;
+    asNetwork: FAIStatus.Caption := SAINetwork;
+  else
+    FAIStatus.Caption := SAIFailed;
+  end;
+  // A key that works is what the user came here to set up.
+  if (AResult.Status = asOk) and not FSettings.AIEnabled then
+  begin
+    FSettings.AIEnabled := True;
+    FAIEnabled.Checked := True;
+    Changed;
+  end;
+end;
+
+procedure TSettingsWindow.CreateParams(var Params: TCreateParams);
+begin
+  inherited;
+  // Its own taskbar button, and not owned by the always-on-top pet window,
+  // so it behaves like an ordinary window.
+  Params.WndParent := 0;
+  Params.ExStyle := Params.ExStyle or WS_EX_APPWINDOW;
+end;
+
+procedure TSettingsWindow.CreateWnd;
+begin
+  inherited;
+  ApplyWindowChrome(Handle, FTheme);
+  if FTheme.Dark then
+    SetWindowTheme(FScroll.Handle, 'DarkMode_Explorer', nil);
+end;
+
+function TSettingsWindow.AddHeading(AParent: TWinControl; const ACaption: string; ATop: Integer): TLabel;
+begin
+  Result := TLabel.Create(Self);
+  Result.Parent := AParent;
+  Result.AutoSize := False;
+  Result.SetBounds(0, UiPx(ATop), UiPx(InnerWidth), UiPx(HeadingHeight - 6));
+  Result.Caption := ACaption;
+  Result.Font.Name := 'Segoe UI Semibold';
+  Result.Font.Color := ToVclColor(FTheme.TextDim);
+  Result.Transparent := True;
+end;
+
+procedure TSettingsWindow.Sync(const ACharacterId: string);
+var
+  I: Integer;
+begin
+  FSelected := -1;
+  for I := 0 to High(FAvatars) do
+  begin
+    FAvatars[I].Selected := SameText(FIds[I], ACharacterId);
+    if FAvatars[I].Selected then
+      FSelected := I;
+  end;
+  if (FSelected >= 0) and FAvatars[FSelected].Visible then
+    FScroll.ScrollInView(FAvatars[FSelected]);
+  // Left alone while being typed in, or the caret would jump.
+  if (FSelected >= 0) and (Trim(FPetName.Text) <> FSettings.PetName(FIds[FSelected], FDefaultNames[FSelected])) then
+    FPetName.Text := FSettings.PetName(FIds[FSelected], FDefaultNames[FSelected]);
+  if Trim(FUserName.Text) <> FSettings.UserName then
+    FUserName.Text := FSettings.UserName;
+  FActivity.ItemIndex := EnsureRange(FSettings.Activity, 0, 2);
+  FSize.Value := FSettings.SizePercent;
+  FSizeValue.Caption := Format('%%%d', [FSettings.SizePercent]);
+  FReminders.Checked := FSettings.RemindersEnabled;
+  FInterval.ItemIndex := Nearest(Intervals, FSettings.ReminderMinutes);
+  FInterval.Enabled := FSettings.RemindersEnabled;
+  FAutostart.Checked := IsAutostartEnabled;
+  FAutoUpdate.Checked := FSettings.UpdateAuto;
+  FAIEnabled.Checked := FSettings.AIEnabled;
+  // Only until a test has put its own outcome there.
+  if (FAIStatus.Caption = '') or (FAIStatus.Caption = SAINoKey) or (FAIStatus.Caption = SAIKeyStored) then
+    if HasApiKey then
+      FAIStatus.Caption := SAIKeyStored
+    else
+      FAIStatus.Caption := SAINoKey;
+end;
+
+procedure TSettingsWindow.Changed;
+begin
+  if Assigned(FOnChanged) then
+    FOnChanged(Self);
+end;
+
+procedure TSettingsWindow.AvatarClick(Sender: TObject);
+begin
+  if Assigned(FOnSelectCharacter) then
+    FOnSelectCharacter(FIds[(Sender as TControl).Tag]);
+end;
+
+procedure TSettingsWindow.UserNameChange(Sender: TObject);
+begin
+  FSettings.UserName := Trim(FUserName.Text);
+  Changed;
+end;
+
+procedure TSettingsWindow.PetNameChange(Sender: TObject);
+begin
+  if FSelected < 0 then
+    Exit;
+  FSettings.SetPetName(FIds[FSelected], FPetName.Text, FDefaultNames[FSelected]);
+  FAvatars[FSelected].Caption := FSettings.PetName(FIds[FSelected], FDefaultNames[FSelected]);
+  UpdateSearchKey(FSelected);
+  Changed;
+end;
+
+procedure TSettingsWindow.ActivityChange(Sender: TObject);
+begin
+  FSettings.Activity := FActivity.ItemIndex;
+  Changed;
+end;
+
+procedure TSettingsWindow.SizeChange(Sender: TObject);
+begin
+  FSettings.SizePercent := FSize.Value;
+  FSizeValue.Caption := Format('%%%d', [FSize.Value]);
+  Changed;
+end;
+
+procedure TSettingsWindow.RemindersChange(Sender: TObject);
+begin
+  FSettings.RemindersEnabled := FReminders.Checked;
+  FInterval.Enabled := FReminders.Checked;
+  Changed;
+end;
+
+procedure TSettingsWindow.IntervalChange(Sender: TObject);
+begin
+  FSettings.ReminderMinutes := Intervals[FInterval.ItemIndex];
+  Changed;
+end;
+
+procedure TSettingsWindow.AutostartChange(Sender: TObject);
+begin
+  SetAutostart(FAutostart.Checked);
+end;
+
+procedure TSettingsWindow.AutoUpdateChange(Sender: TObject);
+begin
+  FSettings.UpdateAuto := FAutoUpdate.Checked;
+  Changed;
+end;
+
+procedure TSettingsWindow.UpdateClick(Sender: TObject);
+begin
+  if Assigned(FOnUpdateClick) then
+    FOnUpdateClick(Self);
+end;
+
+procedure TSettingsWindow.SetUpdateState(const AText, AButton: string; AEnabled: Boolean);
+begin
+  FUpdateStatus.Caption := AText;
+  FUpdateButton.Caption := AButton;
+  FUpdateButton.Enabled := AEnabled;
+end;
+
+procedure TSettingsWindow.MoreClick(Sender: TObject);
+begin
+  if Assigned(FOnMoreCharacters) then
+    FOnMoreCharacters(Self);
+end;
+
+procedure TSettingsWindow.CloseClick(Sender: TObject);
+begin
+  Close;
+end;
+
+procedure TSettingsWindow.KeyDown(var Key: Word; Shift: TShiftState);
+begin
+  inherited;
+  if Key <> VK_ESCAPE then
+    Exit;
+  // The first Esc clears a search, the next one closes the window.
+  if Trim(FSearch.Text) <> '' then
+  begin
+    FSearch.Text := '';
+    ArrangeAvatars;
+  end
+  else
+    Close;
+end;
+
+end.

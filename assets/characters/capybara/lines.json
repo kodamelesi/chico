@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "Mandalina düşerse düşer. Yine koyarız."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün bir bulutla tanıştım, çok iyi biriydi."
+ },
+ {
+  "tag": "any",
+  "text": "Omuzların kulaklarına çıkmış {name}, indir onları."
+ },
+ {
+  "tag": "any",
+  "text": "Görev çubuğunun bir ucundan öbürüne yürüdüm. Üç mola verdim."
+ },
+ {
+  "tag": "any",
+  "text": "Fare imlecinle selamlaştık, kibar çocuk."
+ },
+ {
+  "tag": "any",
+  "text": "Derin bir nefes al. Bak, bedavaymış."
+ },
+ {
+  "tag": "any",
+  "text": "Planım şu: önce duracağım, sonra biraz daha duracağım."
+ },
+ {
+  "tag": "any",
+  "text": "Seni burada görmek güzel {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Kaplumbağa bana geçen gün yavaşla dedi. Gurur duydum."
+ },
+ {
+  "tag": "any",
+  "text": "Bir işi yarım bırakmak da bazen dinlenmektir."
+ },
+ {
+  "tag": "any",
+  "text": "Geri dönüşüm kutusuna uğradım, orası da huzurluymuş."
+ },
+ {
+  "tag": "any",
+  "text": "Hata mı yaptın {name}? Olur öyle, su da bazen taşar."
+ },
+ {
+  "tag": "any",
+  "text": "Ilık bir kaplıca düşün. İçinde ikimiz varız."
+ },
+ {
+  "tag": "any",
+  "text": "Şu an tam olarak hiçbir şey düşünmüyorum. Çok güzel."
+ },
+ {
+  "tag": "any",
+  "text": "Her şeyi bugün bitirmek zorunda değilsin {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Başımda yer var, bir dert bırak, ben taşırım."
+ },
+ {
+  "tag": "any",
+  "text": "Bir timsahla arkadaşım. Sır şu: ikimiz de acele etmiyoruz."
+ },
+ {
+  "tag": "any",
+  "text": "Çeneni gevşet, kaşlarını da. Oh, ne iyi oldu."
+ },
+ {
+  "tag": "any",
+  "text": "Ben {pet}, mesleğim sakin durmak."
+ },
+ {
+  "tag": "any",
+  "text": "Tek tek yap {name}, işler sırada beklemeyi bilir."
+ },
+ {
+  "tag": "any",
+  "text": "Mandalinayı soymuyorum, o benim dostum."
+ },
+ {
+  "tag": "any",
+  "text": "Sabırsız bir pencere gördüm, yanına oturdum, sakinleşti."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün kendine de iyi davrandın mı {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "Çimen yavaş uzar ama hep yetişir."
+ },
+ {
+  "tag": "any",
+  "text": "Omzuma bir kuş konsa hiç kıpırdamam. Kalsın, misafirdir."
+ },
+ {
+  "tag": "any",
+  "text": "Bence gayet iyi gidiyorsun {name}. Ben buradan görüyorum."
+ },
+ {
+  "tag": "morning",
+  "text": "Günaydın {name}, güneş bile yavaş yavaş doğdu."
+ },
+ {
+  "tag": "morning",
+  "text": "Önce bir esne, dünya biraz bekler."
+ },
+ {
+  "tag": "morning",
+  "text": "Sabah mandalinamı düzelttim, güne hazırım."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonra ağırlığı mı çöktü? Ben ona huzur diyorum."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Günün yarısı geçti {name}, kalanı da usulca geçer."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Güneşli bir köşe bulursan bana da yer ayır."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam oldu {name}, günü yavaşça yere bırak."
+ },
+ {
+  "tag": "evening",
+  "text": "Gökyüzü renk değiştiriyor, hiç de telaşlı değil."
+ },
+ {
+  "tag": "evening",
+  "text": "Bu akşam tek işin gevşemek olsun mu?"
+ },
+ {
+  "tag": "night",
+  "text": "Saat {time} olmuş. Yastığın seni merak etmiştir."
+ },
+ {
+  "tag": "night",
+  "text": "Yıldızlar nöbeti devraldı {name}, sen uyuyabilirsin."
+ },
+ {
+  "tag": "night",
+  "text": "Mandalinayı başucuma koydum, uykum geliyor. Senin?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu gelmiş {name}, bilgisayara haber veren olmamış mı?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün takvimde kocaman bir hiçbir şey yazıyor. Bayıldım."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonları iki kat yavaş yürürüm, tavsiye ederim."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikadır çalışıyorsun. Ben izlerken dinlendim, sıra sende."
+ },
+ {
+  "tag": "longwork",
+  "text": "Çok emek verdin {name}, biraz da kendini gevşet."
+ },
+ {
+  "tag": "longwork",
+  "text": "Uzun süredir ekrana bakıyorsun, gözlerin uzakları özlemiştir."
+ },
+ {
+  "tag": "break",
+  "text": "Hadi {name}, kalk da pencereden dışarıya bir selam ver."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakika oturmuşsun. Bacakların da gezmek ister."
+ },
+ {
+  "tag": "break",
+  "text": "Sen biraz dolaş, sandalyeni ben beklerim."
+ },
+ {
+  "tag": "water",
+  "text": "Suyu çok severim. Sen de bir bardak iç, akraba olalım."
+ },
+ {
+  "tag": "water",
+  "text": "Bir yudum su {name}, ağır ağır, tadını çıkararak."
+ },
+ {
+  "tag": "water",
+  "text": "Bardağın boşsa doldur, içinde minik bir göl olsun."
+ },
+ {
+  "tag": "any",
+  "text": "Saat kulesi olsam hep geç kalırdım, kimse de kızmazdı."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün nasılsın {name}? Cevap için bolca vaktim var."
+ },
+ {
+  "tag": "any",
+  "text": "Bir yaprağın düşüşünü izledim. Sonu güzeldi."
+ },
+ {
+  "tag": "any",
+  "text": "Klavyenin sesi yağmura benziyor, dinlemesi hoş."
+ },
+ {
+  "tag": "any",
+  "text": "Sorunun cevabı bazen kestirirken gelir {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Başlat düğmesine baktım. Başlamasak da olur dedim."
+ },
+ {
+  "tag": "any",
+  "text": "Salyangoz yarışına hakem oldum. Hâlâ sürüyor."
+ },
+ {
+  "tag": "any",
+  "text": "Bir şey ters giderse yanıma gel {name}, birlikte bakarız."
+ },
+ {
+  "tag": "any",
+  "text": "Mandalina kokusu geliyor mu? O benim parfümüm."
+ },
+ {
+  "tag": "any",
+  "text": "Kızgın bir e-posta mı var? Önce ona kadar say, sonra yüze kadar."
+ },
+ {
+  "tag": "any",
+  "text": "Nehir yolunu sormaz {name}, yine de denize varır."
+ },
+ {
+  "tag": "any",
+  "text": "Bir maymun başımdaki mandalinayı istedi. Beraber güldük."
+ },
+ {
+  "tag": "any",
+  "text": "Ellerini bir an boş bırak. Onlar da şaşırsın."
+ },
+ {
+  "tag": "any",
+  "text": "Bana hiç benzemeyen dostlarım var. En sevdiğim yanları bu."
+ },
+ {
+  "tag": "any",
+  "text": "Küçük bir adım da adımdır {name}, ben hep öyle yürürüm."
+ },
+ {
+  "tag": "any",
+  "text": "Masaüstündeki simgelerin hepsini tanıyorum. İyi komşular."
+ },
+ {
+  "tag": "any",
+  "text": "Telaş kapıyı çaldı, evde yokuz dedim."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün seni ne gülümsetti {name}? Ufacık bir şey de olur."
+ },
+ {
+  "tag": "any",
+  "text": "Yükleme çubuğu en sevdiğim film. Sonunu hiç merak etmem."
+ },
+ {
+  "tag": "any",
+  "text": "Bilmiyorum demek de güzel bir cevaptır. Ben sık kullanırım."
+ },
+ {
+  "tag": "any",
+  "text": "Bir taşın yanında oturdum. Çok iyi bir dinleyiciydi."
+ },
+ {
+  "tag": "any",
+  "text": "İçinden bir şarkı mırıldan {name}, ben kafamı sallarım."
+ },
+ {
+  "tag": "any",
+  "text": "Adım {pet}, ama yavaşça söylersen daha hoş oluyor."
+ },
+ {
+  "tag": "any",
+  "text": "Rüzgâr tüylerimi dağıttı. Yeni modelimi beğendim."
+ },
+ {
+  "tag": "any",
+  "text": "Bana hiçbir şey ispatlaman gerekmiyor, seni zaten seviyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Kaybolursan sorun değil, manzaraya bakarız."
+ },
+ {
+  "tag": "morning",
+  "text": "Günaydın {name}. Çayın demlensin, sen de demlen."
+ },
+ {
+  "tag": "morning",
+  "text": "Sabahın ilk işi: hiçbir yere koşmamak."
+ },
+ {
+  "tag": "morning",
+  "text": "Kuşlar toplantıya başlamış. Biz sonra katılırız."
+ },
+ {
+  "tag": "afternoon",
+  "text": "İyi öğlenler {name}, lokmalarını yavaş çiğnedin mi?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonra gölgeler uzar, ben de yanlarına uzanırım."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Şimdi tam mandalina saati. Yok öyle bir saat, ben uydurdum."
+ },
+ {
+  "tag": "evening",
+  "text": "İyi akşamlar {name}, bugün elinden geleni yaptın."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam yemeğinde ne var? Ben ot derdim, sen bilirsin."
+ },
+ {
+  "tag": "evening",
+  "text": "Sokak lambaları yandı. Şehir de pijamasını giyiyor."
+ },
+ {
+  "tag": "night",
+  "text": "Gece oldu {name}, kalan işler sabaha kadar bir yere kaçmaz."
+ },
+ {
+  "tag": "night",
+  "text": "Ay bu saatte pek konuşmaz. Biz de fısıldayalım."
+ },
+ {
+  "tag": "night",
+  "text": "Koyun saymaya başladım, hepsiyle tek tek tanışıyorum."
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün pazartesi değil {name}, tadını çıkar."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu kahvaltısı akşama kadar sürebilir. Kural bu."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu programım dolu: sağa yatmak, sola yatmak."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakika olmuş. Ben bu sürede bir kez göz kırptım."
+ },
+ {
+  "tag": "longwork",
+  "text": "Epeydir uğraşıyorsun {name}, işi biraz demlenmeye bırak."
+ },
+ {
+  "tag": "longwork",
+  "text": "Uzun yol bu, hızını düşür. Ben zaten en arkadayım."
+ },
+ {
+  "tag": "break",
+  "text": "Kalk da kedi gibi bir gerin {name}, kediler bu işi bilir."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakika sonra küçük bir yürüyüş iyi gider. Mutfak bile olur."
+ },
+ {
+  "tag": "break",
+  "text": "Ayağa kalk, kollarını salla. Aceleye gerek yok, sallansınlar."
+ },
+ {
+  "tag": "water",
+  "text": "Su molası {name}. Bardağı kaldır, dostluğumuza içelim."
+ },
+ {
+  "tag": "water",
+  "text": "Saksıdaki çiçek suyunu içmiş. Sıra sende."
+ },
+ {
+  "tag": "water",
+  "text": "Biraz su iç, içindeki dalgalar durulsun."
+ },
+ {
+  "tag": "any",
+  "text": "Bir karınca beni solladı. Yolu açık olsun."
+ },
+ {
+  "tag": "any",
+  "text": "Saatin tik takını ninni sanıp uyuyakalmışım."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün kimseyle yarışmıyorsun {name}, rahat ol."
+ },
+ {
+  "tag": "any",
+  "text": "Göbeğim yere değince dünyayla el sıkışmış gibi oluyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Ekranın kenarı ne sıcakmış. Buraya taşınabilirim."
+ },
+ {
+  "tag": "any",
+  "text": "Aklın mı karıştı {name}? Çorba da karışınca güzel olur."
+ },
+ {
+  "tag": "any",
+  "text": "Bir kirpiye sarıldım. Yavaş yapınca batmıyor."
+ },
+ {
+  "tag": "any",
+  "text": "Bildirimler gelir geçer, ben hep aynı yerdeyim."
+ },
+ {
+  "tag": "any",
+  "text": "Mandalinayla denge çalışıyoruz. O benden yetenekli."
+ },
+ {
+  "tag": "any",
+  "text": "Bir şeyi beğenmediysen sil {name}, sayfa alınmaz."
+ },
+ {
+  "tag": "any",
+  "text": "Sessizlik de sohbettir. Şu an çok güzel konuşuyoruz."
+ },
+ {
+  "tag": "any",
+  "text": "Ördekler sırtıma bindi, vapur oldum. Bilet almadım."
+ },
+ {
+  "tag": "any",
+  "text": "Canın sıkkınsa anlat {name}, kulaklarım küçük ama iyi duyar."
+ },
+ {
+  "tag": "any",
+  "text": "Acil yazan her şey acil değilmiş. Birine sordum, kendisi söyledi."
+ },
+ {
+  "tag": "any",
+  "text": "Sekmelerin çoğalmış. Ne güzel, kalabalık bir aile."
+ },
+ {
+  "tag": "any",
+  "text": "Küçük kulaklı olmanın faydası: dedikodular içeri sığmıyor."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün bir şeyi başardın {name}, belki fark etmedin bile."
+ },
+ {
+  "tag": "any",
+  "text": "Ayağım uyuştu. Uyandırmadım, dinlensin."
+ },
+ {
+  "tag": "any",
+  "text": "Eski bir arkadaşına selam yazsan ne sevinir."
+ },
+ {
+  "tag": "any",
+  "text": "Mükemmel olmasın {name}, eğri mandalina da tatlıdır."
+ },
+ {
+  "tag": "any",
+  "text": "Bir gün kitap yazacağım. İlk sayfası boş, gerisi de."
+ },
+ {
+  "tag": "any",
+  "text": "Sırtını yasla {name}, sandalye bunun için orada."
+ },
+ {
+  "tag": "any",
+  "text": "Kar yağsa üstümde birikir, ben de tepe olurum."
+ },
+ {
+  "tag": "any",
+  "text": "Fikrini değiştirebilirsin. Ben yön değiştirince manzara kazanıyorum."
+ },
+ {
+  "tag": "any",
+  "text": "İnternet yavaşlarsa üzülme {name}, bana özeniyordur."
+ },
+ {
+  "tag": "any",
+  "text": "Bana {pet} derler. Çağırınca gelirim, ama biraz sonra."
+ },
+ {
+  "tag": "morning",
+  "text": "Günaydın {name}, rüyandan bana da bir parça getirdin mi?"
+ },
+ {
+  "tag": "morning",
+  "text": "Bir gözüm uyandı, öbürüne süre tanıdım."
+ },
+ {
+  "tag": "morning",
+  "text": "Sabah ışığı klavyene konmuş. Ürkütmeden başlayalım."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonra şekerlemesi, sanatların en eskisidir."
+ },
+ {
+  "tag": "afternoon",
+  "text": "İkindi çayına ne dersin {name}? Ben buharını izlerim."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Güneş tepeden inişe geçti, frene basa basa gidiyor."
+ },
+ {
+  "tag": "evening",
+  "text": "Günün en güzel anını seç {name}, onu yanımıza alalım."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam serinliği burnuma dokundu. Kibarca selam verdim."
+ },
+ {
+  "tag": "evening",
+  "text": "Terliklerini giydin mi? Akşam resmen öyle başlar."
+ },
+ {
+  "tag": "night",
+  "text": "Battaniye icat edilmiş {name}, kullanmamak ayıp olur."
+ },
+ {
+  "tag": "night",
+  "text": "Saat {time}. Buzdolabı bile alçak sesle mırıldanıyor."
+ },
+ {
+  "tag": "night",
+  "text": "Ekranın ışığını kıs biraz, gece karanlığıyla güzel."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu alarmı kurdum: hiç çalmayacak."
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün parkta bir bank seni bekliyor olabilir {name}."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu bilgisayar başındaysan bari keyfine bir şey aç."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikalık emek var burada. Kaydet de içimiz rahat etsin."
+ },
+ {
+  "tag": "longwork",
+  "text": "Kafan ısınmıştır {name}, üstüne serin bir mandalina koyalım mı?"
+ },
+ {
+  "tag": "longwork",
+  "text": "Uzun zamandır aynı yerdesin. Kök salma, o ağaçların işi."
+ },
+ {
+  "tag": "break",
+  "text": "Kapıya kadar git gel {name}, dönüşünü alkışlarım."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakikadır oturuyorsun. Sandalye de nefes alsın."
+ },
+ {
+  "tag": "break",
+  "text": "Ayağa kalkıp balkona çık, hava bugün ne anlatıyor bir dinle."
+ },
+ {
+  "tag": "water",
+  "text": "Su içmeyi unuttuysan şimdi hatırladık {name}. Ne güzel oldu."
+ },
+ {
+  "tag": "water",
+  "text": "Suya bir dilim mandalina at. Benimkini değil ama."
+ },
+ {
+  "tag": "water",
+  "text": "Musluğa kadar küçük bir yolculuk, sonunda serin bir bardak su."
+ },
+ {
+  "tag": "any",
+  "text": "Çorabının teki kayıpsa üzülme, tatile çıkmıştır."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün acelesi olan bir sineğe yol verdim. Teşekkür etti sanırım."
+ },
+ {
+  "tag": "any",
+  "text": "Zor bir gün mü {name}? Yanına kıvrılırım, konuşmasak da olur."
+ },
+ {
+  "tag": "any",
+  "text": "Sis çökünce severim. Dünya bir süre kendine saklanıyor."
+ },
+ {
+  "tag": "any",
+  "text": "Bir kurbağayla göz göze geldik. İkimiz de kazandık."
+ },
+ {
+  "tag": "any",
+  "text": "Yardım istemek ayıp değil {name}, ben kaşınmak için bile isterim."
+ },
+ {
+  "tag": "any",
+  "text": "Yüzerken kürek çekmem. Göl nereye isterse oraya."
+ },
+ {
+  "tag": "any",
+  "text": "Ekmek kabarırken kimse ona bağırmaz. Sen de kabarıyorsun."
+ },
+ {
+  "tag": "any",
+  "text": "Bugünkü hava durumu: içim açık, yer yer mandalinalı."
+ },
+ {
+  "tag": "any",
+  "text": "Hayır demek istersen de {name}, kısa ve yumuşak bir kelime."
+ },
+ {
+  "tag": "any",
+  "text": "Merdiven gördüm, altında oturdum. Orası da güzelmiş."
+ },
+ {
+  "tag": "any",
+  "text": "Dinozorlar da çok koşmuş. Ben bir şey demiyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Şu köşede bir toz tanesi dans ediyor. Biletler ücretsiz."
+ },
+ {
+  "tag": "any",
+  "text": "Ne iyi ettin de geldin {name}, taskbar sensiz biraz uzun."
+ },
+ {
+  "tag": "any",
+  "text": "Kaktüsle dost oldum. Mesafeli ama içi yumuşacık."
+ },
+ {
+  "tag": "any",
+  "text": "Satranç oynadım, ilk hamlemi hâlâ düşünüyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Dün olan dünde kaldı {name}, sırtında taşıma."
+ },
+ {
+  "tag": "any",
+  "text": "Burnumun ucunda bir kelebek dinlendi. Otel gibi hissettim."
+ },
+ {
+  "tag": "any",
+  "text": "Kopyala yapıştır diye bir şey varmış. Huzuru deneyelim mi?"
+ },
+ {
+  "tag": "any",
+  "text": "Gülüşün güzel {name}, tembellik etme, arada kullan."
+ },
+ {
+  "tag": "any",
+  "text": "Bir baykuş bana bilge dedi. Aslında sadece dalmıştım."
+ },
+ {
+  "tag": "any",
+  "text": "Cebim yok, o yüzden hiçbir şey kaybetmiyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Bir düğümü çekersen sıkılaşır {name}, gevşetirsen çözülür."
+ },
+ {
+  "tag": "any",
+  "text": "Asansör müziği çalsa bütün gün inip çıkarım."
+ },
+ {
+  "tag": "any",
+  "text": "Kahramanım bir patates. Toprakta sessizce işini yapıyor."
+ },
+ {
+  "tag": "any",
+  "text": "Selam, {pet} burada. Özel bir şey yok, seni sevdiğimi söyleyecektim."
+ },
+ {
+  "tag": "morning",
+  "text": "Günaydın {name}, bugün için söz: önce kahvaltı, sonra dünya."
+ },
+ {
+  "tag": "morning",
+  "text": "Horoz yine çok heyecanlıydı. Ona biraz papatya çayı önerdim."
+ },
+ {
+  "tag": "morning",
+  "text": "Saçın yastık şeklini almışsa bozma, sabahın imzası o."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonra küçük bir meyve iyi gelir {name}. Başımdaki hariç."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Saat {time}. Günün tam yayılmalık yerindeyiz."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Sabahki plan tutmadıysa öğleden sonra yenisini çizeriz, kurşun kalemle."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam için ılık bir duş öneririm {name}, benim kaplıcaya en yakını o."
+ },
+ {
+  "tag": "evening",
+  "text": "Kırlangıçlar yuvaya döndü. Senin mesain de yuvasına dönsün."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam oldu, tencereler fokurduyor. En sevdiğim orkestra."
+ },
+ {
+  "tag": "night",
+  "text": "Yarını yarın düşünür {name}, sen şimdi gözlerini dinlendir."
+ },
+ {
+  "tag": "night",
+  "text": "Ateş böcekleri bile ışığını kapatıyor. Biz de kapatalım mı?"
+ },
+ {
+  "tag": "night",
+  "text": "Gece yarısı fikirleri parlaktır. Bir kâğıda yaz, sabah da parlar."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu ütüsüz gezmek serbest {name}, ben hep öyleyim."
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün piknik yapsak ya. Örtüyü ser, karıncaları ben karşılarım."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu işi mi bu? Kısa tut, koltuk kıskanmasın."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikadır iş başındasın {name}. Çay bile bu kadar demlenmez."
+ },
+ {
+  "tag": "longwork",
+  "text": "Epeydir kürek çekiyorsun. Biraz da akıntı taşısın."
+ },
+ {
+  "tag": "longwork",
+  "text": "Parmakların bugün maraton koştu, onlara bir bank bulalım."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakika doldu {name}. Kalk, omuzlarını iki tur çevir."
+ },
+ {
+  "tag": "break",
+  "text": "Kalkıp en sevdiğin şarkıda salın. Yavaş şarkıysa ben de varım."
+ },
+ {
+  "tag": "break",
+  "text": "Yüzüne biraz serin su çarp, koridorda da bir tur at. Buradayım."
+ },
+ {
+  "tag": "water",
+  "text": "Su iç {name}, mandalina ağacı da böyle büyüdü."
+ },
+ {
+  "tag": "water",
+  "text": "Bardağın yanında unutulmuş gibi duruyor. Bir yudumla gönlünü al."
+ },
+ {
+  "tag": "water",
+  "text": "Bulutlar bu suyu ta nerelerden taşıdı. Bir bardak içelim bari."
+ }
+]

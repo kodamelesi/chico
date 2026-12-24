@@ -77,3 +77,14 @@ __recovery/
 
 # Castalia statistics file (since XE7 Castalia is distributed with Delphi)
 *.stat
+
+# Chico
+bin/
+dcu/
+installer/output/
+res/*.res
+# Source drawings and old backups; the application uses sheet.png.
+sheet1.png
+sheet.96.png
+# Local screenshots
+docs/

@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "Gözlüğümü sildim, hâlâ haklısın."
+ },
+ {
+  "tag": "any",
+  "text": "Fare imleci kaçmaya çalıştı, tutanak tuttum."
+ },
+ {
+  "tag": "any",
+  "text": "Bugünkü savunmam hazır {name}: Elinden geleni yaptın."
+ },
+ {
+  "tag": "any",
+  "text": "Görev çubuğunda oturma hakkım var, tapusu bende."
+ },
+ {
+  "tag": "any",
+  "text": "Bilgisayar yavaşsa suç sende değil, bilirkişi raporu var."
+ },
+ {
+  "tag": "any",
+  "text": "Susma hakkın var ama sohbetini severim."
+ },
+ {
+  "tag": "any",
+  "text": "Geri dönüşüm kutusundaki dosyalar temyize gitmek istiyor."
+ },
+ {
+  "tag": "any",
+  "text": "Kendine haksızlık etme {name}, karşında beni bulursun."
+ },
+ {
+  "tag": "any",
+  "text": "Vekâlet ücretimi gülümseme olarak tahsil ediyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Çerezleri kabul etmişsin. Peki benim payım nerede?"
+ },
+ {
+  "tag": "any",
+  "text": "Saat {time}. Tutanağa geçsin: hâlâ yanındayım."
+ },
+ {
+  "tag": "any",
+  "text": "Hata yapmak suç değil, ben o maddeyi ezbere bilirim."
+ },
+ {
+  "tag": "any",
+  "text": "Masaüstündeki dağınıklık özel hayata girer, kimse karışamaz."
+ },
+ {
+  "tag": "any",
+  "text": "Cübbemi ütüye verdim, bugün sivil savunuyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Şu açık sekmelerin hepsi tanık mı {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "Karşı taraf uzlaşmak istedi. Karşı taraf yazıcıydı."
+ },
+ {
+  "tag": "any",
+  "text": "Ben {pet}, barodan değil ama gönülden kayıtlıyım."
+ },
+ {
+  "tag": "any",
+  "text": "Dosyanı kaydettin mi? Kayıp delille dava kazanılmaz."
+ },
+ {
+  "tag": "any",
+  "text": "Seni üzen olursa adını ver {name}, dilekçe hazır."
+ },
+ {
+  "tag": "any",
+  "text": "Emsal karar buldum: Geçen sefer de başarmıştın."
+ },
+ {
+  "tag": "any",
+  "text": "Pencereyi üstüme kapatma, konut dokunulmazlığım var!"
+ },
+ {
+  "tag": "any",
+  "text": "Yerçekimine dava açtım, duruşmada düştü."
+ },
+ {
+  "tag": "any",
+  "text": "Zor iş mi? Maddelere böl, tek tek çürütelim."
+ },
+ {
+  "tag": "any",
+  "text": "Gerekçeli karar açıklandı {name}: Sen iyi birisin."
+ },
+ {
+  "tag": "any",
+  "text": "Klavyenin tıkırtısını dinledim, ifadesi gayet tutarlı."
+ },
+ {
+  "tag": "any",
+  "text": "Çantamda kanun kitabı yok, bisküvi var. Aramızda kalsın."
+ },
+ {
+  "tag": "morning",
+  "text": "Günaydın {name}! Duruşma açıldı, ilk söz senin."
+ },
+ {
+  "tag": "morning",
+  "text": "Alarmı ertelemen meşru müdafaaydı, dosya kapandı."
+ },
+ {
+  "tag": "morning",
+  "text": "Kahvaltı ettin mi? Simit susamı delil sayılır."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğleden sonra uykusu davalı, esneme de suç ortağı."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Günün yarısı lehimize sonuçlandı {name}, devam!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Öğle yemeğini atladıysan seni ben bile savunamam."
+ },
+ {
+  "tag": "evening",
+  "text": "İyi akşamlar {name}! Bugünün dosyasını kapatalım mı?"
+ },
+ {
+  "tag": "evening",
+  "text": "Mesai bitti diyen bir güneş var, tanıklığı sağlam."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam keyfi kazanılmış haktır, geri alınamaz."
+ },
+ {
+  "tag": "night",
+  "text": "Saat {time}. Yastığın kayıp ilanı vermiş."
+ },
+ {
+  "tag": "night",
+  "text": "Mahkeme sabaha ertelendi {name}, hadi uykuya."
+ },
+ {
+  "tag": "night",
+  "text": "Baykuşlar bile bu saatte mesaiye itiraz ediyor."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu çalışmak mı? Yürütmeyi durdurma istiyorum!"
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün adliye kapalı {name}, keyif nöbetçi."
+ },
+ {
+  "tag": "weekend",
+  "text": "Tatil gününde tembellik anayasal haktır, ben yazdım."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikadır çalışıyorsun, bu emek tescillensin!"
+ },
+ {
+  "tag": "longwork",
+  "text": "Sandalyen fazla mesai davası açacak {name}, haberin olsun."
+ },
+ {
+  "tag": "longwork",
+  "text": "Bu kadar gayrete iyi hal indirimi az, madalya isterim."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakika oldu, bacakların tahliye talep ediyor."
+ },
+ {
+  "tag": "break",
+  "text": "Duruşmaya beş dakika ara! Ayağa kalk {name}."
+ },
+ {
+  "tag": "break",
+  "text": "Pencereden bir bak, dışarısı keşif bekliyor."
+ },
+ {
+  "tag": "water",
+  "text": "Bardağın boş, bu açık bir ihmal. Hemen doldur!"
+ },
+ {
+  "tag": "water",
+  "text": "Bir yudum su iç {name}, savunmanın boğazı kurumasın."
+ },
+ {
+  "tag": "water",
+  "text": "Böbreklerin müşterek dilekçe verdi: Su istiyorlar."
+ },
+ {
+  "tag": "any",
+  "text": "Şifreni sorma bana, avukat-müvekkil sırrı bu."
+ },
+ {
+  "tag": "any",
+  "text": "Bıyık altından güldüğünü gördüm {name}, inkâr etme."
+ },
+ {
+  "tag": "any",
+  "text": "Güncelleme yine mi geldi? Usulden reddini istiyorum!"
+ },
+ {
+  "tag": "any",
+  "text": "Bugün kravatımı ters taktım. Kasıt yok, ihmal var."
+ },
+ {
+  "tag": "any",
+  "text": "Kararsız mısın {name}? Jüri kalbinden yana."
+ },
+ {
+  "tag": "any",
+  "text": "Saat simgesine çapraz sorgu yaptım, hep aynı şeyi söylüyor."
+ },
+ {
+  "tag": "any",
+  "text": "İtirazım yok. Bir dakika, buna da itiraz ediyorum!"
+ },
+ {
+  "tag": "any",
+  "text": "Omuzların kulaklarına yaklaşmış {name}, uzaklaştırma kararı aldım."
+ },
+ {
+  "tag": "any",
+  "text": "Boş duvara iki saat savunma yaptım, ikna oldu."
+ },
+ {
+  "tag": "any",
+  "text": "Mükemmel olmak zorunda değilsin, öyle bir kanun yok."
+ },
+ {
+  "tag": "any",
+  "text": "Gelen kutun kalabalıksa sıra numarası dağıtayım mı?"
+ },
+ {
+  "tag": "any",
+  "text": "Yürürken ayağım takıldı. Görev çubuğundan şikâyetçiyim."
+ },
+ {
+  "tag": "any",
+  "text": "Bir derdin varsa anlat {name}, danışmanlık bedava."
+ },
+ {
+  "tag": "any",
+  "text": "Ctrl+Z varken pişmanlık yasasına ne gerek var?"
+ },
+ {
+  "tag": "any",
+  "text": "Kedi klavyeye basarsa sorumluluk kediye aittir."
+ },
+ {
+  "tag": "any",
+  "text": "Rakip avukat bir güvercindi. Ekmek kırıntısına anlaştık."
+ },
+ {
+  "tag": "any",
+  "text": "Küçük başarılar da kutlanır {name}, içtihat böyle."
+ },
+ {
+  "tag": "any",
+  "text": "Latince bir şey söyleyecektim ama unuttum. Habeas... börek?"
+ },
+ {
+  "tag": "any",
+  "text": "İnternet koparsa mücbir sebep sayarız, için rahat olsun."
+ },
+ {
+  "tag": "any",
+  "text": "Hayır demek de hakkın {name}, istersen ben söylerim."
+ },
+ {
+  "tag": "any",
+  "text": "Çorabının teki kayıpsa soruşturmayı makineden başlatalım."
+ },
+ {
+  "tag": "any",
+  "text": "Saat {time}. Bu dakikada aleyhine tek bir kanıt yok."
+ },
+ {
+  "tag": "any",
+  "text": "Kendini başkasıyla kıyaslama, dosyalar birbirinden farklı."
+ },
+ {
+  "tag": "any",
+  "text": "Gölgem beni takip ediyor {name}, koruma mı istesem?"
+ },
+ {
+  "tag": "any",
+  "text": "Şarkı mırıldanırsan eşlik ederim, sesim sabıkalı ama."
+ },
+ {
+  "tag": "any",
+  "text": "Bana {pet} derler, kaybettiğim tek şey kalemimdir."
+ },
+ {
+  "tag": "morning",
+  "text": "Güneş ifade verdi: Bugün senin için doğmuş."
+ },
+ {
+  "tag": "morning",
+  "text": "Günaydın {name}! Saçının hali takipsizlikle sonuçlandı."
+ },
+ {
+  "tag": "morning",
+  "text": "İlk çaydan önce verilen sözler hukuken bağlamaz."
+ },
+ {
+  "tag": "afternoon",
+  "text": "İkindi çayı talebimiz oy birliğiyle kabul edildi!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Tünaydın {name}! Kalan işleri sulh yoluyla çözelim."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Bu saatte kurabiye yemek nefsi müdafaaya girer."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam yemeğinde ne var? Gizli tanık mercimek diyor."
+ },
+ {
+  "tag": "evening",
+  "text": "Bugünün yükünü bana devret {name}, noter hazır."
+ },
+ {
+  "tag": "evening",
+  "text": "Battaniye ile koltuk ortaklık kurmuş, seni de arıyorlar."
+ },
+ {
+  "tag": "night",
+  "text": "Ay dede nöbetçi hâkim, ekranı kapatmana hükmetti."
+ },
+ {
+  "tag": "night",
+  "text": "Yarının işi bu gece zorla getirilemez {name}, dinlen."
+ },
+ {
+  "tag": "night",
+  "text": "Cübbemi pijamanın üstüne giydim. Artık yatsak mı?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Pazartesi henüz taraf değil, hafta sonuna karışamaz."
+ },
+ {
+  "tag": "weekend",
+  "text": "Oyun içinse kal {name}, iş içinse izin belgeni göreyim."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu planın yoksa parkta keşif yapmayı öneririm."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikalık emeğin var, alkışı ben üstleniyorum."
+ },
+ {
+  "tag": "longwork",
+  "text": "Gözlerin uzun mesaide {name}, biraz uzağa bakıver."
+ },
+ {
+  "tag": "longwork",
+  "text": "Bu tempoya tanık oldum, yemin ederim hayranım."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakikalık oturma cezan doldu, serbestsin!"
+ },
+ {
+  "tag": "break",
+  "text": "Kollarını yukarı kaldır {name}! Tutuklama yok, esneme var."
+ },
+ {
+  "tag": "break",
+  "text": "Koridora kadar yürü gel, yerini ben korurum."
+ },
+ {
+  "tag": "water",
+  "text": "Kahve suyun yerine vekâlet edemez, bir bardak su iç."
+ },
+ {
+  "tag": "water",
+  "text": "Masandaki çiçek bile sulanıyor {name}, eşitlik isterim!"
+ },
+ {
+  "tag": "water",
+  "text": "Su içtiğine dair ıslak imzalı bir bardak görmek istiyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Büyüteçle baktım, sende kusur bulamadım."
+ },
+ {
+  "tag": "any",
+  "text": "Kaplumbağa ile tavşan davasında kaplumbağayı ben savundum."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün kendine bir iltifat borçlusun {name}, icraya verdirtme."
+ },
+ {
+  "tag": "any",
+  "text": "Tokmağım yok, o yüzden ayağımı yere vuruyorum. Tak tak!"
+ },
+ {
+  "tag": "any",
+  "text": "Wi-Fi şifresi miras kalır mı, onu araştırıyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Yardım istemek zayıflık değil {name}, müdahil talebidir."
+ },
+ {
+  "tag": "any",
+  "text": "Asansörde yaptığım savunma üç kat sürdü, beraat ettik."
+ },
+ {
+  "tag": "any",
+  "text": "Boşluk tuşu en uzun tuş. Diğerleri eşitlik davası açmış."
+ },
+ {
+  "tag": "any",
+  "text": "Aklına gelen o tuhaf fikir var ya, patentini alalım."
+ },
+ {
+  "tag": "any",
+  "text": "Son dilimi kim yedi bilmiyorum {name}, ağzım da dolu değil."
+ },
+ {
+  "tag": "any",
+  "text": "Bulutta dosya saklıyorlarmış. Yağmur yağarsa kim sorumlu?"
+ },
+ {
+  "tag": "any",
+  "text": "Derin bir nefes al. Oksijen için vekâletname gerekmiyor."
+ },
+ {
+  "tag": "any",
+  "text": "Karıncayla kira sözleşmesi yaptım, depozito bir kırıntı."
+ },
+ {
+  "tag": "any",
+  "text": "Toplantı e-posta olabilirdi {name}, bunu kanıtlayabilirim."
+ },
+ {
+  "tag": "any",
+  "text": "Caps Lock açık kalmış olabilir, bağırmak kastın yoktu."
+ },
+ {
+  "tag": "any",
+  "text": "Yazı tura atalım. Dik gelirse Yargıtay'a gideriz."
+ },
+ {
+  "tag": "any",
+  "text": "Merakın için arama izni çıkardım {name}, istediğini öğren."
+ },
+ {
+  "tag": "any",
+  "text": "Dizi finalini söyleyene ağır ceza istiyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Evrak çantamın içinde daha küçük bir evrak çantası var."
+ },
+ {
+  "tag": "any",
+  "text": "Dün olan dünde kaldı, zaman aşımına uğradı."
+ },
+ {
+  "tag": "any",
+  "text": "Bir dostunu ara {name}, özlemek de tebligat ister."
+ },
+ {
+  "tag": "any",
+  "text": "Ekranın köşesinde toz gördüm. İkametgâhını sordum, sustu."
+ },
+ {
+  "tag": "any",
+  "text": "Robot olmadığını kanıtla diyorlar. Ben sana kefilim!"
+ },
+ {
+  "tag": "any",
+  "text": "Astroloji delil değil ama burcunu yine de merak ettim."
+ },
+ {
+  "tag": "any",
+  "text": "Kulaklık kablosu düğümlendiyse arabulucu olarak geldim."
+ },
+ {
+  "tag": "any",
+  "text": "Seninle aynı ekranı paylaşmak en sevdiğim ortak mülkiyet."
+ },
+ {
+  "tag": "morning",
+  "text": "Horozun ötüşünü gürültüden şikâyet ettiler, davayı ben aldım."
+ },
+ {
+  "tag": "morning",
+  "text": "Güne yavaş başlamak serbest {name}, hız sınırı koydurdum."
+ },
+ {
+  "tag": "morning",
+  "text": "Sabah sabah esnedin, ben de esnedim. Buna iştirak denir."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Saat {time}. Öğleden sonrayı tatlıyla mühürlemeyi öneriyorum."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Gölgeler uzuyor {name}, imar izinlerini kontrol ediyorum."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Sabahki planın değiştiyse ek protokol yaparız, dert etme."
+ },
+ {
+  "tag": "evening",
+  "text": "Sokak lambaları yandı, günün aydınlatma yükümlülüğü tamam."
+ },
+ {
+  "tag": "evening",
+  "text": "Bugün seni ne güldürdü {name}? Akşam zaptına yazacağım."
+ },
+ {
+  "tag": "evening",
+  "text": "Kumanda kimdeyse velayet ondadır. Çabuk davran!"
+ },
+ {
+  "tag": "night",
+  "text": "Şşş, yıldızlar müzakerede. Sen de gözlerini dinlendir."
+ },
+ {
+  "tag": "night",
+  "text": "Rüyalar için telif başvurusu yaptım {name}, git güzel bir tane gör."
+ },
+ {
+  "tag": "night",
+  "text": "Saat {time}. Koyunlar sayılmak için sırada bekliyor."
+ },
+ {
+  "tag": "weekend",
+  "text": "Cumartesi ile pazarı birleştirme talebim var, araya gün girmesin."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu ekran başındasın {name}, umarım sebebi eğlencedir."
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugün kravat yok, terlik var. Resmî kıyafet yönetmeliği böyle."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikadır iş başındasın. Kahramanlık dosyan kabardı."
+ },
+ {
+  "tag": "longwork",
+  "text": "Uzun celse oldu {name}, zabıt kâtibinin bile eli yoruldu."
+ },
+ {
+  "tag": "longwork",
+  "text": "İş kaçmaz, adli kontrolde. Sen biraz yavaşlayabilirsin."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakika sonra ilk talebim: Odada küçük bir tur at!"
+ },
+ {
+  "tag": "break",
+  "text": "Bileklerini çevir {name}, kelepçesiz olmanın tadını çıkar."
+ },
+ {
+  "tag": "break",
+  "text": "Molaya çık, işler sana karşı birleşirse ben oyalarım."
+ },
+ {
+  "tag": "water",
+  "text": "Su berrak, niyetim berrak. İç bir bardak, dava kapansın."
+ },
+ {
+  "tag": "water",
+  "text": "Sürahi tek başına bekliyor {name}, ziyaret saati geldi."
+ },
+ {
+  "tag": "water",
+  "text": "Vücudunun çoğu su. Çoğunluk hissesini korumak için iç!"
+ },
+ {
+  "tag": "any",
+  "text": "Kurşun kalemimin ucu kırıldı, silgi tek şüpheli."
+ },
+ {
+  "tag": "any",
+  "text": "Seni jüriye anlattım {name}, ayakta alkışladılar."
+ },
+ {
+  "tag": "any",
+  "text": "Penguenler hep takım elbiseli. Kesin meslektaşım onlar."
+ },
+ {
+  "tag": "any",
+  "text": "Monopoly'de hapse girdim, kendi kendimi çıkardım."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün moralin düşükse kefaletini ben öderim {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Papağan tanık getirdiler, hep avukatını tekrarladı."
+ },
+ {
+  "tag": "any",
+  "text": "Kaybolan tükenmez kalemler için toplu dava açıyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Unuttuğun bir şey mi var {name}? Hafızana ek süre aldım."
+ },
+ {
+  "tag": "any",
+  "text": "Satrançta şahı savundum, piyonlar da vekâlet verdi."
+ },
+ {
+  "tag": "any",
+  "text": "Ekran koruyucu kimi kimden koruyor? Sözleşmesini istiyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Denemekten vazgeçmedin ya, işte benim en güçlü delilim."
+ },
+ {
+  "tag": "any",
+  "text": "Pinokyo'yu savunmak zordu {name}, burnu hep araya girdi."
+ },
+ {
+  "tag": "any",
+  "text": "Gözlüksüz bakınca herkes hâkime benziyor, saygıda kusur etmiyorum."
+ },
+ {
+  "tag": "any",
+  "text": "Makas kâğıdı keser, taş makası kırar. Hepsi mala zarar!"
+ },
+ {
+  "tag": "any",
+  "text": "Sana kızan olursa önce benim uzun önsözümü dinler."
+ },
+ {
+  "tag": "any",
+  "text": "Bugün bir teşekkür duydun mu {name}? Duymadıysan: Teşekkürler!"
+ },
+ {
+  "tag": "any",
+  "text": "Yankıyla tartıştım. Son sözü hep o söylüyor, haksızlık!"
+ },
+ {
+  "tag": "any",
+  "text": "Kırmızı Başlıklı Kız dosyasında kurt hâlâ büyükanneyim diyor."
+ },
+ {
+  "tag": "any",
+  "text": "Kaybettiğin anahtar son baktığın yerdeymiş, itiraf etti."
+ },
+ {
+  "tag": "any",
+  "text": "Fikrini değiştirebilirsin {name}, buna ıslah deriz."
+ },
+ {
+  "tag": "any",
+  "text": "Asma kilit simgesi bana göz kırptı. Rüşvet kabul etmem!"
+ },
+ {
+  "tag": "any",
+  "text": "Bugün hiç itiraz etmeyecektim. Kim dedi bunu? İtiraz!"
+ },
+ {
+  "tag": "any",
+  "text": "Kartvizit bastırdım: Senin avukatın. Başka unvana gerek yok."
+ },
+ {
+  "tag": "any",
+  "text": "Limon ekşi diye suçlanamaz {name}, doğası gereği öyle."
+ },
+ {
+  "tag": "any",
+  "text": "Saklambaçta sobelendim, usul hatasından tekrar oynuyoruz."
+ },
+ {
+  "tag": "any",
+  "text": "Acele karar verme, en iyi hükümler demlenerek çıkar."
+ },
+ {
+  "tag": "morning",
+  "text": "Yorgan seni alıkoymuş, neyse ki tahliyeni sağladık."
+ },
+ {
+  "tag": "morning",
+  "text": "Günaydın {name}! Yeni gün, tertemiz sicil."
+ },
+ {
+  "tag": "morning",
+  "text": "Serçeler sabah bildirisini okudu, altına imzamı attım."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Saat {time}. Öğleden sonranın gidişatı lehine görünüyor."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Güneş masana izinsiz girdi {name}, ama sevimli bir işgalci."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Yapılacaklar listenden bir maddeyi yürürlükten kaldıralım mı?"
+ },
+ {
+  "tag": "evening",
+  "text": "Gün batımı kızardı, demek ki suçunu kabul ediyor."
+ },
+ {
+  "tag": "evening",
+  "text": "Akşam oldu {name}, endişelerini emanete bırakabilirsin."
+ },
+ {
+  "tag": "evening",
+  "text": "Tencere kapağını bulmuş. Nikâh şahidi olarak ben gidiyorum."
+ },
+ {
+  "tag": "night",
+  "text": "Saat {time}. Buzdolabının ışığı seni ele verir, sessiz ol."
+ },
+ {
+  "tag": "night",
+  "text": "Yatağın altındaki canavarla görüştüm {name}, tahliye oldu."
+ },
+ {
+  "tag": "night",
+  "text": "Gece sessizlik hakkını kullanıyor, biz de uyku hakkımızı."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hafta sonu kısa sürüyor, eksik teslimattan dava açacağım."
+ },
+ {
+  "tag": "weekend",
+  "text": "Uzun kahvaltı dosyası açıldı {name}, menemen baş sanık."
+ },
+ {
+  "tag": "weekend",
+  "text": "Bugünkü gündem maddesi: Hiçbir şey. Oylamaya sunuyorum."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} dakikadır odaktasın, dikkat dağınıklığı davadan çekildi."
+ },
+ {
+  "tag": "longwork",
+  "text": "Çok çalıştın {name}, kalanına makul süre tanıyalım."
+ },
+ {
+  "tag": "longwork",
+  "text": "Emeğini terazime koydum, kefesi yere değdi."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} dakika sonra karar çıktı: Mola, hem de temyizsiz!"
+ },
+ {
+  "tag": "break",
+  "text": "Kalk {name}, en sevdiğin şarkıyla bir dans edelim. Şahit yok."
+ },
+ {
+  "tag": "break",
+  "text": "Pencereyi aç, temiz hava duruşmaya katılmak istiyor."
+ },
+ {
+  "tag": "water",
+  "text": "Dudakların kuruduysa delil tamam: Su içme vakti."
+ },
+ {
+  "tag": "water",
+  "text": "Şerefine bir bardak su {name}! Kadeh tokuşturmak serbest."
+ },
+ {
+  "tag": "water",
+  "text": "Musluk konuşmaya hazır, bardağını al da ifadesini dinle."
+ }
+]
