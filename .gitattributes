@@ -1,0 +1,3 @@
+# The catalog lists a SHA-256 of every character file; they must be
+# stored byte for byte, without line-ending conversion.
+assets/characters/** -text
