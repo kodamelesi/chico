@@ -27,19 +27,36 @@ UninstallDisplayIcon={app}\Chico.exe
 ; Kurulum ve kaldırma, çalışan Chico'nun kapatılmasını ister.
 AppMutex=Local\Chico.SingleInstance
 
+; Kurulum dili Windows'un diline göre seçilir, sorulmaz.
+ShowLanguageDialog=no
+
 [Languages]
+Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "turkish"; MessagesFile: "compiler:Languages\Turkish.isl"
+
+[CustomMessages]
+english.StartApp=Start {#AppName}
+turkish.StartApp={#AppName} uygulamasını başlat
 
 [Files]
 Source: "..\bin\Chico.exe"; DestDir: "{app}"; Flags: ignoreversion
-; Kaynak çizimler (sheet1.png) ve eski yedekler (sheet.96.png) pakete girmez.
-Source: "..\assets\characters\*"; DestDir: "{app}\assets\characters"; Excludes: "sheet1.png,sheet.96.png,thumb.png,index.json"; Flags: ignoreversion recursesubdirs createallsubdirs
+; Pakete birkaç karakter girer; kalanı uygulamadaki "Daha fazla karakter"
+; penceresinden, depodaki katalogdan indirilir. Kaynak çizimler (sheet1.png)
+; ve eski yedekler (sheet.96.png) pakete girmez.
+Source: "..\assets\characters\capybara\*"; DestDir: "{app}\assets\characters\capybara"; Excludes: "sheet1.png,sheet.96.png,thumb.png"; Flags: ignoreversion
+Source: "..\assets\characters\cat\*"; DestDir: "{app}\assets\characters\cat"; Excludes: "sheet1.png,sheet.96.png,thumb.png"; Flags: ignoreversion
+Source: "..\assets\characters\coffee_cup\*"; DestDir: "{app}\assets\characters\coffee_cup"; Excludes: "sheet1.png,sheet.96.png,thumb.png"; Flags: ignoreversion
+Source: "..\assets\characters\developer\*"; DestDir: "{app}\assets\characters\developer"; Excludes: "sheet1.png,sheet.96.png,thumb.png"; Flags: ignoreversion
+Source: "..\assets\characters\dog\*"; DestDir: "{app}\assets\characters\dog"; Excludes: "sheet1.png,sheet.96.png,thumb.png"; Flags: ignoreversion
+Source: "..\assets\characters\dragon\*"; DestDir: "{app}\assets\characters\dragon"; Excludes: "sheet1.png,sheet.96.png,thumb.png"; Flags: ignoreversion
+Source: "..\assets\characters\ninja\*"; DestDir: "{app}\assets\characters\ninja"; Excludes: "sheet1.png,sheet.96.png,thumb.png"; Flags: ignoreversion
+Source: "..\assets\characters\robot\*"; DestDir: "{app}\assets\characters\robot"; Excludes: "sheet1.png,sheet.96.png,thumb.png"; Flags: ignoreversion
 
 [Icons]
 Name: "{autoprograms}\{#AppName}"; Filename: "{app}\Chico.exe"
 
 [Run]
-Filename: "{app}\Chico.exe"; Description: "{#AppName} uygulamasını başlat"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\Chico.exe"; Description: "{cm:StartApp}"; Flags: nowait postinstall skipifsilent
 ; Uygulamanın kendi güncellemesi sessiz kurar; bitince Chico yeniden başlar.
 Filename: "{app}\Chico.exe"; Flags: nowait; Check: WizardSilent
 

@@ -1,10 +1,18 @@
 # Writes the texts in character-texts.json into each character's pet.ini:
 # name, category and tags under [pet], and the [lines], [reminders] and
 # [personality] sections. Fields an entry leaves out are left as they are.
+#
+# With -Language en the texts come from character-texts.en.json and go into
+# the English entries: name.en, category.en, tags.en, [lines.en] and
+# [reminders.en].
 param(
   [string]$Characters = (Join-Path $PSScriptRoot '..\assets\characters'),
-  [string]$Texts = (Join-Path $PSScriptRoot 'character-texts.json')
+  [string]$Language = '',
+  [string]$Texts = ''
 )
+$suffix = ''
+if ($Language -and $Language -ne 'tr') { $suffix = ".$Language" }
+if (-not $Texts) { $Texts = Join-Path $PSScriptRoot "character-texts$suffix.json" }
 $ErrorActionPreference = 'Stop'
 $utf8 = New-Object Text.UTF8Encoding $false
 
@@ -50,8 +58,16 @@ foreach ($entry in $data.PSObject.Properties) {
   $lines = New-Object 'Collections.Generic.List[string]'
   $lines.AddRange([string[]]($text -split "\r?\n"))
 
+  if ($suffix) {
+    # Kept together under the entries they translate.
+    if ($t.tags) { Set-Key $lines 'pet' "tags$suffix" $t.tags 'tags' }
+    if ($t.category) { Set-Key $lines 'pet' "category$suffix" $t.category 'category' }
+    if ($t.name) { Set-Key $lines 'pet' "name$suffix" $t.name 'name' }
+    $t.PSObject.Properties.Remove('tags'); $t.PSObject.Properties.Remove('personality')
+  } else {
   if ($t.name) { Set-Key $lines 'pet' 'name' $t.name '' }
   if ($t.category) { Set-Key $lines 'pet' 'category' $t.category 'name' }
+  }
   if ($t.tags) {
     $anchor = 'name'
     if ($lines | Where-Object { $_ -match '^\s*category\s*=' }) { $anchor = 'category' }
@@ -59,9 +75,9 @@ foreach ($entry in $data.PSObject.Properties) {
   }
   if ($t.lines) {
     $n = 0
-    Set-Section $lines 'lines' ([string[]]($t.lines | ForEach-Object { $n++; "$n=$_" }))
+    Set-Section $lines "lines$suffix" ([string[]]($t.lines | ForEach-Object { $n++; "$n=$_" }))
   }
-  if ($t.clock) { Set-Section $lines 'reminders' @("clock=$($t.clock)", "break=$($t.break)", "water=$($t.water)") }
+  if ($t.clock) { Set-Section $lines "reminders$suffix" @("clock=$($t.clock)", "break=$($t.break)", "water=$($t.water)") }
   if ($t.personality) { Set-Section $lines 'personality' @("description=$($t.personality)") }
 
   while ($lines.Count -gt 0 -and $lines[$lines.Count - 1].Trim() -eq '') { $lines.RemoveAt($lines.Count - 1) }

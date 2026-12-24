@@ -42,6 +42,7 @@ type
     FRecent: TObjectDictionary<string, TStringList>;
     FShipped: TObjectDictionary<string, TList<TAILine>>;
     FLive: Boolean;
+    FLanguage: string;
     FBusy: Boolean;
     FRetryAfter: TDateTime;
     FBackoffMinutes: Integer;
@@ -51,6 +52,9 @@ type
     FRequestsToday: Integer;
     FLastInputTokens: Integer;
     FLastOutputTokens: Integer;
+    procedure SetLanguage(const AValue: string);
+    procedure ReceivedIn(const AId, ALanguage: string; const AResult: TAIResult);
+    function Suffix: string;
     function Folder: string;
     function StockFile(const AId: string): string;
     function StockOf(const AId: string): TList<TAILine>;
@@ -73,6 +77,8 @@ type
     function TakeFor(APack: TCharacterPack; const ATags: array of string): string;
     /// Whether lines ordered from Claude on this computer are handed out.
     property Live: Boolean read FLive write FLive;
+    /// 'tr' or 'en': the language of the lines handed out and ordered.
+    property Language: string read FLanguage write SetLanguage;
     function Count(const AId: string): Integer;
     /// Orders a batch for APack when its stock is low, unless one is on
     /// its way, the last one failed recently, or today's limit is reached.
@@ -96,7 +102,7 @@ const
 
 /// The instructions for writing APack's lines: AAny lines that fit any
 /// moment and APerTag for each of the eight other tags.
-function LineSystemPrompt(APack: TCharacterPack; AAny, APerTag: Integer): string;
+function LineSystemPrompt(APack: TCharacterPack; AAny, APerTag: Integer; const ALanguage: string = 'tr'): string;
 /// The usable lines in AJson, which is an answer of the LineSchema shape
 /// or a bare array of lines as kept on disk.
 function ParseLines(const AJson: string): TArray<TAILine>;
@@ -202,7 +208,7 @@ begin
   end;
 end;
 
-function LineSystemPrompt(APack: TCharacterPack; AAny, APerTag: Integer): string;
+function LineSystemPrompt(APack: TCharacterPack; AAny, APerTag: Integer; const ALanguage: string): string;
 var
   Character, Examples, Line: string;
 begin
@@ -219,6 +225,13 @@ begin
     Examples := Examples + #10;
   end;
   Result := Format(SystemPromptFmt, [Character, Examples, AAny + 8 * APerTag, AAny, APerTag]);
+  if ALanguage = 'en' then
+  begin
+    Result := StringReplace(Result, 'Write in Turkish,', 'Write in English,', []);
+    Result := StringReplace(Result, 'Use the informal "sen". ', '', []);
+    Result := StringReplace(Result, '(write "Hadi {name}, mola!", not "{name}''in molası")',
+      '(write "Come on {name}, break time!", not "{name}''s break")', []);
+  end;
 end;
 
 { TLineGenerator }
@@ -231,6 +244,7 @@ begin
   FRecent := TObjectDictionary<string, TStringList>.Create([doOwnsValues]);
   FShipped := TObjectDictionary<string, TList<TAILine>>.Create([doOwnsValues]);
   FBackoffMinutes := FirstBackoffMinutes;
+  FLanguage := 'tr';
   LoadUsage;
 end;
 
@@ -248,9 +262,29 @@ begin
   Result := TPath.Combine(GetEnvironmentVariable('APPDATA'), 'Chico\lines');
 end;
 
+procedure TLineGenerator.SetLanguage(const AValue: string);
+begin
+  if AValue = FLanguage then
+    Exit;
+  FLanguage := AValue;
+  // What is held belongs to the other language.
+  FStock.Clear;
+  FShipped.Clear;
+  FRecent.Clear;
+end;
+
+function TLineGenerator.Suffix: string;
+begin
+  // Turkish came first and keeps the plain file names.
+  if FLanguage = 'en' then
+    Result := '.en'
+  else
+    Result := '';
+end;
+
 function TLineGenerator.StockFile(const AId: string): string;
 begin
-  Result := TPath.Combine(Folder, LowerCase(AId) + '.json');
+  Result := TPath.Combine(Folder, LowerCase(AId) + Suffix + '.json');
 end;
 
 function TLineGenerator.StockOf(const AId: string): TList<TAILine>;
@@ -391,7 +425,7 @@ begin
     Exit;
   Result := TList<TAILine>.Create;
   FShipped.Add(LowerCase(APack.Id), Result);
-  Result.AddRange(ParseLines(ReadText(TPath.Combine(ExtractFileDir(APack.SheetFile), 'lines.json'))));
+  Result.AddRange(ParseLines(ReadText(TPath.Combine(ExtractFileDir(APack.SheetFile), 'lines' + Suffix + '.json'))));
 end;
 
 function TLineGenerator.TakeFor(APack: TCharacterPack; const ATags: array of string): string;
@@ -463,7 +497,7 @@ end;
 
 procedure TLineGenerator.Maintain(APack: TCharacterPack; const AModel: string);
 var
-  Key, Id, Model, SystemPrompt, UserPrompt: string;
+  Key, Id, Model, SystemPrompt, UserPrompt, Asked: string;
   Alive: IAliveFlag;
   Today: Integer;
 begin
@@ -494,9 +528,10 @@ begin
   Model := AModel;
   if Model = '' then
     Model := DefaultModel;
-  SystemPrompt := LineSystemPrompt(APack, 10, 2);
+  SystemPrompt := LineSystemPrompt(APack, 10, 2, FLanguage);
   UserPrompt := BuildUserPrompt(Id);
   Alive := FAlive;
+  Asked := FLanguage;
 
   FBusy := True;
   Inc(FRequestsToday);
@@ -520,9 +555,24 @@ begin
         procedure
         begin
           if Alive.Alive then
-            Received(Id, Answer);
+            ReceivedIn(Id, Asked, Answer);
         end);
     end);
+end;
+
+procedure TLineGenerator.ReceivedIn(const AId, ALanguage: string; const AResult: TAIResult);
+var
+  Current: string;
+begin
+  // The language may have been switched while the request was out: the
+  // answer belongs to the stock of the language it was asked in.
+  Current := FLanguage;
+  Language := ALanguage;
+  try
+    Received(AId, AResult);
+  finally
+    Language := Current;
+  end;
 end;
 
 procedure TLineGenerator.Received(const AId: string; const AResult: TAIResult);

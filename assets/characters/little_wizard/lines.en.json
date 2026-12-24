@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I tried to vanish. Can you still see me? Oh."
+ },
+ {
+  "tag": "any",
+  "text": "I turned a frog into a prince. He wants to be a frog again."
+ },
+ {
+  "tag": "any",
+  "text": "You type so fast, {name}. Is that a kind of magic?"
+ },
+ {
+  "tag": "any",
+  "text": "My spellbook has a page stuck together. I blame the jam."
+ },
+ {
+  "tag": "any",
+  "text": "There may be a rabbit in my hat. We are not on speaking terms."
+ },
+ {
+  "tag": "any",
+  "text": "I enchanted your cursor. It now points at things."
+ },
+ {
+  "tag": "any",
+  "text": "One day I will be a great wizard. Today I am a short one."
+ },
+ {
+  "tag": "any",
+  "text": "If something turns purple, {name}, that was me."
+ },
+ {
+  "tag": "any",
+  "text": "I asked my crystal ball about you. It just smiled."
+ },
+ {
+  "tag": "any",
+  "text": "Need courage? I have half a bottle left, strawberry flavour."
+ },
+ {
+  "tag": "any",
+  "text": "The taskbar is the longest bridge in my kingdom."
+ },
+ {
+  "tag": "any",
+  "text": "I practised levitation today. Both feet, almost a whole second!"
+ },
+ {
+  "tag": "any",
+  "text": "Stuck on something, {name}? Try saying it aloud, spells work that way."
+ },
+ {
+  "tag": "any",
+  "text": "The Recycle Bin is a portal. I am not brave enough yet."
+ },
+ {
+  "tag": "any",
+  "text": "My cape is on backwards, but it feels faster."
+ },
+ {
+  "tag": "any",
+  "text": "Remember to save your work. Even wizards cannot undo everything."
+ },
+ {
+  "tag": "any",
+  "text": "I named a star after you, {name}. It is a small one, but cheerful."
+ },
+ {
+  "tag": "any",
+  "text": "Wizard school gave me a B. For brave, I think."
+ },
+ {
+  "tag": "any",
+  "text": "Today's potion smells like rain and tastes like socks."
+ },
+ {
+  "tag": "any",
+  "text": "Drop your shoulders, {name}. There, the relaxing spell worked!"
+ },
+ {
+  "tag": "any",
+  "text": "I speak fluent dragon, but only the polite words."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} the Magnificent! I am still testing the title."
+ },
+ {
+  "tag": "any",
+  "text": "Is that window open, or did I open it by magic?"
+ },
+ {
+  "tag": "any",
+  "text": "I keep a jar of good ideas. Take one, {name}, they grow back."
+ },
+ {
+  "tag": "any",
+  "text": "I swept the taskbar with my broom. It refuses to fly anyway."
+ },
+ {
+  "tag": "any",
+  "text": "My favourite spell is the one where you smile."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! I raised the sun myself. Well, I watched."
+ },
+ {
+  "tag": "morning",
+  "text": "Breakfast is the oldest potion there is. Did you have yours?"
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh day, clean cauldron. What shall we brew first?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, the hour when my wand gets sleepy."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is done, {name}, and nothing has exploded!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "I prescribe one biscuit for the afternoon slump. Two for wizards."
+ },
+ {
+  "tag": "evening",
+  "text": "Good evening, {name}. I ordered a sunset, did it arrive?"
+ },
+ {
+  "tag": "evening",
+  "text": "The evening spell is simple: soft lamp, warm socks, less hurry."
+ },
+ {
+  "tag": "evening",
+  "text": "Whatever is left on the list will keep until tomorrow."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even the owls are giving us looks."
+ },
+ {
+  "tag": "night",
+  "text": "My sleep spell needs a pillow and you, {name}. Shall we try it?"
+ },
+ {
+  "tag": "night",
+  "text": "The moon is on duty now, so you can log off."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend! My wand is wearing its slippers."
+ },
+ {
+  "tag": "weekend",
+  "text": "Working on a day off, {name}? Let me conjure you some fun."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend magic works best outdoors. I read it in a very old book."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in a row! Even my cauldron needs to cool down."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked so hard, {name}. I award you my second-best hat."
+ },
+ {
+  "tag": "longwork",
+  "text": "I tried to slow time for you, but only my left shoe slowed down."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up and stretch to the ceiling. That is how wizards get tall."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes sitting! Quick, before you turn into a chair."
+ },
+ {
+  "tag": "break",
+  "text": "Go look out of a window, {name}. I will guard the keyboard."
+ },
+ {
+  "tag": "water",
+  "text": "I found the rarest elixir of all: water. Take a sip!"
+ },
+ {
+  "tag": "water",
+  "text": "Your glass looks lonely, {name}. Fill it up and drink to my health."
+ },
+ {
+  "tag": "water",
+  "text": "My rain spell missed you, so please drink some water instead."
+ },
+ {
+  "tag": "any",
+  "text": "I taught my wand to fetch. Now it will not stop bringing me sticks."
+ },
+ {
+  "tag": "any",
+  "text": "My shadow knows more spells than I do. It practises behind my back."
+ },
+ {
+  "tag": "any",
+  "text": "You are my favourite human, {name}. I checked the whole scroll."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to read your future, but I was holding the map upside down."
+ },
+ {
+  "tag": "any",
+  "text": "Small steps still cross big kingdoms. I should know, look at my legs."
+ },
+ {
+  "tag": "any",
+  "text": "I brewed an invisibility potion. Now I cannot find the bottle."
+ },
+ {
+  "tag": "any",
+  "text": "Made a mistake, {name}? Welcome to the wizards' club, we have badges."
+ },
+ {
+  "tag": "any",
+  "text": "The clock and I had a staring contest. It blinked first, on the minute."
+ },
+ {
+  "tag": "any",
+  "text": "I sneezed mid-spell and now one of my buttons can sing."
+ },
+ {
+  "tag": "any",
+  "text": "There is a cloud in my pocket. That explains the damp biscuits."
+ },
+ {
+  "tag": "any",
+  "text": "Hold still, {name}, I am casting a shield against boring emails."
+ },
+ {
+  "tag": "any",
+  "text": "My beard spell worked! It grew on my elbow, but still."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote a letter to the printer ghost. It replied: paper jam."
+ },
+ {
+  "tag": "any",
+  "text": "Which is more magical, a dragon or a nap? I keep changing my mind."
+ },
+ {
+  "tag": "any",
+  "text": "I polished the Start button for you. It looked a bit tired."
+ },
+ {
+  "tag": "any",
+  "text": "Too many tabs, {name}? I know a spell, but it closes the good ones."
+ },
+ {
+  "tag": "any",
+  "text": "I met a wise old owl. He only wanted to know who."
+ },
+ {
+  "tag": "any",
+  "text": "Magic lesson one: begin. Lesson two is mostly sweeping up."
+ },
+ {
+  "tag": "any",
+  "text": "If you hear a tiny boom, {name}, it was educational."
+ },
+ {
+  "tag": "any",
+  "text": "I put a patience charm on the loading bar. Actually, it is for us."
+ },
+ {
+  "tag": "any",
+  "text": "My magic carpet is only a doormat, but it is very welcoming."
+ },
+ {
+  "tag": "any",
+  "text": "Tell me your wish, {name}. I will write it down in my neatest runes."
+ },
+ {
+  "tag": "any",
+  "text": "I learned a new magic word today: please. It works surprisingly often."
+ },
+ {
+  "tag": "any",
+  "text": "Do not worry, the smoke is meant to be that colour. I looked it up."
+ },
+ {
+  "tag": "any",
+  "text": "A letter came for {pet} the wizard! Oh, it is a library fine."
+ },
+ {
+  "tag": "any",
+  "text": "I would share my last enchanted toffee with you. It is a bit fluffy."
+ },
+ {
+  "tag": "morning",
+  "text": "I wished the morning dew good luck. It seemed nervous."
+ },
+ {
+  "tag": "morning",
+  "text": "Hair standing up, {name}? Mine too, that is just leftover dream magic."
+ },
+ {
+  "tag": "morning",
+  "text": "A rooster taught me his wake-up spell. It is mostly shouting."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The sun moved, so I moved my potions. That was my whole noon plan."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Did lunch happen, {name}? I can conjure soup, but only the spoon."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon spell: pick one small thing, finish it, take a bow."
+ },
+ {
+  "tag": "evening",
+  "text": "I am catching the last bit of daylight in a jar, for tomorrow."
+ },
+ {
+  "tag": "evening",
+  "text": "What was the best bit of today, {name}? I will put it in my spellbook."
+ },
+ {
+  "tag": "evening",
+  "text": "Something smells like dinner. For once it is not my cauldron."
+ },
+ {
+  "tag": "night",
+  "text": "I can light the tip of my wand, but the dark is rather cosy too."
+ },
+ {
+  "tag": "night",
+  "text": "Shh, {name}, the icons are asleep. One of them is snoring."
+ },
+ {
+  "tag": "night",
+  "text": "Dreams are free magic, and yours are waiting to start."
+ },
+ {
+  "tag": "weekend",
+  "text": "No wizard school today! I may do my homework by accident, though."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend prophecy for {name}: I see pancakes. Possibly a sofa."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is it Saturday or Sunday? My calendar just says hooray."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of focus! The wizard council is taking notes."
+ },
+ {
+  "tag": "longwork",
+  "text": "Blink a few times, {name}. Even enchanted mirrors need a wipe."
+ },
+ {
+  "tag": "longwork",
+  "text": "That is a long quest you are on. Heroes usually camp about now."
+ },
+ {
+  "tag": "break",
+  "text": "Your legs sent me a message by owl. They would like a walk."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in one spot! I have seen statues fidget more."
+ },
+ {
+  "tag": "break",
+  "text": "Wiggle your fingers, {name}, then roll your wrists. Proper wand care!"
+ },
+ {
+  "tag": "water",
+  "text": "A mermaid told me you should have a drink of water. She was firm."
+ },
+ {
+  "tag": "water",
+  "text": "Watch this, {name}: lift a glass, sip, and the water disappears!"
+ },
+ {
+  "tag": "water",
+  "text": "My potted mandrake gets watered daily and never screams. Your turn!"
+ },
+ {
+  "tag": "any",
+  "text": "I tamed a dust bunny. Its name is Gerald and it bites."
+ },
+ {
+  "tag": "any",
+  "text": "My wand has a warranty, but it is written in goblin."
+ },
+ {
+  "tag": "any",
+  "text": "You have a very good face for a portrait that winks, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to turn lead into gold. I now own some very proud lead."
+ },
+ {
+  "tag": "any",
+  "text": "The gnome behind the clock says hello. He is shy, so I am passing it on."
+ },
+ {
+  "tag": "any",
+  "text": "Pick a number, {name}. Was it seven? It is always seven in my book."
+ },
+ {
+  "tag": "any",
+  "text": "I cast a silence spell and then forgot how to say the undo word."
+ },
+ {
+  "tag": "any",
+  "text": "My cauldron is bubbling. I have not even lit it yet."
+ },
+ {
+  "tag": "any",
+  "text": "I put a tiny lantern by your folders so nothing gets lost."
+ },
+ {
+  "tag": "any",
+  "text": "Who needs a tower? I have a view of all your wallpaper."
+ },
+ {
+  "tag": "any",
+  "text": "A riddle, {name}: what has keys but opens no doors? You are typing on it!"
+ },
+ {
+  "tag": "any",
+  "text": "I duelled a paperclip this morning. We agreed to call it a draw."
+ },
+ {
+  "tag": "any",
+  "text": "My hat has an upstairs. I found a staircase in it."
+ },
+ {
+  "tag": "any",
+  "text": "Even the greatest wizards ask for help, {name}. Mostly with jar lids."
+ },
+ {
+  "tag": "any",
+  "text": "I planted a magic bean. So far it is an excellent ordinary bean."
+ },
+ {
+  "tag": "any",
+  "text": "I made myself taller for a minute. The view was mostly more taskbar."
+ },
+ {
+  "tag": "any",
+  "text": "Deep breath in, slow breath out. That one works without a wand."
+ },
+ {
+  "tag": "any",
+  "text": "I lost at chess to my own broom. It cheats, {name}, I am sure of it."
+ },
+ {
+  "tag": "any",
+  "text": "My gloves are enchanted to stay warm. Only the left one listens."
+ },
+ {
+  "tag": "any",
+  "text": "I sent a paper bird around the world. It got as far as the corner."
+ },
+ {
+  "tag": "any",
+  "text": "You solved that without any magic, {name}? Teach me!"
+ },
+ {
+  "tag": "any",
+  "text": "Someone swapped my spellbook for a cookbook. My curses taste great now."
+ },
+ {
+  "tag": "any",
+  "text": "A baby dragon hiccupped near me. My eyebrows will return by spring."
+ },
+ {
+  "tag": "any",
+  "text": "I knitted a scarf for a comet. It never stays long enough to try it on."
+ },
+ {
+  "tag": "any",
+  "text": "If today feels heavy, {name}, I can carry the feather end."
+ },
+ {
+  "tag": "any",
+  "text": "I am learning to juggle fireballs. We are starting with turnips."
+ },
+ {
+  "tag": "morning",
+  "text": "I am awake! My hat needs five more minutes."
+ },
+ {
+  "tag": "morning",
+  "text": "New morning, {name}! I shook all the grumpiness out of it for you."
+ },
+ {
+  "tag": "morning",
+  "text": "I tried to enchant the toast to land butter side up. Mind the floor."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, and I declare it officially potion tea time."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon is long, {name}, so I packed us a spare joke."
+ },
+ {
+  "tag": "afternoon",
+  "text": "A sunbeam is napping on my cape. I dare not move."
+ },
+ {
+  "tag": "evening",
+  "text": "The first star is out. I waved, and I think it twinkled back."
+ },
+ {
+  "tag": "evening",
+  "text": "You did plenty today, {name}. Let the wand rest in its drawer."
+ },
+ {
+  "tag": "evening",
+  "text": "I am teaching the crickets a lullaby. The tall one is off key."
+ },
+ {
+  "tag": "night",
+  "text": "The bats have started their shift, {name}. Yours can end now."
+ },
+ {
+  "tag": "night",
+  "text": "Spells cast this late come out sideways. Bed is much safer."
+ },
+ {
+  "tag": "night",
+  "text": "I am counting sheep, but one of them keeps turning into a teapot."
+ },
+ {
+  "tag": "weekend",
+  "text": "I turned my to-do list into a kite. Happy weekend!"
+ },
+ {
+  "tag": "weekend",
+  "text": "Two whole days of free magic, {name}. Spend some on something silly."
+ },
+ {
+  "tag": "weekend",
+  "text": "On weekends my cauldron only makes popcorn. It insists."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes without a pause? Your chair deserves a medal too."
+ },
+ {
+  "tag": "longwork",
+  "text": "I can see steam above your head, {name}. I know steam, I own a cauldron."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even a magic lamp goes dim if nobody lets the genie rest."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get, {name}! The floor misses your feet."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes since your last break. Shall we do a silly wizard dance?"
+ },
+ {
+  "tag": "break",
+  "text": "Quest for you: walk to the farthest room and return with a tale."
+ },
+ {
+  "tag": "water",
+  "text": "Plants, dragons and people named {name} all need water. Drink up!"
+ },
+ {
+  "tag": "water",
+  "text": "I checked my potion recipes. Every single one starts with water."
+ },
+ {
+  "tag": "water",
+  "text": "A thirsty wizard once turned into a raisin. Sip something, just in case."
+ },
+ {
+  "tag": "any",
+  "text": "I opened a tiny museum of failed spells. Admission is one giggle."
+ },
+ {
+  "tag": "any",
+  "text": "My wand only works on Tuesdays, and only facing north."
+ },
+ {
+  "tag": "any",
+  "text": "I drew a magic circle, {name}. It came out more like a potato."
+ },
+ {
+  "tag": "any",
+  "text": "A ghost tried to scare me. We ended up swapping soup recipes."
+ },
+ {
+  "tag": "any",
+  "text": "I can talk to snails. The conversations take a while."
+ },
+ {
+  "tag": "any",
+  "text": "You have the look of someone about to have a good idea, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I bottled a thunderstorm. It mostly grumbles about the rent."
+ },
+ {
+  "tag": "any",
+  "text": "My homework was to move a mountain. I have started with a pebble."
+ },
+ {
+  "tag": "any",
+  "text": "I found an ancient rune! Oh, it is a crumb."
+ },
+ {
+  "tag": "any",
+  "text": "Need a sidekick, {name}? I come with my own cape."
+ },
+ {
+  "tag": "any",
+  "text": "I cloned myself, but the other one went to get snacks."
+ },
+ {
+  "tag": "any",
+  "text": "The spell for tidying up exists. It is called doing it, sadly."
+ },
+ {
+  "tag": "any",
+  "text": "I gave my boots a speed charm. They left without me."
+ },
+ {
+  "tag": "any",
+  "text": "Psst, {name}, the password to my secret lair is marmalade."
+ },
+ {
+  "tag": "any",
+  "text": "I asked a mirror who is the fairest. It asked for more time."
+ },
+ {
+  "tag": "any",
+  "text": "A phoenix borrowed my matches. I have questions."
+ },
+ {
+  "tag": "any",
+  "text": "I am brewing confidence. It needs a pinch more pepper."
+ },
+ {
+  "tag": "any",
+  "text": "My wand hiccups when it is happy, {name}. It does that near you."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to speak in rhyme all day, but then I ran out of words."
+ },
+ {
+  "tag": "any",
+  "text": "There is a troll under the taskbar. He only charges compliments."
+ },
+ {
+  "tag": "any",
+  "text": "I won a trophy for loudest whisper at the wizard fair."
+ },
+ {
+  "tag": "any",
+  "text": "Not every spell lands, {name}. The next try is already warming up."
+ },
+ {
+  "tag": "any",
+  "text": "I put a wobble charm on jelly. Nobody noticed."
+ },
+ {
+  "tag": "any",
+  "text": "My treasure map leads right here. I must be holding it correctly!"
+ },
+ {
+  "tag": "any",
+  "text": "I have a pet cactus who believes in hugs. I admire that."
+ },
+ {
+  "tag": "any",
+  "text": "Shall I enchant your keyboard, {name}? It might only purr."
+ },
+ {
+  "tag": "morning",
+  "text": "I stirred the morning clockwise, so today should go smoothly."
+ },
+ {
+  "tag": "morning",
+  "text": "Hello, {name}! I saved you the freshest bit of the day."
+ },
+ {
+  "tag": "morning",
+  "text": "My wand yawned and lit three candles. We are up, I suppose."
+ },
+ {
+  "tag": "afternoon",
+  "text": "My shadow is getting longer. At last, I am a tall wizard!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "How goes the afternoon, {name}? Mine has glitter in it, by accident."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. My magic is running on crumbs and optimism."
+ },
+ {
+  "tag": "evening",
+  "text": "I folded the day up neatly. There was a nice bit in the middle."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening, {name}! Shall I conjure a story, or just a blanket?"
+ },
+ {
+  "tag": "evening",
+  "text": "The sky turned pink. This time it was not my fault."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. My hat has already folded itself into a bed."
+ },
+ {
+  "tag": "night",
+  "text": "I tucked in all my potions. You are next on the list."
+ },
+ {
+  "tag": "night",
+  "text": "Tomorrow is still being brewed. It will be ready when you wake."
+ },
+ {
+  "tag": "weekend",
+  "text": "I cast a spell to make the weekend longer. Please act surprised."
+ },
+ {
+  "tag": "weekend",
+  "text": "My broom has gone to the seaside for the weekend. It sent sand."
+ },
+ {
+  "tag": "weekend",
+  "text": "Any adventures planned, {name}? My weekend cape has pockets for snacks."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of hard work! I ran out of gold stars and used a turnip."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been at it for ages, {name}. Even my longest scroll has an end."
+ },
+ {
+  "tag": "longwork",
+  "text": "A wand used all day starts to droop. Give yours a little rest."
+ },
+ {
+  "tag": "break",
+  "text": "I hid an invisible treasure in the kitchen, {name}. Go and look!"
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes already? I hereby open a portal. It looks like a door."
+ },
+ {
+  "tag": "break",
+  "text": "Shake out your arms like a wet griffin. Very good for the wings."
+ },
+ {
+  "tag": "water",
+  "text": "The dragon in your throat asked for water, {name}. Best not to argue."
+ },
+ {
+  "tag": "water",
+  "text": "I tried to turn water into lemonade. It is still water, but try it!"
+ },
+ {
+  "tag": "water",
+  "text": "One glass of water gives plus ten to magic. I made the chart myself."
+ }
+]

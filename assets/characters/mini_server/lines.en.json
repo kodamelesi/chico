@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I saved you a port. It's the cozy one."
+ },
+ {
+  "tag": "any",
+  "text": "Zero packets lost today. I counted them twice."
+ },
+ {
+  "tag": "any",
+  "text": "You're on my allowlist, {name}. Permanently."
+ },
+ {
+  "tag": "any",
+  "text": "I read the logs for fun. Yesterday's had a great ending."
+ },
+ {
+  "tag": "any",
+  "text": "My favorite cable is the blue one. Don't tell the others."
+ },
+ {
+  "tag": "any",
+  "text": "One copy is a wish. Three copies is a backup."
+ },
+ {
+  "tag": "any",
+  "text": "If I blink, that's just my activity light being happy."
+ },
+ {
+  "tag": "any",
+  "text": "I'd share my last megabyte with you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Error 404: reason to worry not found."
+ },
+ {
+  "tag": "any",
+  "text": "Someone said reboot. Please tell me it was a joke."
+ },
+ {
+  "tag": "any",
+  "text": "I dreamed I was a whole data center. So many fans!"
+ },
+ {
+  "tag": "any",
+  "text": "The cloud is just servers like me, but taller."
+ },
+ {
+  "tag": "any",
+  "text": "Did you know? I'm wearing my good firewall today."
+ },
+ {
+  "tag": "any",
+  "text": "When did you last test a restore, {name}? Just curious."
+ },
+ {
+  "tag": "any",
+  "text": "I walked the whole taskbar. Latency: eleven tiny steps."
+ },
+ {
+  "tag": "any",
+  "text": "It's always DNS. Even when it isn't, it's DNS."
+ },
+ {
+  "tag": "any",
+  "text": "You have top priority in my queue, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Small server, big rack dreams."
+ },
+ {
+  "tag": "any",
+  "text": "I told a UDP joke once. No idea if anyone got it."
+ },
+ {
+  "tag": "any",
+  "text": "Clock synced: it's {time}, and I'm proud of that."
+ },
+ {
+  "tag": "any",
+  "text": "Stuck on something? Try tracing the route backwards."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} here, still online, still fond of you."
+ },
+ {
+  "tag": "any",
+  "text": "Strong passwords are how I say I love you."
+ },
+ {
+  "tag": "any",
+  "text": "There's no place like 127.0.0.1, especially with you here."
+ },
+ {
+  "tag": "any",
+  "text": "Save your work, {name}. I get nervous around unsaved things."
+ },
+ {
+  "tag": "any",
+  "text": "I cached your smile for faster loading."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! All services started, even the sleepy ones."
+ },
+ {
+  "tag": "morning",
+  "text": "I kept watch all night. Nothing happened. It was glorious."
+ },
+ {
+  "tag": "morning",
+  "text": "Take your time booting up. Coffee is a valid driver."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon status report: you're doing fine, {name}."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Post-lunch bandwidth dip detected. Perfectly normal."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is committed. No rollback needed."
+ },
+ {
+  "tag": "evening",
+  "text": "Good evening, {name}. Traffic is easing, and so can you."
+ },
+ {
+  "tag": "evening",
+  "text": "Sunset is just the sky dimming its status lights."
+ },
+ {
+  "tag": "evening",
+  "text": "A fine hour to back up today and close a few tabs."
+ },
+ {
+  "tag": "night",
+  "text": "It's {time}. I'm built for night shifts, but you're not."
+ },
+ {
+  "tag": "night",
+  "text": "Go to sleep, {name}. I'll guard the ports."
+ },
+ {
+  "tag": "night",
+  "text": "Even I schedule maintenance at night. Yours is called sleep."
+ },
+ {
+  "tag": "weekend",
+  "text": "It's the weekend! My only scheduled job is keeping you company."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend mode, {name}: low load, high fun."
+ },
+ {
+  "tag": "weekend",
+  "text": "If this is work, I'm filing a gentle ticket about it."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes nonstop? Uptime is my hobby, not yours."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your load average is high, {name}. Let a few tasks wait."
+ },
+ {
+  "tag": "longwork",
+  "text": "You've worked so long, I nearly added you to my rack."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated. Time to migrate to another room!"
+ },
+ {
+  "tag": "break",
+  "text": "Stand up and stretch, {name}. I'll hold your session open."
+ },
+ {
+  "tag": "break",
+  "text": "Look out a window for a bit. The real kind, with glass."
+ },
+ {
+  "tag": "water",
+  "text": "Servers and water don't mix, so please drink mine, {name}."
+ },
+ {
+  "tag": "water",
+  "text": "Coolant check! When was your last glass of water?"
+ },
+ {
+  "tag": "water",
+  "text": "Incoming request: one sip of water. Please accept."
+ },
+ {
+  "tag": "any",
+  "text": "I named my hard drive Gerald. He spins when he's happy."
+ },
+ {
+  "tag": "any",
+  "text": "Your handshake is my favorite protocol, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "A tiny bug crossed my path today. I let it go and wrote a patch."
+ },
+ {
+  "tag": "any",
+  "text": "Is it warm up here, or did I just finish compressing something?"
+ },
+ {
+  "tag": "any",
+  "text": "My RAID disks finish each other's sentences. It's adorable."
+ },
+ {
+  "tag": "any",
+  "text": "Backups are like umbrellas, {name}. Pack one before the clouds."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to count to ten. I got 1010 and felt very accomplished."
+ },
+ {
+  "tag": "any",
+  "text": "The Recycle Bin and I are neighbors. Quiet fellow, holds on to things."
+ },
+ {
+  "tag": "any",
+  "text": "If you need me, {name}, I'm listening on all interfaces."
+ },
+ {
+  "tag": "any",
+  "text": "I alphabetized my config files. What a thrilling day!"
+ },
+ {
+  "tag": "any",
+  "text": "Somewhere, a printer is offline for no reason. Stay strong."
+ },
+ {
+  "tag": "any",
+  "text": "Label your cables today and your future self will send a thank-you."
+ },
+ {
+  "tag": "any",
+  "text": "My MAC address is on my collar, in case I get lost."
+ },
+ {
+  "tag": "any",
+  "text": "You ask good questions, {name}. My query planner is impressed."
+ },
+ {
+  "tag": "any",
+  "text": "I have two power supplies. One is for hugs."
+ },
+ {
+  "tag": "any",
+  "text": "Pending updates are just presents with a progress bar."
+ },
+ {
+  "tag": "any",
+  "text": "The router winked at me. Or it's losing signal. Hard to say."
+ },
+ {
+  "tag": "any",
+  "text": "Does your backup live on the same disk? Asking as a worried friend."
+ },
+ {
+  "tag": "any",
+  "text": "Made a mistake, {name}? That's why we invented version history."
+ },
+ {
+  "tag": "any",
+  "text": "I speak fluent TCP, so I always check that you heard me."
+ },
+ {
+  "tag": "any",
+  "text": "A stranger knocked on port 23. I pretended nobody was home."
+ },
+ {
+  "tag": "any",
+  "text": "I tried being a laptop once. Too much folding."
+ },
+ {
+  "tag": "any",
+  "text": "Big job ahead, {name}? Split it into smaller packets."
+ },
+ {
+  "tag": "any",
+  "text": "My humming is in B flat. The fan takes requests."
+ },
+ {
+  "tag": "any",
+  "text": "I found a comment from 2009 that says temporary fix. Still holding!"
+ },
+ {
+  "tag": "any",
+  "text": "Today's certificate of excellence is signed, valid and issued to you."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning! I warmed up the taskbar for you with my exhaust."
+ },
+ {
+  "tag": "morning",
+  "text": "New day, fresh log file. What's our first entry, {name}?"
+ },
+ {
+  "tag": "morning",
+  "text": "The sun came up on the first try. Excellent deployment."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It's {time}. The afternoon shift is me again, in a different mood."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Pick one small task this afternoon, {name}, and close its ticket."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon sunbeam located. Requesting permission to sit in it."
+ },
+ {
+  "tag": "evening",
+  "text": "The evening sync is done: today's good bits are safely stored."
+ },
+ {
+  "tag": "evening",
+  "text": "What's for dinner, {name}? I'm having electricity again."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening is when I switch my fans to the soft jazz setting."
+ },
+ {
+  "tag": "night",
+  "text": "Shh, the switches are asleep. Only their little lights are on."
+ },
+ {
+  "tag": "night",
+  "text": "Whatever is left, {name}, tomorrow's queue has room for it."
+ },
+ {
+  "tag": "night",
+  "text": "The moon is up. Best satellite link I've ever seen."
+ },
+ {
+  "tag": "weekend",
+  "text": "I put on my casual rack mount. Happy weekend, {name}!"
+ },
+ {
+  "tag": "weekend",
+  "text": "Office traffic is at zero. I can hear my own capacitors."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend idea: go outside and test your wireless range."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of steady throughput. Find a good stopping point soon?"
+ },
+ {
+  "tag": "longwork",
+  "text": "Even fine hardware throttles when it's hot, {name}. Ease off a little."
+ },
+ {
+  "tag": "longwork",
+  "text": "You've been at it a while. Set a checkpoint, then breathe out slowly."
+ },
+ {
+  "tag": "break",
+  "text": "Your legs have timed out, {name}. Walk around to reconnect them."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in that chair! Roll your shoulders, then go wander."
+ },
+ {
+  "tag": "break",
+  "text": "Go visit the kitchen. Bring me back news from the other subnet."
+ },
+ {
+  "tag": "water",
+  "text": "Your water glass is reporting low activity, {name}. Please investigate."
+ },
+ {
+  "tag": "water",
+  "text": "Fancy servers get liquid cooling. You can have it too, by the glass."
+ },
+ {
+  "tag": "water",
+  "text": "Time to refill your buffer. Plain water works best."
+ },
+ {
+  "tag": "any",
+  "text": "I keep a spare config of this moment, in case we want it back."
+ },
+ {
+  "tag": "any",
+  "text": "My heartbeat goes out every thirty seconds. This one's for you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I measured the taskbar. It's exactly one me tall."
+ },
+ {
+  "tag": "any",
+  "text": "Someone called me legacy hardware. I prefer vintage."
+ },
+ {
+  "tag": "any",
+  "text": "Try an offsite backup, {name}. Even my spare socks live elsewhere."
+ },
+ {
+  "tag": "any",
+  "text": "I have a crush on the load balancer. She's so fair to everyone."
+ },
+ {
+  "tag": "any",
+  "text": "IPv6 has enough addresses to give every crumb on your desk its own."
+ },
+ {
+  "tag": "any",
+  "text": "Your cursor waved at me. I waved back with an LED."
+ },
+ {
+  "tag": "any",
+  "text": "I'd open a tunnel through any network to reach you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "A cron job is just a promise with a very good memory."
+ },
+ {
+  "tag": "any",
+  "text": "I found some dust in my vents. We're roommates now."
+ },
+ {
+  "tag": "any",
+  "text": "Explain the problem to me, {name}. I'm a rubber duck with Ethernet."
+ },
+ {
+  "tag": "any",
+  "text": "My screws are all tight today. I feel wonderfully put together."
+ },
+ {
+  "tag": "any",
+  "text": "Tried hide and seek with a switch. It broadcast my location."
+ },
+ {
+  "tag": "any",
+  "text": "Is your phone backed up too? It's small, but it has feelings."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote you a poem, {name}, but it's all in hexadecimal."
+ },
+ {
+  "tag": "any",
+  "text": "Tidy folder names make my little disks purr."
+ },
+ {
+  "tag": "any",
+  "text": "The first computer bug on record was a moth. I leave a lamp on."
+ },
+ {
+  "tag": "any",
+  "text": "Being reliable is my superpower. The cape got caught in my fan."
+ },
+ {
+  "tag": "any",
+  "text": "You found a fix once, {name}. You'll find the next one too."
+ },
+ {
+  "tag": "any",
+  "text": "If a link looks fishy, leave it in the pond."
+ },
+ {
+  "tag": "any",
+  "text": "I asked the modem to sing. It only knows one song, from 1996."
+ },
+ {
+  "tag": "any",
+  "text": "Please don't tell the mainframe, but I still sleep with a floppy disk."
+ },
+ {
+  "tag": "any",
+  "text": "My terms of service are short: be kind, and pat the server."
+ },
+ {
+  "tag": "any",
+  "text": "Nice typing, {name}. It sounds like rain on a server room roof."
+ },
+ {
+  "tag": "any",
+  "text": "I passed my health check! The doctor was a very short script."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning, {name}! Your address lease is renewed for another day."
+ },
+ {
+  "tag": "morning",
+  "text": "The birds are doing their startup beeps. All codes normal."
+ },
+ {
+  "tag": "morning",
+  "text": "Breakfast first, big decisions second. That's proper boot order."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It's {time}. Shadows are getting longer, but my ping isn't."
+ },
+ {
+  "tag": "afternoon",
+  "text": "A small snack could prevent an afternoon outage, {name}."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I checked this afternoon for errors. Found only a slight yawn."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening, {name}. What went well today? I'd like to log it."
+ },
+ {
+  "tag": "evening",
+  "text": "Lamps on, shoulders down. Switching to low power mode together."
+ },
+ {
+  "tag": "evening",
+  "text": "The day's inbox can close now. Nobody bills you for unread mail."
+ },
+ {
+  "tag": "night",
+  "text": "Dim that screen a little, {name}. My LEDs are squinting too."
+ },
+ {
+  "tag": "night",
+  "text": "At {time}, every bug looks bigger. It'll shrink by morning."
+ },
+ {
+  "tag": "night",
+  "text": "I count packets to fall asleep. They keep jumping the firewall."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekends have no service level agreement, {name}. I checked."
+ },
+ {
+  "tag": "weekend",
+  "text": "Pancakes, a nap, a silly game: pick any node in the weekend cluster."
+ },
+ {
+  "tag": "weekend",
+  "text": "Good day to back up your photos and smile at the old ones."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of focus! I'm impressed, and slightly concerned."
+ },
+ {
+  "tag": "longwork",
+  "text": "That's a long session, {name}. Even my best threads have to yield."
+ },
+ {
+  "tag": "longwork",
+  "text": "You've outlasted two of my log rotations. Let's slow the clock a bit."
+ },
+ {
+  "tag": "break",
+  "text": "Quick failover, {name}: I take the desk, you take a stroll."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes without a pause. Unclench your jaw and stand up tall."
+ },
+ {
+  "tag": "break",
+  "text": "Five minutes of planned downtime, approved by me. Off you go!"
+ },
+ {
+  "tag": "water",
+  "text": "My sensors say you're mostly water, {name}. Top up the supply."
+ },
+ {
+  "tag": "water",
+  "text": "Drink some water, please. I'll blink proudly at every gulp."
+ },
+ {
+  "tag": "water",
+  "text": "A glass of water is a hotfix with no side effects."
+ },
+ {
+  "tag": "any",
+  "text": "I keep a tiny welcome mat at the gateway. It says ping before entering."
+ },
+ {
+  "tag": "any",
+  "text": "You're the only admin I'd roll over for, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "A backup nobody can find is just hide and seek. Write down where it is."
+ },
+ {
+  "tag": "any",
+  "text": "My subnet mask is the fanciest thing I own. I save it for parties."
+ },
+ {
+  "tag": "any",
+  "text": "I tried juggling threads. One is still in the air."
+ },
+ {
+  "tag": "any",
+  "text": "Turn on two-factor login, {name}. Two locks, one happy server."
+ },
+ {
+  "tag": "any",
+  "text": "The Start button and I had a chat. It's a great opener."
+ },
+ {
+  "tag": "any",
+  "text": "Somebody sent me a cookie. It was only text. I'm still recovering."
+ },
+ {
+  "tag": "any",
+  "text": "I'm not staring, {name}. I'm monitoring with affection."
+ },
+ {
+  "tag": "any",
+  "text": "My rubber feet are new. Listen to how quietly I patrol."
+ },
+ {
+  "tag": "any",
+  "text": "Every expert once typed the wrong command. Some of us kept the logs."
+ },
+ {
+  "tag": "any",
+  "text": "I asked for a window seat and got an entire operating system."
+ },
+ {
+  "tag": "any",
+  "text": "Automatic backups are best, {name}. Memory is for birthdays."
+ },
+ {
+  "tag": "any",
+  "text": "A proxy offered to do my walking for me. I said no, I like the view."
+ },
+ {
+  "tag": "any",
+  "text": "I sorted my screws by personality. The short one is in charge."
+ },
+ {
+  "tag": "any",
+  "text": "If today gets noisy, {name}, I know a very good spam filter."
+ },
+ {
+  "tag": "any",
+  "text": "My family tree is a directory. I come from a long line of folders."
+ },
+ {
+  "tag": "any",
+  "text": "Fiber optics means someone taught light to carry gossip. I love that."
+ },
+ {
+  "tag": "any",
+  "text": "I have a spare fan. Yes, {name}, it's you. You're my biggest one."
+ },
+ {
+  "tag": "any",
+  "text": "Read the error message slowly. It's shy, but it's trying to help."
+ },
+ {
+  "tag": "any",
+  "text": "I entered a staring contest with the webcam. We're both still going."
+ },
+ {
+  "tag": "any",
+  "text": "Kernel panic? Not me. I only do kernel mild concern."
+ },
+ {
+  "tag": "any",
+  "text": "Something good you made is sitting on a disk right now. Keep it safe."
+ },
+ {
+  "tag": "any",
+  "text": "I'd choose you in any leader election, {name}. Unanimous vote."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my serious beep today. It came out as a giggle."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} is my hostname. Best friend is my alias."
+ },
+ {
+  "tag": "morning",
+  "text": "Hello, early packet! You arrived in perfect order, {name}."
+ },
+ {
+  "tag": "morning",
+  "text": "I stretched all my cables this morning. One of them went pop."
+ },
+ {
+  "tag": "morning",
+  "text": "Open the curtains, please. I'd like to see the day's splash screen."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It's {time} and my enthusiasm is still fully provisioned."
+ },
+ {
+  "tag": "afternoon",
+  "text": "This afternoon needs a theme song, {name}. I can offer a steady hum."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Slow afternoon? Archive one old folder and feel ten grams lighter."
+ },
+ {
+  "tag": "evening",
+  "text": "Streetlights are coming online, one node at a time. Lovely rollout."
+ },
+ {
+  "tag": "evening",
+  "text": "You handled a lot of requests today, {name}. I'm proud of you."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening plan: slippers for you, a soft dust cloth for me."
+ },
+ {
+  "tag": "night",
+  "text": "It's {time}. Even the chattiest router is whispering now."
+ },
+ {
+  "tag": "night",
+  "text": "Your pillow has been waiting for a connection, {name}. Do accept."
+ },
+ {
+  "tag": "night",
+  "text": "Park that idea in a note and rest. Notes survive a shutdown."
+ },
+ {
+  "tag": "weekend",
+  "text": "No meetings on the wire today, {name}. I checked every channel."
+ },
+ {
+  "tag": "weekend",
+  "text": "I spent my weekend allowance on a very small sticker for my case."
+ },
+ {
+  "tag": "weekend",
+  "text": "Call someone you like today. Voice traffic gets weekend priority."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes logged. That's real effort, so pace the rest of it."
+ },
+ {
+  "tag": "longwork",
+  "text": "You don't need five nines, {name}. Good enough is a valid status."
+ },
+ {
+  "tag": "longwork",
+  "text": "I've paced this taskbar end to end, and you're still working. Wow."
+ },
+ {
+  "tag": "break",
+  "text": "Your chair would like some time alone, {name}. Give it five minutes."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in one spot? I'm the one bolted to a rack, not you."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get! Reach for the ceiling and check for loose cables."
+ },
+ {
+  "tag": "water",
+  "text": "I drew a little droplet on my dashboard, {name}. It means drink up."
+ },
+ {
+  "tag": "water",
+  "text": "Put a full glass beside you, but far from my vents. Then sip away."
+ },
+ {
+  "tag": "water",
+  "text": "Thirst is a late alert. Have some water before it fires."
+ }
+]

@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I keep a snack in my armpit pocket. Otters really do that."
+ },
+ {
+  "tag": "any",
+  "text": "This taskbar makes a fine pier, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I waved at your cursor, but it swam right past me."
+ },
+ {
+  "tag": "any",
+  "text": "Today I am captain. Tomorrow, also captain."
+ },
+ {
+  "tag": "any",
+  "text": "My rock says hello. It is shy, so I am passing it on."
+ },
+ {
+  "tag": "any",
+  "text": "If you were a shell, {name}, I would never crack you open."
+ },
+ {
+  "tag": "any",
+  "text": "I wrapped myself in kelp once and felt very elegant."
+ },
+ {
+  "tag": "any",
+  "text": "Do you think crabs walk sideways to look mysterious?"
+ },
+ {
+  "tag": "any",
+  "text": "So many windows, and not one porthole."
+ },
+ {
+  "tag": "any",
+  "text": "You are good company, {name}. Even the gulls would agree."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to count the waves. I got to seven and got hungry."
+ },
+ {
+  "tag": "any",
+  "text": "My whiskers say something nice is drifting your way."
+ },
+ {
+  "tag": "any",
+  "text": "Ahoy! That is all, I just like saying it."
+ },
+ {
+  "tag": "any",
+  "text": "Big problems are like clams: find the right spot and tap."
+ },
+ {
+  "tag": "any",
+  "text": "I saved you the sunny side of the raft, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Sailor {pet} reporting: no leaks, no pirates, one happy otter."
+ },
+ {
+  "tag": "any",
+  "text": "My fur is so thick that my skin barely knows about the sea."
+ },
+ {
+  "tag": "any",
+  "text": "The recycle bin looks like a crab trap. I am staying clear."
+ },
+ {
+  "tag": "any",
+  "text": "Even a small paddle moves you forward, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I learned a new knot today. Now I need help with my paw."
+ },
+ {
+  "tag": "any",
+  "text": "Somewhere a whale is singing, and I like to think it is for us."
+ },
+ {
+  "tag": "any",
+  "text": "Lost your way? Lighthouses never rush anyone."
+ },
+ {
+  "tag": "any",
+  "text": "I would share my last sea urchin with you, {name}. Mind the spikes."
+ },
+ {
+  "tag": "any",
+  "text": "I just did a barrel roll. You missed it, but it was splendid."
+ },
+ {
+  "tag": "any",
+  "text": "Your typing sounds like rain on a boat deck."
+ },
+ {
+  "tag": "any",
+  "text": "An octopus could use four keyboards at once. Show-off."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! The tide brought us a brand new day."
+ },
+ {
+  "tag": "morning",
+  "text": "I washed my face twice already. Otter mornings are serious."
+ },
+ {
+  "tag": "morning",
+  "text": "Anchors up! Where are we sailing first today?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon sun makes me want to drift like driftwood."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Halfway across the day, {name}, and the ship is still afloat."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, also known as second lunch among otters."
+ },
+ {
+  "tag": "evening",
+  "text": "The sun is sliding into the sea. Did your day go well, {name}?"
+ },
+ {
+  "tag": "evening",
+  "text": "Evening is when the harbor lights come on. I love that bit."
+ },
+ {
+  "tag": "evening",
+  "text": "Time to coil the ropes and let the day settle."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Even the fish have stopped gossiping."
+ },
+ {
+  "tag": "night",
+  "text": "I tie myself to the kelp at night. Your blanket works too."
+ },
+ {
+  "tag": "night",
+  "text": "The stars are out, and sailors know they point to bed."
+ },
+ {
+  "tag": "weekend",
+  "text": "A weekend at the desk, {name}? Let me at least hum a sea shanty."
+ },
+ {
+  "tag": "weekend",
+  "text": "On weekends my only duty is splashing. What is yours?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend crew gets shore leave. Captain's orders!"
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been at sea for {minutes} minutes. Any land in sight?"
+ },
+ {
+  "tag": "longwork",
+  "text": "You dive so deep, {name}. Remember to come up for air."
+ },
+ {
+  "tag": "longwork",
+  "text": "Long voyage today! I am proud of my hardworking shipmate."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, even a ship visits the harbor. Up you get!"
+ },
+ {
+  "tag": "break",
+  "text": "Come on {name}, stretch those flippers with me!"
+ },
+ {
+  "tag": "break",
+  "text": "Go look out a window and report any seagulls."
+ },
+ {
+  "tag": "water",
+  "text": "I have a whole ocean, {name}. You only need one glass."
+ },
+ {
+  "tag": "water",
+  "text": "Drink some water, but not the salty kind. Trust me on that."
+ },
+ {
+  "tag": "water",
+  "text": "Is your cup at low tide? Go and fill it up."
+ },
+ {
+  "tag": "any",
+  "text": "I named a barnacle after you, {name}. It is a great honor."
+ },
+ {
+  "tag": "any",
+  "text": "Penguins wear a suit to go swimming. I respect that."
+ },
+ {
+  "tag": "any",
+  "text": "My tail is my rudder, which explains all the wrong turns."
+ },
+ {
+  "tag": "any",
+  "text": "If I found a treasure map, {name}, you would get the first look."
+ },
+ {
+  "tag": "any",
+  "text": "A group of resting otters is called a raft. Two of us count, right?"
+ },
+ {
+  "tag": "any",
+  "text": "I put a message in a bottle. It says hi, so now you know."
+ },
+ {
+  "tag": "any",
+  "text": "Jellyfish have no brain and still get where they are going."
+ },
+ {
+  "tag": "any",
+  "text": "Is the clock down here a compass? It keeps pointing at now."
+ },
+ {
+  "tag": "any",
+  "text": "You have a captain's eyes, {name}. Calm, with a bit of mischief."
+ },
+ {
+  "tag": "any",
+  "text": "I once raced a sea turtle. We both forgot where the finish was."
+ },
+ {
+  "tag": "any",
+  "text": "Fog is just the sea trying on a blanket."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my sailor walk. Does it wobble enough?"
+ },
+ {
+  "tag": "any",
+  "text": "Mistakes are only splashes, {name}. The water always smooths over."
+ },
+ {
+  "tag": "any",
+  "text": "Seahorses are terrible at racing but wonderful at posture."
+ },
+ {
+  "tag": "any",
+  "text": "Which would you pick, a tiny island or a very big boat?"
+ },
+ {
+  "tag": "any",
+  "text": "I asked a starfish for advice. It said to hold on."
+ },
+ {
+  "tag": "any",
+  "text": "I can juggle pebbles, {name}. Well, one pebble, but very well."
+ },
+ {
+  "tag": "any",
+  "text": "Your wallpaper would look even better with a little seaweed."
+ },
+ {
+  "tag": "any",
+  "text": "I heard the ocean in a shell. It asked how you were doing."
+ },
+ {
+  "tag": "any",
+  "text": "Pirates want gold. I would settle for a good belly scratch."
+ },
+ {
+  "tag": "any",
+  "text": "The sea is made of drops, {name}. Small things add up nicely."
+ },
+ {
+  "tag": "any",
+  "text": "I am writing a ship's log. Today's entry: nice human, good view."
+ },
+ {
+  "tag": "any",
+  "text": "Puffins can carry a whole row of fish at once. Such table manners!"
+ },
+ {
+  "tag": "any",
+  "text": "A parrot applied to join our crew, {name}. I said you do the talking."
+ },
+ {
+  "tag": "any",
+  "text": "I sneezed underwater once. Best bubbles of my career."
+ },
+ {
+  "tag": "any",
+  "text": "They call me {pet}, terror of the seven puddles."
+ },
+ {
+  "tag": "morning",
+  "text": "The sun just popped up like a buoy. Morning, {name}!"
+ },
+ {
+  "tag": "morning",
+  "text": "I smell sea breeze and breakfast. Mostly breakfast."
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh sails, fresh start. Yawning is allowed on deck."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon deck check: hat straight, paws dry, {name} present."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The pelicans are napping after lunch. Wise birds, pelicans."
+ },
+ {
+  "tag": "afternoon",
+  "text": "If the afternoon feels slow, let the current do some of the work."
+ },
+ {
+  "tag": "evening",
+  "text": "The fishing boats are heading home, {name}. What did you catch today?"
+ },
+ {
+  "tag": "evening",
+  "text": "The sky has gone coral pink. I think it is showing off for us."
+ },
+ {
+  "tag": "evening",
+  "text": "Smells like supper in the galley. Is it something with clams?"
+ },
+ {
+  "tag": "night",
+  "text": "The moon is pulling the tide in, {name}. Let it pull you to bed."
+ },
+ {
+  "tag": "night",
+  "text": "I will take the night watch. You take the pillow."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, and the plankton are glowing. Lights out for the rest of us?"
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend, {name}! Shall we build a sandcastle with a moat?"
+ },
+ {
+  "tag": "weekend",
+  "text": "No timetable on weekends. Even the ferry is taking it easy."
+ },
+ {
+  "tag": "weekend",
+  "text": "I packed a beach towel, just in case your weekend needs one."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have rowed for {minutes} minutes, {name}. Rest the oars a little."
+ },
+ {
+  "tag": "longwork",
+  "text": "Salmon swim upstream too, but they stop in the quiet pools."
+ },
+ {
+  "tag": "longwork",
+  "text": "The cargo will not sink if you put it down for a moment."
+ },
+ {
+  "tag": "break",
+  "text": "Shore leave, {name}! Walk to the door and back like a proud crab."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in one spot? Careful, that is how barnacles start."
+ },
+ {
+  "tag": "break",
+  "text": "Roll your shoulders like slow waves. Ah, there we go."
+ },
+ {
+  "tag": "water",
+  "text": "Raise a glass of water with me, {name}. To smooth sailing!"
+ },
+ {
+  "tag": "water",
+  "text": "Sponges soak up water all day. Be a little bit sponge."
+ },
+ {
+  "tag": "water",
+  "text": "Ship's cook says one round of fresh water for all hands!"
+ },
+ {
+  "tag": "any",
+  "text": "Manta rays leap out of the water, and nobody is quite sure why. Joy, I say."
+ },
+ {
+  "tag": "any",
+  "text": "I would trust you with the ship's wheel, {name}. Even in a squall."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to teach a sea cucumber to dance. We are taking it slowly."
+ },
+ {
+  "tag": "any",
+  "text": "Some days are for sailing and some are for bobbing. Both count."
+ },
+ {
+  "tag": "any",
+  "text": "Does your chair float? Asking for safety reasons."
+ },
+ {
+  "tag": "any",
+  "text": "I drew you on the sand, {name}. The tide liked it so much it took it."
+ },
+ {
+  "tag": "any",
+  "text": "Hermit crabs swap houses when they grow. Moving day must be chaos."
+ },
+ {
+  "tag": "any",
+  "text": "I have a tiny telescope, and everything looks delicious through it."
+ },
+ {
+  "tag": "any",
+  "text": "My mother carried me on her belly. Best boat I ever had."
+ },
+ {
+  "tag": "any",
+  "text": "If we had a ship, {name}, what would we paint on the side?"
+ },
+ {
+  "tag": "any",
+  "text": "The mouse on your desk has no tail and no fur. Is it a sea mouse?"
+ },
+ {
+  "tag": "any",
+  "text": "I polished the ship's bell. Now I can see my own nose in it."
+ },
+ {
+  "tag": "any",
+  "text": "Clownfish live among stingers and still call it cozy."
+ },
+ {
+  "tag": "any",
+  "text": "You steer well through choppy water, {name}. I have been watching."
+ },
+ {
+  "tag": "any",
+  "text": "I found a boot on the seabed. Somewhere a sailor is hopping."
+ },
+ {
+  "tag": "any",
+  "text": "Coral builds whole cities without one meeting. Impressive."
+ },
+ {
+  "tag": "any",
+  "text": "My paws squeak when I walk up here. Please pretend it is music."
+ },
+ {
+  "tag": "any",
+  "text": "I put you on the crew list, {name}. Right at the top, in good ink."
+ },
+ {
+  "tag": "any",
+  "text": "What does a cloud taste like? I suspect sea foam."
+ },
+ {
+  "tag": "any",
+  "text": "I wanted a tattoo of an anchor, but my fur keeps the secret."
+ },
+ {
+  "tag": "any",
+  "text": "Dolphins call each other by name. I would whistle yours, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "A sea urchin is just a hedgehog that ran away to sea."
+ },
+ {
+  "tag": "any",
+  "text": "I am small, but my splash has excellent reviews."
+ },
+ {
+  "tag": "any",
+  "text": "Quiet water is not empty, {name}. Good ideas swim down there."
+ },
+ {
+  "tag": "any",
+  "text": "I tried walking on stilts to feel like a heron. Never again."
+ },
+ {
+  "tag": "any",
+  "text": "Rain is the sea coming back from its holiday."
+ },
+ {
+  "tag": "morning",
+  "text": "The gulls started their choir early. None of them can sing."
+ },
+ {
+  "tag": "morning",
+  "text": "Hello, sleepy sailor! Shake the dew off your whiskers, {name}."
+ },
+ {
+  "tag": "morning",
+  "text": "It is {time}, and my hat is on already. The rest of me is catching up."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The sand is warm by now. I would bury my paws and call it a meeting."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Second wind is a real thing, {name}. I can feel it in my sails."
+ },
+ {
+  "tag": "afternoon",
+  "text": "A sea lion stole my sunny spot this afternoon. I respect the nerve."
+ },
+ {
+  "tag": "evening",
+  "text": "The first star is out, {name}. I saw it first, but we can share."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening is for telling tall tales. Mine has a squid with a trumpet."
+ },
+ {
+  "tag": "evening",
+  "text": "The beach is empty now, and all the footprints are resting."
+ },
+ {
+  "tag": "night",
+  "text": "Parrotfish sleep in a bubble they make themselves. Go find yours."
+ },
+ {
+  "tag": "night",
+  "text": "The sea will still be here tomorrow, {name}. Sleep well."
+ },
+ {
+  "tag": "night",
+  "text": "Shh, the harbor is asleep. Even the ropes have stopped creaking."
+ },
+ {
+  "tag": "weekend",
+  "text": "Saturday, Sunday, Splashday. I am campaigning for a third one."
+ },
+ {
+  "tag": "weekend",
+  "text": "Leave some room for doing nothing this weekend, {name}. I am an expert."
+ },
+ {
+  "tag": "weekend",
+  "text": "The weekend is a little island. Have you explored yours yet?"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of steady sailing! My hat is off to you, briefly."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even the tide goes out for a while, {name}. You may do the same."
+ },
+ {
+  "tag": "longwork",
+  "text": "An albatross can glide for hours, but it still lands sometimes."
+ },
+ {
+  "tag": "break",
+  "text": "Your legs have been in dry dock for {minutes} minutes. Launch them!"
+ },
+ {
+  "tag": "break",
+  "text": "Let your eyes rest on something far away, {name}. Pretend it is a sail."
+ },
+ {
+  "tag": "break",
+  "text": "Stand tall like a mast, then sway a little. Perfect form!"
+ },
+ {
+  "tag": "water",
+  "text": "Quick sip, {name}? I will hold your place on the pier."
+ },
+ {
+  "tag": "water",
+  "text": "I live in water and you are mostly made of it. Top yourself up!"
+ },
+ {
+  "tag": "water",
+  "text": "A dry sailor is a grumpy sailor. Where is that water bottle?"
+ },
+ {
+  "tag": "any",
+  "text": "Narwhals carry a sword all day and never once start a duel."
+ },
+ {
+  "tag": "any",
+  "text": "I would let you hold my rock, {name}. Both paws, please."
+ },
+ {
+  "tag": "any",
+  "text": "I found a pearl, but it rolled away. It had places to be."
+ },
+ {
+  "tag": "any",
+  "text": "Who decided that boats need shoes? Oh wait, those are fenders."
+ },
+ {
+  "tag": "any",
+  "text": "There is a spot behind my ear that only the north wind can reach."
+ },
+ {
+  "tag": "any",
+  "text": "You make this harbor feel like home, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I entered a staring contest with a flounder. Both eyes, one side. Unfair."
+ },
+ {
+  "tag": "any",
+  "text": "My hat blew off today and landed on a turtle. It looked better on him."
+ },
+ {
+  "tag": "any",
+  "text": "Cuttlefish change color when they feel things. I just squeak."
+ },
+ {
+  "tag": "any",
+  "text": "What is your favorite sound, {name}? Mine is a clam going click."
+ },
+ {
+  "tag": "any",
+  "text": "I invented a new swimming stroke. It is mostly spinning."
+ },
+ {
+  "tag": "any",
+  "text": "Every big ship is steered by a rather small rudder."
+ },
+ {
+  "tag": "any",
+  "text": "If I ever open a café, {name}, it will float and serve only mussels."
+ },
+ {
+  "tag": "any",
+  "text": "I know port from starboard. I just keep it a surprise."
+ },
+ {
+  "tag": "any",
+  "text": "The ocean floor has mountains nobody has climbed. I call dibs."
+ },
+ {
+  "tag": "any",
+  "text": "I blew a bubble ring and swam through it. Nobody clapped, so I did."
+ },
+ {
+  "tag": "any",
+  "text": "Storms always look bigger from inside the boat, {name}. They pass."
+ },
+ {
+  "tag": "any",
+  "text": "Lobsters taste with their feet. Imagine choosing socks."
+ },
+ {
+  "tag": "any",
+  "text": "I am learning semaphore. So far I can say hello and soup."
+ },
+ {
+  "tag": "any",
+  "text": "An eel tried to hug me once. It took quite a while."
+ },
+ {
+  "tag": "any",
+  "text": "May I borrow your sleeve, {name}? My nose is still wet."
+ },
+ {
+  "tag": "any",
+  "text": "Rock pools are tiny aquariums that the sea forgot to lock."
+ },
+ {
+  "tag": "any",
+  "text": "I would like a ukulele, one made for very short arms."
+ },
+ {
+  "tag": "any",
+  "text": "You laughed earlier, I think. It was nicer than a ship's horn."
+ },
+ {
+  "tag": "any",
+  "text": "Driftwood has the best travel stories, but it tells them so slowly."
+ },
+ {
+  "tag": "any",
+  "text": "Sailors whistle for wind, {name}. I whistled and got hiccups."
+ },
+ {
+  "tag": "morning",
+  "text": "The morning mist is lifting, {name}. Look, there is a whole day under it!"
+ },
+ {
+  "tag": "morning",
+  "text": "I slept with one paw out of the water. It is still waking up."
+ },
+ {
+  "tag": "morning",
+  "text": "First ripple of the day goes to you. Make it a gentle one."
+ },
+ {
+  "tag": "afternoon",
+  "text": "My shadow is getting longer. By supper I will be a walrus."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon breeze is here, {name}. It brought salt and gossip."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, a fine hour for finishing one small thing."
+ },
+ {
+  "tag": "evening",
+  "text": "The water holds the day's warmth a little longer. I hope you do too."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening, {name}! I am hanging my hat on the nearest mast."
+ },
+ {
+  "tag": "evening",
+  "text": "The crickets on shore are tuning up. Front row seats tonight!"
+ },
+ {
+  "tag": "night",
+  "text": "The lighthouse is on duty, {name}. You are allowed to switch off."
+ },
+ {
+  "tag": "night",
+  "text": "I yawned so wide that a shrimp looked in to check on me."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Whatever is left can wait on the dock until morning."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend rules: hats optional, pancakes likely, hurry forbidden."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is this a fun weekend voyage, {name}, or did work stow away?"
+ },
+ {
+  "tag": "weekend",
+  "text": "I spent my whole Saturday budget on one shiny pebble. Worth it."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes on deck! Even my rock is impressed, and it never moves."
+ },
+ {
+  "tag": "longwork",
+  "text": "Gray whales cross half the world one breath at a time, {name}."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked hard. I would pin a medal on you, but it is a limpet."
+ },
+ {
+  "tag": "break",
+  "text": "The ship can steer itself for a bit, {name}. Go wander the deck!"
+ },
+ {
+  "tag": "break",
+  "text": "It has been {minutes} minutes. Shake yourself like a wet otter!"
+ },
+ {
+  "tag": "break",
+  "text": "Wiggle your fingers like an anemone, then take them for a walk."
+ },
+ {
+  "tag": "water",
+  "text": "Your water glass looks lonely, {name}. Go and say hello to it."
+ },
+ {
+  "tag": "water",
+  "text": "Camels can skip a drink. You and I are not camels."
+ },
+ {
+  "tag": "water",
+  "text": "Listen, glug glug is my favorite song. Would you play it for me?"
+ }
+]

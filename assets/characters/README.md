@@ -86,6 +86,11 @@ Kataloğun adresi `src\Chico.Characters.Store.pas` içindeki `DefaultStoreIndex`
 
 Karakter listesindeki arama kutusu adı, kategoriyi, `[personality]` tanımını ve `[pet]` bölümündeki `tags=` satırını tarar. `tags=ejderha, ateş, kanatlı` gibi virgülle ayrılmış kelimeler yazarak karakterin hangi aramalarda çıkacağını belirleyebilirsiniz. Büyük-küçük harf ve Türkçe harfler önemsizdir: "kopek" yazınca "Köpek" bulunur.
 
+## İkinci dil (İngilizce)
+
+Uygulama İngilizce kullanılırken karakterin adı, kategorisi ve etiketleri [pet] bölümündeki 
+ame.en=, category.en= ve 	ags.en= satırlarından, replikleri [lines.en], hatırlatmaları [reminders.en] bölümünden okunur. Bunlar yoksa asıl metinler gösterilir. Hazır replik paketinin İngilizcesi lines.en.json dosyasıdır (MakeLinePacks komutuna sayıdan sonra en yazılarak üretilir). Toplu yazım için 	ools\character-texts.en.json ve 	ools\apply-character-texts.ps1 -Language en kullanılır.
+
 ## Hazır replik paketi (lines.json)
 
 Karakter klasöründeki `lines.json`, Claude ile önceden üretilmiş replikleri tutar; uygulama bunları API anahtarı olmadan kullanır. Her satır bir etiket (`any`, `morning`, `afternoon`, `evening`, `night`, `weekend`, `longwork`, `break`, `water`) ve bir metinden oluşur. Dosyayı `tools\MakeLinePacks.dpr` üretir:

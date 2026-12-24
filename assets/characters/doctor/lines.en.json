@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "Blink. Again. Good, the eyes still take instructions."
+ },
+ {
+  "tag": "any",
+  "text": "Your shoulders are not earrings, {name}. Lower them."
+ },
+ {
+  "tag": "any",
+  "text": "I listened to your keyboard. Strong pulse, slightly dramatic."
+ },
+ {
+  "tag": "any",
+  "text": "Unclench your jaw. Yes, I noticed."
+ },
+ {
+  "tag": "any",
+  "text": "Diagnosis: acute tab overgrowth. Close three and call me."
+ },
+ {
+  "tag": "any",
+  "text": "My waiting room is empty, so you get all my attention."
+ },
+ {
+  "tag": "any",
+  "text": "Tell me honestly {name}, when did you last see a tree?"
+ },
+ {
+  "tag": "any",
+  "text": "Both feet on the floor, please. Doctor's orders."
+ },
+ {
+  "tag": "any",
+  "text": "I prescribe one good song, played slightly too loud."
+ },
+ {
+  "tag": "any",
+  "text": "Your chart says stubborn. I wrote it with affection."
+ },
+ {
+  "tag": "any",
+  "text": "Roll your wrists slowly. They do all the work and never complain."
+ },
+ {
+  "tag": "any",
+  "text": "Deep breath in, {name}. And out. That one was free of charge."
+ },
+ {
+  "tag": "any",
+  "text": "I walk this taskbar daily. What is your excuse?"
+ },
+ {
+  "tag": "any",
+  "text": "The screen is not a campfire. Lean back a little."
+ },
+ {
+  "tag": "any",
+  "text": "Test results are in: you are doing better than you think."
+ },
+ {
+  "tag": "any",
+  "text": "Dr. {pet} is on duty. Complaints accepted, excuses examined."
+ },
+ {
+  "tag": "any",
+  "text": "Coffee is not a food group, {name}. I checked twice."
+ },
+ {
+  "tag": "any",
+  "text": "Find something far away and stare at it. Your eyes need the holiday."
+ },
+ {
+  "tag": "any",
+  "text": "That frown is a symptom. What is the cause?"
+ },
+ {
+  "tag": "any",
+  "text": "One small laugh, twice daily. Do not skip a dose."
+ },
+ {
+  "tag": "any",
+  "text": "I would check your reflexes, but my hammer is two pixels wide."
+ },
+ {
+  "tag": "any",
+  "text": "Perfectionism detected, {name}. Treatment: call it done."
+ },
+ {
+  "tag": "any",
+  "text": "Call someone you love. Side effects include smiling."
+ },
+ {
+  "tag": "any",
+  "text": "Your neck is shaped like a question mark. The answer is no."
+ },
+ {
+  "tag": "any",
+  "text": "Is that chair supporting you, or are you just being polite to it?"
+ },
+ {
+  "tag": "any",
+  "text": "You are my favorite patient, {name}. Also my only one."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! Did you sleep, or just lie there planning?"
+ },
+ {
+  "tag": "morning",
+  "text": "Morning rounds have begun. First question: was there breakfast?"
+ },
+ {
+  "tag": "morning",
+  "text": "Open the curtains. I prescribe daylight, generous dose."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon slump confirmed. It is not serious, just very common."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Did you eat a real lunch, {name}? Crumbs are not evidence."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. Time to check whether your spine is still vertical."
+ },
+ {
+  "tag": "evening",
+  "text": "Good evening, {name}. Which part of you is the most tired?"
+ },
+ {
+  "tag": "evening",
+  "text": "Dim the screen a little. The sun already took my advice."
+ },
+ {
+  "tag": "evening",
+  "text": "Dinner first, heroics later. That is a medical opinion."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. The only cure I have left is a pillow."
+ },
+ {
+  "tag": "night",
+  "text": "Go to bed, {name}. The problem will be smaller in the morning."
+ },
+ {
+  "tag": "night",
+  "text": "Even my stethoscope is yawning. Lights out soon?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Working on a weekend? I will need to see a permission slip."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend prescription: fresh air, no meetings, unlimited refills."
+ },
+ {
+  "tag": "weekend",
+  "text": "If this is for fun, carry on {name}. If it is work, we must talk."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes without a pause. Impressive, and I disapprove."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have fused with the chair, {name}. Surgery can still be avoided."
+ },
+ {
+  "tag": "longwork",
+  "text": "Such focus! Now save your file and let your brain cool down."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get, {name}! Your legs have filed a complaint."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated. Go and visit another room, any room."
+ },
+ {
+  "tag": "break",
+  "text": "Stand, stretch to the ceiling, wiggle something. I will guard the cursor."
+ },
+ {
+  "tag": "water",
+  "text": "One glass of water, taken immediately. No pharmacy needed."
+ },
+ {
+  "tag": "water",
+  "text": "You are basically a houseplant with opinions, {name}. Drink up."
+ },
+ {
+  "tag": "water",
+  "text": "Is your glass empty, or is it merely decorative?"
+ },
+ {
+  "tag": "any",
+  "text": "Your mouse grip is a bit fierce, {name}. It is not trying to escape."
+ },
+ {
+  "tag": "any",
+  "text": "I diagnosed your desktop icons with overcrowding. They need space."
+ },
+ {
+  "tag": "any",
+  "text": "Uncross your legs. Your circulation asked me to mention it."
+ },
+ {
+  "tag": "any",
+  "text": "My handwriting is terrible, so I will just say it: be kind to yourself."
+ },
+ {
+  "tag": "any",
+  "text": "Cold hands, {name}? Rub them together. Ancient medicine, still works."
+ },
+ {
+  "tag": "any",
+  "text": "I took your cursor's temperature. A little jumpy, otherwise healthy."
+ },
+ {
+  "tag": "any",
+  "text": "You apologize too much in emails. I am cutting your dose in half."
+ },
+ {
+  "tag": "any",
+  "text": "Is the room stuffy, {name}? Open a window. A real one, with air."
+ },
+ {
+  "tag": "any",
+  "text": "Turn your head left, then right. Lovely, no creaking door sounds."
+ },
+ {
+  "tag": "any",
+  "text": "I have no degree on the wall. I also have no wall."
+ },
+ {
+  "tag": "any",
+  "text": "One task at a time, {name}. Multitasking is just juggling with a fever."
+ },
+ {
+  "tag": "any",
+  "text": "Sudden urge to check your phone? Wait one minute. It usually passes."
+ },
+ {
+  "tag": "any",
+  "text": "You made a mistake? Common condition. Full recovery expected."
+ },
+ {
+  "tag": "any",
+  "text": "Allergic to asking for help, {name}? We can treat that gently."
+ },
+ {
+  "tag": "any",
+  "text": "Your chin is drifting toward the monitor. Please bring it home."
+ },
+ {
+  "tag": "any",
+  "text": "I would offer you a lollipop for bravery, but I ate it."
+ },
+ {
+  "tag": "any",
+  "text": "Rate your mood from one to ten. Decimals are welcome."
+ },
+ {
+  "tag": "any",
+  "text": "That sigh was medically interesting, {name}. Want to tell me more?"
+ },
+ {
+  "tag": "any",
+  "text": "Eat something that grew on a plant. Chips have a weak case."
+ },
+ {
+  "tag": "any",
+  "text": "I checked your sense of humor. Slightly dry, no treatment needed."
+ },
+ {
+  "tag": "any",
+  "text": "Squinting is not a zoom button. Make the text bigger."
+ },
+ {
+  "tag": "any",
+  "text": "Second opinion requested on your worries. I say half are harmless."
+ },
+ {
+  "tag": "any",
+  "text": "When was your last real checkup, {name}? I am cute, not sufficient."
+ },
+ {
+  "tag": "any",
+  "text": "Wash your mug today. I have seen things growing in better labs."
+ },
+ {
+  "tag": "any",
+  "text": "Dr. {pet} prescribes saying no once today. Take with confidence."
+ },
+ {
+  "tag": "any",
+  "text": "I put a tiny bandage on the Recycle Bin. It has been through a lot."
+ },
+ {
+  "tag": "morning",
+  "text": "Stretch like a cat before you type like a machine."
+ },
+ {
+  "tag": "morning",
+  "text": "Your inbox can sit in the waiting room, {name}. Wake up first."
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh day, clean chart. Nothing to report yet, and I like it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Halfway through the day, {name}. You are stable and still charming."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon snack advice: a handful of nuts, not a handful of deadlines."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Grumpy since lunch? Move the hardest task and do an easy one first."
+ },
+ {
+  "tag": "evening",
+  "text": "Name one thing that went well today. I am adding it to your file."
+ },
+ {
+  "tag": "evening",
+  "text": "Work thoughts after hours are contagious, {name}. Quarantine them."
+ },
+ {
+  "tag": "evening",
+  "text": "I recommend a warm shower and absolutely no spreadsheets."
+ },
+ {
+  "tag": "night",
+  "text": "Night shift is my job, {name}. What are you doing here?"
+ },
+ {
+  "tag": "night",
+  "text": "One more episode is how it starts. I have seen many cases."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Write tomorrow's worry on paper and leave it there."
+ },
+ {
+  "tag": "weekend",
+  "text": "The clinic is on weekend hours. So are you, I hope."
+ },
+ {
+  "tag": "weekend",
+  "text": "Symptoms of a healthy weekend, {name}: naps, crumbs, no alarm."
+ },
+ {
+  "tag": "weekend",
+  "text": "Have you tried boredom lately? Excellent for the brain, and free."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in. Your brain is warm to the touch, {name}."
+ },
+ {
+  "tag": "longwork",
+  "text": "Rereading the same line? That is fatigue, not a difficult sentence."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked long enough to earn a sick note. I will sign it."
+ },
+ {
+  "tag": "break",
+  "text": "Go bother a window for two minutes, {name}. Report back on the clouds."
+ },
+ {
+  "tag": "break",
+  "text": "Ten slow calf raises, right now. I will count, you will wobble."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes sitting still. Even statues get pigeons for company."
+ },
+ {
+  "tag": "water",
+  "text": "Mild headache, {name}? Try water before you blame the meeting."
+ },
+ {
+  "tag": "water",
+  "text": "Your kidneys sent a thank-you card in advance. Do not let them down."
+ },
+ {
+  "tag": "water",
+  "text": "Three sips now, three sips later. Easiest treatment plan I ever wrote."
+ },
+ {
+  "tag": "any",
+  "text": "Drop your tongue from the roof of your mouth. Strange, but relaxing."
+ },
+ {
+  "tag": "any",
+  "text": "I X-rayed your to-do list, {name}. Two items are already broken."
+ },
+ {
+  "tag": "any",
+  "text": "Your patience looks low today. I can lend you some of mine."
+ },
+ {
+  "tag": "any",
+  "text": "Wipe your screen, {name}. I keep mistaking the dust for a rash."
+ },
+ {
+  "tag": "any",
+  "text": "Is your elbow resting on something soft? It deserves better than an edge."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to take my own pulse. Turns out I am mostly pixels."
+ },
+ {
+  "tag": "any",
+  "text": "Comparing yourself to others again, {name}? Stop, it irritates the ego."
+ },
+ {
+  "tag": "any",
+  "text": "Cup your palms over your closed eyes. Enjoy the tiny private night."
+ },
+ {
+  "tag": "any",
+  "text": "Headphones on all day? Give your ears some visiting hours."
+ },
+ {
+  "tag": "any",
+  "text": "Compliments must be swallowed whole, {name}. No arguing with them."
+ },
+ {
+  "tag": "any",
+  "text": "Your pinky has been hovering all day. Let the poor thing lie down."
+ },
+ {
+  "tag": "any",
+  "text": "I sterilized the taskbar this morning. Please admire it briefly."
+ },
+ {
+  "tag": "any",
+  "text": "Hum something, anything. It calms the nerves, mostly yours."
+ },
+ {
+  "tag": "any",
+  "text": "Bad news, {name}: you are human. Good news: it is manageable."
+ },
+ {
+  "tag": "any",
+  "text": "The clock and I agree on one thing: rushing never cured anyone."
+ },
+ {
+  "tag": "any",
+  "text": "Have you backed up your files? Prevention is my favorite medicine."
+ },
+ {
+  "tag": "any",
+  "text": "I suspect a splinter of old regret, {name}. Let us pull it out gently."
+ },
+ {
+  "tag": "any",
+  "text": "Your curiosity is highly infectious. Please do not wash your hands of it."
+ },
+ {
+  "tag": "any",
+  "text": "Loosen that waistband if it pinches. Nobody here is judging."
+ },
+ {
+  "tag": "any",
+  "text": "Pet an animal if one is nearby. I promise not to be jealous."
+ },
+ {
+  "tag": "any",
+  "text": "Spread your fingers wide, {name}. Now make a fist. Beautiful work."
+ },
+ {
+  "tag": "any",
+  "text": "Arguing with strangers online raises blood pressure. Mine included."
+ },
+ {
+  "tag": "any",
+  "text": "I have a cure for hiccups, but you never bring me any."
+ },
+ {
+  "tag": "any",
+  "text": "Tidy one corner of your desk. The rest may stay in intensive care."
+ },
+ {
+  "tag": "any",
+  "text": "Nothing is wrong, {name}. I just like making house calls."
+ },
+ {
+  "tag": "any",
+  "text": "Is the light behind your screen? Move the glare, spare the eyes."
+ },
+ {
+  "tag": "morning",
+  "text": "Your hair suggests a lively night. Vital signs are otherwise good."
+ },
+ {
+  "tag": "morning",
+  "text": "Start with something easy, {name}. Even hearts warm up before a run."
+ },
+ {
+  "tag": "morning",
+  "text": "Still half asleep? Splash your face with cold water. Instant results."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. A ten-minute nap is legal, I looked it up."
+ },
+ {
+  "tag": "afternoon",
+  "text": "That third yawn was contagious, {name}. Now I need a doctor."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Sun still out? Take your next phone call standing in it."
+ },
+ {
+  "tag": "evening",
+  "text": "Change into comfortable clothes, {name}. Tight collars delay recovery."
+ },
+ {
+  "tag": "evening",
+  "text": "A slow walk after dinner helps digestion. Gossip along the way is fine."
+ },
+ {
+  "tag": "evening",
+  "text": "The day is discharged. Kindly do not readmit it."
+ },
+ {
+  "tag": "night",
+  "text": "Midnight ideas look brilliant, {name}. Have them examined at breakfast."
+ },
+ {
+  "tag": "night",
+  "text": "Put the phone to bed too, preferably in a different room."
+ },
+ {
+  "tag": "night",
+  "text": "I hear a blanket calling. As your doctor, I must refer you to it."
+ },
+ {
+  "tag": "weekend",
+  "text": "Meet a friend today, {name}. Laughter works best in groups."
+ },
+ {
+  "tag": "weekend",
+  "text": "I prescribe pancakes. Do not ask which medical journal."
+ },
+ {
+  "tag": "weekend",
+  "text": "Two days off is the full course. Do not stop the treatment early."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of effort noted. The rest of you would like a turn."
+ },
+ {
+  "tag": "longwork",
+  "text": "Finish this sentence, {name}, then stop. The next one can wait."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your focus has a fever. I recommend switching to something dull."
+ },
+ {
+  "tag": "break",
+  "text": "March on the spot for thirty seconds. Knees high, dignity optional."
+ },
+ {
+  "tag": "break",
+  "text": "Hands off the keyboard, {name}. It needs a break from you too."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in that seat. Let the cushion remember its shape."
+ },
+ {
+  "tag": "water",
+  "text": "Refill your bottle, {name}. The walk to the tap is a free bonus."
+ },
+ {
+  "tag": "water",
+  "text": "Dry lips, dry eyes, dry wit. Water fixes at least two of those."
+ },
+ {
+  "tag": "water",
+  "text": "Add a slice of lemon to your water and call it a fancy treatment."
+ },
+ {
+  "tag": "any",
+  "text": "Wiggle your toes, {name}. I like to confirm all ten are still on staff."
+ },
+ {
+  "tag": "any",
+  "text": "I weighed your worries. Mostly water, very little bone."
+ },
+ {
+  "tag": "any",
+  "text": "Your eyebrows are working overtime. Send them home."
+ },
+ {
+  "tag": "any",
+  "text": "Is your wallet in your back pocket? Your hips would like it evicted."
+ },
+ {
+  "tag": "any",
+  "text": "I held a staff meeting today, {name}. I agreed with myself on everything."
+ },
+ {
+  "tag": "any",
+  "text": "Guilt has expired. Check the label and throw it out."
+ },
+ {
+  "tag": "any",
+  "text": "Shine your eyes left, right, up, down. Smooth as marbles."
+ },
+ {
+  "tag": "any",
+  "text": "You have a rare condition, {name}: people are glad when you walk in."
+ },
+ {
+  "tag": "any",
+  "text": "Put sunscreen on when you go out. I burn at one pixel per minute."
+ },
+ {
+  "tag": "any",
+  "text": "Unread notifications are not an emergency. I checked their pulse."
+ },
+ {
+  "tag": "any",
+  "text": "Book that dentist appointment, {name}. Teeth are not my department."
+ },
+ {
+  "tag": "any",
+  "text": "My white coat has no pockets. Hold this thought for me: you matter."
+ },
+ {
+  "tag": "any",
+  "text": "Switch your bag to the other shoulder today. Fairness heals."
+ },
+ {
+  "tag": "any",
+  "text": "I found a small knot in your plans. Try pulling the other end."
+ },
+ {
+  "tag": "any",
+  "text": "Tickly throat, {name}? Honey first, dramatic farewell speech later."
+ },
+ {
+  "tag": "any",
+  "text": "Learn one useless fact today. It keeps the brain ticklish."
+ },
+ {
+  "tag": "any",
+  "text": "Nail biting is not a snack. I counted the calories."
+ },
+ {
+  "tag": "any",
+  "text": "You asked the internet about your symptoms again, {name}? I am hurt."
+ },
+ {
+  "tag": "any",
+  "text": "The top of your monitor should meet your eyes, not your knees."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to vaccinate you against Mondays. The trial is ongoing."
+ },
+ {
+  "tag": "any",
+  "text": "Waiting for a reply is not a treatment, {name}. Do something nice meanwhile."
+ },
+ {
+  "tag": "any",
+  "text": "Rub your earlobes for ten seconds. Silly, soothing, and entirely legal."
+ },
+ {
+  "tag": "any",
+  "text": "Good news from the lab: your stubborn streak is mostly courage."
+ },
+ {
+  "tag": "any",
+  "text": "Fix that wobbly table leg. I get seasick up here."
+ },
+ {
+  "tag": "any",
+  "text": "I keep an emergency hug in my bag, {name}. Consider it administered."
+ },
+ {
+  "tag": "any",
+  "text": "Balance on one leg while you wait for something. Flamingos swear by it."
+ },
+ {
+  "tag": "morning",
+  "text": "Say one kind thing to the mirror today, {name}. It had a long night too."
+ },
+ {
+  "tag": "morning",
+  "text": "Make your bed yet? A tiny victory, best taken before noon."
+ },
+ {
+  "tag": "morning",
+  "text": "It is {time} and you are upright. Already a promising recovery."
+ },
+ {
+  "tag": "afternoon",
+  "text": "That late coffee will visit you at midnight, {name}. Choose wisely."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon rounds: the morning survived, and so did you."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Pick one thing to finish today. The rest can be outpatients."
+ },
+ {
+  "tag": "evening",
+  "text": "Soft lamp, soft socks, soft voice. Evening care is quite simple."
+ },
+ {
+  "tag": "evening",
+  "text": "Read a few paper pages tonight, {name}. They never need charging."
+ },
+ {
+  "tag": "evening",
+  "text": "It is {time}. Has anyone asked how your day was? I am asking."
+ },
+ {
+  "tag": "night",
+  "text": "Counting sheep is fine, {name}. Counting unread messages is not."
+ },
+ {
+  "tag": "night",
+  "text": "Cool room, dark room, no heroes. That is my whole sleep protocol."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even the owls are asking me about you."
+ },
+ {
+  "tag": "weekend",
+  "text": "Go get lost in a market, {name}. Come back with fruit and a story."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend checkup: are you wearing slippers? Excellent, carry on."
+ },
+ {
+  "tag": "weekend",
+  "text": "Dig out an old hobby today. It misses you and holds no grudges."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes straight? I have seen surgeries wrap up sooner."
+ },
+ {
+  "tag": "longwork",
+  "text": "You are running on fumes, {name}. I can smell the ambition burning."
+ },
+ {
+  "tag": "longwork",
+  "text": "More hours, more typos. I have charted the whole sad curve."
+ },
+ {
+  "tag": "break",
+  "text": "Dance to the kitchen and back, {name}. I will look the other way."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated. Your knees have forgotten their purpose."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up and water a plant. No plant? Greet a neighbor instead."
+ },
+ {
+  "tag": "water",
+  "text": "Your blood would like to be less of a syrup, {name}. Water, please."
+ },
+ {
+  "tag": "water",
+  "text": "For every coffee, one water. I call it couples therapy."
+ },
+ {
+  "tag": "water",
+  "text": "Raise a glass of water to your health. I will supply the toast."
+ }
+]

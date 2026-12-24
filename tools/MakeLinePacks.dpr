@@ -3,7 +3,9 @@ program MakeLinePacks;
 // Writes lines.json into character folders: lines by Claude that ship with
 // the character, so it has plenty to say without an API key of the user's.
 //
-//   MakeLinePacks <characters folder> <lines per character> [id ...]
+//   MakeLinePacks <characters folder> <lines per character> [en] [id ...]
+//
+// With "en" the lines are English and go into lines.en.json.
 //
 // A character that already has enough lines is left alone, so a run that
 // was interrupted can simply be started again. Every request is billed to
@@ -26,6 +28,8 @@ const
 
 var
   TotalIn, TotalOut: Int64;
+  Language: string = 'tr';
+  FirstId: Integer = 3;
 
 function LoadLines(const AFile: string): TList<TAILine>;
 begin
@@ -59,12 +63,20 @@ function Wanted(const AId: string): Boolean;
 var
   I: Integer;
 begin
-  if ParamCount < 3 then
+  if ParamCount < FirstId then
     Exit(True);
   Result := False;
-  for I := 3 to ParamCount do
+  for I := FirstId to ParamCount do
     if SameText(ParamStr(I), AId) then
       Result := True;
+end;
+
+function PackSuffix: string;
+begin
+  if Language = 'en' then
+    Result := '.en'
+  else
+    Result := '';
 end;
 
 /// False when going on is pointless (no key, no credit).
@@ -78,7 +90,7 @@ var
   Known: Boolean;
 begin
   Result := True;
-  FileName := TPath.Combine(ExtractFileDir(APack.SheetFile), 'lines.json');
+  FileName := TPath.Combine(ExtractFileDir(APack.SheetFile), 'lines' + PackSuffix + '.json');
   Lines := LoadLines(FileName);
   try
     Failures := 0;
@@ -91,7 +103,7 @@ begin
         for Line in Lines do
           Prompt := Prompt + #10'- ' + Line.Text;
       end;
-      Answer := AskClaude(AKey, DefaultModel, LineSystemPrompt(APack, AnyPerRequest, PerTagPerRequest),
+      Answer := AskClaude(AKey, DefaultModel, LineSystemPrompt(APack, AnyPerRequest, PerTagPerRequest, Language),
         Prompt, LineSchema, MaxTokens);
       Inc(TotalIn, Answer.InputTokens);
       Inc(TotalOut, Answer.OutputTokens);
@@ -141,10 +153,16 @@ begin
   try
     if ParamCount < 2 then
     begin
-      Writeln('usage: MakeLinePacks <characters folder> <lines per character> [id ...]');
+      Writeln('usage: MakeLinePacks <characters folder> <lines per character> [en] [id ...]');
       Halt(1);
     end;
     Target := StrToInt(ParamStr(2));
+    if SameText(ParamStr(3), 'en') then
+    begin
+      Language := 'en';
+      PackLanguage := 'en'; // the character's English name and sample lines
+      FirstId := 4;
+    end;
     Key := LoadApiKey;
     if Key = '' then
     begin

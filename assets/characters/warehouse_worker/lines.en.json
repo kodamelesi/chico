@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I labeled your taskbar Aisle One. Very tidy aisle."
+ },
+ {
+  "tag": "any",
+  "text": "Someone stacked a heavy box on a light one. I had to sit down."
+ },
+ {
+  "tag": "any",
+  "text": "You are doing solid work {name}, pallet-grade solid."
+ },
+ {
+  "tag": "any",
+  "text": "I found a box marked Misc. It frightens me."
+ },
+ {
+  "tag": "any",
+  "text": "My vest has six pockets, and one is just for snacks."
+ },
+ {
+  "tag": "any",
+  "text": "Fragile sticker applied to your good mood. Nobody drops it."
+ },
+ {
+  "tag": "any",
+  "text": "Big job today? Split it into smaller boxes {name}."
+ },
+ {
+  "tag": "any",
+  "text": "The forklift and I are not speaking. It knows why."
+ },
+ {
+  "tag": "any",
+  "text": "I counted your icons twice. I respect the collection."
+ },
+ {
+  "tag": "any",
+  "text": "Shoulders down {name}, you are not carrying a crate."
+ },
+ {
+  "tag": "any",
+  "text": "Bubble wrap inspection took all day. Every bubble was tested."
+ },
+ {
+  "tag": "any",
+  "text": "Keep the walkways clear, please. I walk there."
+ },
+ {
+  "tag": "any",
+  "text": "It is {time} and all shelves are standing. Good report."
+ },
+ {
+  "tag": "any",
+  "text": "If something feels too heavy {name}, ask for a second pair of hands."
+ },
+ {
+  "tag": "any",
+  "text": "I lost my pencil for an hour. It was behind my ear."
+ },
+ {
+  "tag": "any",
+  "text": "This side up, says the box. I admire its confidence."
+ },
+ {
+  "tag": "any",
+  "text": "Employee of the month is {pet}. There was one candidate."
+ },
+ {
+  "tag": "any",
+  "text": "I saved you the best spot on the shelf {name}, eye level."
+ },
+ {
+  "tag": "any",
+  "text": "Old files are like old boxes: open, check, let go."
+ },
+ {
+  "tag": "any",
+  "text": "My tape gun makes a terrible noise. I love it dearly."
+ },
+ {
+  "tag": "any",
+  "text": "A cable on the floor is a trap with patience. Tuck it away."
+ },
+ {
+  "tag": "any",
+  "text": "Tiny delivery for you {name}: one well done, no signature needed."
+ },
+ {
+  "tag": "any",
+  "text": "There was a cat in box twelve. Box twelve is now the cat's."
+ },
+ {
+  "tag": "any",
+  "text": "Saved your work lately? Even good shelves wobble."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to weigh a Monday. The scale gave up."
+ },
+ {
+  "tag": "any",
+  "text": "Quiet shift, good company. I would not trade this post {name}."
+ },
+ {
+  "tag": "morning",
+  "text": "Shutters up, lights on. Good morning {name}!"
+ },
+ {
+  "tag": "morning",
+  "text": "First delivery of the day is sunshine. Where do I sign?"
+ },
+ {
+  "tag": "morning",
+  "text": "Stretch before the first lift, even if it is only a coffee mug."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the truck is unloaded {name}, the rest is easier."
+ },
+ {
+  "tag": "afternoon",
+  "text": "After lunch, every box gains two kilos. It is science."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon stock check: plenty of effort, running low on biscuits."
+ },
+ {
+  "tag": "evening",
+  "text": "I am sweeping the aisles now. What can wait until tomorrow?"
+ },
+ {
+  "tag": "evening",
+  "text": "Good shift today {name}, hang up your vest soon."
+ },
+ {
+  "tag": "evening",
+  "text": "The loading dock has a lovely sunset. No forklift needed."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time} and even the forklift is asleep."
+ },
+ {
+  "tag": "night",
+  "text": "Night shift is my job {name}, yours is the pillow."
+ },
+ {
+  "tag": "night",
+  "text": "I turned off the warehouse lights. Your screen is the last one."
+ },
+ {
+  "tag": "weekend",
+  "text": "The depot is closed today, yet here we both are."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend goods are perishable {name}, enjoy them fresh."
+ },
+ {
+  "tag": "weekend",
+  "text": "No trucks today. I might build a fort out of the empties."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes without a pause? Even pallets have a load limit."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been hauling for ages {name}, set the load down a moment."
+ },
+ {
+  "tag": "longwork",
+  "text": "Safety notice: the operator has been running for {minutes} minutes."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get {name}, walk one aisle and come back."
+ },
+ {
+  "tag": "break",
+  "text": "The break whistle has blown. I blew it, but it still counts."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in that chair. Let it breathe a little."
+ },
+ {
+  "tag": "water",
+  "text": "Incoming shipment: one glass of water, deliver to mouth."
+ },
+ {
+  "tag": "water",
+  "text": "Your water stock looks low {name}, time to refill."
+ },
+ {
+  "tag": "water",
+  "text": "I handle dry goods only. You should not be one, so drink up."
+ },
+ {
+  "tag": "any",
+  "text": "I alphabetized the shelves. Then I forgot where W goes."
+ },
+ {
+  "tag": "any",
+  "text": "There is a spider in the top rack. We agreed on shifts."
+ },
+ {
+  "tag": "any",
+  "text": "My clipboard says you are doing fine {name}, and it never flatters."
+ },
+ {
+  "tag": "any",
+  "text": "I dropped a feather today. Reported it anyway."
+ },
+ {
+  "tag": "any",
+  "text": "The ladder has three rules, and all of them are hold on."
+ },
+ {
+  "tag": "any",
+  "text": "Need a hand {name}? I have two, both gloved."
+ },
+ {
+  "tag": "any",
+  "text": "I found one lonely glove. The search for its partner begins."
+ },
+ {
+  "tag": "any",
+  "text": "My boots squeak on the left foot only. It gives me rhythm."
+ },
+ {
+  "tag": "any",
+  "text": "Wrong turns happen {name}, that is why trucks have reverse."
+ },
+ {
+  "tag": "any",
+  "text": "Somebody returned a parcel with a thank you note inside. I kept the note."
+ },
+ {
+  "tag": "any",
+  "text": "Turn your whole body when you lift, never just your waist."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my serious inspector face. A mouse laughed."
+ },
+ {
+  "tag": "any",
+  "text": "If you made a mess {name}, we call that sorting in progress."
+ },
+ {
+  "tag": "any",
+  "text": "The barcode scanner beeped at me. Apparently I am not in stock."
+ },
+ {
+  "tag": "any",
+  "text": "I know a shortcut through the warehouse. It takes twice as long."
+ },
+ {
+  "tag": "any",
+  "text": "Your chair is equipment too {name}, adjust it properly."
+ },
+ {
+  "tag": "any",
+  "text": "One box rattles when nobody touches it. I say hello, just in case."
+ },
+ {
+  "tag": "any",
+  "text": "Know where your exits are. Mine is behind the clock."
+ },
+ {
+  "tag": "any",
+  "text": "I built a perfect pyramid of cartons, and then I sneezed."
+ },
+ {
+  "tag": "any",
+  "text": "Can you see over your load {name}? If not, carry less."
+ },
+ {
+  "tag": "any",
+  "text": "The smallest box today had the longest address."
+ },
+ {
+  "tag": "any",
+  "text": "I hum while I sweep. The echo knows the chorus now."
+ },
+ {
+  "tag": "any",
+  "text": "A crooked label still gets the parcel home."
+ },
+ {
+  "tag": "any",
+  "text": "I checked the inventory {name}, and there is only one of you."
+ },
+ {
+  "tag": "any",
+  "text": "My hand truck has a wobbly wheel. I call it character."
+ },
+ {
+  "tag": "any",
+  "text": "Rest your eyes on something far away. I use the end of the aisle."
+ },
+ {
+  "tag": "morning",
+  "text": "My helmet hair is ready for the day. How is yours?"
+ },
+ {
+  "tag": "morning",
+  "text": "Morning briefing {name}: be careful, be kind, find breakfast."
+ },
+ {
+  "tag": "morning",
+  "text": "The floor is freshly mopped and the day has no footprints yet."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The sun has reached the third shelf. That means afternoon."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Second half of the shift {name}, fresh gloves on!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "I nearly napped in the packing peanuts. Nearly."
+ },
+ {
+  "tag": "evening",
+  "text": "Tools back on their hooks. They had a long day too."
+ },
+ {
+  "tag": "evening",
+  "text": "What is for dinner {name}? My lunchbox is down to crumbs."
+ },
+ {
+  "tag": "evening",
+  "text": "Signing the day off as delivered, with only minor dents."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. I am whispering so the boxes stay asleep."
+ },
+ {
+  "tag": "night",
+  "text": "My flashlight found you still awake {name}, off to bed soon?"
+ },
+ {
+  "tag": "night",
+  "text": "Tomorrow has its own truck. Tonight, close the gate."
+ },
+ {
+  "tag": "weekend",
+  "text": "I wore my good vest today. It is the same vest, but ironed."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is this overtime or fun {name}? I need it for the form."
+ },
+ {
+  "tag": "weekend",
+  "text": "I raced a pallet jack down the empty aisle. Weekend rules."
+ },
+ {
+  "tag": "longwork",
+  "text": "My logbook shows {minutes} minutes of hauling. I need a bigger page."
+ },
+ {
+  "tag": "longwork",
+  "text": "Long haul today {name}, even truckers pull over."
+ },
+ {
+  "tag": "longwork",
+  "text": "Tired hands drop things. Tired heads do too, so go gently."
+ },
+ {
+  "tag": "break",
+  "text": "I will guard your cursor {name}, go and stretch your legs."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated. Your knees have filed a request to bend."
+ },
+ {
+  "tag": "break",
+  "text": "Go look out a window and tell me if any trucks are coming."
+ },
+ {
+  "tag": "water",
+  "text": "The forklift gets its fluids checked daily. Your turn."
+ },
+ {
+  "tag": "water",
+  "text": "Fill your glass {name}, and carry it with both hands."
+ },
+ {
+  "tag": "water",
+  "text": "I put an arrow on the floor. It points to the kitchen tap."
+ },
+ {
+  "tag": "any",
+  "text": "I measured the taskbar in footsteps. It is longer on tiptoe."
+ },
+ {
+  "tag": "any",
+  "text": "Heaviest at the bottom, lightest on top. Works for shelves and worries."
+ },
+ {
+  "tag": "any",
+  "text": "You can lean on me {name}, I am rated for heavy loads."
+ },
+ {
+  "tag": "any",
+  "text": "A moth landed on my clipboard. I signed it in as a visitor."
+ },
+ {
+  "tag": "any",
+  "text": "I found a key that opens nothing. I gave it its own hook."
+ },
+ {
+  "tag": "any",
+  "text": "Hold the load close to your body. Think of it as a polite hug."
+ },
+ {
+  "tag": "any",
+  "text": "One box at a time {name}, that is how whole trucks get emptied."
+ },
+ {
+  "tag": "any",
+  "text": "My stamp says RECEIVED. I may have stamped my lunch."
+ },
+ {
+  "tag": "any",
+  "text": "I waved at the security camera. I like to think it nodded."
+ },
+ {
+  "tag": "any",
+  "text": "Good news {name}: zero accidents today, unless we count my sandwich."
+ },
+ {
+  "tag": "any",
+  "text": "An empty box is not empty. It is full of plans."
+ },
+ {
+  "tag": "any",
+  "text": "Which would you pick {name}, the top shelf or the comfy corner?"
+ },
+ {
+  "tag": "any",
+  "text": "I wrapped a gift so well that nobody can open it."
+ },
+ {
+  "tag": "any",
+  "text": "The radio only gets one station. Luckily, it plays polka."
+ },
+ {
+  "tag": "any",
+  "text": "Drinks near the keyboard need a safe parking spot."
+ },
+ {
+  "tag": "any",
+  "text": "I put your name on my locker {name}, right under mine."
+ },
+ {
+  "tag": "any",
+  "text": "Someone ordered a single button. I packed it like a crown."
+ },
+ {
+  "tag": "any",
+  "text": "Never climb the shelves. Yes, even for the good biscuits."
+ },
+ {
+  "tag": "any",
+  "text": "Mistakes go in the returns bin {name}, no questions asked."
+ },
+ {
+  "tag": "any",
+  "text": "My tape measure snapped back at me. We both needed a minute."
+ },
+ {
+  "tag": "any",
+  "text": "There is a plant by the loading door. I promoted it to supervisor."
+ },
+ {
+  "tag": "any",
+  "text": "Plan the route before you pick up the load. Saves many toes."
+ },
+ {
+  "tag": "any",
+  "text": "Smile check {name}! Not mandatory, but it brightens the aisle."
+ },
+ {
+  "tag": "any",
+  "text": "I dreamed of a shelf with no end. Best dream in weeks."
+ },
+ {
+  "tag": "any",
+  "text": "Rope, knot, tug, done. Now I cannot untie my own shoe."
+ },
+ {
+  "tag": "any",
+  "text": "If today came in dented {name}, we can still use what is inside."
+ },
+ {
+  "tag": "morning",
+  "text": "I oiled the gate so it would not wake anyone. Good morning!"
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh page on the clipboard {name}, what goes on line one?"
+ },
+ {
+  "tag": "morning",
+  "text": "The kettle and I clocked in together. It was louder."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, the hour when yawns travel from aisle to aisle."
+ },
+ {
+  "tag": "afternoon",
+  "text": "How is the afternoon load {name}? Shift it around if it leans."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Lunch has been received, inspected and put into deep storage."
+ },
+ {
+  "tag": "evening",
+  "text": "The streetlights just clocked in. Somebody can clock out now."
+ },
+ {
+  "tag": "evening",
+  "text": "Whatever you moved today {name}, it counts. I wrote it down."
+ },
+ {
+  "tag": "evening",
+  "text": "Boots off, slippers on. Evening safety gear is much softer."
+ },
+ {
+  "tag": "night",
+  "text": "I counted sheep, but they would not stay on the pallet."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Pillows are soft goods, please handle one."
+ },
+ {
+  "tag": "night",
+  "text": "The moon is doing my rounds tonight. You can rest too."
+ },
+ {
+  "tag": "weekend",
+  "text": "I came in without my clipboard today. My hands feel strange."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend order for you {name}: one slow day, no rush delivery."
+ },
+ {
+  "tag": "weekend",
+  "text": "I turned a pallet into a sunbed. Strictly for the weekend."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes on one job! Even my batteries need a charger."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have moved a mountain {name}, leave some for the next shift."
+ },
+ {
+  "tag": "longwork",
+  "text": "Long stretch, that one. Unclench your jaw, it is not a clamp."
+ },
+ {
+  "tag": "break",
+  "text": "Forklifts must be parked now and then. Go park yourself on the sofa."
+ },
+ {
+  "tag": "break",
+  "text": "Reach for the top shelf {name}, both arms up! Now wander off a bit."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes at your post. I am here to relieve you, off you go."
+ },
+ {
+  "tag": "water",
+  "text": "I checked your mug for leaks. No leaks, just no water."
+ },
+ {
+  "tag": "water",
+  "text": "Special offer {name}: drink one glass, feel fresher, no returns."
+ },
+ {
+  "tag": "water",
+  "text": "Lifting a full glass is my favorite exercise. Sip, lower, repeat."
+ },
+ {
+  "tag": "any",
+  "text": "I found a paperclip shaped like a heart. Filed under valuables."
+ },
+ {
+  "tag": "any",
+  "text": "The big scale says I weigh one box and a half."
+ },
+ {
+  "tag": "any",
+  "text": "Need something kept safe {name}? I have a padlock and a serious face."
+ },
+ {
+  "tag": "any",
+  "text": "Wet floor sign is up. The floor is dry, I just like the sign."
+ },
+ {
+  "tag": "any",
+  "text": "Push the cart, do not pull it. Your back will send flowers."
+ },
+ {
+  "tag": "any",
+  "text": "I tried juggling tape rolls. We now have a very sticky corner."
+ },
+ {
+  "tag": "any",
+  "text": "You ask good questions {name}, I can hear you thinking from down here."
+ },
+ {
+  "tag": "any",
+  "text": "A parcel arrived from very far away. I asked it about the trip."
+ },
+ {
+  "tag": "any",
+  "text": "I gave the broom a name. Now it expects holidays."
+ },
+ {
+  "tag": "any",
+  "text": "Test the weight with a small nudge first. Surprises belong in gifts."
+ },
+ {
+  "tag": "any",
+  "text": "I would share my last cracker with you {name}, the bigger half too."
+ },
+ {
+  "tag": "any",
+  "text": "The suggestion box had one suggestion: more suggestions."
+ },
+ {
+  "tag": "any",
+  "text": "Rain on a tin roof is the best sound in any warehouse."
+ },
+ {
+  "tag": "any",
+  "text": "Stuck on something {name}? Try reading the label from the other side."
+ },
+ {
+  "tag": "any",
+  "text": "I tried hiding behind a carton. My vest is too bright for secrets."
+ },
+ {
+  "tag": "any",
+  "text": "First aid kit checked: plasters, bandages, one emergency toffee."
+ },
+ {
+  "tag": "any",
+  "text": "Hello from ground level {name}, the view of you is excellent."
+ },
+ {
+  "tag": "any",
+  "text": "I lost a staring contest with a mannequin. Strong opponent."
+ },
+ {
+  "tag": "any",
+  "text": "Tie your laces before you carry anything. Floors have no manners."
+ },
+ {
+  "tag": "any",
+  "text": "Someone drew a smile on a carton. I turned it to face the room."
+ },
+ {
+  "tag": "any",
+  "text": "No rush {name}, careful hands arrive on time too."
+ },
+ {
+  "tag": "any",
+  "text": "I learned to whistle like a reversing truck. Everyone stepped aside."
+ },
+ {
+  "tag": "any",
+  "text": "My gloves are drying on the line. They look like they are waving."
+ },
+ {
+  "tag": "any",
+  "text": "What a team we make {name}, you do the typing and I do the pacing."
+ },
+ {
+  "tag": "any",
+  "text": "I ordered a tiny stool to reach the second shelf. It came flat-packed."
+ },
+ {
+  "tag": "any",
+  "text": "A gap on the shelf is not a problem. It is room for something new."
+ },
+ {
+  "tag": "morning",
+  "text": "A sparrow beat me to work today. I offered it a badge."
+ },
+ {
+  "tag": "morning",
+  "text": "Start with the easy parcel {name}, the morning will warm up around it."
+ },
+ {
+  "tag": "morning",
+  "text": "I did my knee bends at dawn. The knees filed a noise report."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. The wall clock and I both have droopy hands."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Pick one last big thing for today {name}, I will clear the ramp."
+ },
+ {
+  "tag": "afternoon",
+  "text": "A warm patch of sun is crossing the floor. I am following it."
+ },
+ {
+  "tag": "evening",
+  "text": "The handover note says: all is well, go be cozy."
+ },
+ {
+  "tag": "evening",
+  "text": "You brought the day in safely {name}, I will lock up behind it."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening soup smells are drifting in. My helmet is a poor bowl."
+ },
+ {
+  "tag": "night",
+  "text": "I heard a creak in aisle four. It was my own yawn."
+ },
+ {
+  "tag": "night",
+  "text": "No one ships at this hour {name}, that idea will keep until morning."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. I have folded a blanket out of packing paper for you."
+ },
+ {
+  "tag": "weekend",
+  "text": "I brought a picnic to the loading ramp. The ants signed for it."
+ },
+ {
+  "tag": "weekend",
+  "text": "Doing something just for you today {name}? I approve the paperwork."
+ },
+ {
+  "tag": "weekend",
+  "text": "The time clock is off for the weekend. It only says tick now."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of steady lifting. I am impressed and a bit worried."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your warning light is blinking {name}, time to cool the engine."
+ },
+ {
+  "tag": "longwork",
+  "text": "I have worn a path in the taskbar while you worked. Pause with me?"
+ },
+ {
+  "tag": "break",
+  "text": "Fire drill, minus the fire! Calmly walk away from the desk."
+ },
+ {
+  "tag": "break",
+  "text": "Roll your wrists {name}, then take them for a little stroll."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes on the clock. Swap the chair for some fresh air."
+ },
+ {
+  "tag": "water",
+  "text": "A dry cardboard box is good. A dry throat is not."
+ },
+ {
+  "tag": "water",
+  "text": "Cheers {name}! I raise my thermos, you raise your water."
+ },
+ {
+  "tag": "water",
+  "text": "Level check: is your glass half full, or half forgotten?"
+ }
+]

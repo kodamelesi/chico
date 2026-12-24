@@ -38,6 +38,13 @@ type
     FPersonality: string;
     FCategory: string;
     FTags: string;
+    FLocalName, FLocalCategory, FLocalTags: string;
+    FLocalLines: TArray<string>;
+    FLocalReminders: array[TReminderKind] of string;
+    function GetName: string;
+    function GetCategory: string;
+    function GetTags: string;
+    function GetLines: TArray<string>;
     function GetReminder(AKind: TReminderKind): string;
   public
     /// Reads AFolder\pet.ini. Raises ECharacterPack when the pack is unusable.
@@ -46,13 +53,15 @@ type
     /// The animation for AKind, or idle when the pack does not define it.
     function Animation(AKind: TAnimKind): TAnimDef;
     property Id: string read FId;
-    property Name: string read FName;
+    /// Name, Category, Tags, Lines and Reminders are in the language of
+    /// PackLanguage where pet.ini has them in it, else as first written.
+    property Name: string read GetName;
     /// The group the character is listed under, as written in pet.ini;
     /// empty when it names none.
-    property Category: string read FCategory;
+    property Category: string read GetCategory;
     /// Extra words the character is found by when searching, as written
     /// in pet.ini (tags=).
-    property Tags: string read FTags;
+    property Tags: string read GetTags;
     property SheetFile: string read FSheetFile;
     property FrameWidth: Integer read FFrameWidth;
     property FrameHeight: Integer read FFrameHeight;
@@ -63,7 +72,7 @@ type
     property WalkSpeed: Double read FWalkSpeed;
     /// Empty rows below the feet in a frame, in sheet pixels.
     property FootOffset: Integer read FFootOffset;
-    property Lines: TArray<string> read FLines;
+    property Lines: TArray<string> read GetLines;
     /// A few sentences on who the character is, for lines written by
     /// Claude. Empty when pet.ini gives none.
     property Personality: string read FPersonality;
@@ -88,6 +97,13 @@ type
     property Items[AIndex: Integer]: TCharacterPack read GetItem; default;
     property Errors: TStringList read FErrors;
   end;
+
+var
+  /// Empty for the language a pet.ini is first written in (Turkish for the
+  /// characters that ship), or a code such as 'en': a pack is then read
+  /// from its name.en=, category.en= and tags.en= entries and its
+  /// [lines.en] and [reminders.en] sections.
+  PackLanguage: string;
 
 /// The choices of a category selector: AAll, every category in use in
 /// alphabetical order, and AOther when some characters name no category.
@@ -260,6 +276,18 @@ begin
 
     FPersonality := Trim(Ini.ReadString('personality', 'description', ''));
 
+    // The same in a second language, read once so switching costs nothing.
+    FLocalName := Trim(Ini.ReadString('pet', 'name.en', ''));
+    FLocalCategory := Trim(Ini.ReadString('pet', 'category.en', ''));
+    FLocalTags := Trim(Ini.ReadString('pet', 'tags.en', ''));
+    Values.Clear;
+    Ini.ReadSectionValues('lines.en', Values);
+    for I := 0 to Values.Count - 1 do
+      if Trim(Values.ValueFromIndex[I]) <> '' then
+        FLocalLines := FLocalLines + [Trim(Values.ValueFromIndex[I])];
+    for Reminder := Low(TReminderKind) to High(TReminderKind) do
+      FLocalReminders[Reminder] := Trim(Ini.ReadString('reminders.en', ReminderNames[Reminder], ''));
+
     for Reminder := Low(TReminderKind) to High(TReminderKind) do
       FReminders[Reminder] := Trim(Ini.ReadString('reminders', ReminderNames[Reminder], ''));
   finally
@@ -294,7 +322,45 @@ end;
 
 function TCharacterPack.GetReminder(AKind: TReminderKind): string;
 begin
+  if (PackLanguage = 'en') and (FLocalReminders[AKind] <> '') then
+    Exit(FLocalReminders[AKind]);
+  // A pack translated in part keeps the application's own wording for
+  // the rest, not a reminder in the other language.
+  if (PackLanguage = 'en') and (Length(FLocalLines) > 0) then
+    Exit('');
   Result := FReminders[AKind];
+end;
+
+function TCharacterPack.GetName: string;
+begin
+  if (PackLanguage = 'en') and (FLocalName <> '') then
+    Result := FLocalName
+  else
+    Result := FName;
+end;
+
+function TCharacterPack.GetCategory: string;
+begin
+  if (PackLanguage = 'en') and (FLocalCategory <> '') then
+    Result := FLocalCategory
+  else
+    Result := FCategory;
+end;
+
+function TCharacterPack.GetTags: string;
+begin
+  if (PackLanguage = 'en') and (FLocalTags <> '') then
+    Result := FLocalTags
+  else
+    Result := FTags;
+end;
+
+function TCharacterPack.GetLines: TArray<string>;
+begin
+  if (PackLanguage = 'en') and (Length(FLocalLines) > 0) then
+    Result := FLocalLines
+  else
+    Result := FLines;
 end;
 
 { TCharacterCatalog }

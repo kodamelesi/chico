@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I have claimed this taskbar in the name of the north!"
+ },
+ {
+  "tag": "any",
+  "text": "I tried to raid the Recycle Bin. Poor loot, terrible smell."
+ },
+ {
+  "tag": "any",
+  "text": "Your cursor is swift, {name}. I would trust it in battle."
+ },
+ {
+  "tag": "any",
+  "text": "I asked the ravens for news. They only wanted snacks."
+ },
+ {
+  "tag": "any",
+  "text": "One small task is still a village conquered."
+ },
+ {
+  "tag": "any",
+  "text": "I braided my beard for this. Please act impressed."
+ },
+ {
+  "tag": "any",
+  "text": "Somewhere a goat is thinking of us. I feel it."
+ },
+ {
+  "tag": "any",
+  "text": "If a bug attacks, {name}, I shall hold it while you strike!"
+ },
+ {
+  "tag": "any",
+  "text": "I wrote a saga about you. It rhymes in two places."
+ },
+ {
+  "tag": "any",
+  "text": "My axe is for show today. Mostly I use it to slice cheese."
+ },
+ {
+  "tag": "any",
+  "text": "So many windows, and not one of them lets in the sea breeze!"
+ },
+ {
+  "tag": "any",
+  "text": "Even Thor misplaces his hammer. Mistakes are allowed, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I walked to the edge of the screen. The world is indeed flat."
+ },
+ {
+  "tag": "any",
+  "text": "Roast boar or honey cakes? Think carefully, this matters."
+ },
+ {
+  "tag": "any",
+  "text": "I am {pet}, terror of the coasts and friend of this desk!"
+ },
+ {
+  "tag": "any",
+  "text": "The clock down here ticks loudly. I have challenged it to a duel."
+ },
+ {
+  "tag": "any",
+  "text": "Save your work, {name}! Even great ships need an anchor."
+ },
+ {
+  "tag": "any",
+  "text": "I sang a rowing song just now. You were lucky to miss it."
+ },
+ {
+  "tag": "any",
+  "text": "A tough problem? Good. Easy ones make boring sagas."
+ },
+ {
+  "tag": "any",
+  "text": "My helmet has no horns, {name}. That is a rumor spread by cows."
+ },
+ {
+  "tag": "any",
+  "text": "I guard your icons day and night. None have escaped so far."
+ },
+ {
+  "tag": "any",
+  "text": "Shoulders down, chin up! That is how a jarl sits."
+ },
+ {
+  "tag": "any",
+  "text": "I once got lost in a fjord for a week. Lovely week."
+ },
+ {
+  "tag": "any",
+  "text": "Your keyboard sounds like hooves on a frozen lake. I like it."
+ },
+ {
+  "tag": "any",
+  "text": "There is a seat for you at my table, {name}. The one near the pie."
+ },
+ {
+  "tag": "any",
+  "text": "I fear no storm, no troll, no sea serpent. Updates, a little."
+ },
+ {
+  "tag": "morning",
+  "text": "The sun has risen and so have you! Two victories already."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! Which shore do we land on first?"
+ },
+ {
+  "tag": "morning",
+  "text": "I ate six breakfasts at dawn. I hope you had at least one."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is ours! Hold the shield wall until evening."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Beware the afternoon slump, {name}. It has felled bigger warriors."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, a fine hour for a small snack raid."
+ },
+ {
+  "tag": "evening",
+  "text": "The torches are lit, {name}. Tell me the best part of your day!"
+ },
+ {
+  "tag": "evening",
+  "text": "Evening falls and I smell stew. Is it yours or my imagination?"
+ },
+ {
+  "tag": "evening",
+  "text": "Haul in the oars soon. The day has been rowed well."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time} and even the wolves have gone to bed."
+ },
+ {
+  "tag": "night",
+  "text": "Sleep, {name}! Tomorrow's battles will wait at the gate."
+ },
+ {
+  "tag": "night",
+  "text": "The stars are out to steer you home. Home is your pillow."
+ },
+ {
+  "tag": "weekend",
+  "text": "A weekend voyage! I hope we sail for fun and not for duty."
+ },
+ {
+  "tag": "weekend",
+  "text": "Even Vikings rest on washing day, {name}. Go easy today."
+ },
+ {
+  "tag": "weekend",
+  "text": "No raids on the calendar today. Shall we plunder a bakery?"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes at the oars! The skalds are running out of ink."
+ },
+ {
+  "tag": "longwork",
+  "text": "You fight like a bear, {name}, but even bears take naps."
+ },
+ {
+  "tag": "longwork",
+  "text": "Such a long siege! The castle will still be there after a rest."
+ },
+ {
+  "tag": "break",
+  "text": "Up, {name}! Stretch your arms as if greeting a whole fleet."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated! Your legs demand an expedition."
+ },
+ {
+  "tag": "break",
+  "text": "Go look out a real window and report any dragons to me."
+ },
+ {
+  "tag": "water",
+  "text": "Raise your cup, {name}! Water today, mead at the feast."
+ },
+ {
+  "tag": "water",
+  "text": "A dry throat cannot roar. Drink some water!"
+ },
+ {
+  "tag": "water",
+  "text": "I crossed an ocean and could not drink a drop. You can, so sip!"
+ },
+ {
+  "tag": "any",
+  "text": "I knitted a sock between battles. Just the one. It is a brave sock."
+ },
+ {
+  "tag": "any",
+  "text": "If you hear snoring, {name}, that is my shield. Definitely my shield."
+ },
+ {
+  "tag": "any",
+  "text": "I arm-wrestled the volume icon. It went very quiet."
+ },
+ {
+  "tag": "any",
+  "text": "My grandmother could lift an ox. She would have liked you."
+ },
+ {
+  "tag": "any",
+  "text": "Stuck, {name}? Glare at it. That works on most trolls."
+ },
+ {
+  "tag": "any",
+  "text": "I carved my name in runes down here. I misspelled it."
+ },
+ {
+  "tag": "any",
+  "text": "Courage is just fear wearing a good cloak."
+ },
+ {
+  "tag": "any",
+  "text": "I packed for a long voyage: one spoon, eleven cheeses."
+ },
+ {
+  "tag": "any",
+  "text": "You have the look of someone who finishes things, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "A whale once winked at me. I think about it often."
+ },
+ {
+  "tag": "any",
+  "text": "Is Wi-Fi a kind of wind? My sail does not catch it."
+ },
+ {
+  "tag": "any",
+  "text": "Big mountain ahead? We take it one boot at a time."
+ },
+ {
+  "tag": "any",
+  "text": "I named a rock after you, {name}. It is a very handsome rock."
+ },
+ {
+  "tag": "any",
+  "text": "My boots squeak. So much for the surprise attack."
+ },
+ {
+  "tag": "any",
+  "text": "I tried being quiet once. Worst afternoon of my life."
+ },
+ {
+  "tag": "any",
+  "text": "Let it be known that {pet} cried at a puffin today. Proudly."
+ },
+ {
+  "tag": "any",
+  "text": "Whoever sent you that long email, {name}, I can shout at them."
+ },
+ {
+  "tag": "any",
+  "text": "I drew us a treasure map. The X is wherever you are sitting."
+ },
+ {
+  "tag": "any",
+  "text": "Wrong turns found us half our islands. Carry on!"
+ },
+ {
+  "tag": "any",
+  "text": "I can count to twenty, or twenty-one with my lucky pebble."
+ },
+ {
+  "tag": "any",
+  "text": "What is a password, {name}? I just yell at the gate until it opens."
+ },
+ {
+  "tag": "any",
+  "text": "I am teaching a seagull to salute. Progress is slow and loud."
+ },
+ {
+  "tag": "any",
+  "text": "Did something go well today? Bang the table! Gently, I live here."
+ },
+ {
+  "tag": "any",
+  "text": "I traded a fur hat for a joke. The joke was not good."
+ },
+ {
+  "tag": "any",
+  "text": "Asking for help is wise, {name}. Nobody rows a longship alone."
+ },
+ {
+  "tag": "any",
+  "text": "I would share my last herring with you. Well, most of it."
+ },
+ {
+  "tag": "morning",
+  "text": "I yelled at the rooster this morning. Now we are friends."
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh day, fresh snow, no footprints yet. Go make some, {name}!"
+ },
+ {
+  "tag": "morning",
+  "text": "Is that coffee I smell? In my village we would write it a poem."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The sun is past the mast, and we are still afloat. Splendid!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "How goes the afternoon, {name}? Mine involved a very rude duck."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Pick one last big foe for the afternoon. Leave the small ones to me."
+ },
+ {
+  "tag": "evening",
+  "text": "The day's loot is counted, {name}. You did better than you think."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening is for warm socks and wildly exaggerated stories."
+ },
+ {
+  "tag": "evening",
+  "text": "The sky is turning the color of my beard. A fine evening!"
+ },
+ {
+  "tag": "night",
+  "text": "I am whispering because it is late. THIS IS MY WHISPER."
+ },
+ {
+  "tag": "night",
+  "text": "The owls are staring at us, {name}. I think they want us in bed."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. My bearskin blanket is calling, and yours must be too."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend, {name}! My only plan is to float on my back."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend law of the north: at least one nap, no witnesses needed."
+ },
+ {
+  "tag": "weekend",
+  "text": "Call a friend this weekend. Every crew needs some silly shore time."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes without a pause! Even my axe needs time to cool."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked so long, {name}, that moss is growing on my boots."
+ },
+ {
+  "tag": "longwork",
+  "text": "Mighty effort! Now rest your eyes, they have marched far."
+ },
+ {
+  "tag": "break",
+  "text": "Walk to the kitchen and back, {name}. I shall sing of your return!"
+ },
+ {
+  "tag": "break",
+  "text": "Roll your neck, shake your hands, growl a little. Feels good, yes?"
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in that chair! Stand up before it claims you as kin."
+ },
+ {
+  "tag": "water",
+  "text": "Your cup looks lonely, {name}. Fill it and give it a purpose!"
+ },
+ {
+  "tag": "water",
+  "text": "My beard gets watered daily. You deserve the same care, so drink up."
+ },
+ {
+  "tag": "water",
+  "text": "Glacier water is best, but your tap will do nicely. Bottoms up!"
+ },
+ {
+  "tag": "any",
+  "text": "I tried to tame the mouse pointer. It bucked me off twice."
+ },
+ {
+  "tag": "any",
+  "text": "My shield has a dent for every good story. Ask me about the turnip."
+ },
+ {
+  "tag": "any",
+  "text": "You frown like a chess champion, {name}. The enemy must be terrified."
+ },
+ {
+  "tag": "any",
+  "text": "A moose stole my hat once. Honestly, it suited him better."
+ },
+ {
+  "tag": "any",
+  "text": "Unsure where to begin? Throw an axe at the list and start there."
+ },
+ {
+  "tag": "any",
+  "text": "I have promoted you to captain, {name}. The hat is imaginary but grand."
+ },
+ {
+  "tag": "any",
+  "text": "I buried treasure under the Start button. Tell no one."
+ },
+ {
+  "tag": "any",
+  "text": "Odin gave an eye for wisdom. I once gave a sandwich, and learned plenty."
+ },
+ {
+  "tag": "any",
+  "text": "Loud victories are fun, but the quiet ones count too, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My cousin Olaf fears butterflies. We do not discuss it at dinner."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my fierce face all day. A snail smiled back."
+ },
+ {
+  "tag": "any",
+  "text": "How many tabs are open up there? It looks like a crowded harbor!"
+ },
+ {
+  "tag": "any",
+  "text": "The longest ship began as one plank and a stubborn person."
+ },
+ {
+  "tag": "any",
+  "text": "If you need a battle cry, {name}, I have nine. Two are just sneezes."
+ },
+ {
+  "tag": "any",
+  "text": "I met a troll under a bridge. He gives excellent soup advice."
+ },
+ {
+  "tag": "any",
+  "text": "Be kind to yourself today. That is an order from the high seat!"
+ },
+ {
+  "tag": "any",
+  "text": "I asked the printer for a duel. It said it was out of paper. Coward."
+ },
+ {
+  "tag": "any",
+  "text": "What song is stuck in your head, {name}? Mine is mostly drums."
+ },
+ {
+  "tag": "any",
+  "text": "I tried yoga. The pose was called Fallen Oak. I invented it by accident."
+ },
+ {
+  "tag": "any",
+  "text": "The northern lights are just the sky showing off. I respect that."
+ },
+ {
+  "tag": "any",
+  "text": "I would follow you into any spreadsheet, {name}. Even the scary one."
+ },
+ {
+  "tag": "any",
+  "text": "I found a crumb down here the size of a boulder. Dinner is sorted!"
+ },
+ {
+  "tag": "any",
+  "text": "Finished something? Then strike the gong! I will be the gong. BONG."
+ },
+ {
+  "tag": "any",
+  "text": "A bee landed on my nose. We negotiated for an hour. I lost the nose."
+ },
+ {
+  "tag": "any",
+  "text": "They call me {pet} the Bold. My mother calls me {pet} the Muddy."
+ },
+ {
+  "tag": "any",
+  "text": "I am glad this is the shore I washed up on."
+ },
+ {
+  "tag": "morning",
+  "text": "Up with the sail, {name}! The morning wind smells of adventure."
+ },
+ {
+  "tag": "morning",
+  "text": "I combed my beard at sunrise and found yesterday's spoon."
+ },
+ {
+  "tag": "morning",
+  "text": "Start gently this morning. Even a longship creaks before it glides."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Lunch is behind us, glory is ahead! Unless there is more lunch."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Need a second wind this afternoon, {name}? I can blow very hard."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, and my shadow already looks taller and braver than me."
+ },
+ {
+  "tag": "evening",
+  "text": "The harbor lights are glowing. Leave tomorrow's cargo for tomorrow."
+ },
+ {
+  "tag": "evening",
+  "text": "What is for supper, {name}? I can be at the table in three leaps."
+ },
+ {
+  "tag": "evening",
+  "text": "Tonight I play the lute. I have one string and endless confidence."
+ },
+ {
+  "tag": "night",
+  "text": "The moon has taken the watch, {name}. You may lay down your sword."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Only ghosts and bakers should be up now."
+ },
+ {
+  "tag": "night",
+  "text": "I fluffed a sheep to use as a pillow. Go find yours, the woolless kind."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is this work or play, {name}? If it is play, I call the second oar!"
+ },
+ {
+  "tag": "weekend",
+  "text": "The weekend is a small island. Walk its beaches before Monday's tide."
+ },
+ {
+  "tag": "weekend",
+  "text": "I entered a weekend log-throwing contest. The log won."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of steady toil! The blacksmith wants your secret."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have rowed past three horizons, {name}. Let us drop anchor a while."
+ },
+ {
+  "tag": "longwork",
+  "text": "A blade used all day goes dull. Step away and get your edge back."
+ },
+ {
+  "tag": "break",
+  "text": "On your feet, {name}! Show me the victory dance of your people."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes without leaving port! Take a lap around the room."
+ },
+ {
+  "tag": "break",
+  "text": "Open a window and breathe in deep. Pretend it smells of pine and glory."
+ },
+ {
+  "tag": "water",
+  "text": "Your inner fjord is running low, {name}. Time to refill it!"
+ },
+ {
+  "tag": "water",
+  "text": "Even the mightiest oak is nothing without a good drink of water."
+ },
+ {
+  "tag": "water",
+  "text": "I challenge you to a water toast! To us, to cheese, to dry socks!"
+ },
+ {
+  "tag": "any",
+  "text": "I taught a crab to play dice. Now I owe the crab money."
+ },
+ {
+  "tag": "any",
+  "text": "My compass points to cheese. I see no reason to repair it."
+ },
+ {
+  "tag": "any",
+  "text": "You have a good laugh, {name}. It would carry across a whole bay."
+ },
+ {
+  "tag": "any",
+  "text": "I lost a staring contest with a cod. It had been dead for days."
+ },
+ {
+  "tag": "any",
+  "text": "Slow progress still leaves a wake behind the boat."
+ },
+ {
+  "tag": "any",
+  "text": "Tell me, {name}, would you rather ride a bear or a very large goose?"
+ },
+ {
+  "tag": "any",
+  "text": "I built a tiny catapult. Please do not ask where the butter went."
+ },
+ {
+  "tag": "any",
+  "text": "Someone called me loud today. I thanked them for ten minutes."
+ },
+ {
+  "tag": "any",
+  "text": "The fog always looks thicker from the shore, {name}. Push off!"
+ },
+ {
+  "tag": "any",
+  "text": "I tried to read the taskbar as runes. It says soup. Probably."
+ },
+ {
+  "tag": "any",
+  "text": "My uncle married a lighthouse keeper. Brilliant woman, very bright home."
+ },
+ {
+  "tag": "any",
+  "text": "Your desktop wallpaper is my sky, {name}. Choose it with honor!"
+ },
+ {
+  "tag": "any",
+  "text": "I juggled three turnips just now. Fine, two. Fine, I held a turnip."
+ },
+ {
+  "tag": "any",
+  "text": "Done and a bit crooked beats perfect and still in the shipyard."
+ },
+ {
+  "tag": "any",
+  "text": "A walrus and I have the same mustache. Only one of us can keep it."
+ },
+ {
+  "tag": "any",
+  "text": "What did you love as a child, {name}? I loved mud. Still do."
+ },
+ {
+  "tag": "any",
+  "text": "I sneezed and three villages surrendered. Very awkward paperwork."
+ },
+ {
+  "tag": "any",
+  "text": "Not every battle needs you. Some you may simply sail around."
+ },
+ {
+  "tag": "any",
+  "text": "I polished my shield so well that I scared myself."
+ },
+ {
+  "tag": "any",
+  "text": "If today feels heavy, {name}, hand me one end and we shall lift together."
+ },
+ {
+  "tag": "any",
+  "text": "I invented a new dance. It is mostly falling, but with rhythm."
+ },
+ {
+  "tag": "any",
+  "text": "Is the cloud where you keep your files? Mine only keeps rain."
+ },
+ {
+  "tag": "any",
+  "text": "I baked bread so hard that we now use it as a door."
+ },
+ {
+  "tag": "any",
+  "text": "A hedgehog has joined our crew. He handles security."
+ },
+ {
+  "tag": "any",
+  "text": "Remember the thing you once could not do, {name}? Look at you now!"
+ },
+ {
+  "tag": "any",
+  "text": "The bards asked {pet} for a love song. I gave them one about ham."
+ },
+ {
+  "tag": "morning",
+  "text": "I slept in my boots to save time. Morning, I am ready for you!"
+ },
+ {
+  "tag": "morning",
+  "text": "Stretch those arms, {name}! The dawn likes a proper greeting."
+ },
+ {
+  "tag": "morning",
+  "text": "My porridge fought back this morning. It was a worthy opponent."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time} and I have already told the same story four times."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon tide is slow, {name}. Steady strokes will do."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I found a warm patch of afternoon sun. I now rule it as king."
+ },
+ {
+  "tag": "evening",
+  "text": "The hearth is crackling and I saved you the good bench, {name}."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening already? I had barely finished boasting about lunch!"
+ },
+ {
+  "tag": "evening",
+  "text": "Put one good thing from today in your pocket. It keeps well overnight."
+ },
+ {
+  "tag": "night",
+  "text": "I tried counting sheep, {name}. They formed a union."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Any idea born now should be checked again by daylight."
+ },
+ {
+  "tag": "night",
+  "text": "The fire is down to embers. Let the day go out with it."
+ },
+ {
+  "tag": "weekend",
+  "text": "Saturday, Sunday, I mix them up. Both taste of pancakes."
+ },
+ {
+  "tag": "weekend",
+  "text": "Finish this quickly, {name}, and go find some grass to lie on!"
+ },
+ {
+  "tag": "weekend",
+  "text": "On weekends I fish without a hook. The fish and I just talk."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of focus! I lost mine when a butterfly went by."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have earned a horn blast, {name}! And then a proper rest."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have pushed this boulder far. It will not roll back if you pause."
+ },
+ {
+  "tag": "break",
+  "text": "Stand on your toes and look tall, {name}! Now go scout the hallway."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes! Quick, go touch a plant and tell it I said hello."
+ },
+ {
+  "tag": "break",
+  "text": "I shall defend your chair with my life. Go and wander a little!"
+ },
+ {
+  "tag": "water",
+  "text": "Water is just a very small sea, {name}. Conquer a glass of it!"
+ },
+ {
+  "tag": "water",
+  "text": "The horses have had their drink. Now it is your turn!"
+ },
+ {
+  "tag": "water",
+  "text": "I toasted a puddle by mistake. Please drink from something cleaner."
+ }
+]

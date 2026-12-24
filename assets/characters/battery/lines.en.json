@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I walked the whole taskbar and only used one percent."
+ },
+ {
+  "tag": "any",
+  "text": "You bring the ideas, {name}, I will bring the volts."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to nap once. I just sat there glowing."
+ },
+ {
+  "tag": "any",
+  "text": "The clock down here ticks nicely. We are thinking of starting a band."
+ },
+ {
+  "tag": "any",
+  "text": "My minus side says hello too. It is just shy."
+ },
+ {
+  "tag": "any",
+  "text": "Small steps still count as current, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I met a wall socket once. Very magnetic personality."
+ },
+ {
+  "tag": "any",
+  "text": "If you need a cheerleader, I come with batteries included."
+ },
+ {
+  "tag": "any",
+  "text": "Is that a new window? I love what you did with the place."
+ },
+ {
+  "tag": "any",
+  "text": "I am rechargeable, so I get to like you again every day."
+ },
+ {
+  "tag": "any",
+  "text": "Good news, {name}: your spark is showing."
+ },
+ {
+  "tag": "any",
+  "text": "I raced your cursor today. It cheats."
+ },
+ {
+  "tag": "any",
+  "text": "Do TV remotes dream of me? I like to think so."
+ },
+ {
+  "tag": "any",
+  "text": "It is {time} and I am still full of beans. Electric beans."
+ },
+ {
+  "tag": "any",
+  "text": "One deep breath, {name}. That is worth at least two percent."
+ },
+ {
+  "tag": "any",
+  "text": "My hobby is standing next to icons and looking important."
+ },
+ {
+  "tag": "any",
+  "text": "A solar panel is just a battery's sunny aunt."
+ },
+ {
+  "tag": "any",
+  "text": "Stuck on something? Try switching it off and on. Works on moods too."
+ },
+ {
+  "tag": "any",
+  "text": "I saved you a little bit of my charge, {name}. It is the warm bit."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} reporting for duty, all bars lit!"
+ },
+ {
+  "tag": "any",
+  "text": "I hummed a tune all day. It turned out to be the fan."
+ },
+ {
+  "tag": "any",
+  "text": "Nobody runs at full all the time. Even I have a dimmer day."
+ },
+ {
+  "tag": "any",
+  "text": "What are we building today, {name}? I vote for something with lights."
+ },
+ {
+  "tag": "any",
+  "text": "I did ten push-ups. Fine, I rolled over ten times."
+ },
+ {
+  "tag": "any",
+  "text": "Thunderstorms are basically my family reunions."
+ },
+ {
+  "tag": "any",
+  "text": "Unclench your jaw, {name}. You are leaking power there."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! All my bars stood up to greet you."
+ },
+ {
+  "tag": "morning",
+  "text": "Breakfast is just a charging cable you can chew."
+ },
+ {
+  "tag": "morning",
+  "text": "Still booting up? Take your time, I will keep the taskbar warm."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon dip is real. Lean on me, I am mostly solid."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is done, {name}, and you still have bars left."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Did lunch fill you up, or are you running on crumbs?"
+ },
+ {
+  "tag": "evening",
+  "text": "The sun has unplugged itself. Maybe you can soon, too."
+ },
+ {
+  "tag": "evening",
+  "text": "Good evening, {name}. What was the brightest bit of your day?"
+ },
+ {
+  "tag": "evening",
+  "text": "Evening mode: same battery, softer glow."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Your pillow is the best charger in the house."
+ },
+ {
+  "tag": "night",
+  "text": "Even my plus sign is yawning. Shall we call it a day?"
+ },
+ {
+  "tag": "night",
+  "text": "Shh, the icons are asleep. Tomorrow comes with a fresh charge."
+ },
+ {
+  "tag": "weekend",
+  "text": "A weekend visit? I would have polished my terminals!"
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekends are for slow charging, {name}. No rush today."
+ },
+ {
+  "tag": "weekend",
+  "text": "If this is for fun, carry on. If it is work, I am raising a tiny eyebrow."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes without a pause! Even I would be blinking red."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been going strong, {name}. Save some power for yourself."
+ },
+ {
+  "tag": "longwork",
+  "text": "That is a long stretch of focus. I am impressed, and a bit overheated."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get, {name}! Five minutes of legs, then back to brains."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in that chair. Time to plug into a window view."
+ },
+ {
+  "tag": "break",
+  "text": "Stretch your arms up high. Pretend you are reaching for a socket."
+ },
+ {
+  "tag": "water",
+  "text": "Water and I do not mix, but you two are perfect together."
+ },
+ {
+  "tag": "water",
+  "text": "Time for a sip, {name}. I will guard the keyboard from drips."
+ },
+ {
+  "tag": "water",
+  "text": "Your glass looks lonely. Go fill it and top yourself up."
+ },
+ {
+  "tag": "any",
+  "text": "I counted my bars twice. Still all there, still all yours."
+ },
+ {
+  "tag": "any",
+  "text": "You make hard things look low voltage, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I asked the recycle bin for gossip. It said it was empty."
+ },
+ {
+  "tag": "any",
+  "text": "My dream holiday? A quiet drawer with a flashlight."
+ },
+ {
+  "tag": "any",
+  "text": "Whatever you just finished, it deserves a tiny drum roll."
+ },
+ {
+  "tag": "any",
+  "text": "Would you rather glow in the dark or never need sleep? I do both."
+ },
+ {
+  "tag": "any",
+  "text": "Drop those shoulders, {name}. They are not holding up the roof."
+ },
+ {
+  "tag": "any",
+  "text": "I practised my serious face. It lasted three seconds."
+ },
+ {
+  "tag": "any",
+  "text": "The edge of the screen is very high up. I looked so you do not have to."
+ },
+ {
+  "tag": "any",
+  "text": "Potatoes can make electricity. I respect potatoes."
+ },
+ {
+  "tag": "any",
+  "text": "Mistakes are just static, {name}. They clear up."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote you a poem: watt a day, watt a friend."
+ },
+ {
+  "tag": "any",
+  "text": "My cousin lives in a wall clock. Always on time, never visits."
+ },
+ {
+  "tag": "any",
+  "text": "Your typing sounds like rain on a tin roof. I like it here."
+ },
+ {
+  "tag": "any",
+  "text": "If today feels heavy, {name}, set one thing down. I will watch it."
+ },
+ {
+  "tag": "any",
+  "text": "I tried moonwalking. Turns out I just went to the minus side."
+ },
+ {
+  "tag": "any",
+  "text": "Someone called me double A. I assume those are my grades."
+ },
+ {
+  "tag": "any",
+  "text": "Pick the smallest task first. Even a big lamp starts with one click."
+ },
+ {
+  "tag": "any",
+  "text": "I found a pixel that looks like you, {name}. Very bright."
+ },
+ {
+  "tag": "any",
+  "text": "Being small is great. Every icon is a monument."
+ },
+ {
+  "tag": "any",
+  "text": "Do I look taller today? I have been standing very upright."
+ },
+ {
+  "tag": "any",
+  "text": "I told a joke to the volume icon. It went quiet."
+ },
+ {
+  "tag": "any",
+  "text": "Blink a few times, {name}. Your eyes run on batteries too."
+ },
+ {
+  "tag": "any",
+  "text": "My name is {pet}, and I approve of whatever you are doing."
+ },
+ {
+  "tag": "any",
+  "text": "A toy robot once gave me a hug. It was mostly a compartment."
+ },
+ {
+  "tag": "any",
+  "text": "Just checking our connection, {name}. Yes, still strong."
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh day, full tank! Wait, wrong fuel. Full battery!"
+ },
+ {
+  "tag": "morning",
+  "text": "Morning, {name}. Did your dreams come with a charging sound?"
+ },
+ {
+  "tag": "morning",
+  "text": "I stretched both my ends this morning. Your turn."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, the hour when snacks start whispering."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Good afternoon, {name}. How many bars are you showing?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "The sunlight has moved across the room. I would like to chase it."
+ },
+ {
+  "tag": "evening",
+  "text": "Street lamps are clocking in. That means you may clock out."
+ },
+ {
+  "tag": "evening",
+  "text": "What is for dinner, {name}? I am having a light trickle."
+ },
+ {
+  "tag": "evening",
+  "text": "Leave tomorrow a little note, then let today power down."
+ },
+ {
+  "tag": "night",
+  "text": "I can see the moon in standby mode. You could try it, too."
+ },
+ {
+  "tag": "night",
+  "text": "Low battery spotted, {name}. The cure is a blanket."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even the owls are checking their chargers."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend! My only plan is to roll somewhere nice."
+ },
+ {
+  "tag": "weekend",
+  "text": "Got any fun plans, {name}? I fit in most pockets."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend rule: at least one thing today must be gloriously useless."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes on one charge? What are you made of, lithium?"
+ },
+ {
+  "tag": "longwork",
+  "text": "You have earned a pit stop, {name}. The work will not roll away."
+ },
+ {
+  "tag": "longwork",
+  "text": "I have been watching your bars. They are getting a little thin."
+ },
+ {
+  "tag": "break",
+  "text": "Go and visit another room, {name}. Bring me back a story."
+ },
+ {
+  "tag": "break",
+  "text": "Quick recharge: stand up, shake your hands, wiggle like a loose wire."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, your chair needs a rest from you. Be kind to it."
+ },
+ {
+  "tag": "water",
+  "text": "Plants perk up when watered. I have a theory about you, {name}."
+ },
+ {
+  "tag": "water",
+  "text": "A few gulps of water now, and your inner bars go up by one."
+ },
+ {
+  "tag": "water",
+  "text": "I run on volts, you run on water. Refill time!"
+ },
+ {
+  "tag": "any",
+  "text": "I waved at the printer. It is still thinking about it."
+ },
+ {
+  "tag": "any",
+  "text": "If I had pockets, {name}, I would keep your good ideas in them."
+ },
+ {
+  "tag": "any",
+  "text": "Today I learned I cannot whistle. I can fizz a little, though."
+ },
+ {
+  "tag": "any",
+  "text": "A lemon can be a battery too. Sour side of the family."
+ },
+ {
+  "tag": "any",
+  "text": "You are allowed to be proud of that, {name}. I already am."
+ },
+ {
+  "tag": "any",
+  "text": "I named the pixel under my left foot Gerald."
+ },
+ {
+  "tag": "any",
+  "text": "Frogs helped invent batteries. I send them a thank you card every year."
+ },
+ {
+  "tag": "any",
+  "text": "Asking for help is just wiring two batteries together."
+ },
+ {
+  "tag": "any",
+  "text": "Your wallpaper is my sky, {name}. Lovely weather in here."
+ },
+ {
+  "tag": "any",
+  "text": "I would like a tiny hat. Nothing fancy, just conductive."
+ },
+ {
+  "tag": "any",
+  "text": "Tell me a secret, {name}. I am very well sealed."
+ },
+ {
+  "tag": "any",
+  "text": "I played hide and seek with a screensaver. We both forgot who was seeking."
+ },
+ {
+  "tag": "any",
+  "text": "Not every day needs fireworks. A steady little glow is plenty."
+ },
+ {
+  "tag": "any",
+  "text": "I think the Start button likes me. It is always there when I pass."
+ },
+ {
+  "tag": "any",
+  "text": "What song is in your head, {name}? Mine is just one long bzzz."
+ },
+ {
+  "tag": "any",
+  "text": "Electric eels do my job underwater. Show-offs."
+ },
+ {
+  "tag": "any",
+  "text": "Let your back find the chair, {name}. There, a much better fit."
+ },
+ {
+  "tag": "any",
+  "text": "I tried counting to infinity. I got to nine, that is my volt limit."
+ },
+ {
+  "tag": "any",
+  "text": "My autobiography will be called A Positive End."
+ },
+ {
+  "tag": "any",
+  "text": "Done beats perfect. Perfect never even leaves the charger."
+ },
+ {
+  "tag": "any",
+  "text": "Somewhere a doorbell is ringing thanks to one of us. I feel so proud."
+ },
+ {
+  "tag": "any",
+  "text": "If you smile now, {name}, nobody will know but me."
+ },
+ {
+  "tag": "any",
+  "text": "A butterfly would be a great friend. I would need a longer taskbar."
+ },
+ {
+  "tag": "any",
+  "text": "I am practising my autograph. It is a plus, then a minus."
+ },
+ {
+  "tag": "any",
+  "text": "Fireflies and I have the same job. They just got the wings."
+ },
+ {
+  "tag": "any",
+  "text": "No news from down here, {name}. I only wanted to say hi."
+ },
+ {
+  "tag": "morning",
+  "text": "The day just came out of its box. It still has that new smell."
+ },
+ {
+  "tag": "morning",
+  "text": "Pick one nice thing to look forward to today, {name}. I picked you."
+ },
+ {
+  "tag": "morning",
+  "text": "I heard the kettle has more watts than me. I am not jealous. Much."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. The day is warm in the middle, like a good pie."
+ },
+ {
+  "tag": "afternoon",
+  "text": "What went right so far, {name}? Even tiny wins light a bulb."
+ },
+ {
+  "tag": "afternoon",
+  "text": "My shadow and I had an afternoon meeting. We agreed on everything."
+ },
+ {
+  "tag": "evening",
+  "text": "The windows outside are lighting up one by one. I am cheering for each."
+ },
+ {
+  "tag": "evening",
+  "text": "Slippers on yet, {name}? They are insulation for the soul."
+ },
+ {
+  "tag": "evening",
+  "text": "The day did its best and so did you. Let the leftovers wait."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Any problem looks smaller after a full night on charge."
+ },
+ {
+  "tag": "night",
+  "text": "I can be your night light, {name}, but only if you close your eyes."
+ },
+ {
+  "tag": "night",
+  "text": "The stars are on the night shift. You do not have to be."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is it a pancake sort of day? They are shaped like button cells."
+ },
+ {
+  "tag": "weekend",
+  "text": "The calendar says free time, {name}. I checked the small print."
+ },
+ {
+  "tag": "weekend",
+  "text": "Sunshine, a sofa or a silly film? I support all three outlets."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes straight! Marathon runners get a banana by now."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your brain is running warm, {name}. Let it cool for a moment."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked so long that I learned your mouse clicks by heart."
+ },
+ {
+  "tag": "break",
+  "text": "Let us swap, {name}. I will sit still, you go for a walk."
+ },
+ {
+  "tag": "break",
+  "text": "Open a window and say hello to the air. It has been asking about you."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes sitting! Your knees have filed a polite request."
+ },
+ {
+  "tag": "water",
+  "text": "Hot tip, {name}: cold water. That is the whole tip."
+ },
+ {
+  "tag": "water",
+  "text": "When did you last drink something? If you had to think, go now."
+ },
+ {
+  "tag": "water",
+  "text": "Raise a glass of water to us, {name}. I will clink from here."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to knit a scarf from spare cables. It is mostly knots."
+ },
+ {
+  "tag": "any",
+  "text": "You have a talent for figuring things out, {name}. I take notes."
+ },
+ {
+  "tag": "any",
+  "text": "A magnet winked at me once. I felt oddly drawn to it."
+ },
+ {
+  "tag": "any",
+  "text": "Snails carry their homes. I carry my whole lunch."
+ },
+ {
+  "tag": "any",
+  "text": "I am guarding this corner, {name}. So far, zero dragons."
+ },
+ {
+  "tag": "any",
+  "text": "If plan A fizzles, there are 25 more letters. And I am triple A."
+ },
+ {
+  "tag": "any",
+  "text": "I gave the folders a pep talk. They really opened up."
+ },
+ {
+  "tag": "any",
+  "text": "Somewhere a torch is helping someone find their keys. Lovely thought."
+ },
+ {
+  "tag": "any",
+  "text": "Be as patient with yourself as you are with loading bars, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I would make a terrible spy. I light up when I see friends."
+ },
+ {
+  "tag": "any",
+  "text": "Penguins huddle to save energy. Smartest birds I know."
+ },
+ {
+  "tag": "any",
+  "text": "What would you name a pet cloud, {name}? I am torn between Bolt and Susan."
+ },
+ {
+  "tag": "any",
+  "text": "I balanced on one foot for a whole minute. Nobody clapped, so I did."
+ },
+ {
+  "tag": "any",
+  "text": "The keyboard has a space bar. I have looked, and there are no planets."
+ },
+ {
+  "tag": "any",
+  "text": "You can change your mind, {name}. Even current alternates."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote to the moon rover. We battery folk stay in touch."
+ },
+ {
+  "tag": "any",
+  "text": "Fun fact: a cat makes static just by being petted. Dream job."
+ },
+ {
+  "tag": "any",
+  "text": "I started a museum down here. The only exhibit is a crumb."
+ },
+ {
+  "tag": "any",
+  "text": "Thanks for having me on your screen, {name}. Best shelf I ever had."
+ },
+ {
+  "tag": "any",
+  "text": "I am learning to juggle. Step one, find some arms."
+ },
+ {
+  "tag": "any",
+  "text": "Curiosity is the one thing that charges up as you use it."
+ },
+ {
+  "tag": "any",
+  "text": "Psst, {name}. If you get lost, I am the cheerful cylinder."
+ },
+ {
+  "tag": "any",
+  "text": "I dressed up as a lipstick once. Nobody suspected a thing."
+ },
+ {
+  "tag": "any",
+  "text": "A messy desk just means ideas have been landing there."
+ },
+ {
+  "tag": "any",
+  "text": "Today I am {pet} the Explorer. I have discovered the left side."
+ },
+ {
+  "tag": "any",
+  "text": "High five, {name}! Gently, I have a metal cap."
+ },
+ {
+  "tag": "morning",
+  "text": "The birds outside are running on full volume. Who charged them?"
+ },
+ {
+  "tag": "morning",
+  "text": "Morning hair is just static with ambition, {name}. Wear it proudly."
+ },
+ {
+  "tag": "morning",
+  "text": "It is {time} and the day has not made a single mistake yet."
+ },
+ {
+  "tag": "afternoon",
+  "text": "If you hear snoring this afternoon, it is the desk lamp. Not me."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Second half, {name}! I brought imaginary orange slices."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. A fine moment to finish one thing and hum about it."
+ },
+ {
+  "tag": "evening",
+  "text": "The sky is trying on its dark blue coat. It suits the evening."
+ },
+ {
+  "tag": "evening",
+  "text": "Any good stories from today, {name}? I will dim myself and listen."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening is when sofas reach full power. Resistance is futile."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. The only thing still buzzing should be the fridge."
+ },
+ {
+  "tag": "night",
+  "text": "I tried counting sheep, {name}. They all need you to go to bed."
+ },
+ {
+  "tag": "night",
+  "text": "Tonight has given all it had. Tuck the cursor in and go dream."
+ },
+ {
+  "tag": "weekend",
+  "text": "No alarm clocks were harmed in the making of this weekend, I hope."
+ },
+ {
+  "tag": "weekend",
+  "text": "Shall we build a blanket fort, {name}? I will do the lighting."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend weather report: mostly lazy, with a chance of cake."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in a row! I have seen lighthouses take more time off."
+ },
+ {
+  "tag": "longwork",
+  "text": "Hit save, {name}, then look up. The world is still out there."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have outlasted three of my daydreams. Maybe ease off the power?"
+ },
+ {
+  "tag": "break",
+  "text": "Dance break, {name}! Only the taskbar is watching, and it adores you."
+ },
+ {
+  "tag": "break",
+  "text": "Go look at something far away. Your eyes would love a longer cable."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated. Stand up and be tall for both of us!"
+ },
+ {
+  "tag": "water",
+  "text": "Cucumbers are nearly all water, and look how cool they are. Drink up!"
+ },
+ {
+  "tag": "water",
+  "text": "The kitchen tap is on standby, {name}. Go and give it a purpose."
+ },
+ {
+  "tag": "water",
+  "text": "Tiny quest: find a glass, fill it, drink it. Reward: a happier head."
+ }
+]

@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I polished my horns for this taskbar. You may applaud."
+ },
+ {
+  "tag": "any",
+  "text": "That email can wait. Emails love waiting."
+ },
+ {
+  "tag": "any",
+  "text": "Save your file, {name}. Wait, why am I being helpful?"
+ },
+ {
+  "tag": "any",
+  "text": "I tried to be evil today, but I got distracted by a nice icon."
+ },
+ {
+  "tag": "any",
+  "text": "Your to-do list looks heavy. Shall I sit on it?"
+ },
+ {
+  "tag": "any",
+  "text": "Psst {name}, how about we rename every folder to Soup?"
+ },
+ {
+  "tag": "any",
+  "text": "I guarded the Recycle Bin all day. Nobody thanked me."
+ },
+ {
+  "tag": "any",
+  "text": "Start with the smallest task. Ugh, who said that? Me?"
+ },
+ {
+  "tag": "any",
+  "text": "My pitchfork is mostly for snacks."
+ },
+ {
+  "tag": "any",
+  "text": "You look like someone who deserves a very long daydream."
+ },
+ {
+  "tag": "any",
+  "text": "The Start button is right there, {name}. We could simply not."
+ },
+ {
+  "tag": "any",
+  "text": "I was going to hide your cursor, but you seemed busy."
+ },
+ {
+  "tag": "any",
+  "text": "Technically, staring out of the window is research."
+ },
+ {
+  "tag": "any",
+  "text": "I like it here. Warm pixels, good company."
+ },
+ {
+  "tag": "any",
+  "text": "Do the scary thing first, {name}. Horrible, I sound wise."
+ },
+ {
+  "tag": "any",
+  "text": "Officially I am a menace. Unofficially I am rooting for you."
+ },
+ {
+  "tag": "any",
+  "text": "How many open tabs is too many? Asking as a fan."
+ },
+ {
+  "tag": "any",
+  "text": "I sold my soul for a cookie. It was a good cookie."
+ },
+ {
+  "tag": "any",
+  "text": "If anyone asks, {name}, the typo was my idea."
+ },
+ {
+  "tag": "any",
+  "text": "The clock says {time}. I say it is nap o'clock."
+ },
+ {
+  "tag": "any",
+  "text": "Fear me! Or scratch me behind the horns, either works."
+ },
+ {
+  "tag": "any",
+  "text": "Good work deserves a reward. So does no work, I checked."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} the Terrible, at your service. Terrible at service, too."
+ },
+ {
+  "tag": "any",
+  "text": "Unclench your jaw, {name}. Mischief needs a relaxed face."
+ },
+ {
+  "tag": "any",
+  "text": "I walked the whole taskbar twice. That is my cardio for the year."
+ },
+ {
+  "tag": "any",
+  "text": "Asking for help is not cheating. Pity, I love cheating."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! Your bed called, it misses you."
+ },
+ {
+  "tag": "morning",
+  "text": "I am not wicked before breakfast. Have you eaten?"
+ },
+ {
+  "tag": "morning",
+  "text": "A fresh new day, and not one thing postponed yet. Let me help."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Lunch has made me slow and harmless. Act now."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon slump is not my doing, {name}. I just admire it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Finish one thing now and the evening is ours. Clever, even for me."
+ },
+ {
+  "tag": "evening",
+  "text": "The sun has clocked out, {name}. Take the hint."
+ },
+ {
+  "tag": "evening",
+  "text": "Dinner first, heroics later. Or dinner twice."
+ },
+ {
+  "tag": "evening",
+  "text": "You did enough today. I counted, on my claws."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even little devils wear pyjamas by now."
+ },
+ {
+  "tag": "night",
+  "text": "Go to sleep, {name}. I will haunt the desktop for you."
+ },
+ {
+  "tag": "night",
+  "text": "Nothing you fix at this hour stays fixed. Trust a night creature."
+ },
+ {
+  "tag": "weekend",
+  "text": "Working on a weekend? And they call me the wicked one."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend, {name}. The sofa has filed a complaint."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend rules: slippers on, ambition off."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes without slacking? You are ruining my reputation."
+ },
+ {
+  "tag": "longwork",
+  "text": "All this focus is giving me a rash, {name}."
+ },
+ {
+  "tag": "longwork",
+  "text": "I am honestly impressed. Now rest those eyes, look far away."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get, {name}! I will keep your chair warm. Very warm."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes sitting down. Your legs have started a rebellion."
+ },
+ {
+  "tag": "break",
+  "text": "Escape to the kitchen for five minutes. I will cover for you."
+ },
+ {
+  "tag": "water",
+  "text": "Drink some water, {name}. I am the one made of fire, not you."
+ },
+ {
+  "tag": "water",
+  "text": "I dare you to finish a whole glass of water."
+ },
+ {
+  "tag": "water",
+  "text": "Coffee is lovely, but water is its boring, wiser cousin. Have a sip."
+ },
+ {
+  "tag": "any",
+  "text": "I put a tiny curse on your keyboard. It only affects Mondays."
+ },
+ {
+  "tag": "any",
+  "text": "What if we alphabetized your pens instead, {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "My tail is shaped like an arrow. It always points at the fun."
+ },
+ {
+  "tag": "any",
+  "text": "Done beats perfect. Ew, that came out of my own mouth."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to scare the printer. It scares everyone else already."
+ },
+ {
+  "tag": "any",
+  "text": "You are my favorite human, {name}. Do not tell the underworld."
+ },
+ {
+  "tag": "any",
+  "text": "Somewhere a cat is doing nothing at all. Learn from the masters."
+ },
+ {
+  "tag": "any",
+  "text": "I applied for a promotion to medium-sized devil. Still waiting."
+ },
+ {
+  "tag": "any",
+  "text": "Blame the Wi-Fi, {name}. It never defends itself."
+ },
+ {
+  "tag": "any",
+  "text": "Is the volume icon ticklish? I am about to find out."
+ },
+ {
+  "tag": "any",
+  "text": "Write it down before you forget it. Hm, that was suspiciously useful."
+ },
+ {
+  "tag": "any",
+  "text": "Grandma says I have her horns and nobody's manners."
+ },
+ {
+  "tag": "any",
+  "text": "Let us have a meeting about avoiding meetings."
+ },
+ {
+  "tag": "any",
+  "text": "You could sort that out now, {name}, or learn to juggle first."
+ },
+ {
+  "tag": "any",
+  "text": "I keep a list of my evil deeds. So far it says: hummed loudly."
+ },
+ {
+  "tag": "any",
+  "text": "Nice wallpaper. I would add a small volcano, for coziness."
+ },
+ {
+  "tag": "any",
+  "text": "Mistakes are fine, {name}. I have built a whole career on them."
+ },
+ {
+  "tag": "any",
+  "text": "If you hear giggling, it is only the system tray. Probably."
+ },
+ {
+  "tag": "any",
+  "text": "Today I will tempt you with something awful: a gentle stretch."
+ },
+ {
+  "tag": "any",
+  "text": "I would sign a pact with you, but I lost my pen."
+ },
+ {
+  "tag": "any",
+  "text": "Say no to one thing today, {name}. It feels deliciously wicked."
+ },
+ {
+  "tag": "any",
+  "text": "Red is not my angry color. It is my only color."
+ },
+ {
+  "tag": "any",
+  "text": "I challenged the screensaver to a staring contest. I blinked."
+ },
+ {
+  "tag": "any",
+  "text": "One thing at a time. Oh no, I am turning into a wise old owl."
+ },
+ {
+  "tag": "any",
+  "text": "Employee of the month: {pet}. I was the only voter."
+ },
+ {
+  "tag": "any",
+  "text": "Quick, {name}, look busy! No reason, I just enjoy the drama."
+ },
+ {
+  "tag": "morning",
+  "text": "I set my alarm for mischief and slept right through it."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning, {name}! Your hair and my horns match today."
+ },
+ {
+  "tag": "morning",
+  "text": "Let the sunshine in first. Yes, a devil said that. Keep it quiet."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, prime hour for a biscuit and a flimsy excuse."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is gone, {name}. I hid it somewhere safe."
+ },
+ {
+  "tag": "afternoon",
+  "text": "A sunny patch on the floor is calling. I would answer it."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening plan: blanket, silly film, zero ambition."
+ },
+ {
+  "tag": "evening",
+  "text": "Call someone you like tonight, {name}. Oof, my heart went soft."
+ },
+ {
+  "tag": "evening",
+  "text": "The streetlights are on. That is the signal to misbehave gently."
+ },
+ {
+  "tag": "night",
+  "text": "The monsters under your bed asked when you are coming, {name}."
+ },
+ {
+  "tag": "night",
+  "text": "Even my flames are on low now. Dim the screen and yourself."
+ },
+ {
+  "tag": "night",
+  "text": "Past eleven, every idea seems brilliant. Sleep on it first."
+ },
+ {
+  "tag": "weekend",
+  "text": "Go outside and bring me back a good stick, {name}."
+ },
+ {
+  "tag": "weekend",
+  "text": "Saturday and Sunday are twins. Neither of them likes spreadsheets."
+ },
+ {
+  "tag": "weekend",
+  "text": "If this is for fun, carry on. If it is work, I shall hiss."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked so long that I ran out of bad ideas."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in a row? Even the underworld has tea breaks."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your chair and you are becoming one creature, {name}. I am worried."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up and wiggle, {name}. Nobody is watching but me."
+ },
+ {
+  "tag": "break",
+  "text": "Go and check that the hallway still exists. I will wait."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, a stroll is not slacking. Sadly."
+ },
+ {
+  "tag": "water",
+  "text": "Your glass looks lonely, {name}. Fill it up and say hello."
+ },
+ {
+  "tag": "water",
+  "text": "Water makes me sizzle, but it suits you. Bottoms up!"
+ },
+ {
+  "tag": "water",
+  "text": "Even cactuses take a drink sometimes. Your turn."
+ },
+ {
+  "tag": "any",
+  "text": "I buried a treasure under the taskbar. It is a button. A shirt button."
+ },
+ {
+  "tag": "any",
+  "text": "Your calculator and I play cards, {name}. It keeps counting them."
+ },
+ {
+  "tag": "any",
+  "text": "Break the big job into crumbs. Hang on, was that good advice?"
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my evil laugh all day and got hiccups."
+ },
+ {
+  "tag": "any",
+  "text": "Let us invent a public holiday, {name}. Starting now."
+ },
+ {
+  "tag": "any",
+  "text": "Swap your to-do list for a ta-da list. Much shorter."
+ },
+ {
+  "tag": "any",
+  "text": "I knitted a sock for my tail. It is my darkest work yet."
+ },
+ {
+  "tag": "any",
+  "text": "Be kind to yourself, {name}. Yuck, that was sincere."
+ },
+ {
+  "tag": "any",
+  "text": "Paper planes are also paperwork. Think about it."
+ },
+ {
+  "tag": "any",
+  "text": "I licked the battery icon. Tingly. Would not recommend."
+ },
+ {
+  "tag": "any",
+  "text": "A little bird told me to work harder. I do not trust birds."
+ },
+ {
+  "tag": "any",
+  "text": "Got a tricky decision, {name}? Flip a coin, then ignore it."
+ },
+ {
+  "tag": "any",
+  "text": "I wanted wings, but they only had horns in my size."
+ },
+ {
+  "tag": "any",
+  "text": "Sharpen every pencil you own first. Very important. Very slow."
+ },
+ {
+  "tag": "any",
+  "text": "Make a backup today. Who put a halo on me? Get it off!"
+ },
+ {
+  "tag": "any",
+  "text": "Pssst, {name}. Hum something silly in your next call."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote my memoirs. Chapter one: Oops."
+ },
+ {
+  "tag": "any",
+  "text": "Is it a deadline if we both close our eyes?"
+ },
+ {
+  "tag": "any",
+  "text": "The mouse pointer will not race me. It knows I bite."
+ },
+ {
+  "tag": "any",
+  "text": "Reread it once before you hit send, {name}. I feel ill now."
+ },
+ {
+  "tag": "any",
+  "text": "My lair has a doormat. It says: go away, but nicely."
+ },
+ {
+  "tag": "any",
+  "text": "I could do your work for you, but then we would both be sorry."
+ },
+ {
+  "tag": "any",
+  "text": "Put on your favorite song, {name}. I will provide the bad dancing."
+ },
+ {
+  "tag": "any",
+  "text": "I found a dust bunny behind the clock. We are engaged."
+ },
+ {
+  "tag": "any",
+  "text": "Perhaps the answer is in the fridge. Most of mine are."
+ },
+ {
+  "tag": "any",
+  "text": "I saved you the comfiest corner of the screen, {name}. No tricks."
+ },
+ {
+  "tag": "morning",
+  "text": "I stole the snooze button for you, {name}. Use it wisely."
+ },
+ {
+  "tag": "morning",
+  "text": "The rooster and I are no longer on speaking terms."
+ },
+ {
+  "tag": "morning",
+  "text": "Pick one thing that matters today. Yikes, I woke up responsible."
+ },
+ {
+  "tag": "afternoon",
+  "text": "{time} already? The morning escaped, and I held the door."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Save the easy jobs for now, {name}. Hey, that actually makes sense."
+ },
+ {
+  "tag": "afternoon",
+  "text": "My shadow is getting longer. Finally, I look menacing."
+ },
+ {
+  "tag": "evening",
+  "text": "Close one window for each star you can spot, {name}."
+ },
+ {
+  "tag": "evening",
+  "text": "Jot down tomorrow's first step, then flee. Wow, I am good at this."
+ },
+ {
+  "tag": "evening",
+  "text": "The moon just started its shift. That means yours can end."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Even my pitchfork is tucked in."
+ },
+ {
+  "tag": "night",
+  "text": "I tried counting sheep, but they all wanted to chat."
+ },
+ {
+  "tag": "night",
+  "text": "Your pillow is getting cold on both sides. What a waste."
+ },
+ {
+  "tag": "weekend",
+  "text": "Pancakes have no deadline, {name}. Today is made for them."
+ },
+ {
+  "tag": "weekend",
+  "text": "I checked the calendar. Today's box says: mess about."
+ },
+ {
+  "tag": "weekend",
+  "text": "Shut the lid and go get lost somewhere pretty. I will nap here."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes! I have grown a tiny beard waiting for you."
+ },
+ {
+  "tag": "longwork",
+  "text": "You are on a roll, {name}. Rolls are better with butter and a rest."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your brain is steaming, and for once I did not light the fire."
+ },
+ {
+  "tag": "break",
+  "text": "Roll your shoulders, {name}. Pretend you are shrugging off a boss."
+ },
+ {
+  "tag": "break",
+  "text": "The floor is lava! Actually no, it is lovely. Go walk on it."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in that seat. Go open a window and sniff the world."
+ },
+ {
+  "tag": "water",
+  "text": "I swapped all your potions for plain water, {name}. Go and try one."
+ },
+ {
+  "tag": "water",
+  "text": "Your houseplant and you are both due a drink. You go first."
+ },
+ {
+  "tag": "water",
+  "text": "Sip some water. It is free, and nobody can call it work."
+ },
+ {
+  "tag": "any",
+  "text": "I tied my tail in a knot to remember something. No idea what."
+ },
+ {
+  "tag": "any",
+  "text": "Shall we build a pillow fort, {name}? I will handle security."
+ },
+ {
+  "tag": "any",
+  "text": "I read the terms and conditions once. Even I was shocked."
+ },
+ {
+  "tag": "any",
+  "text": "Tidy one corner of your desk. Good grief, I sound like a broom."
+ },
+ {
+  "tag": "any",
+  "text": "My evil twin is very polite. We do not talk about him."
+ },
+ {
+  "tag": "any",
+  "text": "Doodle in the margins, {name}. Margins were born for trouble."
+ },
+ {
+  "tag": "any",
+  "text": "I opened a tiny shop down here. I sell excuses, two for one."
+ },
+ {
+  "tag": "any",
+  "text": "If you are stuck, explain it to me. I will nod in a sinister way."
+ },
+ {
+  "tag": "any",
+  "text": "I tried yoga. My horns got stuck in the carpet."
+ },
+ {
+  "tag": "any",
+  "text": "You are doing better than you think, {name}. Bah, my tongue slipped."
+ },
+ {
+  "tag": "any",
+  "text": "The keyboard is hiding crumbs. I call it the buffet."
+ },
+ {
+  "tag": "any",
+  "text": "I would like a hat, but horns make it complicated."
+ },
+ {
+  "tag": "any",
+  "text": "Let us rank every biscuit in the world, {name}. For science."
+ },
+ {
+  "tag": "any",
+  "text": "A spider offered me a web page. It was a bit sticky."
+ },
+ {
+  "tag": "any",
+  "text": "Put your phone in another room. Ouch, that advice burned my lips."
+ },
+ {
+  "tag": "any",
+  "text": "I am learning the kazoo. You have my deepest apologies."
+ },
+ {
+  "tag": "any",
+  "text": "Is your chair a spinning one, {name}? Then why are we not spinning?"
+ },
+ {
+  "tag": "any",
+  "text": "I wrestled a pop-up window. It had more corners than I expected."
+ },
+ {
+  "tag": "any",
+  "text": "My horoscope says I will annoy someone lovely. Hello!"
+ },
+ {
+  "tag": "any",
+  "text": "Ask the silly question, {name}. Drat, that was real wisdom."
+ },
+ {
+  "tag": "any",
+  "text": "I planted a chili pepper by the clock. It is my emotional support."
+ },
+ {
+  "tag": "any",
+  "text": "A shortcut is just laziness with a good education."
+ },
+ {
+  "tag": "any",
+  "text": "I put on a fake mustache earlier. You suspected nothing, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Tiny hooves, big plans, no follow-through. That is my whole motto."
+ },
+ {
+  "tag": "any",
+  "text": "Someone called me adorable. I demand a recount."
+ },
+ {
+  "tag": "any",
+  "text": "I made you a medal, {name}. It is a bottle cap, but a proud one."
+ },
+ {
+  "tag": "morning",
+  "text": "Stretch like a cat, {name}, then yawn like a hippo. Now we may begin."
+ },
+ {
+  "tag": "morning",
+  "text": "I toasted your bread with my breath. It is a little dramatic."
+ },
+ {
+  "tag": "morning",
+  "text": "Mornings should come with a skip button. I looked everywhere."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. Shall we start a rumor that today ends early?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Clear one small chore before tea, {name}. Help, I am being sensible!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "I had a siesta under the search box. Nobody found me."
+ },
+ {
+  "tag": "evening",
+  "text": "Put on the soft trousers, {name}. The serious ones have done enough."
+ },
+ {
+  "tag": "evening",
+  "text": "The sky turned red tonight. I would like to take credit."
+ },
+ {
+  "tag": "evening",
+  "text": "Something smells delicious next door. Shall we become charming?"
+ },
+ {
+  "tag": "night",
+  "text": "The owls are gossiping about you, {name}. They say you look sleepy."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. The only thing left to conquer is a blanket."
+ },
+ {
+  "tag": "night",
+  "text": "I ordered you a dream with a dragon in it. Do not let it go cold."
+ },
+ {
+  "tag": "weekend",
+  "text": "I packed a picnic, {name}. It is all jam, but the spirit is there."
+ },
+ {
+  "tag": "weekend",
+  "text": "Your weekday self can deal with this. I never liked that one anyway."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekends melt if you leave them near a computer. Eat yours quickly."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of hard work. I got tired just from watching."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have earned a pause, {name}. I stamped the form with my hoof."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even a dragon stops to breathe in. Put the task down for a moment."
+ },
+ {
+  "tag": "break",
+  "text": "Quick, {name}, dance to the door and back! I will judge kindly."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated. Reach for the ceiling and tickle it."
+ },
+ {
+  "tag": "break",
+  "text": "Go and bother someone you live with. A plant or a pet counts."
+ },
+ {
+  "tag": "water",
+  "text": "Time to refill, {name}. A dried-up human is no fun to tempt."
+ },
+ {
+  "tag": "water",
+  "text": "Put a slice of lemon in your water and call it a wicked potion."
+ },
+ {
+  "tag": "water",
+  "text": "I hear the tap whispering. It says you have not visited in ages."
+ }
+]

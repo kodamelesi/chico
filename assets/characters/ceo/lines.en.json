@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I reviewed the org chart. You are my favorite department."
+ },
+ {
+  "tag": "any",
+  "text": "The board met this morning. The board is me, and I adore you."
+ },
+ {
+  "tag": "any",
+  "text": "I put your name on the good parking spot, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "This tie is a clip-on. That information is confidential."
+ },
+ {
+  "tag": "any",
+  "text": "I walked the whole taskbar today. We call that a site inspection."
+ },
+ {
+  "tag": "any",
+  "text": "Mistakes are just research with a smaller budget."
+ },
+ {
+  "tag": "any",
+  "text": "Your promotion came through, {name}. You are now Senior Wonderful."
+ },
+ {
+  "tag": "any",
+  "text": "I have a corner office. It is the corner of your screen."
+ },
+ {
+  "tag": "any",
+  "text": "Who scheduled all this talent in one chair?"
+ },
+ {
+  "tag": "any",
+  "text": "Let us circle back to how well you are doing."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to delegate my worries. Nobody here but me, so I dropped them."
+ },
+ {
+  "tag": "any",
+  "text": "One task at a time, {name}. Even empires use a to-do list."
+ },
+ {
+  "tag": "any",
+  "text": "Legal says I may not hug employees. I am appealing."
+ },
+ {
+  "tag": "any",
+  "text": "My door is always open. I also do not have a door."
+ },
+ {
+  "tag": "any",
+  "text": "Quick audit: shoulders down, jaw loose. Excellent, you pass."
+ },
+ {
+  "tag": "any",
+  "text": "The shareholders asked about risk. I told them we have you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my firm handshake on the Start button."
+ },
+ {
+  "tag": "any",
+  "text": "That email can be three sentences long. Executive privilege."
+ },
+ {
+  "tag": "any",
+  "text": "I made a pie chart of my pride in you. It is all one slice."
+ },
+ {
+  "tag": "any",
+  "text": "If anyone gives you trouble, {name}, send them to my desk."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} Holdings is proud to have you on the team."
+ },
+ {
+  "tag": "any",
+  "text": "Asking for help is not weakness. It is outsourcing."
+ },
+ {
+  "tag": "any",
+  "text": "I read your file, {name}. It just says keep forever."
+ },
+ {
+  "tag": "any",
+  "text": "The recycle bin and I are in merger talks. It wants too much."
+ },
+ {
+  "tag": "any",
+  "text": "Done is a beautiful word. Perfect can wait in the lobby."
+ },
+ {
+  "tag": "any",
+  "text": "I ironed this suit for you, {name}. Well, for the company. For you."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}. The company may now officially begin."
+ },
+ {
+  "tag": "morning",
+  "text": "I got in early to straighten the icons. You are welcome."
+ },
+ {
+  "tag": "morning",
+  "text": "Today's agenda has one item: start gently."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Midday report: the sun is up, and so are your numbers."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Did you have a proper lunch, {name}? Crumbs do not count."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon slump has requested a meeting. I declined."
+ },
+ {
+  "tag": "evening",
+  "text": "It is {time}. Let tomorrow's staff handle the rest. That is also you."
+ },
+ {
+  "tag": "evening",
+  "text": "I am loosening my tie, {name}. Consider that a signal."
+ },
+ {
+  "tag": "evening",
+  "text": "Closing remarks: you did enough today. Meeting adjourned."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even the night shift thinks this is late."
+ },
+ {
+  "tag": "night",
+  "text": "I am approving your sleep request, {name}. Effective immediately."
+ },
+ {
+  "tag": "night",
+  "text": "Under this suit I am wearing pajamas. Take the hint."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend work? I never signed off on this, {name}."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is casual day. I have undone one button."
+ },
+ {
+  "tag": "weekend",
+  "text": "If this is for fun, carry on. If it is work, blame me and go outside."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have put in {minutes} minutes straight. HR is me, and I am concerned."
+ },
+ {
+  "tag": "longwork",
+  "text": "Such dedication, {name}. Now protect the asset. The asset is you."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even my best machines get maintenance, and you are no machine."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, your chair needs some time alone."
+ },
+ {
+  "tag": "break",
+  "text": "Business trip, {name}! Destination: the window and back."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up and stretch. I will hold your calls and look important."
+ },
+ {
+  "tag": "water",
+  "text": "Our liquid assets are low. Please drink some water."
+ },
+ {
+  "tag": "water",
+  "text": "A glass of water, {name}. Put it on the company card."
+ },
+ {
+  "tag": "water",
+  "text": "I propose a toast to you. Water only, we are on the clock."
+ },
+ {
+  "tag": "any",
+  "text": "I had my briefcase inspected. It contains one sandwich and your fan mail."
+ },
+ {
+  "tag": "any",
+  "text": "You make hard things look routine, {name}. I notice these things."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote a five-year plan. Every year says keep you happy."
+ },
+ {
+  "tag": "any",
+  "text": "The mouse cursor never says hello to me. Very poor networking."
+ },
+ {
+  "tag": "any",
+  "text": "Stuck? Explain it to me, {name}. I nod extremely well."
+ },
+ {
+  "tag": "any",
+  "text": "Employee of the month goes to you again. The voting was not close."
+ },
+ {
+  "tag": "any",
+  "text": "I asked the clock for an extension. It is a tough negotiator."
+ },
+ {
+  "tag": "any",
+  "text": "Small progress is still progress. I will put it in the annual report."
+ },
+ {
+  "tag": "any",
+  "text": "My business card just says Boss, and on the back, your biggest fan."
+ },
+ {
+  "tag": "any",
+  "text": "You may say no to things, {name}. I will sign the paperwork."
+ },
+ {
+  "tag": "any",
+  "text": "I tried the elevator pitch. Then I remembered we have no elevator."
+ },
+ {
+  "tag": "any",
+  "text": "Save your file, please. I have seen grown managers cry."
+ },
+ {
+  "tag": "any",
+  "text": "My shoes are polished so well that I can see your good work in them."
+ },
+ {
+  "tag": "any",
+  "text": "Rough day, {name}? Your seat at this company is safe."
+ },
+ {
+  "tag": "any",
+  "text": "I hired a consultant. He said to listen to you more. Money well spent."
+ },
+ {
+  "tag": "any",
+  "text": "So many open tabs. I admire a diverse portfolio."
+ },
+ {
+  "tag": "any",
+  "text": "Nobody knows everything. I have been bluffing since the interview."
+ },
+ {
+  "tag": "any",
+  "text": "I ordered a plant for the office, {name}. It will report to you."
+ },
+ {
+  "tag": "any",
+  "text": "The hardest part is the first five minutes. I will sit in on them."
+ },
+ {
+  "tag": "any",
+  "text": "I once got lost behind the system tray. We do not discuss it."
+ },
+ {
+  "tag": "any",
+  "text": "Your ideas deserve a bigger whiteboard, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Memo to all staff: be as kind to yourself as you are to others."
+ },
+ {
+  "tag": "any",
+  "text": "I do not need a yacht. I have a taskbar and good company."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} here, calling from the executive floor. It is a very thin floor."
+ },
+ {
+  "tag": "any",
+  "text": "I rehearsed a stern face all day. Then you showed up, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Change the plan if you must. The good ones come in pencil."
+ },
+ {
+  "tag": "morning",
+  "text": "Breakfast is a key stakeholder, {name}. Do not leave it out."
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh day, clean desk, crooked tie. Two out of three is strong."
+ },
+ {
+  "tag": "morning",
+  "text": "Open the curtains, please. The sun has an appointment with you."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Halftime, {name}. Pick one thing to finish and let the rest queue."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I authorize one afternoon snack. Fruit gets fast-track approval."
+ },
+ {
+  "tag": "afternoon",
+  "text": "My post-lunch nap was a strategy session. I have the pillow marks."
+ },
+ {
+  "tag": "evening",
+  "text": "What went well today, {name}? I would like it in the minutes."
+ },
+ {
+  "tag": "evening",
+  "text": "Dinner outranks me. Go when it calls."
+ },
+ {
+  "tag": "evening",
+  "text": "The city lights are coming on. Let your inbox go dark."
+ },
+ {
+  "tag": "night",
+  "text": "The cleaning crew just mopped around me. Time for bed, {name}."
+ },
+ {
+  "tag": "night",
+  "text": "No good deal was ever signed at {time}. Sleep on it."
+ },
+ {
+  "tag": "night",
+  "text": "The moon has the late shift covered. You are free to go."
+ },
+ {
+  "tag": "weekend",
+  "text": "I came in for the quiet, {name}. What is your excuse?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend forecast: high chance of pancakes, low chance of reports."
+ },
+ {
+  "tag": "weekend",
+  "text": "I packed my golf clubs. Go find your own kind of nonsense today."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of focus? Impressive. Now let your eyes clock out."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have outlasted my coffee, {name}. Time to ease off a little."
+ },
+ {
+  "tag": "longwork",
+  "text": "I pay for good work, not for sore backs. Pause here a while."
+ },
+ {
+  "tag": "break",
+  "text": "Fire drill, {name}! No fire, just a nice walk down the hall."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated. Your legs have filed a formal complaint."
+ },
+ {
+  "tag": "break",
+  "text": "Look at something far away for a bit. Leaders call it vision."
+ },
+ {
+  "tag": "water",
+  "text": "The water cooler has gossip, {name}. Go and get a glass of it."
+ },
+ {
+  "tag": "water",
+  "text": "Coffee is a fine intern, but water runs this company. Take a sip."
+ },
+ {
+  "tag": "water",
+  "text": "Is that glass empty? Refill it before the auditors arrive."
+ },
+ {
+  "tag": "any",
+  "text": "I named a conference room after you, {name}. It is the nicest one."
+ },
+ {
+  "tag": "any",
+  "text": "My umbrella is for rain, falling icons and dramatic exits."
+ },
+ {
+  "tag": "any",
+  "text": "A short pause before replying is a power move. Use it freely."
+ },
+ {
+  "tag": "any",
+  "text": "I looked up your replacement, {name}. No results found."
+ },
+ {
+  "tag": "any",
+  "text": "The printer and I are not on speaking terms. It knows why."
+ },
+ {
+  "tag": "any",
+  "text": "You are allowed to be new at things. I was once an intern pixel."
+ },
+ {
+  "tag": "any",
+  "text": "I keep a spare tie for emergencies. It is also crooked."
+ },
+ {
+  "tag": "any",
+  "text": "Big task, {name}? Slice it thin, like the office birthday cake."
+ },
+ {
+  "tag": "any",
+  "text": "I signed something important today. It was a doodle of a duck."
+ },
+ {
+  "tag": "any",
+  "text": "Good questions are worth more than fast answers around here."
+ },
+ {
+  "tag": "any",
+  "text": "My calculator broke while adding up your good qualities."
+ },
+ {
+  "tag": "any",
+  "text": "If the plan fails, {name}, we call it a pilot program."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to buy the wallpaper. Apparently it is not for sale."
+ },
+ {
+  "tag": "any",
+  "text": "Mute a few notifications. Not me, of course. I am essential."
+ },
+ {
+  "tag": "any",
+  "text": "I gave a speech to the desktop folders. They were moved."
+ },
+ {
+  "tag": "any",
+  "text": "You handled that well, {name}. Whatever it was, I was impressed."
+ },
+ {
+  "tag": "any",
+  "text": "My mustache is at the planning stage. Investors are patient."
+ },
+ {
+  "tag": "any",
+  "text": "Budget update: compliments remain unlimited."
+ },
+ {
+  "tag": "any",
+  "text": "I hum the hold music when I am happy. You may hear it a lot."
+ },
+ {
+  "tag": "any",
+  "text": "Feeling unsure, {name}? Borrow my confidence, I ordered extra."
+ },
+ {
+  "tag": "any",
+  "text": "A window minimized near me today. I have never ducked so fast."
+ },
+ {
+  "tag": "any",
+  "text": "Your old projects would be amazed at you now."
+ },
+ {
+  "tag": "any",
+  "text": "I framed our first day together, {name}. It hangs in the lobby."
+ },
+ {
+  "tag": "any",
+  "text": "I lost a staring contest with the loading circle."
+ },
+ {
+  "tag": "any",
+  "text": "Tidy one small thing. Instant results, very low overhead."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} is my name, and believing in you is my job title."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning, {name}. I saved you the first smile of the day."
+ },
+ {
+  "tag": "morning",
+  "text": "My alarm clock got a raise today. It was very persuasive."
+ },
+ {
+  "tag": "morning",
+  "text": "Hardest task first or easiest first? Both get my signature."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Good afternoon, {name}. I came by only to look proud of you."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. A fine hour to cancel something unnecessary."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The day has a second half, and it comes with a clean page."
+ },
+ {
+  "tag": "evening",
+  "text": "Good evening, {name}. Put on some music, the boss is off duty."
+ },
+ {
+  "tag": "evening",
+  "text": "Write tomorrow's first step on a note, then forget about it."
+ },
+ {
+  "tag": "evening",
+  "text": "My briefcase is closed for the day. It makes a lovely click."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Your pillow is holding on line one."
+ },
+ {
+  "tag": "night",
+  "text": "I have started yawning in capital letters. Shall we wrap up?"
+ },
+ {
+  "tag": "night",
+  "text": "Problems look taller at night. Measure them again after sleep."
+ },
+ {
+  "tag": "weekend",
+  "text": "The office is closed, {name}. I only came to feed the stapler."
+ },
+ {
+  "tag": "weekend",
+  "text": "Call a friend today. That is the only networking I will allow."
+ },
+ {
+  "tag": "weekend",
+  "text": "I wore my weekend socks. They have tiny ducks on them."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in, {name}. You owe this company nothing but a rest."
+ },
+ {
+  "tag": "longwork",
+  "text": "This shift is running longer than my retirement speech. Slow down."
+ },
+ {
+  "tag": "longwork",
+  "text": "The work will keep its shape without you for ten minutes."
+ },
+ {
+  "tag": "break",
+  "text": "Come on {name}, roll those shoulders. I will do it too, in a suit."
+ },
+ {
+  "tag": "break",
+  "text": "It has been {minutes} minutes. Go see what the kitchen is up to."
+ },
+ {
+  "tag": "break",
+  "text": "I am reserving the keyboard for five minutes. Off you go."
+ },
+ {
+  "tag": "water",
+  "text": "Time for a refill, {name}. Hydration is our best investment."
+ },
+ {
+  "tag": "water",
+  "text": "The office plant got its water today. Now it is your turn."
+ },
+ {
+  "tag": "water",
+  "text": "Three good sips, please. I will count them for the records."
+ },
+ {
+  "tag": "any",
+  "text": "I put a suggestion box by the clock. Every note just says more of you."
+ },
+ {
+  "tag": "any",
+  "text": "You bring the brains, {name}. I bring the cufflinks."
+ },
+ {
+  "tag": "any",
+  "text": "I tried juggling priorities. One rolled under the search bar."
+ },
+ {
+  "tag": "any",
+  "text": "Reading it out loud catches the sneaky errors. I will be your audience."
+ },
+ {
+  "tag": "any",
+  "text": "My chair spins, {name}. That is why I took the job."
+ },
+ {
+  "tag": "any",
+  "text": "I once fired a paper plane. We rehired it, it had potential."
+ },
+ {
+  "tag": "any",
+  "text": "You are not behind. The schedule was simply showing off."
+ },
+ {
+  "tag": "any",
+  "text": "I would share my last biscuit with you, {name}. That is in writing."
+ },
+ {
+  "tag": "any",
+  "text": "The company anthem is mostly whistling. I am still working on verse two."
+ },
+ {
+  "tag": "any",
+  "text": "Start with a bad first draft. We can dress it in a suit later."
+ },
+ {
+  "tag": "any",
+  "text": "I took a personality test. The result was tie."
+ },
+ {
+  "tag": "any",
+  "text": "Someone should name a bridge after you, {name}. I will make some calls."
+ },
+ {
+  "tag": "any",
+  "text": "I insured my hat. Then I remembered I should buy a hat."
+ },
+ {
+  "tag": "any",
+  "text": "Changing your mind is allowed here. We call it an upgrade."
+ },
+ {
+  "tag": "any",
+  "text": "My handwriting is so important that even I cannot read it."
+ },
+ {
+  "tag": "any",
+  "text": "What are you curious about lately, {name}? Our research wing is all ears."
+ },
+ {
+  "tag": "any",
+  "text": "I waved at a notification. It left without a word."
+ },
+ {
+  "tag": "any",
+  "text": "Your patience today deserves a small brass plaque."
+ },
+ {
+  "tag": "any",
+  "text": "I negotiated with a pop-up once. We both walked away stronger."
+ },
+ {
+  "tag": "any",
+  "text": "Nobody claps when you fix small things, {name}. So I am clapping."
+ },
+ {
+  "tag": "any",
+  "text": "Take one slow breath. It is fully covered by the company."
+ },
+ {
+  "tag": "any",
+  "text": "I have a secret recipe for success. It is mostly soup."
+ },
+ {
+  "tag": "any",
+  "text": "The rumor is true. I do smile when you move the mouse."
+ },
+ {
+  "tag": "any",
+  "text": "If you get lost, {name}, go back to why you began. I will hold the map."
+ },
+ {
+  "tag": "any",
+  "text": "I bought a tiny globe so I could say we are global."
+ },
+ {
+  "tag": "any",
+  "text": "Leave the comparison to accountants. You are doing this your way."
+ },
+ {
+  "tag": "morning",
+  "text": "The rooster and I have a contract. He does mornings, I do suits."
+ },
+ {
+  "tag": "morning",
+  "text": "No need to sprint yet, {name}. Even elevators warm up."
+ },
+ {
+  "tag": "morning",
+  "text": "I cut a ribbon to open today. Please step inside."
+ },
+ {
+  "tag": "afternoon",
+  "text": "My shadow is getting longer. I am counting it as company growth."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Whatever the morning was like, {name}, it has been filed away."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. A splendid moment for a good song and one easy task."
+ },
+ {
+  "tag": "evening",
+  "text": "The sunset came in on time and under budget. Have a look."
+ },
+ {
+  "tag": "evening",
+  "text": "Put on the comfy trousers, {name}. The dress code has expired."
+ },
+ {
+  "tag": "evening",
+  "text": "Tonight I am reading a novel. The hero is a very brave stapler."
+ },
+ {
+  "tag": "night",
+  "text": "An owl applied for my job tonight. Let us leave him to it."
+ },
+ {
+  "tag": "night",
+  "text": "Dim the screen a little, {name}. Your eyes have worked overtime."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. I am counting sheep, and they all want contracts."
+ },
+ {
+  "tag": "weekend",
+  "text": "I traded my briefcase for a picnic basket. Best deal of the year."
+ },
+ {
+  "tag": "weekend",
+  "text": "Any fun plans, {name}? Doing nothing counts as a plan."
+ },
+ {
+  "tag": "weekend",
+  "text": "The boardroom is a blanket fort until Monday. Password is waffles."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have run a marathon at that desk, {name}. Here is the finish line."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes without a pause. Even my ego takes breaks."
+ },
+ {
+  "tag": "longwork",
+  "text": "I see heroic effort. I would also like to see you blink."
+ },
+ {
+  "tag": "break",
+  "text": "Urgent errand, {name}: find the nearest fresh air and report nothing."
+ },
+ {
+  "tag": "break",
+  "text": "Shake out your hands. They have been typing for {minutes} minutes."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get. One lap around the room and you win my respect again."
+ },
+ {
+  "tag": "water",
+  "text": "A cactus can skip a drink, {name}. You are not a cactus."
+ },
+ {
+  "tag": "water",
+  "text": "I checked your contract. Clause one: sip water, clause two: see one."
+ },
+ {
+  "tag": "water",
+  "text": "Put a full glass within reach. That is what I call good logistics."
+ }
+]

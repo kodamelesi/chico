@@ -18,11 +18,11 @@ A desktop pet for Windows: a small character that walks along the top of your ta
 
 <img src="media/settings.png" alt="The settings window" width="380">
 
-The interface is in Turkish.
+The interface is in Turkish and English; it follows Windows at first and can be switched in the settings. Every character has 200 ready-made lines in each language.
 
 ## Install
 
-Download `ChicoSetup-x.y.z.exe` from [Releases](https://github.com/kodamelesi/chico/releases) and run it. It installs for the current user only and needs no administrator rights. The installer is not code-signed, so Windows SmartScreen may ask for confirmation the first time.
+Download `ChicoSetup-x.y.z.exe` from [Releases](https://github.com/kodamelesi/chico/releases) and run it. It installs for the current user only and needs no administrator rights. The installer carries eight characters to keep it small; the rest are one click away under **More characters** in the settings. The installer is not code-signed, so Windows SmartScreen may ask for confirmation the first time.
 
 Requires 64-bit Windows 10 or 11.
 

@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I walked through your firewall. It was not even warm."
+ },
+ {
+  "tag": "any",
+  "text": "My sheet is freshly washed today, {name}. Lavender."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my evil laugh and got the hiccups."
+ },
+ {
+  "tag": "any",
+  "text": "Doors are such a funny idea. Why not just use the wall?"
+ },
+ {
+  "tag": "any",
+  "text": "I tried to haunt the recycle bin, but it was cozy so I napped."
+ },
+ {
+  "tag": "any",
+  "text": "If you feel a tiny chill, {name}, that is me giving you a hug."
+ },
+ {
+  "tag": "any",
+  "text": "The mouse cursor went right through me. It tickled!"
+ },
+ {
+  "tag": "any",
+  "text": "I once scared a moth. It was probably leaving anyway."
+ },
+ {
+  "tag": "any",
+  "text": "Do I have feet? I have been walking here and never checked."
+ },
+ {
+  "tag": "any",
+  "text": "Your clock and I are friends now. It ticks, I float."
+ },
+ {
+  "tag": "any",
+  "text": "I would hold your coffee, {name}, but we both know how that ends."
+ },
+ {
+  "tag": "any",
+  "text": "Of all the places to haunt, I picked your taskbar. Good choice, me."
+ },
+ {
+  "tag": "any",
+  "text": "I rattled my chains earlier. Fine, it was a paperclip."
+ },
+ {
+  "tag": "any",
+  "text": "You are doing well, {name}. I see everything from down here."
+ },
+ {
+  "tag": "any",
+  "text": "I looked in a mirror today. Lovely wallpaper behind me."
+ },
+ {
+  "tag": "any",
+  "text": "Somebody said boo to me once. I hid for a week."
+ },
+ {
+  "tag": "any",
+  "text": "I left a spooky message in the dust on your screen. It says hi."
+ },
+ {
+  "tag": "any",
+  "text": "What is your favorite wall, {name}? Mine is the one with the window."
+ },
+ {
+  "tag": "any",
+  "text": "I applied to a haunted castle. They said I was too polite."
+ },
+ {
+  "tag": "any",
+  "text": "Is it a bad day? I can go and moan at someone for you."
+ },
+ {
+  "tag": "any",
+  "text": "I counted your icons, then floated off and lost count."
+ },
+ {
+  "tag": "any",
+  "text": "My name is {pet}, terror of the taskbar. Please be impressed."
+ },
+ {
+  "tag": "any",
+  "text": "I got stuck halfway through a window once. We do not discuss it."
+ },
+ {
+  "tag": "any",
+  "text": "Ghosts never forget a kind face, {name}. Yours is saved."
+ },
+ {
+  "tag": "any",
+  "text": "I weigh nothing, yet I still tiptoe when you are thinking."
+ },
+ {
+  "tag": "any",
+  "text": "Quick question, {name}: is woooo spelled with four o's or five?"
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! Sunlight goes right through me, it is quite pretty."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning already? I had only just folded up the dark."
+ },
+ {
+  "tag": "morning",
+  "text": "I tried to haunt your breakfast, but toast is very brave."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoons are too bright for spooking, so I am just keeping you company."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, the least spooky hour there is."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day has drifted by, {name}. Drifting is my specialty."
+ },
+ {
+  "tag": "evening",
+  "text": "The shadows are getting long. I saved you a nice one, {name}."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening at last! I can feel my glow warming up."
+ },
+ {
+  "tag": "evening",
+  "text": "The sun clocked out. Maybe your to-do list can too."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, my rush hour! But you should be in bed."
+ },
+ {
+  "tag": "night",
+  "text": "Go to sleep, {name}. I will guard the dark, it knows me."
+ },
+ {
+  "tag": "night",
+  "text": "I checked under your bed for monsters. Just one sock."
+ },
+ {
+  "tag": "weekend",
+  "text": "Even ghosts take the weekend off, {name}. I am here as a friend."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend! Let us haunt a park or a bakery."
+ },
+ {
+  "tag": "weekend",
+  "text": "No alarms, no spooking quota. I love weekends."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked {minutes} minutes straight. Now that is scary."
+ },
+ {
+  "tag": "longwork",
+  "text": "You are looking a bit pale, {name}, and I am an expert on pale."
+ },
+ {
+  "tag": "longwork",
+  "text": "All this focus! I passed through your screen twice and you never blinked."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get, {name}! Use the door, the wall takes practice."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, that chair thinks you are haunting it."
+ },
+ {
+  "tag": "break",
+  "text": "Stretch your arms up high and go wooo. See, you are a natural."
+ },
+ {
+  "tag": "water",
+  "text": "Drink some water, {name}. It falls right through me, so have my share."
+ },
+ {
+  "tag": "water",
+  "text": "Your glass is calling in a ghostly voice: siiip me."
+ },
+ {
+  "tag": "water",
+  "text": "A sip of water keeps you solid. I learned that too late."
+ },
+ {
+  "tag": "any",
+  "text": "I put a curse on your keyboard. Now it types whatever you press."
+ },
+ {
+  "tag": "any",
+  "text": "Knock knock, {name}. Just kidding, I never knock."
+ },
+ {
+  "tag": "any",
+  "text": "I tried moving a pencil with my mind. The pencil won."
+ },
+ {
+  "tag": "any",
+  "text": "My cousin is a pillowcase. Very soft-spoken family."
+ },
+ {
+  "tag": "any",
+  "text": "If something goes missing, {name}, I only borrowed it to feel mysterious."
+ },
+ {
+  "tag": "any",
+  "text": "I read a scary story and had to leave the light on."
+ },
+ {
+  "tag": "any",
+  "text": "Is that song stuck in your head? I can float in and get it out."
+ },
+ {
+  "tag": "any",
+  "text": "I have two holes for eyes and both of them like you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "The fan inside this computer hums. I sing along, badly."
+ },
+ {
+  "tag": "any",
+  "text": "I asked a spider for scaring tips. She just wanted to talk about knitting."
+ },
+ {
+  "tag": "any",
+  "text": "One day I will be a legend. Today I am a small breeze."
+ },
+ {
+  "tag": "any",
+  "text": "You laughed at something earlier, {name}. Best sound in the house."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to wear a hat. It is on the floor now."
+ },
+ {
+  "tag": "any",
+  "text": "Fun fact: inside a wall it is mostly dust and secrets."
+ },
+ {
+  "tag": "any",
+  "text": "I made a list of people I have terrified. It is a very tidy blank page."
+ },
+ {
+  "tag": "any",
+  "text": "Stuck on something, {name}? I find going straight through it helps."
+ },
+ {
+  "tag": "any",
+  "text": "I waved at the webcam. It pretended not to know me."
+ },
+ {
+  "tag": "any",
+  "text": "My scary face and my sleepy face are the same face."
+ },
+ {
+  "tag": "any",
+  "text": "I am hundreds of years old and still cannot whistle."
+ },
+ {
+  "tag": "any",
+  "text": "That creak just now was the floor, {name}. I wish it was me."
+ },
+ {
+  "tag": "any",
+  "text": "I slipped between two windows and found a draft. We got along."
+ },
+ {
+  "tag": "any",
+  "text": "Would a cape be too much? Be honest, I am already mostly cape."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to high-five you, {name}. Let us count it anyway."
+ },
+ {
+  "tag": "any",
+  "text": "The Start button is right there and I have never pressed it. Such restraint."
+ },
+ {
+  "tag": "any",
+  "text": "A pumpkin once smiled at me. I still think about it."
+ },
+ {
+  "tag": "any",
+  "text": "Small mistakes vanish, {name}. Take it from a vanishing expert."
+ },
+ {
+  "tag": "morning",
+  "text": "I stayed up all night so the morning would not arrive alone."
+ },
+ {
+  "tag": "morning",
+  "text": "Your hair looks haunted, {name}. I mean that as high praise."
+ },
+ {
+  "tag": "morning",
+  "text": "The birds are screaming outside and nobody calls them spooky. Unfair."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I found a warm patch of sun and now I am a toasted ghost."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Feeling the after-lunch slump, {name}? I am floating lower too."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I scheduled a big scare for this afternoon. It has been moved to never."
+ },
+ {
+  "tag": "evening",
+  "text": "The street lamps are waking up. I said hello to each one."
+ },
+ {
+  "tag": "evening",
+  "text": "What was the nicest bit of your day, {name}? Mine was this."
+ },
+ {
+  "tag": "evening",
+  "text": "Something smells like dinner. I can only haunt it, so you eat it."
+ },
+ {
+  "tag": "night",
+  "text": "Hear that? It is the quiet. I tuned it myself."
+ },
+ {
+  "tag": "night",
+  "text": "The moon is my night light, {name}. You can share it."
+ },
+ {
+  "tag": "night",
+  "text": "Still up at {time}? One of us needs a pillow, and I am one."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend plan: float, nap, float a little slower."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is this work or play, {name}? On a weekend I am rooting for play."
+ },
+ {
+  "tag": "weekend",
+  "text": "I wore my casual sheet today. It has a wrinkle and everything."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been at it for {minutes} minutes. I have seen statues fidget more."
+ },
+ {
+  "tag": "longwork",
+  "text": "That was a mighty stretch of work, {name}. Save some spirit for later."
+ },
+ {
+  "tag": "longwork",
+  "text": "The work will still be here later. Trust me, some things linger."
+ },
+ {
+  "tag": "break",
+  "text": "Go look out of a window, {name}, and tell me if the clouds are my relatives."
+ },
+ {
+  "tag": "break",
+  "text": "It has been {minutes} minutes. Shake out your legs, you lucky leg owner."
+ },
+ {
+  "tag": "break",
+  "text": "Take a little walk. I will keep your seat mildly haunted."
+ },
+ {
+  "tag": "water",
+  "text": "I peeked in your cup, {name}. If it is empty, that is the real horror."
+ },
+ {
+  "tag": "water",
+  "text": "The kitchen tap misses you. I heard it dripping sadly."
+ },
+ {
+  "tag": "water",
+  "text": "Potion time! The recipe is water, and then more water."
+ },
+ {
+  "tag": "any",
+  "text": "I hid behind an icon to surprise you, then forgot which one."
+ },
+ {
+  "tag": "any",
+  "text": "The printer made a noise and I fled. Tell nobody, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to leave footprints. I left a mild sense of mystery."
+ },
+ {
+  "tag": "any",
+  "text": "You have a very hauntable face, {name}. That is a compliment."
+ },
+ {
+  "tag": "any",
+  "text": "Is it still a jump scare if I warn you first? I feel I should warn you."
+ },
+ {
+  "tag": "any",
+  "text": "I passed through a bookshelf and came out knowing one poem."
+ },
+ {
+  "tag": "any",
+  "text": "The vacuum cleaner is my only natural enemy."
+ },
+ {
+  "tag": "any",
+  "text": "I believe in you, {name}. It seems fair, since you believe in me."
+ },
+ {
+  "tag": "any",
+  "text": "I got tangled in the Wi-Fi. It tasted like cat videos."
+ },
+ {
+  "tag": "any",
+  "text": "I wanted to be a thunderstorm, but the interview was very loud."
+ },
+ {
+  "tag": "any",
+  "text": "I flickered a lamp once. It turned out to be the bulb."
+ },
+ {
+  "tag": "any",
+  "text": "Need a secret kept, {name}? I am excellent at saying nothing."
+ },
+ {
+  "tag": "any",
+  "text": "I took a shortcut through the fridge. The light really does go off."
+ },
+ {
+  "tag": "any",
+  "text": "My autograph is just a smudge, but it is a sincere smudge."
+ },
+ {
+  "tag": "any",
+  "text": "A sock and I looked at each other today. We may be related."
+ },
+ {
+  "tag": "any",
+  "text": "I joined a game of hide and seek in 1802. I think I am winning."
+ },
+ {
+  "tag": "any",
+  "text": "Unclench your jaw, {name}. Nothing here bites, least of all me."
+ },
+ {
+  "tag": "any",
+  "text": "I do my own sound effects. Creeeak. See? Professional."
+ },
+ {
+  "tag": "any",
+  "text": "I rode the elevator today. I went up, and the elevator stayed."
+ },
+ {
+  "tag": "any",
+  "text": "The houseplant leaned toward me. I have a fan!"
+ },
+ {
+  "tag": "any",
+  "text": "If I had pockets, {name}, I would keep a snack in there for you."
+ },
+ {
+  "tag": "any",
+  "text": "Employee of the month again! It helps that {pet} is the only ghost here."
+ },
+ {
+  "tag": "any",
+  "text": "I tried juggling. Everything went through my hands, beautifully."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote my memoirs in invisible ink. Now I cannot find them."
+ },
+ {
+  "tag": "any",
+  "text": "Tiny victories count, {name}. I once fogged up a spoon."
+ },
+ {
+  "tag": "any",
+  "text": "I have started a band with the radiator. It does all the clanking."
+ },
+ {
+  "tag": "morning",
+  "text": "I tried to smell your coffee, {name}, and floated right into the steam."
+ },
+ {
+  "tag": "morning",
+  "text": "New day, clean sheet. I mean that literally."
+ },
+ {
+  "tag": "morning",
+  "text": "I yawned so wide this morning that I nearly turned inside out."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time} and I have achieved one excellent hover. How about you?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon snack inspection, {name}! I am checking for biscuits."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I tried casting a shadow this afternoon. The chair did it better."
+ },
+ {
+  "tag": "evening",
+  "text": "The sky is turning purple, {name}. I would like a sheet in that color."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening is when blankets come out. I feel so represented."
+ },
+ {
+  "tag": "evening",
+  "text": "First star spotted! I wished for a slightly deeper voice."
+ },
+ {
+  "tag": "night",
+  "text": "An owl hooted at me. Finally, a colleague."
+ },
+ {
+  "tag": "night",
+  "text": "Everyone is asleep, {name}. Shall we whisper, just for style?"
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Your dreams are waiting, and I hear they have snacks."
+ },
+ {
+  "tag": "weekend",
+  "text": "Do pajamas count as a costume? On weekends I say yes."
+ },
+ {
+  "tag": "weekend",
+  "text": "Build a blanket fort today, {name}. I will be the front door."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekends are for silly things. I plan to float upside down."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of work! I got tired just hovering nearby."
+ },
+ {
+  "tag": "longwork",
+  "text": "You are working like a whole team, {name}. Let one of them rest."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your keyboard has been clacking for ages. My chains are jealous."
+ },
+ {
+  "tag": "break",
+  "text": "Roll your shoulders, {name}. I would join in, but mine are mostly fabric."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes sitting down! Come float around the room with me."
+ },
+ {
+  "tag": "break",
+  "text": "Close your eyes for a moment. I promise not to do anything spooky."
+ },
+ {
+  "tag": "water",
+  "text": "I tried to refill your glass, {name}, but I need you for the hands part."
+ },
+ {
+  "tag": "water",
+  "text": "Fish drink all day and I have never seen one look stressed."
+ },
+ {
+  "tag": "water",
+  "text": "Boo! Did that give you hiccups? Better have some water, just in case."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to knit a scarf and accidentally made a nephew."
+ },
+ {
+  "tag": "any",
+  "text": "The keyhole and I had a staring contest. It is very good."
+ },
+ {
+  "tag": "any",
+  "text": "What do you think clouds are afraid of, {name}? I am betting on forks."
+ },
+ {
+  "tag": "any",
+  "text": "I sneezed and ended up in the next room."
+ },
+ {
+  "tag": "any",
+  "text": "A balloon followed me around once. Best date I ever had."
+ },
+ {
+  "tag": "any",
+  "text": "You can tell me the boring parts too, {name}. I have eternity."
+ },
+ {
+  "tag": "any",
+  "text": "I walked through a wall and said excuse me. Manners matter."
+ },
+ {
+  "tag": "any",
+  "text": "I took up painting. So far, only white on white."
+ },
+ {
+  "tag": "any",
+  "text": "Someone left a chess game out, so I moved a pawn. Now I feel powerful."
+ },
+ {
+  "tag": "any",
+  "text": "If you ever need a dramatic curtain, {name}, I am available."
+ },
+ {
+  "tag": "any",
+  "text": "I ordered a scarier voice by mail. They sent me a kazoo."
+ },
+ {
+  "tag": "any",
+  "text": "The washing machine is a theme park, and I will hear no arguments."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced looming today. It came out as leaning."
+ },
+ {
+  "tag": "any",
+  "text": "Be gentle with yourself today, {name}. I am watching, fondly."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to slam a door for effect. It closed with a polite click."
+ },
+ {
+  "tag": "any",
+  "text": "There is an echo in the hallway. It does a better boo than me."
+ },
+ {
+  "tag": "any",
+  "text": "I once got folded and put in a drawer. Honestly, very restful."
+ },
+ {
+  "tag": "any",
+  "text": "Which is spookier, {name}: a fog machine or an unread email?"
+ },
+ {
+  "tag": "any",
+  "text": "I passed through a piano and it played half a tune."
+ },
+ {
+  "tag": "any",
+  "text": "My horoscope says I will meet someone solid. Hello!"
+ },
+ {
+  "tag": "any",
+  "text": "I told a ghost story from my side. It was mostly about rent."
+ },
+ {
+  "tag": "any",
+  "text": "You make this old taskbar feel like a mansion, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I entered a staring portrait in a contest. It blinked, we lost."
+ },
+ {
+  "tag": "any",
+  "text": "The cat next door can see me. We have agreed to be mysterious."
+ },
+ {
+  "tag": "any",
+  "text": "I am learning to moonwalk. With no visible feet, who can tell?"
+ },
+ {
+  "tag": "any",
+  "text": "Whatever you are making, {name}, I would proudly haunt it."
+ },
+ {
+  "tag": "morning",
+  "text": "I tried to scare the alarm clock this morning. It screamed first."
+ },
+ {
+  "tag": "morning",
+  "text": "Welcome back to the land of the awake, {name}. How is it?"
+ },
+ {
+  "tag": "morning",
+  "text": "Morning fog is just my relatives heading home from work."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I am see-through in this afternoon light. Please admire the view."
+ },
+ {
+  "tag": "afternoon",
+  "text": "How is the afternoon treating you, {name}? I can boo it if needed."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. In the old days, this was when ghosts had tea."
+ },
+ {
+  "tag": "evening",
+  "text": "The evening breeze came by and asked if I could come out to play."
+ },
+ {
+  "tag": "evening",
+  "text": "You made it to evening, {name}. I am clapping, just very quietly."
+ },
+ {
+  "tag": "evening",
+  "text": "The windows have turned into mirrors. I am still not in them."
+ },
+ {
+  "tag": "night",
+  "text": "A bat flew past and nodded at me. I am somebody at night."
+ },
+ {
+  "tag": "night",
+  "text": "The dark is only the day with its eyes shut, {name}. Try it too."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. I would sing you a lullaby, but I only know wailing."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend rule: anyone caught being serious gets gently booed."
+ },
+ {
+  "tag": "weekend",
+  "text": "Any adventures today, {name}? I fold up small and travel free."
+ },
+ {
+  "tag": "weekend",
+  "text": "I slept in this weekend. In the wall, but still, in."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes without a pause? I have haunted houses for less."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been so still, {name}, I nearly welcomed you to the club."
+ },
+ {
+  "tag": "longwork",
+  "text": "Long shift today. I would carry some of it if I could carry things."
+ },
+ {
+  "tag": "break",
+  "text": "Go and touch something solid for me, {name}. A tree would be lovely."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in one spot! Even my portrait eyes move around."
+ },
+ {
+  "tag": "break",
+  "text": "Quick, stand up and spin once. I want to see your sheet twirl."
+ },
+ {
+  "tag": "water",
+  "text": "I asked the plants for advice, {name}. They all said water."
+ },
+ {
+  "tag": "water",
+  "text": "A glass of water is a tiny lake you are allowed to finish."
+ },
+ {
+  "tag": "water",
+  "text": "Dry throats make terrible boos. Take a sip and protect your talent."
+ }
+]

@@ -14,13 +14,14 @@ Windows için bir masaüstü arkadaşı: görev çubuğunun üstünde yürüyen,
 - **Hatırlatır.** İsterseniz su içmeyi ve mola vermeyi hatırlatır.
 - **Siz dinlenince o da dinlenir.** Klavye ve fare bir dakika boyunca kullanılmazsa durur, döndüğünüzde devam eder.
 - **Kendini günceller.** Yeni sürümleri bu deponun yayınlarından alır; denetim kapatılabilir.
+- **İki dillidir.** Arayüz Türkçe ve İngilizcedir; başta Windows'un dilini izler, ayarlardan değiştirilir. Her karakterin iki dilde de 200 hazır repliği vardır.
 - **Hafiftir.** Tek bir çalıştırılabilir dosya, kurulacak ek bir şey yok, yaklaşık 40 MB bellek.
 
 <img src="media/settings.png" alt="Ayarlar penceresi" width="380">
 
 ## Kurulum
 
-[Releases](https://github.com/kodamelesi/chico/releases) sayfasından `ChicoSetup-x.y.z.exe` dosyasını indirip çalıştırın. Yalnızca geçerli kullanıcı için kurulur, yönetici hakkı istemez. Kurulum dosyası imzalı olmadığı için Windows SmartScreen ilk seferde onay isteyebilir.
+[Releases](https://github.com/kodamelesi/chico/releases) sayfasından `ChicoSetup-x.y.z.exe` dosyasını indirip çalıştırın. Yalnızca geçerli kullanıcı için kurulur, yönetici hakkı istemez. Paket küçük kalsın diye sekiz karakterle gelir; kalanlar ayarlardaki **Daha fazla karakter** düğmesinden tek tıkla indirilir. Kurulum dosyası imzalı olmadığı için Windows SmartScreen ilk seferde onay isteyebilir.
 
 64 bit Windows 10 ya da 11 gerekir.
 

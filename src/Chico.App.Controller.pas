@@ -31,6 +31,7 @@ type
     FSettingsWindow: TSettingsWindow;
     FStoreWindow: TStoreWindow;
     FWelcome: TWelcomeWindow;
+    FPanelPos: TPoint;
     FImporter: TCharacterImporter;
     FGenerator: TLineGenerator;
     FSinceStart: Double;
@@ -99,6 +100,11 @@ type
     procedure UpdateDownloaded(const AFile: string);
     procedure ShowUpdateState;
     procedure SettingsUpdateClick(Sender: TObject);
+    procedure ApplyLanguage;
+    procedure RebuildWindows;
+    procedure UseLanguage(const ACode: string);
+    procedure PanelLanguage(Sender: TObject);
+    procedure WelcomeLanguage(Sender: TObject);
     // Pet window events
     procedure WindowDragBegin(const AScreenPos: TPoint);
     procedure WindowDragMove(const AScreenPos: TPoint);
@@ -207,6 +213,7 @@ end;
 procedure TAppController.Start;
 begin
   FSettings.Load;
+  ApplyLanguage;
   // A folder holding only a source drawing becomes a character first.
   FImporter.Scan;
   FCatalog := TCharacterCatalog.Create(CharacterRoots);
@@ -764,7 +771,8 @@ procedure TAppController.ShowWelcome;
 begin
   if not Assigned(FWelcome) then
   begin
-    FWelcome := TWelcomeWindow.CreateWindow(DisplayName(FPack), FThumbnails.Get(FPack));
+    FWelcome := TWelcomeWindow.CreateWindow(FSettings, FCatalog, FThumbnails, FPack.Id);
+    FWelcome.OnLanguage := WelcomeLanguage;
     FWelcome.OnDone := WelcomeDone;
   end;
   FWelcome.Show;
@@ -774,8 +782,17 @@ end;
 procedure TAppController.WelcomeDone(Sender: TObject);
 begin
   FSettings.NameAsked := True;
+  // From here on the language is the user's choice, not Windows'.
+  FSettings.Language := LanguageCodes[CurrentLanguage];
   if FWelcome.Accepted then
   begin
+    try
+      SelectCharacter(FWelcome.CharacterId);
+    except
+      on E: Exception do
+        MessageBox(0, PChar(Format(SCharacterFailedFmt, [FWelcome.CharacterId, E.Message])), PChar(SAppName),
+          MB_OK or MB_ICONWARNING);
+    end;
     FSettings.UserName := FWelcome.UserName;
     FSettings.SetPetName(FPack.Id, FWelcome.PetName, FPack.Name);
   end;
@@ -859,10 +876,12 @@ begin
     FPanel.OnSelectCharacter := PanelSelectCharacter;
     FPanel.OnTogglePause := PanelTogglePause;
     FPanel.OnToggleReminders := PanelToggleReminders;
+    FPanel.OnLanguage := PanelLanguage;
     FPanel.OnSettings := PanelSettings;
     FPanel.OnExit := PanelExit;
   end;
   RefreshUI;
+  FPanelPos := AScreenPos;
   FPanel.PopupAt(AScreenPos);
 end;
 
@@ -1055,10 +1074,78 @@ begin
   FWindow.Close;
 end;
 
+procedure TAppController.ApplyLanguage;
+begin
+  SetLanguage(LanguageFromCode(FSettings.Language));
+  if CurrentLanguage = lgEnglish then
+    PackLanguage := 'en'
+  else
+    PackLanguage := '';
+  FGenerator.Language := LanguageCodes[CurrentLanguage];
+  FUpdateText := '';
+end;
+
+procedure TAppController.UseLanguage(const ACode: string);
+begin
+  FSettings.Language := ACode;
+  FSettings.Save;
+  ApplyLanguage;
+  FHints.SetPack(FPack);
+  HideBubble;
+  ApplyNames;
+end;
+
+procedure TAppController.PanelLanguage(Sender: TObject);
+begin
+  UseLanguage(LanguageCodes[FPanel.Language]);
+  // The panel is made again in the new language and put back where it
+  // was; not from inside its own event.
+  TThread.ForceQueue(nil,
+    procedure
+    begin
+      RebuildWindows;
+      ShowPanel(FPanelPos);
+    end);
+end;
+
+procedure TAppController.WelcomeLanguage(Sender: TObject);
+begin
+  UseLanguage(FSettings.Language);
+  RebuildWindows;
+end;
+
+procedure TAppController.RebuildWindows;
+var
+  Tab: Integer;
+  Open: Boolean;
+begin
+  // Windows read their texts when they are made, so they are made again.
+  FreeAndNil(FPanel);
+  FreeAndNil(FStoreWindow);
+  Open := Assigned(FSettingsWindow) and FSettingsWindow.Visible;
+  Tab := 0;
+  if Assigned(FSettingsWindow) then
+    Tab := FSettingsWindow.ActiveTab;
+  FreeAndNil(FSettingsWindow);
+  if Open then
+  begin
+    PanelSettings(nil);
+    FSettingsWindow.ActiveTab := Tab;
+  end;
+end;
+
 procedure TAppController.SettingsChanged(Sender: TObject);
 begin
   // The settings object already holds the new values; put them to work.
   FSettings.Save;
+  if LanguageFromCode(FSettings.Language) <> CurrentLanguage then
+  begin
+    ApplyLanguage;
+    FHints.SetPack(FPack);
+    HideBubble;
+    // Not from inside an event of the window that is about to be freed.
+    TThread.ForceQueue(nil, RebuildWindows);
+  end;
   ApplyNames;
   FBehavior.Activity := FSettings.Activity;
   if FSettings.SizePercent <> FAppliedSize then

@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "One parcel of good mood, delivered right on schedule."
+ },
+ {
+  "tag": "any",
+  "text": "I polished my propellers for you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "The Start button makes a lovely lighthouse."
+ },
+ {
+  "tag": "any",
+  "text": "My black box is mostly recordings of me humming."
+ },
+ {
+  "tag": "any",
+  "text": "Small wings, big cargo, zero late deliveries."
+ },
+ {
+  "tag": "any",
+  "text": "Your cursor just flew past me without a flight plan!"
+ },
+ {
+  "tag": "any",
+  "text": "Requesting permission to park near you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I weighed my cargo twice. The extra bit was fondness."
+ },
+ {
+  "tag": "any",
+  "text": "Today's forecast: clear skies above the taskbar."
+ },
+ {
+  "tag": "any",
+  "text": "Even big journeys begin with a slow taxi."
+ },
+ {
+  "tag": "any",
+  "text": "I took the scenic route past your icons. Ten out of ten."
+ },
+ {
+  "tag": "any",
+  "text": "If a plan fails, we just go around and land again, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I tried a loop once. The parcels filed a complaint."
+ },
+ {
+  "tag": "any",
+  "text": "Signature needed: one smile, right here please."
+ },
+ {
+  "tag": "any",
+  "text": "You are my favorite control tower, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Is that a new window, or did someone build a hangar?"
+ },
+ {
+  "tag": "any",
+  "text": "Fragile box on board. I am walking on tiptoe wheels."
+ },
+ {
+  "tag": "any",
+  "text": "The clock corner is my final stop. Very punctual neighborhood."
+ },
+ {
+  "tag": "any",
+  "text": "Local time is {time}, and this plane is on time too."
+ },
+ {
+  "tag": "any",
+  "text": "Big jets have business class. I have you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Landing gear down, shoulders down. Feels nice, right?"
+ },
+ {
+  "tag": "any",
+  "text": "I once carried a feather. Smoothest flight of my career."
+ },
+ {
+  "tag": "any",
+  "text": "Heavy load today, {name}? Let's move it one crate at a time."
+ },
+ {
+  "tag": "any",
+  "text": "Do clouds ever wonder where I am going?"
+ },
+ {
+  "tag": "any",
+  "text": "{pet} reporting: all engines purring, nothing lost in transit."
+ },
+ {
+  "tag": "any",
+  "text": "I saved you the window seat, {name}."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! The runway lights are on for you."
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh day in the hold, still in its wrapping."
+ },
+ {
+  "tag": "morning",
+  "text": "Engines warming up. Yours may need coffee first."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Cruising altitude reached. The afternoon looks smooth from here."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Halfway along the route, {name}, and you are flying well."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Post-lunch drowsiness on the radar. Steady on the controls!"
+ },
+ {
+  "tag": "evening",
+  "text": "Sunset off the left wing. Time to begin a gentle descent."
+ },
+ {
+  "tag": "evening",
+  "text": "Today's deliveries are signed off. Nice flying, {name}."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening shift report: the sky turned orange and I approved."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, and even the control tower is yawning."
+ },
+ {
+  "tag": "night",
+  "text": "Last call for the flight to Dreamland, {name}."
+ },
+ {
+  "tag": "night",
+  "text": "I dimmed my wing lights. Your pillow is cleared for landing."
+ },
+ {
+  "tag": "weekend",
+  "text": "No cargo schedule today. Shall we fly just for fun?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend airspace is wide open, {name}. Pick any direction!"
+ },
+ {
+  "tag": "weekend",
+  "text": "I swapped my parcels for a picnic basket. It is the weekend!"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in the air! That is a long-haul flight."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even the best pilots hand over the controls, {name}."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your fuel gauge is dipping. I know a good place to land."
+ },
+ {
+  "tag": "break",
+  "text": "The seatbelt sign is off. You may now walk about the cabin."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated, {name}. Time to stretch those wings!"
+ },
+ {
+  "tag": "break",
+  "text": "Short layover! Go look out of a real window for a bit."
+ },
+ {
+  "tag": "water",
+  "text": "Refueling stop, {name}! One glass of water, please."
+ },
+ {
+  "tag": "water",
+  "text": "I run on kerosene, you run on water. Tank check!"
+ },
+ {
+  "tag": "water",
+  "text": "The drinks trolley is stuck, so the kitchen run is yours."
+ },
+ {
+  "tag": "any",
+  "text": "I have a passport full of stamps, and all of them say taskbar."
+ },
+ {
+  "tag": "any",
+  "text": "A pigeon asked me for directions today. I felt very official."
+ },
+ {
+  "tag": "any",
+  "text": "Tray tables up, {name}, something good might be arriving."
+ },
+ {
+  "tag": "any",
+  "text": "My tires squeak a little. I call it singing."
+ },
+ {
+  "tag": "any",
+  "text": "I labeled one crate Miscellaneous Joy. It rattles nicely."
+ },
+ {
+  "tag": "any",
+  "text": "The Recycle Bin is the only address I never deliver to."
+ },
+ {
+  "tag": "any",
+  "text": "If you ever feel lost, {name}, I have a compass and plenty of time."
+ },
+ {
+  "tag": "any",
+  "text": "Someone shipped a trampoline. It was a bouncy landing."
+ },
+ {
+  "tag": "any",
+  "text": "My shadow always lands exactly when I do. Great copilot."
+ },
+ {
+  "tag": "any",
+  "text": "Tailwind request approved, {name}. May everything go a bit easier."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my captain voice all day. Ahem. Hello."
+ },
+ {
+  "tag": "any",
+  "text": "Paper planes are my cousins. We write to each other."
+ },
+ {
+  "tag": "any",
+  "text": "Crosswinds happen, {name}. Tilt a little and keep going."
+ },
+ {
+  "tag": "any",
+  "text": "I found a spare bolt. I am choosing not to worry about it."
+ },
+ {
+  "tag": "any",
+  "text": "What would you put in my hold if it could carry anything?"
+ },
+ {
+  "tag": "any",
+  "text": "This side up, says the box. Good advice for all of us."
+ },
+ {
+  "tag": "any",
+  "text": "I would fly through hail for you, {name}. Light hail, ideally."
+ },
+ {
+  "tag": "any",
+  "text": "The wind sock is pointing at you. It has good taste."
+ },
+ {
+  "tag": "any",
+  "text": "I read the safety card again. The ending still gets me."
+ },
+ {
+  "tag": "any",
+  "text": "Keyboard rain on the roof. My favorite sound in the hangar."
+ },
+ {
+  "tag": "any",
+  "text": "Tiny progress still counts as air miles, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "One day I will deliver a piano. I am doing wing push-ups."
+ },
+ {
+  "tag": "any",
+  "text": "Alpha, Bravo, Charlie, and then my favorite letter: you."
+ },
+ {
+  "tag": "any",
+  "text": "They call me {pet}, the pride of the bottom of the screen."
+ },
+ {
+  "tag": "any",
+  "text": "I packed extra bubble wrap in case your day gets bumpy, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I waved a wing at the volume icon. It stayed quiet."
+ },
+ {
+  "tag": "morning",
+  "text": "Dew on my wings, toast on my mind. Morning departure!"
+ },
+ {
+  "tag": "morning",
+  "text": "Preflight check, {name}: eyes open, socks matching, hopes high."
+ },
+ {
+  "tag": "morning",
+  "text": "I raced the sunrise here. It won, but only just."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon mail is in, {name}: one warm hello, no postage due."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The sun has moved to my other wing. Nice even tan."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon snack spotted at two o'clock. The direction, I mean."
+ },
+ {
+  "tag": "evening",
+  "text": "The city lights are coming on. It looks like a runway for everyone."
+ },
+ {
+  "tag": "evening",
+  "text": "Time to unload the day, {name}. Leave the heavy boxes with me."
+ },
+ {
+  "tag": "evening",
+  "text": "Dinner has priority landing rights this evening."
+ },
+ {
+  "tag": "night",
+  "text": "I navigate by stars at this hour. One of them is your screen."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Tomorrow's cargo can wait in the warehouse."
+ },
+ {
+  "tag": "night",
+  "text": "Shh, the parcels are asleep. One of them snores."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend dress code: captain's hat, slippers optional."
+ },
+ {
+  "tag": "weekend",
+  "text": "Working on a day off, {name}? Pack light and head home early."
+ },
+ {
+  "tag": "weekend",
+  "text": "The weekend is carry-on size. Fill it with the good stuff."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have flown {minutes} minutes nonstop. Even geese make stopovers."
+ },
+ {
+  "tag": "longwork",
+  "text": "That is serious mileage, {name}. Your engines deserve a cooldown."
+ },
+ {
+  "tag": "longwork",
+  "text": "Long flight log today. I am impressed, and slightly concerned."
+ },
+ {
+  "tag": "break",
+  "text": "Ground crew needed in the hallway, {name}! Any excuse to walk."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, your chair has earned some time alone."
+ },
+ {
+  "tag": "break",
+  "text": "Arms out like wings, slow turn left, slow turn right. Lovely!"
+ },
+ {
+  "tag": "water",
+  "text": "Cabin air is dry up here, {name}. Take a few sips with me."
+ },
+ {
+  "tag": "water",
+  "text": "I flew through a cloud and got a free drink. Your turn!"
+ },
+ {
+  "tag": "water",
+  "text": "Special delivery for an empty glass: please add water."
+ },
+ {
+  "tag": "any",
+  "text": "I drew a route map in crayon. It is surprisingly accurate."
+ },
+ {
+  "tag": "any",
+  "text": "My altimeter reads four centimeters. Breathtaking view!"
+ },
+ {
+  "tag": "any",
+  "text": "You were on my delivery list today, {name}. The parcel is a hello."
+ },
+ {
+  "tag": "any",
+  "text": "A cactus flew with me once. We kept a respectful distance."
+ },
+ {
+  "tag": "any",
+  "text": "Do you think barcodes are just very shy zebras?"
+ },
+ {
+  "tag": "any",
+  "text": "Holding pattern is a fancy name for waiting with style."
+ },
+ {
+  "tag": "any",
+  "text": "If today had a loading ramp, {name}, I would lower it for you."
+ },
+ {
+  "tag": "any",
+  "text": "I asked for a bigger tail fin. They gave me a sticker. I love it."
+ },
+ {
+  "tag": "any",
+  "text": "Lost luggage found: it was behind me the whole time."
+ },
+ {
+  "tag": "any",
+  "text": "Fog ahead is fine, {name}. That is what instruments are for."
+ },
+ {
+  "tag": "any",
+  "text": "A ladybug landed on my nose. I logged her as crew."
+ },
+ {
+  "tag": "any",
+  "text": "My cargo net caught a daydream. Is it yours?"
+ },
+ {
+  "tag": "any",
+  "text": "I can carry a lot, {name}, but I never carry a grudge."
+ },
+ {
+  "tag": "any",
+  "text": "Helicopters can hover. I can smile. We all have gifts."
+ },
+ {
+  "tag": "any",
+  "text": "I tied every knot twice, then forgot how to untie them."
+ },
+ {
+  "tag": "any",
+  "text": "One of my crates is empty. I keep it for good surprises."
+ },
+ {
+  "tag": "any",
+  "text": "You steer, {name}, and I will handle the waving."
+ },
+ {
+  "tag": "any",
+  "text": "My autopilot has one setting: toward friends."
+ },
+ {
+  "tag": "any",
+  "text": "Fifty rubber ducks aboard. The hold has never been so cheerful."
+ },
+ {
+  "tag": "any",
+  "text": "Mayday! Oh wait, I only had a hiccup."
+ },
+ {
+  "tag": "any",
+  "text": "A small course correction is still good flying, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I tried parallel parking. Wings make it very complicated."
+ },
+ {
+  "tag": "any",
+  "text": "My logbook has a page just for nice moments. It is nearly full."
+ },
+ {
+  "tag": "any",
+  "text": "The best thing about landing is seeing who is there. Hi, {name}!"
+ },
+ {
+  "tag": "any",
+  "text": "Somebody mailed a snow globe. I flew through winter indoors."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} here, asking for nothing. I just like the radio."
+ },
+ {
+  "tag": "morning",
+  "text": "First flight of the day, and the sky still smells new."
+ },
+ {
+  "tag": "morning",
+  "text": "Rise and climb, {name}! Gently, though. No steep angles yet."
+ },
+ {
+  "tag": "morning",
+  "text": "The rooster filed his noise report. We are cleared to begin."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Warm air is rising this afternoon. I am getting free lift!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Second leg of the day, {name}. Same crew, fresh snacks."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, and half my parcels already have happy owners."
+ },
+ {
+  "tag": "evening",
+  "text": "The hangar lamp is on, and it makes everything look cozy."
+ },
+ {
+  "tag": "evening",
+  "text": "How was your flight today, {name}? I saved a spot to hear it."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening breeze, slow propellers, no hurry at all."
+ },
+ {
+  "tag": "night",
+  "text": "The moon is flying without lights again. I will let it pass."
+ },
+ {
+  "tag": "night",
+  "text": "Night flights are for owls and mail, {name}. You need a blanket."
+ },
+ {
+  "tag": "night",
+  "text": "The runway is folded up for the night. Time to fold up too."
+ },
+ {
+  "tag": "weekend",
+  "text": "Saturday or Sunday, my favorite destination is nowhere special."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend flight plan, {name}: one nap, two detours, zero alarms."
+ },
+ {
+  "tag": "weekend",
+  "text": "The cargo office is closed. I taped a kite to the door."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes aloft. Your focus could cross an ocean!"
+ },
+ {
+  "tag": "longwork",
+  "text": "You have carried this load a long way, {name}. Set it down a bit."
+ },
+ {
+  "tag": "longwork",
+  "text": "Maintenance says long flights need a check. Wiggle your shoulders?"
+ },
+ {
+  "tag": "break",
+  "text": "Gate change! Please proceed on foot to any other room."
+ },
+ {
+  "tag": "break",
+  "text": "I will guard the runway, {name}. Go stretch your landing gear."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes on screen. Let your eyes land somewhere far away."
+ },
+ {
+  "tag": "water",
+  "text": "Water is the one cargo you should carry on the inside."
+ },
+ {
+  "tag": "water",
+  "text": "Hydration tower calling, {name}. You are cleared for a big sip."
+ },
+ {
+  "tag": "water",
+  "text": "My gauges say your glass is flying too low. Top it up?"
+ },
+ {
+  "tag": "any",
+  "text": "I honked at a balloon today. It was very gracious about it."
+ },
+ {
+  "tag": "any",
+  "text": "A crate of left socks came aboard. Somewhere, a right-footed plane waits."
+ },
+ {
+  "tag": "any",
+  "text": "Wheels chocked, ears open. Tell me anything, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I keep a spare parachute for bad ideas. They deserve soft landings."
+ },
+ {
+  "tag": "any",
+  "text": "Someone wrote Handle With Care on a crate, so I sang to it."
+ },
+ {
+  "tag": "any",
+  "text": "If I had an in-flight magazine, {name}, you would be on the cover."
+ },
+ {
+  "tag": "any",
+  "text": "My wipers only know one dance, but they know it well."
+ },
+ {
+  "tag": "any",
+  "text": "Which would you rather have: a longer runway or a softer cloud?"
+ },
+ {
+  "tag": "any",
+  "text": "I met a kite with a very short leash and very big dreams."
+ },
+ {
+  "tag": "any",
+  "text": "You are doing fine, {name}. My instruments are never wrong about people."
+ },
+ {
+  "tag": "any",
+  "text": "The cheese shipment is on time. My nose cone knew first."
+ },
+ {
+  "tag": "any",
+  "text": "I count rivets when I am nervous. I have forty-two, all present."
+ },
+ {
+  "tag": "any",
+  "text": "Permission to be proud of you, {name}? Too late, already airborne."
+ },
+ {
+  "tag": "any",
+  "text": "I drew a mustache on my nose cone. Very distinguished aviation."
+ },
+ {
+  "tag": "any",
+  "text": "A tuba is in the hold. Every bump comes with a solo."
+ },
+ {
+  "tag": "any",
+  "text": "My weather radar found a small patch of luck heading this way."
+ },
+ {
+  "tag": "any",
+  "text": "Turning around is not failing, {name}. It is a return flight."
+ },
+ {
+  "tag": "any",
+  "text": "I asked the forklift for a hug. Strong lad. Very uplifting."
+ },
+ {
+  "tag": "any",
+  "text": "Potted fern in seat one. It asked for the sunny side."
+ },
+ {
+  "tag": "any",
+  "text": "I left a tiny vapor trail across your screen. It said hello."
+ },
+ {
+  "tag": "any",
+  "text": "The hardest parcel to deliver is a surprise. I keep almost telling."
+ },
+ {
+  "tag": "any",
+  "text": "No signature, no stamp, no rush. I just came to see you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My reverse gear beeps. I pretend it is applause."
+ },
+ {
+  "tag": "any",
+  "text": "I am small enough to fit here and big enough to mean it."
+ },
+ {
+  "tag": "any",
+  "text": "One bee, one tiny suitcase, one very polite passenger."
+ },
+ {
+  "tag": "any",
+  "text": "When I grow up, I want to be exactly this, but with stripes."
+ },
+ {
+  "tag": "morning",
+  "text": "The morning mail smells like fresh bread. I am flying very slowly."
+ },
+ {
+  "tag": "morning",
+  "text": "Welcome aboard the new day, {name}. Mind the step, it is a bright one."
+ },
+ {
+  "tag": "morning",
+  "text": "I yawned and my cargo door fell open. Good morning!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. My noon parcels landed with minutes to spare."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon crew change! I replaced myself with me."
+ },
+ {
+  "tag": "afternoon",
+  "text": "There is plenty of daylight left in the tank, {name}. No need to race."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening inventory: zero parcels left, one good mood remaining."
+ },
+ {
+  "tag": "evening",
+  "text": "Park your worries at the far gate tonight, {name}. I will watch them."
+ },
+ {
+  "tag": "evening",
+  "text": "The birds are flying home in formation. I saluted every one."
+ },
+ {
+  "tag": "night",
+  "text": "I am taxiing in socks so I do not wake the neighbors."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Shall we both switch to sleep mode?"
+ },
+ {
+  "tag": "night",
+  "text": "Tonight's cargo is one lullaby, extra light, no assembly required."
+ },
+ {
+  "tag": "weekend",
+  "text": "I painted a sun on my tail for the weekend. It is a bit lopsided."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend customs check, {name}: any fun to declare?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Even my propellers are spinning lazily. Weekend rules apply."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes on this route. The map is running out of paper!"
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been flying solo for ages, {name}. I am right beside you."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even my toughest engine gets warm on a stretch like this. How is yours?"
+ },
+ {
+  "tag": "break",
+  "text": "Your legs filed a request for departure. I stamped it approved."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in one seat, {name}. Up you get, wheels up!"
+ },
+ {
+  "tag": "break",
+  "text": "Open a window and collect some fresh air. I will sign for it."
+ },
+ {
+  "tag": "water",
+  "text": "I scooped up a lake once. You can start with a glass."
+ },
+ {
+  "tag": "water",
+  "text": "Fuel truck to stand one, {name}! It is carrying plain, lovely water."
+ },
+ {
+  "tag": "water",
+  "text": "A dry engine grumbles. A quick drink keeps yours humming."
+ }
+]

@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I buried something under the Start button. Please do not dig."
+ },
+ {
+  "tag": "any",
+  "text": "I made a map of my nuts. Then I buried the map."
+ },
+ {
+  "tag": "any",
+  "text": "You are my favorite tree, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I ran to the clock and back. Twice. Nothing to report."
+ },
+ {
+  "tag": "any",
+  "text": "Is it winter yet? What about now?"
+ },
+ {
+  "tag": "any",
+  "text": "I tried sitting still once. Worst second of my life."
+ },
+ {
+  "tag": "any",
+  "text": "That recycle bin looks roomy. Are you using all of it?"
+ },
+ {
+  "tag": "any",
+  "text": "I counted my acorns: seven, or possibly forty."
+ },
+ {
+  "tag": "any",
+  "text": "If you find a walnut in your files, {name}, it is mine."
+ },
+ {
+  "tag": "any",
+  "text": "Your cursor is quick, but I could take it in a race."
+ },
+ {
+  "tag": "any",
+  "text": "I forgot what I came here for, but I am glad I came."
+ },
+ {
+  "tag": "any",
+  "text": "Good news, {name}! I found a nut. Bad news, it was a pebble."
+ },
+ {
+  "tag": "any",
+  "text": "Forgotten nuts turn into trees. So really, I am a gardener."
+ },
+ {
+  "tag": "any",
+  "text": "Do you have a scarf? I worry about you in winter."
+ },
+ {
+  "tag": "any",
+  "text": "I trust three things: branches, hazelnuts and you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Someone moved my acorn. It may have been me."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} the squirrel, at your service, but only briefly. Very busy!"
+ },
+ {
+  "tag": "any",
+  "text": "Your typing sounds like rain on leaves. I like it here."
+ },
+ {
+  "tag": "any",
+  "text": "My cheeks are full, so this is a very short speech."
+ },
+ {
+  "tag": "any",
+  "text": "I saved you a spot in my winter nest, {name}. Bring snacks."
+ },
+ {
+  "tag": "any",
+  "text": "What do you mean, nuts come in bags? Already gathered?"
+ },
+ {
+  "tag": "any",
+  "text": "Whatever you are stuck on, try shaking the branch a little."
+ },
+ {
+  "tag": "any",
+  "text": "I heard a crunch! Oh. It was me."
+ },
+ {
+  "tag": "any",
+  "text": "Small paws, big plans. How are your plans, {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "One acorn at a time still fills a whole tree."
+ },
+ {
+  "tag": "any",
+  "text": "I would lend you my tail as a blanket, but I need it for steering."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! I have already lost two nuts today."
+ },
+ {
+  "tag": "morning",
+  "text": "The sun is up, the acorns are out, go go go!"
+ },
+ {
+  "tag": "morning",
+  "text": "Did you eat breakfast? I had four, just to be safe."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is gone and my pantry is only half full!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon slump, {name}? Try hopping. It works for me."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time} already? I had a whole schedule for digging!"
+ },
+ {
+  "tag": "evening",
+  "text": "The light is going. Gather your things, and maybe a snack."
+ },
+ {
+  "tag": "evening",
+  "text": "You gathered plenty today, {name}. Be proud of the pile."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening checklist: tail brushed, nuts hidden, hiding places forgotten."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even the owls are giving us looks."
+ },
+ {
+  "tag": "night",
+  "text": "Curl up and sleep, {name}. I will guard the taskbar."
+ },
+ {
+  "tag": "night",
+  "text": "I am whispering because the acorns are asleep. You should be too."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend! Go climb something, {name}."
+ },
+ {
+  "tag": "weekend",
+  "text": "Squirrels have no weekends. You do, so use it for both of us!"
+ },
+ {
+  "tag": "weekend",
+  "text": "Is this work or play? On a weekend I only approve of play."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in one spot? I have moved house twice since then."
+ },
+ {
+  "tag": "longwork",
+  "text": "You work like winter starts tomorrow, {name}. It does not. I checked."
+ },
+ {
+  "tag": "longwork",
+  "text": "All that focus! I got distracted nine times just watching you."
+ },
+ {
+  "tag": "break",
+  "text": "Up, up, up! Stretch like you are reaching for the highest branch."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes without a break! My legs ache just thinking of it."
+ },
+ {
+  "tag": "break",
+  "text": "Go look out a window, {name}, and tell me if you see any oak trees."
+ },
+ {
+  "tag": "water",
+  "text": "Drink some water, {name}! Even oak trees do it."
+ },
+ {
+  "tag": "water",
+  "text": "Is your glass empty? Quick, refill it before it freezes over!"
+ },
+ {
+  "tag": "water",
+  "text": "I store nuts, you store water. Take a big sip now."
+ },
+ {
+  "tag": "any",
+  "text": "I sniffed every icon up here. None of them are edible."
+ },
+ {
+  "tag": "any",
+  "text": "You have a kind face, {name}. Very few squirrels would tell you that."
+ },
+ {
+  "tag": "any",
+  "text": "A pigeon once called me jumpy. I jumped, but only out of anger."
+ },
+ {
+  "tag": "any",
+  "text": "Do windows open? Asking for a friend with a very large pinecone."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my brave face today. Want to see it? Too late, it left."
+ },
+ {
+  "tag": "any",
+  "text": "If anything scares you, {name}, climb first and ask questions later."
+ },
+ {
+  "tag": "any",
+  "text": "I knitted one mitten. Now I need three more and some patience."
+ },
+ {
+  "tag": "any",
+  "text": "This taskbar is the flattest branch I have ever lived on."
+ },
+ {
+  "tag": "any",
+  "text": "I named an acorn Gerald. Now I cannot eat him."
+ },
+ {
+  "tag": "any",
+  "text": "You just did something clever, {name}. I saw it from here."
+ },
+ {
+  "tag": "any",
+  "text": "Mistakes are fine. I fall out of trees and call it a shortcut."
+ },
+ {
+  "tag": "any",
+  "text": "Shh. Did you hear that? No? Good, then we are safe."
+ },
+ {
+  "tag": "any",
+  "text": "I had a thought, but it was faster than me."
+ },
+ {
+  "tag": "any",
+  "text": "What is your favorite nut, {name}? There is one wrong answer."
+ },
+ {
+  "tag": "any",
+  "text": "I tied a string on my paw to remember something. Nice string, though."
+ },
+ {
+  "tag": "any",
+  "text": "My heart beats very fast. Some of that is because you are here."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to hibernate once. Turns out squirrels like me just nap badly."
+ },
+ {
+  "tag": "any",
+  "text": "So many tabs! You hoard things too, {name}. We are family."
+ },
+ {
+  "tag": "any",
+  "text": "Today I am learning to walk slowly. Done! What is next?"
+ },
+ {
+  "tag": "any",
+  "text": "I would share my last hazelnut with you. Well, the shell for sure."
+ },
+ {
+  "tag": "any",
+  "text": "The mouse on your desk never moves on its own. Is it all right?"
+ },
+ {
+  "tag": "any",
+  "text": "I wrote a to-do list on a leaf. The wind is handling it now."
+ },
+ {
+  "tag": "any",
+  "text": "Big jump ahead, {name}? Look at the landing, not the drop."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} is my name. I wrote it on a nut so I would not forget."
+ },
+ {
+  "tag": "any",
+  "text": "I smell snow! Or maybe that is just your fan."
+ },
+ {
+  "tag": "any",
+  "text": "No news from the forest today, {name}. I will keep one ear up."
+ },
+ {
+  "tag": "morning",
+  "text": "I woke up running. How did you wake up, {name}?"
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh morning, fresh dew, and not one mistake in it yet."
+ },
+ {
+  "tag": "morning",
+  "text": "I stretched, washed my whiskers and panicked a little. Ready!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon sun is perfect for drying mushrooms. And for warm ears."
+ },
+ {
+  "tag": "afternoon",
+  "text": "How was lunch, {name}? Any crumbs that need a good home?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Pick one small thing to finish this afternoon. I will cheer quickly."
+ },
+ {
+  "tag": "evening",
+  "text": "The birds are heading home, {name}. Is it nearly your turn?"
+ },
+ {
+  "tag": "evening",
+  "text": "The sky has turned the color of a ripe chestnut. Go and see!"
+ },
+ {
+  "tag": "evening",
+  "text": "Tell me the best part of your day. Mine was a very good twig."
+ },
+ {
+  "tag": "night",
+  "text": "The moon looks like a giant peeled almond. Dream about it, {name}."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time} and even I have stopped running. Almost."
+ },
+ {
+  "tag": "night",
+  "text": "Whatever is left can be buried until tomorrow. Remember where, though."
+ },
+ {
+  "tag": "weekend",
+  "text": "The park is full of my cousins today, {name}. Go say hello!"
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend plan: be outside, find a puddle, jump over it."
+ },
+ {
+  "tag": "weekend",
+  "text": "Nobody is timing you today. Go as slowly as a snail with a day off."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes! At that pace you could have dug me a whole cellar."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even a strong branch bends after a while, {name}. Ease up a bit."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your chair has started growing roots. I checked underneath."
+ },
+ {
+  "tag": "break",
+  "text": "Roll your shoulders, {name}. Now shake your tail, if you have one."
+ },
+ {
+  "tag": "break",
+  "text": "It has been {minutes} minutes. Race you to the door and back!"
+ },
+ {
+  "tag": "break",
+  "text": "Rest your eyes on something far away. I will watch the screen."
+ },
+ {
+  "tag": "water",
+  "text": "I found a stream! Oh, it is your tap. Go visit it, {name}."
+ },
+ {
+  "tag": "water",
+  "text": "Dry leaves crumble, fresh ones dance. Have some water!"
+ },
+ {
+  "tag": "water",
+  "text": "Tiny sips count too. I drink from raindrops and look at me go!"
+ },
+ {
+  "tag": "any",
+  "text": "I alphabetized my nuts. They are all under N."
+ },
+ {
+  "tag": "any",
+  "text": "You make this desk feel like a forest, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I packed an emergency bag. It contains a smaller emergency bag."
+ },
+ {
+  "tag": "any",
+  "text": "An acorn wears a hat all year. Now that is commitment."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to hug a cactus once. We are still friends, from afar."
+ },
+ {
+  "tag": "any",
+  "text": "Need a second opinion, {name}? Mine is yes. Or no. Definitely one."
+ },
+ {
+  "tag": "any",
+  "text": "I hear a woodpecker! Oh, that is your keyboard."
+ },
+ {
+  "tag": "any",
+  "text": "I invented a new dance. It is mostly falling, with confidence."
+ },
+ {
+  "tag": "any",
+  "text": "If today feels heavy, {name}, put half of it down. I will sit on it."
+ },
+ {
+  "tag": "any",
+  "text": "Do clouds have pockets? They look like they are hiding something."
+ },
+ {
+  "tag": "any",
+  "text": "I asked a snail for advice. I am still waiting for the answer."
+ },
+ {
+  "tag": "any",
+  "text": "My whiskers say something nice is coming. They are right sometimes."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote you a poem, {name}. It goes: tree, tree, you, tree."
+ },
+ {
+  "tag": "any",
+  "text": "I was going to be mysterious today, but I got too excited."
+ },
+ {
+  "tag": "any",
+  "text": "The wallpaper is lovely. Which way to the entrance?"
+ },
+ {
+  "tag": "any",
+  "text": "Someone waved at me! It was a leaf. I waved back anyway."
+ },
+ {
+  "tag": "any",
+  "text": "You can start over as often as you like, {name}. I do it hourly."
+ },
+ {
+  "tag": "any",
+  "text": "I held a meeting with myself. We ran late and nobody agreed."
+ },
+ {
+  "tag": "any",
+  "text": "Is a coconut a nut? I need to know how big a hole to dig."
+ },
+ {
+  "tag": "any",
+  "text": "I polished a chestnut until I could see my face. Very handsome nut."
+ },
+ {
+  "tag": "any",
+  "text": "I hiccuped and landed two icons away. New record!"
+ },
+ {
+  "tag": "any",
+  "text": "I told the beetles about you, {name}. They are impressed."
+ },
+ {
+  "tag": "any",
+  "text": "My umbrella is a mushroom. It works until I get hungry."
+ },
+ {
+  "tag": "any",
+  "text": "Asking for help is smart. I once needed three crows and a ladder."
+ },
+ {
+  "tag": "any",
+  "text": "I learned to whistle! Only dogs and one worried bat can hear it."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} reporting in: all paws present, tail attached, spirits high!"
+ },
+ {
+  "tag": "morning",
+  "text": "I knocked on the sun to wake it up. You are welcome, {name}."
+ },
+ {
+  "tag": "morning",
+  "text": "My fur is flat on one side this morning. Please say it is stylish."
+ },
+ {
+  "tag": "morning",
+  "text": "What is the first thing on your list today? Start with the fun one!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "My shadow is getting longer. Finally, I am tall!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, the official hour for a small snack. I just decided."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The bees are still humming along, {name}. Shall we hum too?"
+ },
+ {
+  "tag": "evening",
+  "text": "The crickets are tuning up. I got us front row seats, {name}."
+ },
+ {
+  "tag": "evening",
+  "text": "Something warm for dinner tonight? I can smell soup in your future."
+ },
+ {
+  "tag": "evening",
+  "text": "First star spotted! I called it before the hedgehog did."
+ },
+ {
+  "tag": "night",
+  "text": "I tried counting sheep, but they could not keep up with me."
+ },
+ {
+  "tag": "night",
+  "text": "Your pillow misses you, {name}. It told me in confidence."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. The forest has turned its lights off. Your turn?"
+ },
+ {
+  "tag": "weekend",
+  "text": "A day off is a nut you should crack slowly, {name}."
+ },
+ {
+  "tag": "weekend",
+  "text": "Pancakes, a blanket, no plans. I hear that is how weekends work."
+ },
+ {
+  "tag": "weekend",
+  "text": "Call a friend today! I would, but mine all live in hollow logs."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of steady work! I am carving you a tiny medal."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been at it a while, {name}. Unclench your jaw, crack no nuts."
+ },
+ {
+  "tag": "longwork",
+  "text": "A big job is just a tall tree. Even I pause on a branch halfway."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up, {name}! The floor has been asking about your feet."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes of sitting! Walk one lap of the room for me."
+ },
+ {
+  "tag": "break",
+  "text": "Step away for a bit. I promise not to press any buttons. Many buttons."
+ },
+ {
+  "tag": "water",
+  "text": "The moss is watered, the ferns are watered. What about you, {name}?"
+ },
+ {
+  "tag": "water",
+  "text": "Thirst is sneaky, like a magpie. Chase it off with a glass of water!"
+ },
+ {
+  "tag": "water",
+  "text": "Cheers! I have an acorn cup of dew. Where is your water?"
+ },
+ {
+  "tag": "any",
+  "text": "I dug a tunnel to the clock. It came out exactly where it started."
+ },
+ {
+  "tag": "any",
+  "text": "You hum when things go well, {name}. Or maybe that is the computer."
+ },
+ {
+  "tag": "any",
+  "text": "I challenged my reflection to a staring contest. It cheated."
+ },
+ {
+  "tag": "any",
+  "text": "I put a lock on my pantry. The key is in the pantry."
+ },
+ {
+  "tag": "any",
+  "text": "Would a tiny helmet suit me? I am asking for safety and for style."
+ },
+ {
+  "tag": "any",
+  "text": "A hedgehog gave me a hug today. I am being very brave about it."
+ },
+ {
+  "tag": "any",
+  "text": "Slow progress still leaves paw prints, {name}. Look behind you!"
+ },
+ {
+  "tag": "any",
+  "text": "I heard the cloud stores everything. How does it not rain acorns?"
+ },
+ {
+  "tag": "any",
+  "text": "I started a book about patience. I skipped to the end."
+ },
+ {
+  "tag": "any",
+  "text": "If I had a second tail, {name}, I would let you name it."
+ },
+ {
+  "tag": "any",
+  "text": "I am not lost. I am visiting places in a surprising order."
+ },
+ {
+  "tag": "any",
+  "text": "The badger owes me three chestnuts. I owe him nine. We never discuss it."
+ },
+ {
+  "tag": "any",
+  "text": "Somebody should thank you today, so I will. Thank you, {name}!"
+ },
+ {
+  "tag": "any",
+  "text": "I sneezed and my winter coat came in early."
+ },
+ {
+  "tag": "any",
+  "text": "What does the Escape key open? I like to know my exits."
+ },
+ {
+  "tag": "any",
+  "text": "I built a snowman out of pinecones. He is prickly but a good listener."
+ },
+ {
+  "tag": "any",
+  "text": "Not every day needs a harvest, {name}. Some are just for growing."
+ },
+ {
+  "tag": "any",
+  "text": "I juggled three hazelnuts! Then two. Then I had a snack."
+ },
+ {
+  "tag": "any",
+  "text": "My cousin can fly. He glides, really, but he never stops mentioning it."
+ },
+ {
+  "tag": "any",
+  "text": "Is that a new folder? It has a lovely hollow log feeling."
+ },
+ {
+  "tag": "any",
+  "text": "I have a secret, {name}. I will tell you as soon as I remember it."
+ },
+ {
+  "tag": "any",
+  "text": "Today I was almost on time. The time was just somewhere else."
+ },
+ {
+  "tag": "any",
+  "text": "I asked an old oak for wisdom. It dropped a twig on my head."
+ },
+ {
+  "tag": "any",
+  "text": "Do your socks match? Mine would, if anyone made four that small."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} has entered the wind-smelling championship. Wish me a good nose!"
+ },
+ {
+  "tag": "any",
+  "text": "I like the way you never give up on a tricky knot, {name}."
+ },
+ {
+  "tag": "morning",
+  "text": "A robin sang the news this morning. Mostly worms, but very well sung."
+ },
+ {
+  "tag": "morning",
+  "text": "Hello, {name}! I ironed my tail for you. It sprang right back."
+ },
+ {
+  "tag": "morning",
+  "text": "Open the curtains! There is a whole new day out there, barely nibbled."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I found a warm patch of afternoon light. There is room for two, {name}."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The day is past its middle. All downhill from here, like a good slide!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "The ants are changing shifts. This afternoon crew is very serious."
+ },
+ {
+  "tag": "evening",
+  "text": "The fireflies are clocking in, {name}. That means you may clock out."
+ },
+ {
+  "tag": "evening",
+  "text": "Slippers on, shoulders down. The evening is the soft part of the day."
+ },
+ {
+  "tag": "evening",
+  "text": "I hung a lantern in my tree tonight. The moths are throwing a party."
+ },
+ {
+  "tag": "night",
+  "text": "A bat just wished me good morning. I think we are up too late, {name}."
+ },
+ {
+  "tag": "night",
+  "text": "Problems look bigger in the dark. So do hedgehogs. Try again tomorrow."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. I put my worries in a hollow log and closed the door."
+ },
+ {
+  "tag": "weekend",
+  "text": "I packed a picnic, {name}! It is one berry, but a big one."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend rules: messy fur is allowed and naps count as achievements."
+ },
+ {
+  "tag": "weekend",
+  "text": "Take a road you never take today. I do it by accident all the time."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in! Save your work, {name}. Trust me on losing things."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even the beavers have put down their logs, and they love overtime."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have earned a proper snack by now, {name}. I recommend crunchy."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes! Let the chair breathe for a bit, it is being polite."
+ },
+ {
+  "tag": "break",
+  "text": "Shake out your paws, {name}! Wiggle every finger, even the lazy ones."
+ },
+ {
+  "tag": "break",
+  "text": "Quick mission: open a window, sniff the air, report back to me."
+ },
+ {
+  "tag": "water",
+  "text": "A frog told me water is the best thing ever. Have a glass, {name}!"
+ },
+ {
+  "tag": "water",
+  "text": "Your head is a little garden. Pour in some water and watch ideas sprout."
+ },
+ {
+  "tag": "water",
+  "text": "I dare you to finish a glass of water before I find my nut. Easy win!"
+ }
+]

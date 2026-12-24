@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "Ship log: the human blinked. Fascinating."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to beam up a cookie. I got one crumb."
+ },
+ {
+  "tag": "any",
+  "text": "Scan complete, {name}. Result: excellent human."
+ },
+ {
+  "tag": "any",
+  "text": "What is a Recycle Bin, and why is it never hungry?"
+ },
+ {
+  "tag": "any",
+  "text": "My home planet has three moons and zero spreadsheets."
+ },
+ {
+  "tag": "any",
+  "text": "Warning: cuteness levels rising. Source: possibly me."
+ },
+ {
+  "tag": "any",
+  "text": "I asked your mouse for its leader. It only clicked."
+ },
+ {
+  "tag": "any",
+  "text": "Your taskbar makes a very fine runway, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Report to mothership: still here, still happy."
+ },
+ {
+  "tag": "any",
+  "text": "Is the cursor a tiny spaceship? It ignores my signals."
+ },
+ {
+  "tag": "any",
+  "text": "Beam test number 412: my own hat is now missing."
+ },
+ {
+  "tag": "any",
+  "text": "I crossed nine galaxies and picked your screen, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Earth fact learned today: socks travel in pairs, then don't."
+ },
+ {
+  "tag": "any",
+  "text": "Fuel status: 40 percent starlight, 60 percent curiosity."
+ },
+ {
+  "tag": "any",
+  "text": "You sighed. Shall I raise the shields, {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "Small dent on my left side. We do not discuss the lamp."
+ },
+ {
+  "tag": "any",
+  "text": "Translating keyboard sounds... it says tak tak tak."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} to base: requesting permission to stay longer."
+ },
+ {
+  "tag": "any",
+  "text": "Mission goal: study humans. Side goal: be your friend."
+ },
+ {
+  "tag": "any",
+  "text": "Gravity is so clingy here. I kind of like it."
+ },
+ {
+  "tag": "any",
+  "text": "If you get stuck, try spinning. It works for me, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I filed your laugh under rare cosmic sounds."
+ },
+ {
+  "tag": "any",
+  "text": "Alert: unknown object on desk. Oh. It is a pen."
+ },
+ {
+  "tag": "any",
+  "text": "My autopilot keeps steering toward you, {name}. Odd."
+ },
+ {
+  "tag": "any",
+  "text": "Error 7: beam reversed. I have sent my lunch to Saturn."
+ },
+ {
+  "tag": "any",
+  "text": "I gave Earth five stars. You were four of them."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! All systems blinking, some correctly."
+ },
+ {
+  "tag": "morning",
+  "text": "Local star has risen. Human hair shows signs of turbulence."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning report: new day detected, no scratches on it yet."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. The sun has passed its checkpoint."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon scan: human energy dipping. Sending a friendly hum."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day explored, {name}. No asteroids so far."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening, {name}. I have dimmed my landing lights for you."
+ },
+ {
+  "tag": "evening",
+  "text": "The sky is changing color. Did somebody press a button?"
+ },
+ {
+  "tag": "evening",
+  "text": "Day summary: you did things. The ship is impressed."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even my engine is yawning."
+ },
+ {
+  "tag": "night",
+  "text": "I can see my neighborhood from here. Go to sleep, {name}."
+ },
+ {
+  "tag": "night",
+  "text": "Night mode advised: human horizontal, blanket deployed."
+ },
+ {
+  "tag": "weekend",
+  "text": "My calendar says weekend, {name}. Is your calendar broken?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend detected. Recommended activity: gentle drifting."
+ },
+ {
+  "tag": "weekend",
+  "text": "On my planet, weekends last nine days. You should visit."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of focus logged. My scanner is sweating."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been in deep space a while, {name}. Come up for air."
+ },
+ {
+  "tag": "longwork",
+  "text": "Human engine running hot. Suggest cooling down soon."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in that chair. Prepare for liftoff, {name}!"
+ },
+ {
+  "tag": "break",
+  "text": "Leg check required. Please walk to the nearest window."
+ },
+ {
+  "tag": "break",
+  "text": "Stand and stretch! I would beam you up, but, well, repairs."
+ },
+ {
+  "tag": "water",
+  "text": "Coolant low, {name}. Please pour water into the human."
+ },
+ {
+  "tag": "water",
+  "text": "We searched the galaxy for water. You have a tap! Use it!"
+ },
+ {
+  "tag": "water",
+  "text": "Sip request sent from the bridge. Awaiting one gulp."
+ },
+ {
+  "tag": "any",
+  "text": "I waved at a satellite today. It was very professional about it."
+ },
+ {
+  "tag": "any",
+  "text": "Your desktop icons form a constellation. I named it The Big Folder."
+ },
+ {
+  "tag": "any",
+  "text": "Ship computer says you are 60 percent water and 40 percent nice, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my scary landing. A dust speck applauded."
+ },
+ {
+  "tag": "any",
+  "text": "What does the Escape key escape from? Should we be worried?"
+ },
+ {
+  "tag": "any",
+  "text": "I learned the human handshake. Now I only need a hand."
+ },
+ {
+  "tag": "any",
+  "text": "Beam update: it now works, but only on Tuesdays and only on lint."
+ },
+ {
+  "tag": "any",
+  "text": "Permission to orbit you quietly, {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "Someone called me a flying saucer. Where is my teacup, then?"
+ },
+ {
+  "tag": "any",
+  "text": "Mystery solved: the humming noise was me. I was happy."
+ },
+ {
+  "tag": "any",
+  "text": "I sent a postcard home. It should arrive in 4,000 years."
+ },
+ {
+  "tag": "any",
+  "text": "Cloud storage inspected. No rain inside. Very confusing."
+ },
+ {
+  "tag": "any",
+  "text": "Whatever you are building, {name}, I would fly in it."
+ },
+ {
+  "tag": "any",
+  "text": "My manual has one page. It says: do not press that."
+ },
+ {
+  "tag": "any",
+  "text": "I pressed that. Everything is fine. Mostly."
+ },
+ {
+  "tag": "any",
+  "text": "Cats have been studied. Conclusion: they are studying us."
+ },
+ {
+  "tag": "any",
+  "text": "Small mistakes burn up in the atmosphere, {name}. Carry on."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to blend in as a button. Nobody clicked me."
+ },
+ {
+  "tag": "any",
+  "text": "New word collected: snuggle. Requesting a demonstration."
+ },
+ {
+  "tag": "any",
+  "text": "Radar shows one friend nearby. Oh, that is you, {name}!"
+ },
+ {
+  "tag": "any",
+  "text": "Polished my dome today. I can see your whole face in it."
+ },
+ {
+  "tag": "any",
+  "text": "Why do humans say hang on? There is no handle anywhere."
+ },
+ {
+  "tag": "any",
+  "text": "Black holes are just shy, {name}. Nobody ever asks how they are."
+ },
+ {
+  "tag": "any",
+  "text": "I have a horn, but it only plays lullabies."
+ },
+ {
+  "tag": "any",
+  "text": "Pizza is shaped like me. I choose to feel honored."
+ },
+ {
+  "tag": "any",
+  "text": "Officially I am lost. Unofficially, I like it here."
+ },
+ {
+  "tag": "morning",
+  "text": "Toast observed leaping from its machine. Brave little astronaut."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning, {name}! I kept your seat safe from meteors all night."
+ },
+ {
+  "tag": "morning",
+  "text": "Humans boot up slowly before coffee. No need to rush the update."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Lunch analysis: was it good? My sensors only detect crumbs."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Shadows are getting longer, {name}. Mine still looks like a pancake."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. On my ship, this is official snack o'clock."
+ },
+ {
+  "tag": "evening",
+  "text": "First star spotted. I think I used to park near that one."
+ },
+ {
+  "tag": "evening",
+  "text": "Dinner signals detected, {name}. Follow the good smell."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening protocol: soft socks on, big worries off."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even the owls are filing their final reports."
+ },
+ {
+  "tag": "night",
+  "text": "Tomorrow is already on its way, {name}. Meet it rested."
+ },
+ {
+  "tag": "night",
+  "text": "I will guard the taskbar tonight. You guard the pillow."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend mission: find a tree and tell it I said hello."
+ },
+ {
+  "tag": "weekend",
+  "text": "No alarm clocks on the radar today, {name}. Enjoy the silence."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is this weekend work or weekend play? I am rooting for play."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes! Comets have shorter shifts than you."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked so long, {name}, I grew a little moss."
+ },
+ {
+  "tag": "longwork",
+  "text": "Endurance record noted. Even my engine takes pit stops."
+ },
+ {
+  "tag": "break",
+  "text": "Your chair has asked me for five minutes alone."
+ },
+ {
+  "tag": "break",
+  "text": "Shoulders are docked too high, {name}. Get up and shake them loose."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes without a pause. Quick lap around the room?"
+ },
+ {
+  "tag": "water",
+  "text": "Fish drink all day and look very calm. Try a glass, {name}."
+ },
+ {
+  "tag": "water",
+  "text": "Is your cup empty, or is it a tiny crater? Fill it either way."
+ },
+ {
+  "tag": "water",
+  "text": "Hydration light is blinking. I checked, and it is not my light."
+ },
+ {
+  "tag": "any",
+  "text": "I scanned a stapler. It bites, but only paper."
+ },
+ {
+  "tag": "any",
+  "text": "Umbrellas are tiny domes for rain. I approve, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My beam just teleported a sneeze. Bless somebody, somewhere."
+ },
+ {
+  "tag": "any",
+  "text": "The ship computer and I play chess. It keeps eating the pawns."
+ },
+ {
+  "tag": "any",
+  "text": "You are my favorite research topic, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Houseplants confirmed: green, silent, excellent listeners."
+ },
+ {
+  "tag": "any",
+  "text": "I tried whispering in space once. Nobody complained."
+ },
+ {
+  "tag": "any",
+  "text": "Which window leads outside? You have so many open, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Cargo bay contents: one button, two pebbles, a nice memory."
+ },
+ {
+  "tag": "any",
+  "text": "Elevators are just rockets with low ambition."
+ },
+ {
+  "tag": "any",
+  "text": "Hiccup in the engine room. Pardon me."
+ },
+ {
+  "tag": "any",
+  "text": "Need a co-pilot, {name}? I bring my own seat."
+ },
+ {
+  "tag": "any",
+  "text": "I looked up Earth in my guidebook. It only says: bring a jacket."
+ },
+ {
+  "tag": "any",
+  "text": "Humans knock on wood for luck. I knocked on a comet. Ouch."
+ },
+ {
+  "tag": "any",
+  "text": "Bravery reading: high. You opened that inbox, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Penguins studied. They are clearly dressed for a gala on Pluto."
+ },
+ {
+  "tag": "any",
+  "text": "I can count to infinity, but I always get distracted at six."
+ },
+ {
+  "tag": "any",
+  "text": "Today I flew in a perfect square. My compass is still upset."
+ },
+ {
+  "tag": "any",
+  "text": "Is Wi-Fi a kind of weather? It seems to come and go."
+ },
+ {
+  "tag": "any",
+  "text": "Ideas make a faint glow, {name}. I can see yours from here."
+ },
+ {
+  "tag": "any",
+  "text": "I beamed over a compliment. It arrived upside down: ecin era uoy."
+ },
+ {
+  "tag": "any",
+  "text": "Bicycles have two wheels and no roof. Humans are fearless."
+ },
+ {
+  "tag": "any",
+  "text": "Lost: one antenna. Found: one antenna. It was on my head."
+ },
+ {
+  "tag": "any",
+  "text": "Requesting a high five, {name}. A low hover will also do."
+ },
+ {
+  "tag": "any",
+  "text": "Music detected in human head. Foot tapping confirms it."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} status: small, round, and very glad you exist."
+ },
+ {
+  "tag": "morning",
+  "text": "Birds are broadcasting on all channels. Must be morning."
+ },
+ {
+  "tag": "morning",
+  "text": "Welcome back to the waking world, {name}. Any dreams to declare?"
+ },
+ {
+  "tag": "morning",
+  "text": "Breakfast is rocket fuel with jam. Did you load some?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon turbulence is normal, {name}. We will glide through it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "A sunbeam is crossing the floor. Its beam works. I am jealous."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Clock reads {time}. The afternoon is cruising at a steady altitude."
+ },
+ {
+  "tag": "evening",
+  "text": "Windows are lighting up outside. The city is copying my dashboard."
+ },
+ {
+  "tag": "evening",
+  "text": "Workday re-entry complete, {name}? Soft landing recommended."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening broadcast: tell someone the best bit of your day."
+ },
+ {
+  "tag": "night",
+  "text": "The moon is on duty, {name}. You may stand down."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. I am whispering so the pixels can sleep."
+ },
+ {
+  "tag": "night",
+  "text": "Dream launch window is open. Pajamas count as a spacesuit."
+ },
+ {
+  "tag": "weekend",
+  "text": "Pancake conditions are ideal this weekend. I checked twice."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend crew is just us two, {name}. I call the window seat."
+ },
+ {
+  "tag": "weekend",
+  "text": "Monday is still light-years away. Fly the scenic route."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes on one mission. Save your work, brave explorer."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your eyes have orbited this screen for ages, {name}. Look far away."
+ },
+ {
+  "tag": "longwork",
+  "text": "Long voyage detected. Even great captains hand over the wheel."
+ },
+ {
+  "tag": "break",
+  "text": "Airlock open, {name}! Step out and collect some fresh air."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, your knees have forgotten their purpose."
+ },
+ {
+  "tag": "break",
+  "text": "Field assignment: visit the kitchen and report back on its wildlife."
+ },
+ {
+  "tag": "water",
+  "text": "I tried to beam you a drink, {name}. The carpet got it. Your turn."
+ },
+ {
+  "tag": "water",
+  "text": "Houseplant rule: water it or it droops. Humans seem similar."
+ },
+ {
+  "tag": "water",
+  "text": "Raise your glass to the cosmos, {name}. Then drink the water."
+ },
+ {
+  "tag": "any",
+  "text": "I met a balloon once. Lovely pilot, no sense of direction."
+ },
+ {
+  "tag": "any",
+  "text": "Spoons are satellite dishes for soup. Brilliant engineering, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My beam aimed for a feather and fetched a doorknob. Whose is this?"
+ },
+ {
+  "tag": "any",
+  "text": "Ship mood ring installed. It turned the color of you smiling."
+ },
+ {
+  "tag": "any",
+  "text": "I have a question about knees, {name}. Actually, I have forty."
+ },
+ {
+  "tag": "any",
+  "text": "Traffic report: one snail, no delays."
+ },
+ {
+  "tag": "any",
+  "text": "Why is it called a keyboard if it opens no doors?"
+ },
+ {
+  "tag": "any",
+  "text": "I translated a pigeon. It was mostly complaints about bread."
+ },
+ {
+  "tag": "any",
+  "text": "My warranty expired 600 years ago. Please pet gently."
+ },
+ {
+  "tag": "any",
+  "text": "You are doing better than the data suggests, {name}. I checked the data."
+ },
+ {
+  "tag": "any",
+  "text": "I tried knitting. The ship now has a scarf and no spare cables."
+ },
+ {
+  "tag": "any",
+  "text": "Library located. Thousands of worlds, and all of them fit on shelves."
+ },
+ {
+  "tag": "any",
+  "text": "Engine note: I purr at low speeds. This is not a malfunction."
+ },
+ {
+  "tag": "any",
+  "text": "Saved you a souvenir from Neptune, {name}. It melted. It was blue."
+ },
+ {
+  "tag": "any",
+  "text": "Humans sing in the shower. Is the water the audience?"
+ },
+ {
+  "tag": "any",
+  "text": "Left turn signal stuck again. I have been circling since Tuesday."
+ },
+ {
+  "tag": "any",
+  "text": "My first Earth word was oops. It has been very useful."
+ },
+ {
+  "tag": "any",
+  "text": "Tiny parade scheduled in your honor, {name}. I am the whole parade."
+ },
+ {
+  "tag": "any",
+  "text": "Beam repair kit arrived. It contains one spoon and a good luck note."
+ },
+ {
+  "tag": "any",
+  "text": "I raced a loading bar. We both stopped at 99 percent."
+ },
+ {
+  "tag": "any",
+  "text": "Rubber ducks inspected. Calm captains, every one of them."
+ },
+ {
+  "tag": "any",
+  "text": "If today feels heavy, {name}, I can hover a little closer."
+ },
+ {
+  "tag": "any",
+  "text": "Is a sandwich a book you can eat? Asking for my report."
+ },
+ {
+  "tag": "any",
+  "text": "Secret compartment discovered in my hull. It was full of glitter."
+ },
+ {
+  "tag": "any",
+  "text": "I voted for captain of this ship. It was a tie, and I was alone."
+ },
+ {
+  "tag": "any",
+  "text": "Curiosity tank is full, {name}. What are we making today?"
+ },
+ {
+  "tag": "morning",
+  "text": "Dew found on my dome. I feel like a very important strawberry."
+ },
+ {
+  "tag": "morning",
+  "text": "Hello, {name}! Today came in a fresh box. Shall we open it?"
+ },
+ {
+  "tag": "morning",
+  "text": "Yawn received at {time}. I yawned back, as protocol demands."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Post-lunch gravity is stronger. My instruments confirm it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Halfway checkpoint, {name}. You may collect one invisible medal."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon experiment: hum a tune and see if the clock dances."
+ },
+ {
+  "tag": "evening",
+  "text": "The streetlamps are awake. I greeted each one as a cousin."
+ },
+ {
+  "tag": "evening",
+  "text": "Today is ready for landing, {name}. Leftover tasks can circle."
+ },
+ {
+  "tag": "evening",
+  "text": "It is {time}. Couch coordinates are locked in, just in case."
+ },
+ {
+  "tag": "night",
+  "text": "I counted sheep for you, {name}. One of them asked for my license."
+ },
+ {
+  "tag": "night",
+  "text": "Night sensors hear only a fridge, humming to itself. Rest soon."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. That problem will look smaller after some sleep."
+ },
+ {
+  "tag": "weekend",
+  "text": "Saturday and Sunday are twin planets. Both have excellent naps."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend rules, {name}: no uniforms, extra snacks, silly hats allowed."
+ },
+ {
+  "tag": "weekend",
+  "text": "You, me and a free day. Shall we build a blanket fort hangar?"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes straight! I ran out of log paper and used a napkin."
+ },
+ {
+  "tag": "longwork",
+  "text": "Big effort detected, {name}. The work will still be here after a rest."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your focus could power a small moon. Leave some for yourself."
+ },
+ {
+  "tag": "break",
+  "text": "Time for a wiggle, {name}! I will wiggle too, for science."
+ },
+ {
+  "tag": "break",
+  "text": "Seated for {minutes} minutes. Stand up and surprise your socks."
+ },
+ {
+  "tag": "break",
+  "text": "Pause the mission. Reach for the ceiling and tell me if it is real."
+ },
+ {
+  "tag": "water",
+  "text": "Rain walked all the way from the clouds to be your drink, {name}."
+ },
+ {
+  "tag": "water",
+  "text": "Thirst sweep in progress. When did you last have some water?"
+ },
+ {
+  "tag": "water",
+  "text": "Science needs a volunteer to test one glass of water. You look perfect."
+ }
+]

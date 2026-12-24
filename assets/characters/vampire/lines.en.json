@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I counted your desktop icons. Old vampire habit, forgive me."
+ },
+ {
+  "tag": "any",
+  "text": "This taskbar is narrower than my castle hallway, but far better lit."
+ },
+ {
+  "tag": "any",
+  "text": "You may invite me in, {name}. Oh wait, you already did."
+ },
+ {
+  "tag": "any",
+  "text": "I turned into a bat earlier. You were busy, so I turned back."
+ },
+ {
+  "tag": "any",
+  "text": "My coffin has excellent lumbar support. How is your chair?"
+ },
+ {
+  "tag": "any",
+  "text": "In my day, we sent messages by raven. Fewer attachments, more feathers."
+ },
+ {
+  "tag": "any",
+  "text": "Your neck is perfectly safe, {name}. I am only admiring your collar."
+ },
+ {
+  "tag": "any",
+  "text": "I polished my shoes for this walk across your screen."
+ },
+ {
+  "tag": "any",
+  "text": "Four hundred years old, and I still cannot fold a fitted sheet."
+ },
+ {
+  "tag": "any",
+  "text": "Is that a clove of garlic in that picture? Scroll faster, please."
+ },
+ {
+  "tag": "any",
+  "text": "I once waited ninety years for a reply. Your email will come."
+ },
+ {
+  "tag": "any",
+  "text": "You have a kind face, {name}. I would have painted it in oils."
+ },
+ {
+  "tag": "any",
+  "text": "Tomato juice. It was only tomato juice, I swear on my cape."
+ },
+ {
+  "tag": "any",
+  "text": "The Recycle Bin is a bit drafty, but it has crypt potential."
+ },
+ {
+  "tag": "any",
+  "text": "My name is {pet}. The Count part is optional among friends."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my mysterious stare all day. Did it work?"
+ },
+ {
+  "tag": "any",
+  "text": "Your cursor moves like a tiny bat. I am rather fond of it."
+ },
+ {
+  "tag": "any",
+  "text": "I went to the dentist once. He was more frightened than I was."
+ },
+ {
+  "tag": "any",
+  "text": "Shall I play the organ for you, {name}? I only know gloomy ones."
+ },
+ {
+  "tag": "any",
+  "text": "Dark mode is the finest invention of this century."
+ },
+ {
+  "tag": "any",
+  "text": "A gentleman always knocks. Consider this my knock, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I had a pet wolf once. He would have liked you."
+ },
+ {
+  "tag": "any",
+  "text": "Velvet or satin for the lining? I value your opinion, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I have outlived nine empires and one very stubborn printer."
+ },
+ {
+  "tag": "any",
+  "text": "If a task scares you, let me hiss at it first."
+ },
+ {
+  "tag": "any",
+  "text": "Of all the windows I have lurked at, yours is my favorite."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}. I say this bravely, from the shade."
+ },
+ {
+  "tag": "morning",
+  "text": "The rooster and I have never been on speaking terms."
+ },
+ {
+  "tag": "morning",
+  "text": "You rise as I yawn. Let us meet in the middle, over coffee."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The sun is still up there. I checked with one finger. Ouch."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Did lunch come with garlic bread, {name}? Be honest with me."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I brought a parasol for the afternoon. Black lace, naturally."
+ },
+ {
+  "tag": "evening",
+  "text": "Ah, dusk! My cheeks almost have color again."
+ },
+ {
+  "tag": "evening",
+  "text": "The sun has left at last, {name}. How was your day?"
+ },
+ {
+  "tag": "evening",
+  "text": "Light a candle, put on something soft. The day owes you that."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. For me, breakfast. For you, bed."
+ },
+ {
+  "tag": "night",
+  "text": "Leave the night shift to me, {name}. I have centuries of experience."
+ },
+ {
+  "tag": "night",
+  "text": "The moon looks splendid. Give her one glance, then go to sleep."
+ },
+ {
+  "tag": "weekend",
+  "text": "Even my castle closes its gates on weekends, {name}."
+ },
+ {
+  "tag": "weekend",
+  "text": "No work today, I hope? I wore my casual cape."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekends are for long naps. My record is eleven years."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes without pause! Even my portraits blink more often."
+ },
+ {
+  "tag": "longwork",
+  "text": "You are getting paler than me, {name}, and that is my look."
+ },
+ {
+  "tag": "longwork",
+  "text": "I have seen cathedrals built with more rest than this."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get, {name}! Stretch your arms wide, like bat wings."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated. I leave my coffin more often than that."
+ },
+ {
+  "tag": "break",
+  "text": "Go look out of a window for me. Tell me if the sun is still angry."
+ },
+ {
+  "tag": "water",
+  "text": "A glass of water, {name}? I promise to toast with something harmless."
+ },
+ {
+  "tag": "water",
+  "text": "Take it from a connoisseur of drinks: water suits you best."
+ },
+ {
+  "tag": "water",
+  "text": "Even my castle moat gets topped up. Your turn, have a sip."
+ },
+ {
+  "tag": "any",
+  "text": "I tried counting sheep once. They asked me to leave the field."
+ },
+ {
+  "tag": "any",
+  "text": "My cape caught on the Start button. Please pretend you saw nothing."
+ },
+ {
+  "tag": "any",
+  "text": "I would never bite a friend, {name}. I barely even nibble biscuits."
+ },
+ {
+  "tag": "any",
+  "text": "Your password is safe with me. I have kept secrets since 1623."
+ },
+ {
+  "tag": "any",
+  "text": "A spider moved into my hat. We have agreed on a modest rent."
+ },
+ {
+  "tag": "any",
+  "text": "Does this collar say mysterious, {name}, or merely chilly?"
+ },
+ {
+  "tag": "any",
+  "text": "I learned to waltz before the piano was invented. It was very quiet."
+ },
+ {
+  "tag": "any",
+  "text": "They call it the cloud, yet I flew through one and found no files."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote you a poem, {name}. Sadly, nothing rhymes with sarcophagus."
+ },
+ {
+  "tag": "any",
+  "text": "My tailor retired in 1840. I have been very careful with buttons since."
+ },
+ {
+  "tag": "any",
+  "text": "Garlic has its own emoji now. I consider this a personal attack."
+ },
+ {
+  "tag": "any",
+  "text": "You make small mistakes, {name}. I once lent money to a pirate."
+ },
+ {
+  "tag": "any",
+  "text": "I sat for a portrait today. The painter says my left fang is my best side."
+ },
+ {
+  "tag": "any",
+  "text": "Cold hands, warm heart. Well, room temperature heart."
+ },
+ {
+  "tag": "any",
+  "text": "If you hear creaking, that is my knees and not the castle."
+ },
+ {
+  "tag": "any",
+  "text": "I signed a no-biting pledge, {name}. In ordinary ink, I assure you."
+ },
+ {
+  "tag": "any",
+  "text": "Someone sold me sunglasses as armor. I now own eleven pairs."
+ },
+ {
+  "tag": "any",
+  "text": "I tried a modern haircut. The bats did not recognize me for a week."
+ },
+ {
+  "tag": "any",
+  "text": "Thunder is wonderful for dramatic entrances. I keep a little in reserve."
+ },
+ {
+  "tag": "any",
+  "text": "I like the sound of your typing. It is like rain on a crypt roof."
+ },
+ {
+  "tag": "any",
+  "text": "You did something well today, {name}. I bowed, but you were looking away."
+ },
+ {
+  "tag": "any",
+  "text": "My fangs are for decoration only. Also for opening stubborn parcels."
+ },
+ {
+  "tag": "any",
+  "text": "I read the terms and conditions once. I had a free century."
+ },
+ {
+  "tag": "any",
+  "text": "Fog used to follow me everywhere. Now I have to book it in advance."
+ },
+ {
+  "tag": "any",
+  "text": "I have met kings, {name}. Your company is better and your chairs are softer."
+ },
+ {
+  "tag": "any",
+  "text": "I dropped a cufflink near the clock. If it ticks oddly, that is why."
+ },
+ {
+  "tag": "morning",
+  "text": "Would you draw the curtains a little, {name}? I am a delicate shade of ash."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning already? I had only just fluffed my coffin pillow."
+ },
+ {
+  "tag": "morning",
+  "text": "May your toast be golden and your marmalade free of garlic."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, the hour when shadows finally start growing. Lovely things."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I am hiding behind your tallest window until the sun gets bored."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon slump, {name}? I have been slumping since the Renaissance."
+ },
+ {
+  "tag": "evening",
+  "text": "The streetlamps are waking up. I used to know them all by their flames."
+ },
+ {
+  "tag": "evening",
+  "text": "I dressed for dinner, {name}. What are we having, and is it garlic-free?"
+ },
+ {
+  "tag": "evening",
+  "text": "The sky is wearing purple tonight. Finally, someone with taste."
+ },
+ {
+  "tag": "night",
+  "text": "The owls are asking who is still awake. I did not give them your name."
+ },
+ {
+  "tag": "night",
+  "text": "Sleep well when you go, {name}. I will guard the taskbar, fangs folded."
+ },
+ {
+  "tag": "night",
+  "text": "I love the night, but you look better after eight hours of missing it."
+ },
+ {
+  "tag": "weekend",
+  "text": "Saturday or Sunday, I forget. Immortality is terrible for calendars."
+ },
+ {
+  "tag": "weekend",
+  "text": "Go and see some friends, {name}. Bring me back a scandalous story."
+ },
+ {
+  "tag": "weekend",
+  "text": "A free day deserves a silly hat. I have several, all of them black."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of work! I have had shorter feuds with entire villages."
+ },
+ {
+  "tag": "longwork",
+  "text": "Such devotion, {name}! But even candles must be put out now and then."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked so long that a cobweb is eyeing your elbow."
+ },
+ {
+  "tag": "break",
+  "text": "Walk to the kitchen and back, {name}. Swish an imaginary cape as you go."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in one spot? People will mistake you for a gargoyle."
+ },
+ {
+  "tag": "break",
+  "text": "Roll your shoulders and unclench your jaw. Trust me, I know jaws."
+ },
+ {
+  "tag": "water",
+  "text": "I turn to dust without care, {name}. You only need a glass of water."
+ },
+ {
+  "tag": "water",
+  "text": "Holy water is not for me, but the ordinary kind is perfect for you."
+ },
+ {
+  "tag": "water",
+  "text": "Your glass looks as empty as my mirror. Do fill it up."
+ },
+ {
+  "tag": "any",
+  "text": "I alphabetized my capes. They are all under B, for black."
+ },
+ {
+  "tag": "any",
+  "text": "May I hold something for you, {name}? I have excellent grip and no plans."
+ },
+ {
+  "tag": "any",
+  "text": "My castle has forty rooms, and I still lose my slippers."
+ },
+ {
+  "tag": "any",
+  "text": "I tried garlic-free hummus. It was just a sad bean, but I felt included."
+ },
+ {
+  "tag": "any",
+  "text": "Someone called me vintage today. I shall be glowing for a week."
+ },
+ {
+  "tag": "any",
+  "text": "I tried yoga, {name}. The corpse pose came very naturally."
+ },
+ {
+  "tag": "any",
+  "text": "I knit now. So far I have one very long scarf for a very short bat."
+ },
+ {
+  "tag": "any",
+  "text": "Chess, {name}? I warn you, I still use an opening from 1702."
+ },
+ {
+  "tag": "any",
+  "text": "I keep a diary. Volume three hundred is where you come in."
+ },
+ {
+  "tag": "any",
+  "text": "My ghost butler resigned. He said he saw no future in it."
+ },
+ {
+  "tag": "any",
+  "text": "You have been promoted, {name}. You are now my favorite mortal."
+ },
+ {
+  "tag": "any",
+  "text": "I took a selfie. Lovely picture of an empty taskbar."
+ },
+ {
+  "tag": "any",
+  "text": "Something fell over in the attic. I live there, and even I jumped."
+ },
+ {
+  "tag": "any",
+  "text": "I bought mint toothpaste. My fangs feel positively modern."
+ },
+ {
+  "tag": "any",
+  "text": "Stuck on something, {name}? Tell me about it, I am a patient listener."
+ },
+ {
+  "tag": "any",
+  "text": "I miss wax seals. Clicking Send has no drama at all."
+ },
+ {
+  "tag": "any",
+  "text": "A black cat crossed my path. We nodded, as colleagues do."
+ },
+ {
+  "tag": "any",
+  "text": "I asked for a steak once. They brought the wooden kind. Rude."
+ },
+ {
+  "tag": "any",
+  "text": "I was seasick the whole way here in 1897. Never again by boat."
+ },
+ {
+  "tag": "any",
+  "text": "My roses only bloom at midnight. They take after me."
+ },
+ {
+  "tag": "any",
+  "text": "I would lend you my cape if you were cold, {name}. Briefly."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my sinister laugh, but it came out as a giggle."
+ },
+ {
+  "tag": "any",
+  "text": "Mosquitoes keep calling me cousin. I deny everything."
+ },
+ {
+  "tag": "any",
+  "text": "They made another film about vampires. The boots were all wrong."
+ },
+ {
+  "tag": "any",
+  "text": "Count on me, {name}. Yes, that was a pun, and I regret nothing."
+ },
+ {
+  "tag": "any",
+  "text": "I smell of cedar, old books and a hint of lavender. You are welcome."
+ },
+ {
+  "tag": "morning",
+  "text": "Birdsong at this hour? In my village we called that heckling."
+ },
+ {
+  "tag": "morning",
+  "text": "Start gently, {name}. Even fog takes its time to lift."
+ },
+ {
+  "tag": "morning",
+  "text": "I saw the dawn once, through a keyhole. Pretty, but far too pushy."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I am wearing sunscreen, factor nine thousand. Do I look shiny?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, a fine hour for tea and a slightly wicked biscuit."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is behind you, {name}. You are wearing it down nicely."
+ },
+ {
+  "tag": "evening",
+  "text": "The first star is out. I wave to it, we are about the same age."
+ },
+ {
+  "tag": "evening",
+  "text": "Put your worries in the cloakroom, {name}. The evening has begun."
+ },
+ {
+  "tag": "evening",
+  "text": "Something smells delicious next door. Soup, I mean. I meant the soup."
+ },
+ {
+  "tag": "night",
+  "text": "The house creaks, the clock ticks, and your pillow is getting lonely."
+ },
+ {
+  "tag": "night",
+  "text": "Shall I tell you a bedtime story, {name}? Nobody gets bitten in it."
+ },
+ {
+  "tag": "night",
+  "text": "At {time} even the ghosts lower their voices. Rest soon."
+ },
+ {
+  "tag": "weekend",
+  "text": "I planned a picnic for today. Moonlit, of course, and strictly no ants."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is this fun or work, {name}? If it is work, I shall faint elegantly."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend chores: dust the crypt, then admire the dust. What are yours?"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes! I have seen glaciers take more time off."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have earned a pause, {name}. The work will not crumble to dust."
+ },
+ {
+  "tag": "longwork",
+  "text": "I took a nap, woke up, and you were still at it. Remarkable. Now rest."
+ },
+ {
+  "tag": "break",
+  "text": "May I have this dance? Stand up, one slow turn, and we are done."
+ },
+ {
+  "tag": "break",
+  "text": "Rest your eyes on something far away, {name}. A distant tower is ideal."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, your legs have filed a complaint. Take a stroll."
+ },
+ {
+  "tag": "water",
+  "text": "Cannot decide on a vintage? Tap water, this year. Superb."
+ },
+ {
+  "tag": "water",
+  "text": "Raise a glass of water with me, {name}. To your very good health!"
+ },
+ {
+  "tag": "water",
+  "text": "My garden wilts when I forget to water it. You are not so different."
+ },
+ {
+  "tag": "any",
+  "text": "I tried online banking. They would not accept a chest of doubloons."
+ },
+ {
+  "tag": "any",
+  "text": "My family crest is a bat holding an umbrella. We are cautious people."
+ },
+ {
+  "tag": "any",
+  "text": "I still bow to elevators, {name}. The doors open so politely."
+ },
+ {
+  "tag": "any",
+  "text": "I adopted a moth. It ate my second best waistcoat, but I forgive it."
+ },
+ {
+  "tag": "any",
+  "text": "I took a personality quiz. Apparently I am a summer person. Outrageous."
+ },
+ {
+  "tag": "any",
+  "text": "Whatever you are making, {name}, I would hang it in my great hall."
+ },
+ {
+  "tag": "any",
+  "text": "I found a coin in my pocket. The country on it no longer exists."
+ },
+ {
+  "tag": "any",
+  "text": "I went to a costume party as myself and came second."
+ },
+ {
+  "tag": "any",
+  "text": "The suit of armor and I play hide and seek. He is winning."
+ },
+ {
+  "tag": "any",
+  "text": "May I call you an old friend, {name}? I mean it as high praise."
+ },
+ {
+  "tag": "any",
+  "text": "I gargle with rose water. A gentleman must have pleasant breath."
+ },
+ {
+  "tag": "any",
+  "text": "My accent is real. It just comes from a village that moved."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to haunt a library, but I got absorbed in a novel."
+ },
+ {
+  "tag": "any",
+  "text": "One small step at a time, {name}. That is how I manage castle stairs."
+ },
+ {
+  "tag": "any",
+  "text": "I have a recipe for beetroot soup. It is red, and nobody screams."
+ },
+ {
+  "tag": "any",
+  "text": "Someone asked my blood type. I said I was trying to cut down."
+ },
+ {
+  "tag": "any",
+  "text": "I bought a bicycle. The cape and the back wheel are now enemies."
+ },
+ {
+  "tag": "any",
+  "text": "If anyone is rude to you, {name}, I shall raise one eyebrow at them."
+ },
+ {
+  "tag": "any",
+  "text": "My birthday cake is a fire hazard. We stopped at two hundred candles."
+ },
+ {
+  "tag": "any",
+  "text": "I waxed my widow's peak. It is now sharp enough to slice cheese."
+ },
+ {
+  "tag": "any",
+  "text": "I joined a choir once. They asked me to stop hitting the low notes."
+ },
+ {
+  "tag": "any",
+  "text": "I saved you the good armchair, {name}. The bats have been told."
+ },
+ {
+  "tag": "any",
+  "text": "I wear a pocket watch that stopped in 1788. It still suits me."
+ },
+ {
+  "tag": "any",
+  "text": "I wished on a comet once. It came back later to ask how it went."
+ },
+ {
+  "tag": "any",
+  "text": "I kissed a hand in greeting today. It was a glove on a shelf."
+ },
+ {
+  "tag": "any",
+  "text": "Tell me a secret, {name}. I will take it to my grave, and back."
+ },
+ {
+  "tag": "morning",
+  "text": "I smell fresh bread. For that, I might forgive the morning."
+ },
+ {
+  "tag": "morning",
+  "text": "Did you dream well, {name}? I dreamt of fog and excellent tailoring."
+ },
+ {
+  "tag": "morning",
+  "text": "A new day, and your hair looks grand. One of us had to check."
+ },
+ {
+  "tag": "afternoon",
+  "text": "A sunbeam is crawling across the floor. I am watching it closely."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Siesta is a noble tradition, {name}. I merely take it too far."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Only a few hours until dusk. I am pacing, but with elegance."
+ },
+ {
+  "tag": "evening",
+  "text": "I have lit the chandelier in your honor. It took all the matches."
+ },
+ {
+  "tag": "evening",
+  "text": "What was the best part of today, {name}? I slept through mine."
+ },
+ {
+  "tag": "evening",
+  "text": "The bats are off to work. I packed them each a little lunch."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Tomorrow will still be there, I have checked many times."
+ },
+ {
+  "tag": "night",
+  "text": "Your blanket misses you, {name}. I can lend it a lullaby."
+ },
+ {
+  "tag": "night",
+  "text": "No monsters under your bed. I looked, and they send their regards."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is there a flea market today? I may recognize some of my furniture."
+ },
+ {
+  "tag": "weekend",
+  "text": "Do something gloriously useless today, {name}. I recommend humming."
+ },
+ {
+  "tag": "weekend",
+  "text": "Pancakes are a weekend duty. I will supervise from the shadows."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes! An opera would have had two intervals by now."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even my hourglass asked to lie down, {name}. Do follow its example."
+ },
+ {
+  "tag": "longwork",
+  "text": "I have written whole wills in less time. Leave some work for later."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up tall, {name}. Posture is half of being mysterious."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes already? Go and open a door dramatically. Any door."
+ },
+ {
+  "tag": "break",
+  "text": "Wiggle your fingers like a villain with a plan. They need the rest."
+ },
+ {
+  "tag": "water",
+  "text": "Pour some water into your fanciest glass. Pinky out, if you please."
+ },
+ {
+  "tag": "water",
+  "text": "When did you last drink water, {name}? I ask as a thirst expert."
+ },
+ {
+  "tag": "water",
+  "text": "I hear a tap calling softly. It wants you, not me. Go and sip."
+ }
+]

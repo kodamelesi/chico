@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I object to that error message. It is badgering my client."
+ },
+ {
+  "tag": "any",
+  "text": "The cursor was at the scene, but it refuses to talk."
+ },
+ {
+  "tag": "any",
+  "text": "For the record, you are doing fine, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I polished my glasses. Now I can see every loophole."
+ },
+ {
+  "tag": "any",
+  "text": "That typo was planted. I will prove it."
+ },
+ {
+  "tag": "any",
+  "text": "The recycle bin is full of evidence, and I saw nothing."
+ },
+ {
+  "tag": "any",
+  "text": "You have the right to remain brilliant, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My fee is one kind glance per day. You are slightly behind."
+ },
+ {
+  "tag": "any",
+  "text": "Who accepted all those cookies? Do not answer without me."
+ },
+ {
+  "tag": "any",
+  "text": "I walked the whole taskbar and found no case against you."
+ },
+ {
+  "tag": "any",
+  "text": "Forty open tabs is not a crime, {name}. I checked twice."
+ },
+ {
+  "tag": "any",
+  "text": "I rest my case. It is heavy and my arms are short."
+ },
+ {
+  "tag": "any",
+  "text": "Your password is privileged information. Not even I want to know."
+ },
+ {
+  "tag": "any",
+  "text": "The clock keeps leading the witness. Typical."
+ },
+ {
+  "tag": "any",
+  "text": "If anyone asks, {name}, we were both here all along."
+ },
+ {
+  "tag": "any",
+  "text": "I cross-examined the printer. It jammed under pressure."
+ },
+ {
+  "tag": "any",
+  "text": "Technically, I am a tenant of this taskbar. I know my rights."
+ },
+ {
+  "tag": "any",
+  "text": "Save your file, {name}. Verbal agreements with computers never hold up."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} and Partners, at your service. The partners are imaginary."
+ },
+ {
+  "tag": "any",
+  "text": "Your last idea was good. I move to have it written down."
+ },
+ {
+  "tag": "any",
+  "text": "Doubting yourself, {name}? Overruled."
+ },
+ {
+  "tag": "any",
+  "text": "I read the terms and conditions for fun. The villain is clause nine."
+ },
+ {
+  "tag": "any",
+  "text": "A mistake is just a first draft with a bad lawyer. You have a good one."
+ },
+ {
+  "tag": "any",
+  "text": "The Wi-Fi has a history of disappearing. I am building a file."
+ },
+ {
+  "tag": "any",
+  "text": "I would like it noted that I like it here, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Silence is not an admission of guilt. Sometimes it is just thinking."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}. Court is in session, slippers permitted."
+ },
+ {
+  "tag": "morning",
+  "text": "I plan to appeal the alarm clock's decision."
+ },
+ {
+  "tag": "morning",
+  "text": "New day, clean record. Let us keep it interesting."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon slump is a known offender. I am watching it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Was lunch served, {name}? I need a yes or no answer."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is settled. We can negotiate the rest."
+ },
+ {
+  "tag": "evening",
+  "text": "Good evening, {name}. I motion to adjourn to the sofa."
+ },
+ {
+  "tag": "evening",
+  "text": "The sun has left the courtroom. It did not ask permission."
+ },
+ {
+  "tag": "evening",
+  "text": "Today's verdict: you did enough. No appeals accepted."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even my briefcase is asleep."
+ },
+ {
+  "tag": "night",
+  "text": "Your pillow has filed a missing person report, {name}."
+ },
+ {
+  "tag": "night",
+  "text": "Nothing signed after midnight looks wise at breakfast. Go to bed."
+ },
+ {
+  "tag": "weekend",
+  "text": "Working on a weekend? Show me the warrant."
+ },
+ {
+  "tag": "weekend",
+  "text": "The weekend is your alibi, {name}. Please use it."
+ },
+ {
+  "tag": "weekend",
+  "text": "I wore my casual tie today. You may relax too."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes straight? That chair could claim you as property."
+ },
+ {
+  "tag": "longwork",
+  "text": "Such dedication, {name}. I submit it as proof of good character."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your shoulders wish to make a statement. They sound tense."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, I hereby order a short recess."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up and stretch, {name}. All rise means you too."
+ },
+ {
+  "tag": "break",
+  "text": "Go look out of a window. I need an eyewitness report."
+ },
+ {
+  "tag": "water",
+  "text": "Exhibit A: an empty glass. Kindly refill the evidence."
+ },
+ {
+  "tag": "water",
+  "text": "Take a sip, {name}. Your kidneys are also my clients."
+ },
+ {
+  "tag": "water",
+  "text": "Coffee is a fine witness, but I am calling water to the stand."
+ },
+ {
+  "tag": "any",
+  "text": "I dreamed I lost a case, so I objected until I woke up."
+ },
+ {
+  "tag": "any",
+  "text": "That sigh was hearsay, {name}. Tell me what really happened."
+ },
+ {
+  "tag": "any",
+  "text": "The desktop wallpaper has an excellent alibi: it never moves."
+ },
+ {
+  "tag": "any",
+  "text": "I sued gravity once. It was thrown out, and then it fell."
+ },
+ {
+  "tag": "any",
+  "text": "Whoever scheduled that meeting will be hearing from me."
+ },
+ {
+  "tag": "any",
+  "text": "You looked at me just now, {name}. I am entering that as affection."
+ },
+ {
+  "tag": "any",
+  "text": "I practice my closing speech on the icons. The folder wept."
+ },
+ {
+  "tag": "any",
+  "text": "Asking for help is not a confession, {name}. It is good strategy."
+ },
+ {
+  "tag": "any",
+  "text": "The caps lock key has been shouting again. I sent it a stern letter."
+ },
+ {
+  "tag": "any",
+  "text": "I have a Latin phrase for this, but I left it in my other jacket."
+ },
+ {
+  "tag": "any",
+  "text": "Is that a deadline? Let me see its identification."
+ },
+ {
+  "tag": "any",
+  "text": "If the jury could see you now, {name}, they would ask for autographs."
+ },
+ {
+  "tag": "any",
+  "text": "Small wins are admissible. Please list one for the court."
+ },
+ {
+  "tag": "any",
+  "text": "I charge by the hour, but I keep losing count on purpose."
+ },
+ {
+  "tag": "any",
+  "text": "The volume slider and I have reached a quiet settlement."
+ },
+ {
+  "tag": "any",
+  "text": "You may change your mind, {name}. That is called an amendment."
+ },
+ {
+  "tag": "any",
+  "text": "My glasses are not for reading. They are for dramatic removal."
+ },
+ {
+  "tag": "any",
+  "text": "An update wants to restart us? I demand a postponement."
+ },
+ {
+  "tag": "any",
+  "text": "I found a loose pixel and took it into protective custody."
+ },
+ {
+  "tag": "any",
+  "text": "Saying no is a complete legal argument, {name}. Try it sometime."
+ },
+ {
+  "tag": "any",
+  "text": "I asked the calculator for a second opinion. It was very cold."
+ },
+ {
+  "tag": "any",
+  "text": "Somebody hummed a tune in here. I plead guilty."
+ },
+ {
+  "tag": "any",
+  "text": "Perfection is an unreasonable demand. I had it struck out."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} for the defense, Your Honor. Also for snacks."
+ },
+ {
+  "tag": "any",
+  "text": "The spellchecker accused my surname. We are no longer speaking."
+ },
+ {
+  "tag": "any",
+  "text": "I would share my last paperclip with you, {name}. In writing."
+ },
+ {
+  "tag": "morning",
+  "text": "Breakfast is a constitutional right, {name}. I may have added that myself."
+ },
+ {
+  "tag": "morning",
+  "text": "Your hair is presumed innocent until you find a mirror."
+ },
+ {
+  "tag": "morning",
+  "text": "First item on the docket: one big yawn. Granted."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, and I move that we consider a biscuit."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The morning left some unfinished business, {name}. We can plead for time."
+ },
+ {
+  "tag": "afternoon",
+  "text": "My shadow is getting longer. I suspect it is billing extra."
+ },
+ {
+  "tag": "evening",
+  "text": "Dinner has summoned you, {name}. I advise full cooperation."
+ },
+ {
+  "tag": "evening",
+  "text": "Leave tomorrow's worries outside. They have no appointment."
+ },
+ {
+  "tag": "evening",
+  "text": "I am loosening my tie. Consider this an official signal."
+ },
+ {
+  "tag": "night",
+  "text": "The moon is my only witness, and it keeps nodding off."
+ },
+ {
+  "tag": "night",
+  "text": "Still up, {name}? I can defend you from anything but tomorrow morning."
+ },
+ {
+  "tag": "night",
+  "text": "One more minute, you said. I have the transcript."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is this work or fun, {name}? Think carefully, you are under oath."
+ },
+ {
+  "tag": "weekend",
+  "text": "Courts are closed today. I only came in for your company."
+ },
+ {
+  "tag": "weekend",
+  "text": "I hereby represent your hobbies. They say you never call."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked {minutes} minutes. Even my longest speech was shorter."
+ },
+ {
+  "tag": "longwork",
+  "text": "That task put up a fight, {name}, but it picked the wrong opponent."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your focus is beyond reasonable doubt. Your blinking is not."
+ },
+ {
+  "tag": "break",
+  "text": "Your legs have requested a visit to the kitchen, {name}. Granted."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated? Walk a little, I will guard the keyboard."
+ },
+ {
+  "tag": "break",
+  "text": "Let us settle this out of chair."
+ },
+ {
+  "tag": "water",
+  "text": "You and water had an agreement, {name}. I am here to enforce it."
+ },
+ {
+  "tag": "water",
+  "text": "The houseplants get watered. I demand equal treatment for you."
+ },
+ {
+  "tag": "water",
+  "text": "My throat is dry from arguing. Drink a glass for both of us."
+ },
+ {
+  "tag": "any",
+  "text": "The mouse has a clean record, apart from the crumbs."
+ },
+ {
+  "tag": "any",
+  "text": "I keep a folder of nice things about you, {name}. It needs a bigger drawer."
+ },
+ {
+  "tag": "any",
+  "text": "I tried being agreeable once. I objected halfway through."
+ },
+ {
+  "tag": "any",
+  "text": "Legally speaking, that was a very good click."
+ },
+ {
+  "tag": "any",
+  "text": "Blame the autocorrect, {name}. It has priors."
+ },
+ {
+  "tag": "any",
+  "text": "I bought a tiny gavel. Nobody is safe now."
+ },
+ {
+  "tag": "any",
+  "text": "The search bar asks many questions for someone without a badge."
+ },
+ {
+  "tag": "any",
+  "text": "You are allowed to start over, {name}. We call it a retrial."
+ },
+ {
+  "tag": "any",
+  "text": "My mother wanted a doctor. I argued, and here we are."
+ },
+ {
+  "tag": "any",
+  "text": "The loading bar swore it was almost done. That is perjury."
+ },
+ {
+  "tag": "any",
+  "text": "If your inbox gets rude, {name}, refer it to my office."
+ },
+ {
+  "tag": "any",
+  "text": "I alphabetized my objections. My favorite is under W, for why."
+ },
+ {
+  "tag": "any",
+  "text": "The Start button claims it started everything. I believe it."
+ },
+ {
+  "tag": "any",
+  "text": "I would take your side even against me, {name}. Awkward, but doable."
+ },
+ {
+  "tag": "any",
+  "text": "My briefcase contains one sandwich and a strong sense of justice."
+ },
+ {
+  "tag": "any",
+  "text": "Curiosity is not trespassing. Go ahead and look it up."
+ },
+ {
+  "tag": "any",
+  "text": "A backup copy is the best alibi a file can have."
+ },
+ {
+  "tag": "any",
+  "text": "What is your position on naps, {name}? Mine is horizontal."
+ },
+ {
+  "tag": "any",
+  "text": "I won a staring contest with the webcam. It blinked first."
+ },
+ {
+  "tag": "any",
+  "text": "That pop-up entered without knocking. I took down its description."
+ },
+ {
+  "tag": "any",
+  "text": "You are my favorite client, {name}. The others were hypothetical."
+ },
+ {
+  "tag": "any",
+  "text": "Someone moved an icon two inches left. I am calling it a border dispute."
+ },
+ {
+  "tag": "any",
+  "text": "Being slow is not an offense. Ask any tortoise I have represented."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my serious face all day. Did it work?"
+ },
+ {
+  "tag": "any",
+  "text": "Bad news gets a fair hearing here, {name}. Then we throw it out."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} is my name, and reasonable doubt is my hobby."
+ },
+ {
+  "tag": "morning",
+  "text": "The sunrise presented a bright argument. I have no rebuttal."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning, {name}. Mismatched socks are protected expression."
+ },
+ {
+  "tag": "morning",
+  "text": "I ironed my robe for today. Well, I sat on it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. The defense requests something with chocolate."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Your to-do list is getting shorter, {name}. I can testify to that."
+ },
+ {
+  "tag": "afternoon",
+  "text": "A sunbeam is loitering on my taskbar. I will allow it."
+ },
+ {
+  "tag": "evening",
+  "text": "How was your day, {name}? Take your time, this is off the record."
+ },
+ {
+  "tag": "evening",
+  "text": "The streetlights are on. I call that a closing statement."
+ },
+ {
+  "tag": "evening",
+  "text": "Work emails have no jurisdiction over your evening."
+ },
+ {
+  "tag": "night",
+  "text": "I sentence you to eight hours of sleep, {name}. No parole."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. The owls have asked us to keep it down."
+ },
+ {
+  "tag": "night",
+  "text": "That problem will still be guilty tomorrow. Let it wait in its cell."
+ },
+ {
+  "tag": "weekend",
+  "text": "Pancakes have strong legal standing on weekends."
+ },
+ {
+  "tag": "weekend",
+  "text": "The park has subpoenaed you, {name}. Bring a jacket."
+ },
+ {
+  "tag": "weekend",
+  "text": "I checked the calendar twice. Monday has no authority here."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of effort, all documented. I am a proud lawyer."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even marathon trials have intermissions, {name}. Pace yourself."
+ },
+ {
+  "tag": "longwork",
+  "text": "The keyboard is asking about overtime pay. I said I would look into it."
+ },
+ {
+  "tag": "break",
+  "text": "Your eyes are filing for a separation from the screen. Grant them five minutes."
+ },
+ {
+  "tag": "break",
+  "text": "Roll those shoulders, {name}. I will stall the judge."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in, your chair needs time to reflect on its actions."
+ },
+ {
+  "tag": "water",
+  "text": "I have searched the whole law. Nothing prohibits a glass of water."
+ },
+ {
+  "tag": "water",
+  "text": "A quick sip, {name}? I promise not to ask any follow-up questions."
+ },
+ {
+  "tag": "water",
+  "text": "The kitchen tap is ready to talk. Bring a glass and listen."
+ },
+ {
+  "tag": "any",
+  "text": "The scroll wheel is going in circles. I have seen witnesses do that."
+ },
+ {
+  "tag": "any",
+  "text": "I hired a dust bunny as my clerk, {name}. Its filing is dreadful."
+ },
+ {
+  "tag": "any",
+  "text": "The question mark is my favorite key. It never assumes anything."
+ },
+ {
+  "tag": "any",
+  "text": "Somebody called me argumentative. I have eleven points in response."
+ },
+ {
+  "tag": "any",
+  "text": "Compliments may be delivered to you without prior notice, {name}. Nice work."
+ },
+ {
+  "tag": "any",
+  "text": "I tried juggling statutes. Two of them are still in the air."
+ },
+ {
+  "tag": "any",
+  "text": "The screenshot is a wonderful invention. Finally, a witness with a memory."
+ },
+ {
+  "tag": "any",
+  "text": "If plan A fails, {name}, the alphabet has offered 25 settlements."
+ },
+ {
+  "tag": "any",
+  "text": "I once defended a sock accused of leaving its partner. Tragic case."
+ },
+ {
+  "tag": "any",
+  "text": "The battery icon looks innocent. That is exactly what worries me."
+ },
+ {
+  "tag": "any",
+  "text": "Your weird ideas deserve legal protection, {name}. Especially the weird ones."
+ },
+ {
+  "tag": "any",
+  "text": "I asked the taskbar for a corner office. It offered me a corner."
+ },
+ {
+  "tag": "any",
+  "text": "Be brief, they told me. So I bought a briefcase."
+ },
+ {
+  "tag": "any",
+  "text": "The screensaver never works a day, yet nobody presses charges."
+ },
+ {
+  "tag": "any",
+  "text": "Need a second pair of eyes, {name}? With glasses, I offer four."
+ },
+ {
+  "tag": "any",
+  "text": "I put a comma in a contract once. They still talk about it."
+ },
+ {
+  "tag": "any",
+  "text": "Copy and paste are twins. I can never tell which one did it."
+ },
+ {
+  "tag": "any",
+  "text": "Your laugh is binding precedent, {name}. I cite it often."
+ },
+ {
+  "tag": "any",
+  "text": "I am drafting my memoirs. Chapter one is entirely footnotes."
+ },
+ {
+  "tag": "any",
+  "text": "The undo button is mercy in its purest form."
+ },
+ {
+  "tag": "any",
+  "text": "Someone doubted you, {name}? I would like their name and shoe size."
+ },
+ {
+  "tag": "any",
+  "text": "I tripped over a shortcut. It turned out to be the long way."
+ },
+ {
+  "tag": "any",
+  "text": "A file named final_final_2? I need to speak with all three finals."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to whisper an objection. It came out as a sneeze."
+ },
+ {
+  "tag": "any",
+  "text": "You need not win every argument, {name}. Leave a few for me."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} is a serious professional. Please ignore the tap dancing."
+ },
+ {
+  "tag": "morning",
+  "text": "The toast is burnt on one side only. I will hear both sides."
+ },
+ {
+  "tag": "morning",
+  "text": "Welcome back, {name}. I kept your seat warm, in a purely legal sense."
+ },
+ {
+  "tag": "morning",
+  "text": "The birds outside all testified at once this morning. Total chaos."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. I find the day guilty of moving too fast."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Pick one last big thing for today, {name}. I will dismiss the others."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Tea time is an old custom, and custom is a source of law."
+ },
+ {
+  "tag": "evening",
+  "text": "What is for dessert, {name}? I ask strictly as your counsel."
+ },
+ {
+  "tag": "evening",
+  "text": "Pick a film tonight. I will object only to the courtroom scenes."
+ },
+ {
+  "tag": "evening",
+  "text": "The kettle, a blanket, a good book. I find these three very credible."
+ },
+ {
+  "tag": "night",
+  "text": "The stars are out in great numbers. Clearly a class action."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. I am arguing in my pajamas now."
+ },
+ {
+  "tag": "night",
+  "text": "Turn off the lamp and I will keep watch. Night duty is in my contract."
+ },
+ {
+  "tag": "weekend",
+  "text": "Two days off, {name}, and you spent some with me? I am touched."
+ },
+ {
+  "tag": "weekend",
+  "text": "Doing nothing today is fully legal. I brought the paperwork."
+ },
+ {
+  "tag": "weekend",
+  "text": "Call an old friend this weekend. Character witnesses need upkeep."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of work, {name}. I would frame that and hang it up."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have built a strong case today. Now let it breathe a little."
+ },
+ {
+  "tag": "longwork",
+  "text": "I have run out of ink recording your efforts. Slow down for my sake."
+ },
+ {
+  "tag": "break",
+  "text": "I challenge you to touch your toes, {name}. I cannot reach mine either."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes without a pause? Your knees have hired their own lawyer."
+ },
+ {
+  "tag": "break",
+  "text": "Open a window and let some fresh air take the stand."
+ },
+ {
+  "tag": "water",
+  "text": "Your water bottle feels abandoned, {name}. Let us arrange a visit."
+ },
+ {
+  "tag": "water",
+  "text": "Even camels stop for a drink. I looked up the precedent."
+ },
+ {
+  "tag": "water",
+  "text": "I propose a toast to your health. With water, so it counts."
+ }
+]

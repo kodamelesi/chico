@@ -25,6 +25,7 @@ type
     FUpdateChecked: string;
     FUpdateSource: string;
     FTalkSeconds: Integer;
+    FLanguage: string;
     FPetNames: TDictionary<string, string>;
   public
     constructor Create(const AFileName: string);
@@ -59,6 +60,8 @@ type
     /// means the application's own address.
     property StoreIndex: string read FStoreIndex write FStoreIndex;
     /// Whether a newer release is looked for by itself, once a day.
+    /// 'tr' or 'en'; empty follows Windows.
+    property Language: string read FLanguage write FLanguage;
     property UpdateAuto: Boolean read FUpdateAuto write FUpdateAuto;
     /// The day (yyyy-mm-dd) a newer release was last looked for.
     property UpdateChecked: string read FUpdateChecked write FUpdateChecked;
@@ -142,6 +145,7 @@ begin
     FUpdateChecked := Ini.ReadString('update', 'checked', '');
     FUpdateSource := Trim(Ini.ReadString('update', 'source', ''));
     FTalkSeconds := Ini.ReadInteger('pet', 'talkSeconds', 0);
+    FLanguage := LowerCase(Trim(Ini.ReadString('app', 'language', '')));
 
     FPetNames.Clear;
     Ini.ReadSectionValues(NamesSection, Values);
@@ -175,6 +179,7 @@ begin
     Ini.WriteString('ai', 'model', FAIModel);
     Ini.WriteString('store', 'index', FStoreIndex);
     Ini.WriteBool('update', 'auto', FUpdateAuto);
+    Ini.WriteString('app', 'language', FLanguage);
     Ini.WriteString('update', 'checked', FUpdateChecked);
     Ini.EraseSection(NamesSection);
     for Pair in FPetNames do

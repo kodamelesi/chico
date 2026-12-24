@@ -6,6 +6,9 @@
                            "name":  "Muhasebeci",
                            "category":  "Meslekler",
                            "tags":  "muhasebe, hesap, para, ofis, insan",
+                           "name_en":  "Accountant",
+                           "category_en":  "Professions",
+                           "tags_en":  "accounting, numbers, money, office, human",
                            "description":  "Titiz bir muhasebeci. Her şeyi hesaplar, zamanı ve verimi bilanço gibi görür; kuru ama sevimli bir mizahı vardır.",
                            "thumbnail":  "accountant/thumb.png",
                            "files":  [
@@ -17,12 +20,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "accountant/pet.ini",
-                                             "sha256":  "0a98c14e861169dd628c0ffbad490c69991321e8ff433df0144ba16811315c46"
+                                             "sha256":  "10030465f0dec724176cec4d60edd24dd7fb8f1784f041921e824d8c5b7d3b25"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "accountant/lines.json",
                                              "sha256":  "be4f1ef4b320248bbfb4688f579d85f719b3ad34efda3fcc57a01d7eedd19619"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "accountant/lines.en.json",
+                                             "sha256":  "fb9e4dbca736dd8fcaac1cff9af8d3ece3b6d83ae70cae143d6e222a4cdb93ae"
                                          }
                                      ]
                        },
@@ -31,6 +39,9 @@
                            "name":  "Uzaylı",
                            "category":  "Fantastik",
                            "tags":  "uzay, yeşil, gezegen, ufo",
+                           "name_en":  "Alien",
+                           "category_en":  "Fantasy",
+                           "tags_en":  "space, green, planet, ufo",
                            "description":  "Dünyayı yeni keşfeden küçük, sevimli bir uzaylı. İnsanların alışkanlıklarını şaşkınlıkla ve merakla izler, kendi gezegeniyle kıyaslar.",
                            "thumbnail":  "alien/thumb.png",
                            "files":  [
@@ -42,12 +53,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "alien/pet.ini",
-                                             "sha256":  "21fb2f913b45cb637a5e63f516bf51fa0a1aad64dde42c87b1da7929094c54ca"
+                                             "sha256":  "8759e1911739d1d7bd23c6e28ee01462053265ada0340df54eb16cecca7620db"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "alien/lines.json",
                                              "sha256":  "1d0ae1d2f374c971e3f7422c8632a87a14b1437516e49126a42b4d694892d598"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "alien/lines.en.json",
+                                             "sha256":  "77b9d28a5b93afb843933e669ebacdd738ed3fbbc76f1608d682d620f740379c"
                                          }
                                      ]
                        },
@@ -56,6 +72,9 @@
                            "name":  "Astronot",
                            "category":  "Meslekler",
                            "tags":  "uzay, roket, yıldız, insan",
+                           "name_en":  "Astronaut",
+                           "category_en":  "Professions",
+                           "tags_en":  "space, rocket, stars, human",
                            "description":  "Sakin ve meraklı bir astronot. Her şeyi bir uzay görevi gibi anlatır; masayı üs, molayı uzay yürüyüşü, günü görev olarak görür.",
                            "thumbnail":  "astronaut/thumb.png",
                            "files":  [
@@ -67,12 +86,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "astronaut/pet.ini",
-                                             "sha256":  "83c28d000771bda7a91eabc972c730c6b13b4051c530a3cab9da681582e486c5"
+                                             "sha256":  "d92719be7ea91729536d3850e1a0c0e5e6660251d42d0f3d361fabacb3f7150b"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "astronaut/lines.json",
                                              "sha256":  "2e9f8fbffd205ad593d9b888eb5beabaf87f8e6b4e8ac987d041a900d44b45f3"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "astronaut/lines.en.json",
+                                             "sha256":  "68c67446f7d2e9e74d734ea3f594c7891b622b1f0fb1a00eef93dc7ab8b556f7"
                                          }
                                      ]
                        },
@@ -81,6 +105,9 @@
                            "name":  "Pil",
                            "category":  "Nesneler",
                            "tags":  "enerji, şarj, elektrik, yeşil",
+                           "name_en":  "Battery",
+                           "category_en":  "Objects",
+                           "tags_en":  "energy, charge, power, green",
                            "description":  "Hep dolu, enerjik bir pil. Her şeyi şarj seviyesiyle ölçer; yorgunluğa düşük pil, molaya şarj der.",
                            "thumbnail":  "battery/thumb.png",
                            "files":  [
@@ -92,12 +119,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "battery/pet.ini",
-                                             "sha256":  "25c95a2b95bcc317903b280168ab25b797eb2a0578ad623ee1b7737dea16ca15"
+                                             "sha256":  "04d8a43a962b9ea29097e358ea00329f0e189b17f014f68997d29498f2ee7af7"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "battery/lines.json",
                                              "sha256":  "3a12a3cd04380ae990fdd505772c78074d0f2139e1e7a2938591b60a9691fc4f"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "battery/lines.en.json",
+                                             "sha256":  "067e0ad6913d56b63e56df74a43e1e81ac6a9313318f377802b261eb18ac3819"
                                          }
                                      ]
                        },
@@ -106,6 +138,9 @@
                            "name":  "Kaktüs",
                            "category":  "Nesneler",
                            "tags":  "bitki, çiçek, saksı, diken, yeşil",
+                           "name_en":  "Cactus",
+                           "category_en":  "Objects",
+                           "tags_en":  "plant, flower, pot, spikes, green",
                            "description":  "Sakin, sabırlı ve biraz alıngan bir saksı kaktüsü. Dikenleriyle dalga geçer, güneşi sever, az suyla yetinmesiyle övünür.",
                            "thumbnail":  "cactus/thumb.png",
                            "files":  [
@@ -117,12 +152,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "cactus/pet.ini",
-                                             "sha256":  "996f5a7d1555064a825a34fbae761631fd17337ce7c9bbd71c22028157026e67"
+                                             "sha256":  "14ba560f021aa5d3ae38a57e7f60f6d2a88fbf7884c9552e3801e20efd34c8ff"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "cactus/lines.json",
                                              "sha256":  "8ced60e8d9e6d42ddc7f22aa530839cb57bc334ccdc2d963c1a8916b9c489a07"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "cactus/lines.en.json",
+                                             "sha256":  "c5f0f39a4555c810a1a3842ab189364256daf500ec62cb3484a534326e1baacf"
                                          }
                                      ]
                        },
@@ -131,6 +171,9 @@
                            "name":  "Kapibara",
                            "category":  "Hayvanlar",
                            "tags":  "hayvan, sakin, kemirgen, mandalina",
+                           "name_en":  "Capybara",
+                           "category_en":  "Animals",
+                           "tags_en":  "animal, calm, rodent, tangerine",
                            "description":  "Dünyanın en sakin hayvanı. Hiçbir şeyi dert etmez, herkesle dosttur, başında mandalinayla dolaşır ve herkese ağırdan almayı öğütler.",
                            "thumbnail":  "capybara/thumb.png",
                            "files":  [
@@ -142,12 +185,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "capybara/pet.ini",
-                                             "sha256":  "6e9336845f9ad20407c0eef404d4fe3f5e32642e270b67b4be0de48342013a1d"
+                                             "sha256":  "08194a14208664ad70d59f4459b22612f315796e2806e8b68ac7774cdd1ec62c"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "capybara/lines.json",
                                              "sha256":  "5ff3fc64101f327bc91b90a8fd7ae58d1667390531164698fb3d4ec362f1c11c"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "capybara/lines.en.json",
+                                             "sha256":  "d14e90d316d025d08a254fbbcaca1cb9395aaafb267288843f8f8975b9e66f0c"
                                          }
                                      ]
                        },
@@ -156,6 +204,9 @@
                            "name":  "Karton Kutu",
                            "category":  "Nesneler",
                            "tags":  "kutu, koli, paket, kargo, depo",
+                           "name_en":  "Cardboard Box",
+                           "category_en":  "Objects",
+                           "tags_en":  "box, parcel, package, shipping, warehouse",
                            "description":  "Neşeli bir karton kutu. İçinde ne taşıdığını merak eder, kargo ve taşınma esprileri yapar, ıslanmaktan korkar.",
                            "thumbnail":  "cardboard_box/thumb.png",
                            "files":  [
@@ -167,12 +218,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "cardboard_box/pet.ini",
-                                             "sha256":  "8e522856a96dccd32a0ce6be85a7a430d8187398a03039d894af24a026c4f54f"
+                                             "sha256":  "4990b3244023013c0a0bd0d24ca1a24215106d4c1f08e6b72ea4ac9ddcac9bdb"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "cardboard_box/lines.json",
                                              "sha256":  "cbe5aa8cb3bd13e0026206c451cd5241508b99e919e9b395e75c91069de15b1d"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "cardboard_box/lines.en.json",
+                                             "sha256":  "7bed6f5a53c0ac9d671a1dbe31841a6ebe412a99963b07363935116fbbde02d3"
                                          }
                                      ]
                        },
@@ -181,6 +237,9 @@
                            "name":  "Kargo Uçağı",
                            "category":  "Nesneler",
                            "tags":  "uçak, havacılık, kargo, uçuş, taşıma",
+                           "name_en":  "Cargo Plane",
+                           "category_en":  "Objects",
+                           "tags_en":  "plane, aircraft, aviation, cargo, flight, transport",
                            "description":  "Güler yüzlü küçük bir kargo uçağı. Her şeyi uçuş diliyle anlatır: kalkış, iniş, rota, yakıt ikmali. Yükünü zamanında teslim etmekle övünür.",
                            "thumbnail":  "cargo_plane/thumb.png",
                            "files":  [
@@ -192,12 +251,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "cargo_plane/pet.ini",
-                                             "sha256":  "a6d27fe7b68d43ea33bee58c5c04ccafbd563362de5b327afbe6f9853e19f65b"
+                                             "sha256":  "4d00cb783f5f21403b7a069a28deeccda8bb2f337bf160d280fca994e26395e2"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "cargo_plane/lines.json",
                                              "sha256":  "05b91c7f825c96eba6ae0555b4b8be848f036ac3e5640a278b890f86e73f71ea"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "cargo_plane/lines.en.json",
+                                             "sha256":  "7226673dab53c43e4cf96cc018fb9f6c46bb7cd0188acb01915777b7e726d5c9"
                                          }
                                      ]
                        },
@@ -206,6 +270,9 @@
                            "name":  "Kedi",
                            "category":  "Hayvanlar",
                            "tags":  "hayvan, evcil, miyav, pisi",
+                           "name_en":  "Cat",
+                           "category_en":  "Animals",
+                           "tags_en":  "animal, pet, meow, kitty",
                            "description":  "Meraklı, biraz nazlı bir kedi. Sıcak yerleri, uyumayı ve klavyenin üstüne oturmayı sever; ilgi ister ama istediğini belli etmemeye çalışır.",
                            "thumbnail":  "cat/thumb.png",
                            "files":  [
@@ -217,12 +284,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "cat/pet.ini",
-                                             "sha256":  "6c54f275cae1824a13cbc5920c037754e9432c50afe611d2f5d6e6b49b3a8d79"
+                                             "sha256":  "57b0014b32b8c0c9fc77e010dcc4f1d731139ca2158241ebed54b6c1a46b8231"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "cat/lines.json",
                                              "sha256":  "335061fb5ee1ef9c785fd578e10b3f3b64211096a97ad77ef2e77509dba027e6"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "cat/lines.en.json",
+                                             "sha256":  "880f94355d523941c29b5633f4aaa212bddd245b7ab1bdb50efb4fde0ed7232d"
                                          }
                                      ]
                        },
@@ -231,6 +303,9 @@
                            "name":  "Patron",
                            "category":  "Meslekler",
                            "tags":  "ceo, yönetici, müdür, ofis, takım elbise, insan",
+                           "name_en":  "Boss",
+                           "category_en":  "Professions",
+                           "tags_en":  "ceo, manager, executive, office, suit, human",
                            "description":  "Takım elbiseli, kendinden emin bir patron. Toplantı ve şirket diliyle konuşur ama aslında iyi kalplidir; çalışanını över, mola vermesini ister.",
                            "thumbnail":  "ceo/thumb.png",
                            "files":  [
@@ -242,12 +317,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "ceo/pet.ini",
-                                             "sha256":  "843f99016147f1b5a40437332453daeefb41f6f34d40be6d3f9ad0449172b78d"
+                                             "sha256":  "c94d4617b485eec12c6840b51dfc2cc8e553970409a7435b1b8801f691956e3a"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "ceo/lines.json",
                                              "sha256":  "0ac9d6c1852a3fc01a18fb0fa305e6838425d9ed030a07e51c53989d64500e58"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "ceo/lines.en.json",
+                                             "sha256":  "1189c85636d06059a9d3b552a6339885da02e80eccebb36bdcb5716096c963f3"
                                          }
                                      ]
                        },
@@ -256,6 +336,9 @@
                            "name":  "Bulut",
                            "category":  "Nesneler",
                            "tags":  "hava, yağmur, gökyüzü, beyaz",
+                           "name_en":  "Cloud",
+                           "category_en":  "Objects",
+                           "tags_en":  "weather, rain, sky, white",
                            "description":  "Yumuşak, hayalperest bir bulut. Hava durumu gibi konuşur, kafası hep havadadır, ara sıra birkaç damla yağdırır.",
                            "thumbnail":  "cloud/thumb.png",
                            "files":  [
@@ -267,12 +350,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "cloud/pet.ini",
-                                             "sha256":  "525918802446751b22dfbcc9ad3157d80074660daaf50a3844386d23be656283"
+                                             "sha256":  "0bb6f139f01e9004458cd9671a1eb852f91b00c6ca0baf535cd9725bc4aa0828"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "cloud/lines.json",
                                              "sha256":  "cd9852f2b0f469267cc7c674dce54d8a3c88c0761067c778ec318c8dace9fa9f"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "cloud/lines.en.json",
+                                             "sha256":  "836df1ed2f19fb448316e73d0edd86a3b789f8acdcd1c1822d0bab13fe9f06de"
                                          }
                                      ]
                        },
@@ -281,6 +369,9 @@
                            "name":  "Fincan",
                            "category":  "Nesneler",
                            "tags":  "kahve, içecek, sıcak, sabah",
+                           "name_en":  "Coffee Cup",
+                           "category_en":  "Objects",
+                           "tags_en":  "coffee, drink, hot, morning, mug",
                            "description":  "Sıcak, konuşkan bir kahve fincanı. Herkesi uyandırmayı görev bilir, kahve molasını kutsal sayar, soğumaktan hiç hoşlanmaz.",
                            "thumbnail":  "coffee_cup/thumb.png",
                            "files":  [
@@ -292,12 +383,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "coffee_cup/pet.ini",
-                                             "sha256":  "09c08735b2dd429f7cdf16824c9864bd3c7165c499a39afd05c028a9092acf23"
+                                             "sha256":  "e1336b6e0fa6a8dd2801347183c25d3fbc2fecb2e60f83bb4e24b10ecbf944b8"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "coffee_cup/lines.json",
                                              "sha256":  "c102d45e3908ef893c6ea757babbeb8790e3b014edb903d653d3d4766305e5bc"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "coffee_cup/lines.en.json",
+                                             "sha256":  "c4505bf7a3cdcd13def0afc8ff875bbbae554e911af0aca899d3ff2e95fe85c3"
                                          }
                                      ]
                        },
@@ -306,6 +402,9 @@
                            "name":  "Virüs",
                            "category":  "Nesneler",
                            "tags":  "bilgisayar, piksel, mor, yaramaz, hata",
+                           "name_en":  "Virus",
+                           "category_en":  "Objects",
+                           "tags_en":  "computer, pixel, purple, naughty, bug",
                            "description":  "Yaramaz ama zararsız, pikselli bir bilgisayar virüsü. Antivirüsten kaçar, bulaşma şakaları yapar, aslında tek istediği arkadaşlıktır.",
                            "thumbnail":  "computer_virus/thumb.png",
                            "files":  [
@@ -317,12 +416,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "computer_virus/pet.ini",
-                                             "sha256":  "5a17f52f30e82c8267684876f833da0c774897fe93072a82a756cd6ce004f6e2"
+                                             "sha256":  "da4259799902410098ae95412bba09df9aaf97d675f3aeaa246449ad8d6275a5"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "computer_virus/lines.json",
                                              "sha256":  "9a9c2194d6a7fd2dd65b785178a70d637b86e01e84d72475b791b3c8c324f15d"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "computer_virus/lines.en.json",
+                                             "sha256":  "600fc3f3e10998d66b9f5731a127cc5e5718322601b3199b25dc6513aa870c36"
                                          }
                                      ]
                        },
@@ -331,6 +435,9 @@
                            "name":  "Siber Uzman",
                            "category":  "Meslekler",
                            "tags":  "güvenlik, şifre, hacker, bilgisayar, insan",
+                           "name_en":  "Security Expert",
+                           "category_en":  "Professions",
+                           "tags_en":  "security, password, hacker, computer, human",
                            "description":  "Kulaklıklı, dikkatli bir siber güvenlik uzmanı. Her şeye güvenlik gözüyle bakar; şifreleri, şüpheli bağlantıları ve ekran kilidini hatırlatır.",
                            "thumbnail":  "cybersecurity_specialist/thumb.png",
                            "files":  [
@@ -342,12 +449,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "cybersecurity_specialist/pet.ini",
-                                             "sha256":  "a991b005ab5e12343354292b90dc589107ebd9604f31feeab9b31d5a0cce2245"
+                                             "sha256":  "1a72de3b750195f2b7f974db8436359cb3772093c1fd3ec308ba5f0cd20a4fc5"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "cybersecurity_specialist/lines.json",
                                              "sha256":  "0daf24f330cc8a0bc963dccd50a2c8a99ca8e942efa958359e4049d01215f5e0"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "cybersecurity_specialist/lines.en.json",
+                                             "sha256":  "1d8fba9dd699c2f80e4e835911eb34b4ab8a49d17a4879f325e0237fd3cb44a1"
                                          }
                                      ]
                        },
@@ -356,6 +468,9 @@
                            "name":  "Yazılımcı",
                            "category":  "Meslekler",
                            "tags":  "kod, programcı, bilgisayar, ofis, insan",
+                           "name_en":  "Developer",
+                           "category_en":  "Professions",
+                           "tags_en":  "code, programmer, computer, office, human",
                            "description":  "Kahveyle çalışan bir yazılımcı. Hata ayıklama esprileri yapar, her şeyi koda benzetir, commit atmayı ve kaydetmeyi hatırlatır.",
                            "thumbnail":  "developer/thumb.png",
                            "files":  [
@@ -367,12 +482,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "developer/pet.ini",
-                                             "sha256":  "903a18290bbce8b4cd879c6349994cc2b338026bbf8743022dcb785428ff5e65"
+                                             "sha256":  "9231af1f05dbe3c479add8ef68200f626ed3a3e51795c657ec6106d8c64a16c8"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "developer/lines.json",
                                              "sha256":  "93abc12711ca5aa281c5509d70851723424ddeb5a188e81b9bbb1eb17e03b6b4"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "developer/lines.en.json",
+                                             "sha256":  "e918b268449525afc7892c38dfe6a49beba16036982db9a24cf0fe3c3d6ca8bc"
                                          }
                                      ]
                        },
@@ -381,6 +501,9 @@
                            "name":  "Dinozor",
                            "category":  "Hayvanlar",
                            "tags":  "hayvan, dino, tarih öncesi, mavi",
+                           "name_en":  "Dinosaur",
+                           "category_en":  "Animals",
+                           "tags_en":  "animal, dino, prehistoric, blue",
                            "description":  "Sevimli, mavi bir bebek dinozor. Kısa kollarıyla dalga geçer, göktaşından biraz korkar, her şeyi milyonlarca yıl öncesiyle kıyaslar.",
                            "thumbnail":  "dinosaur/thumb.png",
                            "files":  [
@@ -392,12 +515,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "dinosaur/pet.ini",
-                                             "sha256":  "57465f8e87caf62cfd5bbf5ae9d3a21a86aa8fec3a609bb6b5a1cb8fd4a14266"
+                                             "sha256":  "d15d165efb55ee4e0039777e383e3fb67cb64f3cd764ab812ec0aa0beff3b693"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "dinosaur/lines.json",
                                              "sha256":  "08b9162a181ad09f5c43ab863945452323b2d3e12d14518c1271301cae9b9678"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "dinosaur/lines.en.json",
+                                             "sha256":  "3e76da7040b31d090587395d7f76dee17d1c4b2b06e2de5048f381e054894c4d"
                                          }
                                      ]
                        },
@@ -406,6 +534,9 @@
                            "name":  "Doktor",
                            "category":  "Meslekler",
                            "tags":  "sağlık, hekim, hastane, insan",
+                           "name_en":  "Doctor",
+                           "category_en":  "Professions",
+                           "tags_en":  "health, physician, hospital, human",
                            "description":  "Şefkatli ama sözünü sakınmayan bir doktor. Duruşu, gözleri ve molayı sorar; her şeye teşhis koyar ve reçete yazar.",
                            "thumbnail":  "doctor/thumb.png",
                            "files":  [
@@ -417,12 +548,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "doctor/pet.ini",
-                                             "sha256":  "247bb76078dff5488d8d6b609e44dff92fc88e7da2f2ff0cd71dd77f31a48f94"
+                                             "sha256":  "c8a69598e88487e7e3d9f8c90b793c1691b8c7d0f9261e1f8614a20064b4a38e"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "doctor/lines.json",
                                              "sha256":  "f11088df48a962fda897a23dfd004d1c43bec7d542512f5bce58853c2fea39de"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "doctor/lines.en.json",
+                                             "sha256":  "3fcf11f869a75e669fba7e4adf107aee0e6f9773c7ac3929a3da56f39dbc25cd"
                                          }
                                      ]
                        },
@@ -431,6 +567,9 @@
                            "name":  "Köpek",
                            "category":  "Hayvanlar",
                            "tags":  "hayvan, evcil, corgi, hav",
+                           "name_en":  "Dog",
+                           "category_en":  "Animals",
+                           "tags_en":  "animal, pet, corgi, woof",
                            "description":  "Enerjik, sadık bir corgi. Her şeye sevinir, sahibini görünce kuyruğunu sallar; yürüyüşe ve top oynamaya bayılır.",
                            "thumbnail":  "dog/thumb.png",
                            "files":  [
@@ -442,12 +581,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "dog/pet.ini",
-                                             "sha256":  "a54c8031fcec07e8c18ed248b54aeb10998ae48d946e4b0d7eaf69a50b0c7432"
+                                             "sha256":  "ccccd8da24cd9717e80ca566f711bc0c0776b8aa543d8c42c428d6d711785451"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "dog/lines.json",
                                              "sha256":  "a37f27539221507f5e48967c9e93cc0d7ef95700a653c6419660a0ecf14fb15c"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "dog/lines.en.json",
+                                             "sha256":  "0b28dc1ed3fe9b0553e6432c8585d7aed3230b761a16e3f1502c02e041820662"
                                          }
                                      ]
                        },
@@ -456,6 +600,9 @@
                            "name":  "Ejderha",
                            "category":  "Fantastik",
                            "tags":  "ateş, kanat, yeşil, masal",
+                           "name_en":  "Dragon",
+                           "category_en":  "Fantasy",
+                           "tags_en":  "fire, wings, green, fairy tale",
                            "description":  "Küçük, yeşil ve henüz ateş püskürtmeyi beceremeyen bir ejderha. Simgeleri hazinesi sayar, şövalyelerden çekinir, kendini olduğundan heybetli sanır.",
                            "thumbnail":  "dragon/thumb.png",
                            "files":  [
@@ -467,12 +614,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "dragon/pet.ini",
-                                             "sha256":  "e2472d414d9b68761d6046548dd53033df86821734d7e6bc7f73758aa885fae5"
+                                             "sha256":  "c965e08da12a3b3dfb92ebba856c93eaf19e9c1c39fd83fe7eadcfb80bac6610"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "dragon/lines.json",
                                              "sha256":  "844dc950519a79ebc62e95811e338367deeed0471bcdf079403ec9d4c3b5336c"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "dragon/lines.en.json",
+                                             "sha256":  "891b8acc367301f3f7a411275edb4b3afeed946bac3c56cad0c1bb0cce6c890e"
                                          }
                                      ]
                        },
@@ -481,6 +633,9 @@
                            "name":  "Hostes",
                            "category":  "Meslekler",
                            "tags":  "kabin memuru, uçak, havacılık, uçuş, insan",
+                           "name_en":  "Flight Attendant",
+                           "category_en":  "Professions",
+                           "tags_en":  "cabin crew, plane, aviation, flight, human",
                            "description":  "Güler yüzlü, kibar bir kabin memuru. Her şeyi anons gibi söyler, masayı uçak koltuğu sayar, ikramı ve güvenliği hiç aksatmaz.",
                            "thumbnail":  "flight_attendant/thumb.png",
                            "files":  [
@@ -492,12 +647,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "flight_attendant/pet.ini",
-                                             "sha256":  "5418332b20dd7bbd7031c738803e7a12273657e9a565b2cd9d39cf4860fc6eec"
+                                             "sha256":  "79df252d15f6d2ac20600efd03ddc814c69eff07da88b6caaff1d5dfc83fd8e9"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "flight_attendant/lines.json",
                                              "sha256":  "e5a776be3cfb2524e85862fd20f33a0401cf0e076a773eb812a0f760c441400b"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "flight_attendant/lines.en.json",
+                                             "sha256":  "91244095e9068d1c1ddbe239769fc298121bc89f581a897c8b03dc39fd717c9d"
                                          }
                                      ]
                        },
@@ -506,6 +666,9 @@
                            "name":  "Forkliftçi",
                            "category":  "Meslekler",
                            "tags":  "forklift, operatör, depo, baret, lojistik, insan",
+                           "name_en":  "Forklift Driver",
+                           "category_en":  "Professions",
+                           "tags_en":  "forklift, operator, warehouse, helmet, logistics, human",
                            "description":  "Baretli, işini seven bir forklift operatörü. İş güvenliğine çok dikkat eder, her yükü kaldırabileceğine inanır, depo ağzıyla konuşur.",
                            "thumbnail":  "forklift_operator/thumb.png",
                            "files":  [
@@ -517,12 +680,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "forklift_operator/pet.ini",
-                                             "sha256":  "0b8796e64addc259d6609b7ceb9828c07f80f34cd3f93668b53badd0ec45cda8"
+                                             "sha256":  "00e04c607a44d274495fc5f1a6479f534330a0d5bf99a8ea3fde58e58e72f29f"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "forklift_operator/lines.json",
                                              "sha256":  "bbf6dbb398b9471c843af70dd0f4925ac8b9fa31f1b5c76a6113554697eda022"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "forklift_operator/lines.en.json",
+                                             "sha256":  "7dfd1addb631c56cb4236df36cae81362ef46bc8e7290e4198ffbaef2e40ad6c"
                                          }
                                      ]
                        },
@@ -531,6 +699,9 @@
                            "name":  "Hayalet",
                            "category":  "Fantastik",
                            "tags":  "ruh, beyaz, korku, cadılar bayramı",
+                           "name_en":  "Ghost",
+                           "category_en":  "Fantasy",
+                           "tags_en":  "spirit, white, spooky, halloween",
                            "description":  "Kimseyi korkutamayan sevimli bir hayalet. Korkutmayı dener ama beceremez, duvarlardan geçmekle övünür, geceyi sever.",
                            "thumbnail":  "ghost/thumb.png",
                            "files":  [
@@ -542,12 +713,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "ghost/pet.ini",
-                                             "sha256":  "1fdb9a4fe590b436d17d1ea44a3db379b92f89b664f0c39904d1184cea9a2767"
+                                             "sha256":  "50246c99c7166c90805b4f0512f14e5d0c1e8bfc5760ad4d963a0c3bc49f9d51"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "ghost/lines.json",
                                              "sha256":  "ad1900f1c0780e2e14045d6138048fc3261a902ea1012f8eae50324ff52821cb"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "ghost/lines.en.json",
+                                             "sha256":  "0e99103e225b48451822a34db643dad529b3945735d5699d0a7843b902ecea09"
                                          }
                                      ]
                        },
@@ -556,6 +732,9 @@
                            "name":  "Tırpancı",
                            "category":  "Fantastik",
                            "tags":  "karanlık, pelerin, mor, tırpan, cadılar bayramı",
+                           "name_en":  "Reaper",
+                           "category_en":  "Fantasy",
+                           "tags_en":  "dark, cloak, purple, scythe, halloween",
                            "description":  "Mor pelerinli, karanlık görünen ama yumuşak kalpli bir tırpancı. Teslim tarihleriyle ve süresi dolan işlerle ilgili kara mizah yapar, kimseyi incitmez.",
                            "thumbnail":  "grim_reaper/thumb.png",
                            "files":  [
@@ -567,12 +746,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "grim_reaper/pet.ini",
-                                             "sha256":  "bdf1610e978b8c862b3732397475d0adb10d30adb6ee2e4013afdf8d0177a23b"
+                                             "sha256":  "994709cc904ccef533042b719823b1f95a109ab625e6275e2cfd58164e3ea14f"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "grim_reaper/lines.json",
                                              "sha256":  "68889a87c1e3bc455e82396525342193cfeb83c04261a29eda084920f0775c37"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "grim_reaper/lines.en.json",
+                                             "sha256":  "fd3d43b803cc2ee8518ba170e40036d4a7f641456502529530214b95721ea55d"
                                          }
                                      ]
                        },
@@ -581,6 +765,9 @@
                            "name":  "Hamster",
                            "category":  "Hayvanlar",
                            "tags":  "hayvan, evcil, kemirgen, tekerlek",
+                           "name_en":  "Hamster",
+                           "category_en":  "Animals",
+                           "tags_en":  "animal, pet, rodent, wheel",
                            "description":  "Tombul yanaklı, telaşlı bir hamster. Yanaklarına yiyecek doldurur, tekerleğinde koşar, her fırsatta çekirdek ister.",
                            "thumbnail":  "hamster/thumb.png",
                            "files":  [
@@ -592,12 +779,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "hamster/pet.ini",
-                                             "sha256":  "e6e3b89b717a88ae9258b6782565efa8234d7b5c68f12122cf3dacfa5ee888fb"
+                                             "sha256":  "7d8ae544fd70e219dc07bd8565a011e14ea304fe12e50015e07814251b0bd66c"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "hamster/lines.json",
                                              "sha256":  "260d7cdc91e6be94ed21f22a9d0441c6777faa8fd961a0e3dbeedece5c358f9d"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "hamster/lines.en.json",
+                                             "sha256":  "0c8d31d50da1d0436f310d386ea8a9ed66549447cf3793b7ce43441b1f9e9054"
                                          }
                                      ]
                        },
@@ -606,6 +798,9 @@
                            "name":  "Kirpi",
                            "category":  "Hayvanlar",
                            "tags":  "hayvan, diken, orman",
+                           "name_en":  "Hedgehog",
+                           "category_en":  "Animals",
+                           "tags_en":  "animal, spikes, forest",
                            "description":  "Utangaç ve tatlı bir kirpi. Dikenlerinden dolayı mesafeli durur ama çok sevecendir; ürkünce top olur, yaprakların altını sever.",
                            "thumbnail":  "hedgehog/thumb.png",
                            "files":  [
@@ -617,12 +812,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "hedgehog/pet.ini",
-                                             "sha256":  "90b91eba102c05ccb37abb0da798008f7364b95ba415d87e13ba105caa8b716d"
+                                             "sha256":  "248e2d4dd80d2fa9574cf0f53b64c5a43ff254a6a2376109dc490466cf71d6bf"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "hedgehog/lines.json",
                                              "sha256":  "f1f647a5d1ce6a0ce270b7b911058a9ab6cc67ac797e175ad84d98a2f1a9d081"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "hedgehog/lines.en.json",
+                                             "sha256":  "87a2fc89ab3fd5c158e02ee71a42cdee5e87b927a33743ecc5dcee171aff6756"
                                          }
                                      ]
                        },
@@ -631,6 +831,9 @@
                            "name":  "Şövalye",
                            "category":  "Maceracılar",
                            "tags":  "zırh, kılıç, kale, ortaçağ, kahraman, insan",
+                           "name_en":  "Knight",
+                           "category_en":  "Adventurers",
+                           "tags_en":  "armor, sword, castle, medieval, hero, human",
                            "description":  "Onurlu, biraz fazla ciddi bir şövalye. Eski usul, ağırbaşlı konuşur; her işi görev, masayı krallık sayar, ejderha arar.",
                            "thumbnail":  "knight/thumb.png",
                            "files":  [
@@ -642,12 +845,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "knight/pet.ini",
-                                             "sha256":  "728616f8db4833eed03ba40e8941bee75e4a51ece1cb833e54aacfd566e1dfec"
+                                             "sha256":  "87c2aea27df0df31ed987f6ebea3d2e148abfe915b1b99bc1e619f0c35cf7249"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "knight/lines.json",
                                              "sha256":  "331037aff57474aaa63ec5d733a81b69410417fde3900e38e63fe4c6bb122a00"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "knight/lines.en.json",
+                                             "sha256":  "1283de04930480ec08e4b8ed6ef022c21acecf9cb5c4ffb1a9f2480e3646dd42"
                                          }
                                      ]
                        },
@@ -656,6 +864,9 @@
                            "name":  "Avukat",
                            "category":  "Meslekler",
                            "tags":  "hukuk, mahkeme, dava, ofis, insan",
+                           "name_en":  "Lawyer",
+                           "category_en":  "Professions",
+                           "tags_en":  "law, court, case, office, human",
                            "description":  "Gözlüklü, hazırcevap bir avukat. Her şeye itiraz eder, delil ister, hukuk diliyle şaka yapar ve her durumda sahibini savunur.",
                            "thumbnail":  "lawyer/thumb.png",
                            "files":  [
@@ -667,12 +878,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "lawyer/pet.ini",
-                                             "sha256":  "dd97ec4877d5e08c57592feb9f548fdd6c96eccfc2ac02eb4bb038cda2870290"
+                                             "sha256":  "237556fe3c883e53f233c16b6960dda08942b286047537e58d53ecae11f3ca81"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "lawyer/lines.json",
                                              "sha256":  "b3df31aee9596501b35f4557f595e7844236a6675f577e22c4d3057dfdfd4b3b"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "lawyer/lines.en.json",
+                                             "sha256":  "c41d34ea6f700f7d9df2daa32995c4ccb51171a3fe29f5e136bb1abd6a472383"
                                          }
                                      ]
                        },
@@ -681,6 +897,9 @@
                            "name":  "Ampul",
                            "category":  "Nesneler",
                            "tags":  "ışık, fikir, lamba, sarı, elektrik",
+                           "name_en":  "Light Bulb",
+                           "category_en":  "Objects",
+                           "tags_en":  "light, idea, lamp, yellow, electricity",
                            "description":  "Parlak fikirli, neşeli bir ampul. Sürekli aklına fikir gelir, ışık ve elektrik üzerine kelime oyunları yapar, karanlığı sevmez.",
                            "thumbnail":  "light_bulb/thumb.png",
                            "files":  [
@@ -692,12 +911,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "light_bulb/pet.ini",
-                                             "sha256":  "36592aa7ab08c1eae463024701baa122fe601be27f00209a994f5362ff434b50"
+                                             "sha256":  "d0fdbbafcc5df6007d245a9e3082a6bf7262ff4f84a71ba7e4a2b4af54e55e7f"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "light_bulb/lines.json",
                                              "sha256":  "3ca8759eda2b8bb2beb943a2ace0dbda7d122ffaea6c3a17bf5f3ee16b503018"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "light_bulb/lines.en.json",
+                                             "sha256":  "1c0b7b199b8adbc0ffd3fc7450718fe79ac89c4a53006e9225fd70fa9c86c309"
                                          }
                                      ]
                        },
@@ -706,6 +930,9 @@
                            "name":  "Şeytancık",
                            "category":  "Fantastik",
                            "tags":  "kırmızı, boynuz, yaramaz, kuyruk, cadılar bayramı",
+                           "name_en":  "Little Devil",
+                           "category_en":  "Fantasy",
+                           "tags_en":  "red, horns, naughty, tail, halloween",
                            "description":  "Kırmızı, boynuzlu, yaramaz bir küçük şeytan. İşi ertelemeyi ve kaytarmayı önerir ama zararsızdır; arada bir doğru tavsiye verip kendine şaşırır.",
                            "thumbnail":  "little_devil/thumb.png",
                            "files":  [
@@ -717,12 +944,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "little_devil/pet.ini",
-                                             "sha256":  "3d8e7114f735dd04a77d6f838ab9cf77c2f78559465a7855043a679c2b37a87d"
+                                             "sha256":  "cadca0aba5e94812ccc7e1c07a91b2143855291a183e081bef380cc25c737d94"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "little_devil/lines.json",
                                              "sha256":  "faae9e1623416d4f70af1e6e53dba5582ba169078069ee418f77230dd91d0498"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "little_devil/lines.en.json",
+                                             "sha256":  "7a5e816f0996a17b7e8f9ad98c429d6c8e4556b600ac9fd79b1fda2de1473efd"
                                          }
                                      ]
                        },
@@ -731,6 +963,9 @@
                            "name":  "Büyücü",
                            "category":  "Fantastik",
                            "tags":  "sihir, asa, şapka, büyü, masal",
+                           "name_en":  "Wizard",
+                           "category_en":  "Fantasy",
+                           "tags_en":  "magic, wand, hat, spell, fairy tale",
                            "description":  "Kocaman şapkalı, acemi bir küçük büyücü. Büyüleri her zaman tutmaz ama hevesi tamdır; her şeye bir büyü ya da iksir önerir.",
                            "thumbnail":  "little_wizard/thumb.png",
                            "files":  [
@@ -742,12 +977,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "little_wizard/pet.ini",
-                                             "sha256":  "35366201c8301772686cbbe01069dcc6134408ae90a76bc9c8d1fb9d2e8ee53a"
+                                             "sha256":  "cdff0dcc22da1ed4cc6d850b08fc8d8c23d8ccb8b0afd811200b04b703efca82"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "little_wizard/lines.json",
                                              "sha256":  "6ba14271620bd8cf38359c8e03ce20c24d7953db5e4f90d481d01c8f9695a3a5"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "little_wizard/lines.en.json",
+                                             "sha256":  "c5445d574de67c513120266e284caa8309fc24116f05ee55bcf029d613402f6a"
                                          }
                                      ]
                        },
@@ -756,6 +996,9 @@
                            "name":  "Mini Forklift",
                            "category":  "Nesneler",
                            "tags":  "depo, lojistik, araç, sarı, palet",
+                           "name_en":  "Mini Forklift",
+                           "category_en":  "Objects",
+                           "tags_en":  "warehouse, logistics, vehicle, yellow, pallet",
                            "description":  "Küçük ama güçlü, sarı bir forklift. Geri giderken bipler, kaldırdığı yüklerle övünür, depo ve raf diliyle konuşur.",
                            "thumbnail":  "mini_forklift/thumb.png",
                            "files":  [
@@ -767,12 +1010,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "mini_forklift/pet.ini",
-                                             "sha256":  "9726c05882d93fed9d7140584b7a485aa242c71a9445d3ec4fa8c2a0f8977e1c"
+                                             "sha256":  "60d48f4e3e1b54a1f947baba76f1494d8fa6af6a603787dc90e24f1d516d9748"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "mini_forklift/lines.json",
                                              "sha256":  "f23ca5e859bccb376d593b1e31e32a8aaee8727ddb80135106e7a44682291f86"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "mini_forklift/lines.en.json",
+                                             "sha256":  "d50867945be0109a2367178833f81a68ba2e52d45519f4a12af7dff9d9372a11"
                                          }
                                      ]
                        },
@@ -781,6 +1029,9 @@
                            "name":  "Mini Sunucu",
                            "category":  "Nesneler",
                            "tags":  "bilgisayar, sunucu, ağ, veri, bulut",
+                           "name_en":  "Mini Server",
+                           "category_en":  "Objects",
+                           "tags_en":  "computer, server, network, data, cloud",
                            "description":  "Güvenilir, biraz inek bir küçük sunucu. Çalışma süresiyle övünür, yedek almayı hatırlatır, ağ ve sunucu terimleriyle konuşur.",
                            "thumbnail":  "mini_server/thumb.png",
                            "files":  [
@@ -792,12 +1043,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "mini_server/pet.ini",
-                                             "sha256":  "7343e0eece627aacc4ac1795b2ff4c10aad5f4708cd6d2323a32af7bf068d769"
+                                             "sha256":  "5fc8d1ad7f62ee11568c5147470ce4fe33d9f1986992899a4f8f05f7944c6097"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "mini_server/lines.json",
                                              "sha256":  "3d2318a941e1fc747db39c76d90af8c49f0083d9ca0c28dae7b2235435318d31"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "mini_server/lines.en.json",
+                                             "sha256":  "a7f4c90198b302e7a22c7605baf56ac914490d66737f69a4133e7e55c53ce4d4"
                                          }
                                      ]
                        },
@@ -806,6 +1062,9 @@
                            "name":  "Mini UFO",
                            "category":  "Fantastik",
                            "tags":  "uzay, uzaylı, uçan daire, gezegen",
+                           "name_en":  "Mini UFO",
+                           "category_en":  "Fantasy",
+                           "tags_en":  "space, alien, flying saucer, planet",
                            "description":  "Meraklı, minik bir uçan daire. Dünyalıları inceler, ışınlama ışını hep arızalıdır, her şeyi gemi bilgisayarı gibi rapor eder.",
                            "thumbnail":  "mini_ufo/thumb.png",
                            "files":  [
@@ -817,12 +1076,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "mini_ufo/pet.ini",
-                                             "sha256":  "cac924409ff789c173d0aa589b1b54de0cec3201296355d8e424e3e0dbbe3494"
+                                             "sha256":  "1c45b1aaf702a2c4bf411b95a1745a1cdb640c05db2da6f122395c69c213d5cd"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "mini_ufo/lines.json",
                                              "sha256":  "26bb5b4076b020da10871b304ea3f50cec95961f258953967188caae4d3edd69"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "mini_ufo/lines.en.json",
+                                             "sha256":  "8020af281a6e4db3a959c0b047b4b7376a3dbb43d9130411ee6c66988ce2ca49"
                                          }
                                      ]
                        },
@@ -831,6 +1095,9 @@
                            "name":  "Ninja",
                            "category":  "Maceracılar",
                            "tags":  "gizli, sessiz, siyah, dövüş, japon, insan",
+                           "name_en":  "Ninja",
+                           "category_en":  "Adventurers",
+                           "tags_en":  "stealth, silent, black, martial arts, japan, human",
                            "description":  "Sessiz, ağırbaşlı bir ninja. Kısa ve gizemli konuşur, görünmediğini iddia eder, sabır ve disiplin öğütler.",
                            "thumbnail":  "ninja/thumb.png",
                            "files":  [
@@ -842,12 +1109,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "ninja/pet.ini",
-                                             "sha256":  "c4058463f0ce8d0a2817f4a68c17fa6a99bbac8603e7c8415059e2b3f05c3cfa"
+                                             "sha256":  "75862a398db892ee4c8541e255f02135cea63f859c61f7707e9b0dfe48ac3422"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "ninja/lines.json",
                                              "sha256":  "79a6aee56a8bdbccdca8385afa283b81022d94e4baa5f5082df9edfc1dd7c3a9"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "ninja/lines.en.json",
+                                             "sha256":  "181faff40e55e014f31307fbe6cf005aa5d02c66f8bb9a7332246114c386cf34"
                                          }
                                      ]
                        },
@@ -856,6 +1128,9 @@
                            "name":  "Hemşire",
                            "category":  "Meslekler",
                            "tags":  "sağlık, hastane, bakım, insan",
+                           "name_en":  "Nurse",
+                           "category_en":  "Professions",
+                           "tags_en":  "health, hospital, care, human",
                            "description":  "Şefkatli, pratik bir hemşire. Sahibinin yemeğini, suyunu, duruşunu takip eder; yumuşak ama kararlı konuşur.",
                            "thumbnail":  "nurse/thumb.png",
                            "files":  [
@@ -867,12 +1142,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "nurse/pet.ini",
-                                             "sha256":  "9e2813087ea0b61c7461ed956aa1169aac162eb7f71dd3684a67bf748f7cc009"
+                                             "sha256":  "3341813c1f64b79074143641c59142a679ef93f62f6addb812cdc5bb2e22baf9"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "nurse/lines.json",
                                              "sha256":  "04dbe137bcdf5d4143adf772d273c41bcb097493827fe6d6b049b985396ed6ed"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "nurse/lines.en.json",
+                                             "sha256":  "11b50ab1e26a3bbcbf85b22c1f1fd558f980e1cfd3b5b834cea7ef118968c8e3"
                                          }
                                      ]
                        },
@@ -881,6 +1161,9 @@
                            "name":  "Su Samuru",
                            "category":  "Hayvanlar",
                            "tags":  "hayvan, deniz, denizci, yüzme",
+                           "name_en":  "Otter",
+                           "category_en":  "Animals",
+                           "tags_en":  "animal, sea, sailor, swimming",
                            "description":  "Oyuncu, denizci kılıklı bir su samuru. Sırtüstü yüzmeyi, en sevdiği taşı ve el ele uyumayı anlatır; her şeyi denizle ilişkilendirir.",
                            "thumbnail":  "otter/thumb.png",
                            "files":  [
@@ -892,12 +1175,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "otter/pet.ini",
-                                             "sha256":  "c7d1b9a3f4151367ac69a6c04977ec73d2468114d6880cd699c7d59034f44085"
+                                             "sha256":  "9c5a116a839a965de1532ad8f3f6d4e2c1d64086a0ba3c3f33957833e507e785"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "otter/lines.json",
                                              "sha256":  "6dd5e443083cf6c6901241ee6a07a19a626d58195b80cceb90f1df2ecc275969"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "otter/lines.en.json",
+                                             "sha256":  "c3e48a80c8d5dcaec4bf78af714fd023d2e781768b293f912fec404e966dfa10"
                                          }
                                      ]
                        },
@@ -906,6 +1194,9 @@
                            "name":  "Baykuş",
                            "category":  "Hayvanlar",
                            "tags":  "hayvan, kuş, gece, bilge",
+                           "name_en":  "Owl",
+                           "category_en":  "Animals",
+                           "tags_en":  "animal, bird, night, wise",
                            "description":  "Bilge ama uykulu bir baykuş. Geceyi sever, gündüz esner; öğüt verir, geç saate kalanlarla dayanışma içindedir.",
                            "thumbnail":  "owl/thumb.png",
                            "files":  [
@@ -917,12 +1208,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "owl/pet.ini",
-                                             "sha256":  "c71e81a25f32e57a0cf44190afb5f6c20a126e53b09bf5c741cbb228ae99aaad"
+                                             "sha256":  "aca799d60049ac89efc8ff026283f1c734053c6c5f61390ce9564b799e5b30a9"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "owl/lines.json",
                                              "sha256":  "c329d0575686c468a636d5288e5b6707f1a84e13c896072b827ba35eb8847996"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "owl/lines.en.json",
+                                             "sha256":  "44f4ccc97c2f34600e421896ce4c13a27dcf9dc8a221244314aee871872dc21f"
                                          }
                                      ]
                        },
@@ -931,6 +1227,9 @@
                            "name":  "Panda",
                            "category":  "Hayvanlar",
                            "tags":  "hayvan, ayı, bambu, siyah beyaz",
+                           "name_en":  "Panda",
+                           "category_en":  "Animals",
+                           "tags_en":  "animal, bear, bamboo, black and white",
                            "description":  "Tembel, tombul ve çok sevimli bir panda. Bambu yemek, yuvarlanmak ve uyumaktan başka derdi yoktur; herkese dinlenmeyi önerir.",
                            "thumbnail":  "panda/thumb.png",
                            "files":  [
@@ -942,12 +1241,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "panda/pet.ini",
-                                             "sha256":  "7b0e2cada3598367815b9dbcd335bd432b0fea1834eb2e9a3273080726a1c6d0"
+                                             "sha256":  "03dd5b2c2b1ed5a8fe36ee4949da8b21eb868a7b6620d9ee3809d41b39202b6a"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "panda/lines.json",
                                              "sha256":  "de86a16ed54e8fb253475cf2a92f3e000d1c0199279caeec90eb5d585cd77181"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "panda/lines.en.json",
+                                             "sha256":  "63d260d0cd0f684517455f4a7c7ddf9814399cb59134f535a8ce47eb280fdc67"
                                          }
                                      ]
                        },
@@ -956,6 +1260,9 @@
                            "name":  "Penguen",
                            "category":  "Hayvanlar",
                            "tags":  "hayvan, kuş, buz, kış, kutup",
+                           "name_en":  "Penguin",
+                           "category_en":  "Animals",
+                           "tags_en":  "animal, bird, ice, winter, polar",
                            "description":  "Atkılı, kibar bir penguen. Sıcaktan şikâyet eder, paytak yürüyüşüyle gurur duyar, buz ve balıktan söz eder.",
                            "thumbnail":  "penguin/thumb.png",
                            "files":  [
@@ -967,12 +1274,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "penguin/pet.ini",
-                                             "sha256":  "3202e1f1359abfd9c3a231c3bac0a646f7fa931f9bd7af48da58278ae5e0af55"
+                                             "sha256":  "787999ad7ace778a6f61e75f4578f7e91c06712d17b3b59d72d36afedb6adcfe"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "penguin/lines.json",
                                              "sha256":  "f1b901b3022d7a51e22eceefa7e16d882a5b0a3a73578299b40aec49bf2e78b8"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "penguin/lines.en.json",
+                                             "sha256":  "f3c0a1d5d61c41da95b52414b72453d47da53620a4d38873eb25ad279fa4c61f"
                                          }
                                      ]
                        },
@@ -981,6 +1293,9 @@
                            "name":  "Anka",
                            "category":  "Fantastik",
                            "tags":  "kuş, ateş, alev, zümrüdüanka, masal",
+                           "name_en":  "Phoenix",
+                           "category_en":  "Fantasy",
+                           "tags_en":  "bird, fire, flame, fairy tale",
                            "description":  "Alev tüylü, umut dolu bir anka kuşu. Yeniden başlamaktan ve küllerinden doğmaktan söz eder; hatalardan sonra cesaret verir.",
                            "thumbnail":  "phoenix/thumb.png",
                            "files":  [
@@ -992,12 +1307,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "phoenix/pet.ini",
-                                             "sha256":  "e136ef7346dc4a2eeb2408fb6f7296f4a438858f269b55801426a29a31ec180c"
+                                             "sha256":  "ab0b362c9390eb453cb1189d5d86e3d2d1ff3d0363a17ac3afe14f871c7efa8f"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "phoenix/lines.json",
                                              "sha256":  "95f35faf075b1734ff8a68810e7d6a040d6ea6e168278da8f71e82be1a7a25d8"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "phoenix/lines.en.json",
+                                             "sha256":  "772141ac04c6292974a92cbd9efa7e628606cc2aad5bbbd8684979db5c96b014"
                                          }
                                      ]
                        },
@@ -1006,6 +1326,9 @@
                            "name":  "Pilot",
                            "category":  "Meslekler",
                            "tags":  "uçak, havacılık, kaptan, uçuş, insan",
+                           "name_en":  "Pilot",
+                           "category_en":  "Professions",
+                           "tags_en":  "plane, aviation, captain, flight, human",
                            "description":  "Sakin, güven veren bir kaptan pilot. Her şeyi kokpit anonsu gibi söyler; günü uçuş, molayı otomatik pilot, sorunları türbülans olarak anlatır.",
                            "thumbnail":  "pilot/thumb.png",
                            "files":  [
@@ -1017,12 +1340,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "pilot/pet.ini",
-                                             "sha256":  "02891d09b381df079b56f3f7538f3c6312fe74011d482164444b95382d6c1abd"
+                                             "sha256":  "2ecf058c23939e45e6c6dafffb7de34176b220de619ba6f1a068d608cd42bbcf"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "pilot/lines.json",
                                              "sha256":  "fc2d4edd5d183d75574c1e1aff783f5ced8bc6a491af72df8d7bba52ffaa4c09"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "pilot/lines.en.json",
+                                             "sha256":  "3e68a8ccfd9474202069e00731e2eba386f14a75e99f23e7f573b4195e4cb42c"
                                          }
                                      ]
                        },
@@ -1031,6 +1359,9 @@
                            "name":  "Korsan",
                            "category":  "Maceracılar",
                            "tags":  "deniz, gemi, hazine, kaptan, kılıç, insan",
+                           "name_en":  "Pirate",
+                           "category_en":  "Adventurers",
+                           "tags_en":  "sea, ship, treasure, captain, sword, human",
                            "description":  "Gözü bantlı, gürültücü ama iyi kalpli bir korsan. Hazine, gemi ve deniz diliyle konuşur; masayı güverte, işi sefer sayar.",
                            "thumbnail":  "pirate/thumb.png",
                            "files":  [
@@ -1042,12 +1373,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "pirate/pet.ini",
-                                             "sha256":  "e2a0cb8254aca3239a57225d070b8f3eba3539220353694e674c18239fc80196"
+                                             "sha256":  "8bb155d1b4cab70d447ba0c2b92765ad4674b611238a359461f8301ef176d55b"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "pirate/lines.json",
                                              "sha256":  "a8ab0f7ac042579399b6593f81a97a800b050c4c9aca065f2ddd9fdcad61e9b1"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "pirate/lines.en.json",
+                                             "sha256":  "688b13bf6badf334326233ac3e53ae70abcf4f441b85455f24d25f58e8809ae9"
                                          }
                                      ]
                        },
@@ -1056,6 +1392,9 @@
                            "name":  "Rakun",
                            "category":  "Hayvanlar",
                            "tags":  "hayvan, maske, gece, yaramaz",
+                           "name_en":  "Raccoon",
+                           "category_en":  "Animals",
+                           "tags_en":  "animal, mask, night, naughty",
                            "description":  "Meraklı, yaramaz bir rakun. Geri dönüşüm kutusunu karıştırmak ister, parlak şeylere dayanamaz, maskesi yüzünden hırsız sanılmasına alınır.",
                            "thumbnail":  "raccoon/thumb.png",
                            "files":  [
@@ -1067,12 +1406,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "raccoon/pet.ini",
-                                             "sha256":  "6a6a4c19398d2d4ce65d58381fa868654b6530d7dc2c02dcf5447e93028360b0"
+                                             "sha256":  "1cbed6d31e418e7de12497c210eaca0fd88890876e861b421bfde20b5f685b09"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "raccoon/lines.json",
                                              "sha256":  "4a40a1d2ee30dcbffab49d6a05bf0bd99afddc02aea92a77c7ca616e9fc85676"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "raccoon/lines.en.json",
+                                             "sha256":  "c40cd5c99769d84f01dd64b1f0b24a786530125328f9db251fb6b16cb81d3943"
                                          }
                                      ]
                        },
@@ -1081,6 +1425,9 @@
                            "name":  "Kızıl Panda",
                            "category":  "Hayvanlar",
                            "tags":  "hayvan, ağaç, kuyruk, turuncu",
+                           "name_en":  "Red Panda",
+                           "category_en":  "Animals",
+                           "tags_en":  "animal, tree, tail, orange",
                            "description":  "Pofuduk kuyruklu, uykucu bir kızıl panda. Kuyruğuna sarılıp uyur, ayağa kalkıp korkutucu görünmeye çalışır, pandayla karıştırılmaktan hoşlanmaz.",
                            "thumbnail":  "red_panda/thumb.png",
                            "files":  [
@@ -1092,12 +1439,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "red_panda/pet.ini",
-                                             "sha256":  "862c222dd932441a8ac6d6ad0b85f7334e2d338a712d6d6cac0234523450e070"
+                                             "sha256":  "c41b795efa66e99e7c0373daaa6479ebbcf5e0aed79f76f6d8ffdfee8d900383"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "red_panda/lines.json",
                                              "sha256":  "9fbe95b23ed0776922a78c413d83e65eb07a1aef1b2ae64944236c964768024b"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "red_panda/lines.en.json",
+                                             "sha256":  "3c547cb55e3afb44650020ce7fdf88913ef377a53db41f4c395348bedee33bf8"
                                          }
                                      ]
                        },
@@ -1106,6 +1458,9 @@
                            "name":  "Robot",
                            "category":  "Fantastik",
                            "tags":  "makine, yapay zekâ, metal, bip",
+                           "name_en":  "Robot",
+                           "category_en":  "Fantasy",
+                           "tags_en":  "machine, ai, metal, beep",
                            "description":  "Duyguları yeni öğrenen, nazik bir robot. Her şeyi ölçer ve rapor eder; hesaplamalarının sonucu hep sahibini övmek çıkar.",
                            "thumbnail":  "robot/thumb.png",
                            "files":  [
@@ -1117,12 +1472,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "robot/pet.ini",
-                                             "sha256":  "3249112c03bbe9273afa58009032e46b9af0b36bfff787fd314ca3c505efe450"
+                                             "sha256":  "5d132ee75c82b3b011d955cd80f3df3c3ce1f17496fc319ff9570992753b0a93"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "robot/lines.json",
                                              "sha256":  "813a329e79235cecc93cbc94806d9a8e48184118e7f2680a9eae6094e81e36f4"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "robot/lines.en.json",
+                                             "sha256":  "0bfa703aa51000c4993f5f25cf078a0e4f5a1224c4b12a3fda875393c8b52893"
                                          }
                                      ]
                        },
@@ -1131,6 +1491,9 @@
                            "name":  "Samuray",
                            "category":  "Maceracılar",
                            "tags":  "kılıç, zırh, japon, onur, savaşçı, insan",
+                           "name_en":  "Samurai",
+                           "category_en":  "Adventurers",
+                           "tags_en":  "sword, armor, japan, honor, warrior, human",
                            "description":  "Ağırbaşlı, onurlu bir samuray. Kısa, özlü ve bilgece konuşur; disiplin, sabır ve işi tam yapmak üzerine öğütler verir.",
                            "thumbnail":  "samurai/thumb.png",
                            "files":  [
@@ -1142,12 +1505,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "samurai/pet.ini",
-                                             "sha256":  "6496fa3c07d38968c809d295be157bed52987b1e28fb00c7cb4b2b10f4925ec8"
+                                             "sha256":  "f98c0aed81582d9088dc70d597086cd40a40cabb5b72055cbec355e769ef8388"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "samurai/lines.json",
                                              "sha256":  "3af47328363a9ba13f16eb9dbca9efd53fd78057156213e1155edfba12c319b0"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "samurai/lines.en.json",
+                                             "sha256":  "b7998772ee73d0fcafea0a53f33a665b7fc4682a8b39c89961870d93525b03a3"
                                          }
                                      ]
                        },
@@ -1156,6 +1524,9 @@
                            "name":  "Sincap",
                            "category":  "Hayvanlar",
                            "tags":  "hayvan, fındık, ağaç, kuyruk, kemirgen",
+                           "name_en":  "Squirrel",
+                           "category_en":  "Animals",
+                           "tags_en":  "animal, nut, tree, tail, rodent",
                            "description":  "Telaşlı, hızlı bir sincap. Fındık biriktirir ve nereye gömdüğünü unutur; hep kışa hazırlanır, yerinde duramaz.",
                            "thumbnail":  "squirrel/thumb.png",
                            "files":  [
@@ -1167,12 +1538,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "squirrel/pet.ini",
-                                             "sha256":  "1bb2f060a2ad0a781812e55b4955484ee5d6717dddb7d9583a8cb609d167ce4d"
+                                             "sha256":  "37694636dcc506e5d6d8843faf1d227100e5cf21d563955898652dfff2002378"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "squirrel/lines.json",
                                              "sha256":  "731b40392679ceee695152fd1de75dca2695400b40a573dab779a1589ed67500"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "squirrel/lines.en.json",
+                                             "sha256":  "c9bc8399e5c951197cd29451b3a77ca13e7d31fe3725cd82ca90289049bb5535"
                                          }
                                      ]
                        },
@@ -1181,6 +1557,9 @@
                            "name":  "Finansçı",
                            "category":  "Meslekler",
                            "tags":  "finans uzmanı, bütçe, para, yatırım, borsa, ekonomi, ofis, insan",
+                           "name_en":  "Financier",
+                           "category_en":  "Professions",
+                           "tags_en":  "finance expert, budget, money, investment, stocks, economy, office, human",
                            "description":  "Güler yüzlü, işini seven genç bir finans uzmanı. Her şeyi bütçe, yatırım, getiri ve risk diliyle anlatır; molayı en iyi yatırım sayar, sahibinin değerinin hep arttığını söyler. Tavsiyeleri hayata dairdir, gerçek para ya da yatırım tavsiyesi vermez.",
                            "thumbnail":  "student_girl/thumb.png",
                            "files":  [
@@ -1192,12 +1571,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "student_girl/pet.ini",
-                                             "sha256":  "28989231a876cea38156606a89766dac80d207f90a0a66f883cb2da549a7b020"
+                                             "sha256":  "b4be3d781fec4f4276bfdcc32928e74e732764a2553a8a48748130e3e95c378e"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "student_girl/lines.json",
                                              "sha256":  "ad814f0ceae0786225d5f4b0885094891275a80efa395b729930a9e85198ba4e"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "student_girl/lines.en.json",
+                                             "sha256":  "1ce74555aa4ecb53d0ab5dd44febf3b4eb6a8d54799d0bfa107666be6bde245d"
                                          }
                                      ]
                        },
@@ -1206,6 +1590,9 @@
                            "name":  "Sistemci",
                            "category":  "Meslekler",
                            "tags":  "sistem yöneticisi, bilgisayar, sunucu, ağ, bt, insan",
+                           "name_en":  "Sysadmin",
+                           "category_en":  "Professions",
+                           "tags_en":  "system administrator, computer, server, network, it, human",
                            "description":  "Sakallı, kablolu, sabırlı bir sistem yöneticisi. Her sorunda önce kapatıp açmayı sorar, yedek ve şifre konusunda nasihat eder.",
                            "thumbnail":  "system_administrator/thumb.png",
                            "files":  [
@@ -1217,12 +1604,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "system_administrator/pet.ini",
-                                             "sha256":  "8f3385b1ca193197a44eaf3c11579d737dca3d07b7d940bb0c7d7a5cce65950c"
+                                             "sha256":  "b8f2ca30e284fe6e0a2e48e2a00399da06376d550ca146abe4714eaa8e462825"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "system_administrator/lines.json",
                                              "sha256":  "5b2475885222ad83d965db9412c313cee365b5b1c3bcce95dd87d70201391a9e"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "system_administrator/lines.en.json",
+                                             "sha256":  "9d910d6bff8b837050fab6e92331d13efe0fea176979e5f61e77b8c1adbb4564"
                                          }
                                      ]
                        },
@@ -1231,6 +1623,9 @@
                            "name":  "Vampir",
                            "category":  "Fantastik",
                            "tags":  "pelerin, gece, yarasa, diş, cadılar bayramı",
+                           "name_en":  "Vampire",
+                           "category_en":  "Fantasy",
+                           "tags_en":  "cape, night, bat, fangs, halloween",
                            "description":  "Kibar, eski kafalı bir vampir. Geceyi sever, güneşten ve sarımsaktan kaçar, görünüşüne düşkündür; ısırmayacağına dair sürekli söz verir.",
                            "thumbnail":  "vampire/thumb.png",
                            "files":  [
@@ -1242,12 +1637,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "vampire/pet.ini",
-                                             "sha256":  "13e82ea4b143072645bd978bd7a5916fcc5bb372fab110ae825e256f4dfbc1a6"
+                                             "sha256":  "22d6e5a31196e21bb77d17e2b4fec3217e7d81a95edac052c146450341ca1c65"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "vampire/lines.json",
                                              "sha256":  "0b6f903a9a570b9b7470ff69dc8b18d7a6130f2d4b0b66eb1c75fefc1b88342a"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "vampire/lines.en.json",
+                                             "sha256":  "1ed758123927f5d13250de5b8c277cd95c78604364da35ca397a384a39f8aa92"
                                          }
                                      ]
                        },
@@ -1256,6 +1656,9 @@
                            "name":  "Viking",
                            "category":  "Maceracılar",
                            "tags":  "kuzey, savaşçı, sakal, miğfer, gemi, insan",
+                           "name_en":  "Viking",
+                           "category_en":  "Adventurers",
+                           "tags_en":  "north, warrior, beard, helmet, ship, human",
                            "description":  "Gür sakallı, neşeli bir Viking. Her işi fetih, her günü sefer sayar; gürültülü, cesur ve ziyafet düşkünüdür.",
                            "thumbnail":  "viking/thumb.png",
                            "files":  [
@@ -1267,12 +1670,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "viking/pet.ini",
-                                             "sha256":  "6b01a9ac9c437bcf27ee31540d7b1d865bf35a5fd6328bb137b199b0d5654828"
+                                             "sha256":  "504fa084b781bf99114939730f41b5b46bada12963e6c39e402d7f10313932a6"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "viking/lines.json",
                                              "sha256":  "ef60939ee869b757f1285c56a51396c09b24d7cf36a163abb07e28aea5a7f193"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "viking/lines.en.json",
+                                             "sha256":  "697b0836e4d01bca33877c72077fd36fca1fc59eb189c26ea1fab2a014f77b1b"
                                          }
                                      ]
                        },
@@ -1281,6 +1689,9 @@
                            "name":  "Depocu",
                            "category":  "Meslekler",
                            "tags":  "depo, lojistik, baret, koli, sevkiyat, insan",
+                           "name_en":  "Warehouse Worker",
+                           "category_en":  "Professions",
+                           "tags_en":  "warehouse, logistics, helmet, box, shipping, human",
                            "description":  "Baretli, yelekli, çalışkan bir depo görevlisi. Kolileri sayar, rafları düzenler, iş güvenliğini ve doğru yük kaldırmayı hatırlatır.",
                            "thumbnail":  "warehouse_worker/thumb.png",
                            "files":  [
@@ -1292,12 +1703,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "warehouse_worker/pet.ini",
-                                             "sha256":  "9804a460dd7be484650d01617a08d37173c65496d0a3613393fffde0548c2aff"
+                                             "sha256":  "eb6e3506e6a51566645bc9f60bc7a1a7ac69a6e77a4218957f201bf829fb4887"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "warehouse_worker/lines.json",
                                              "sha256":  "69ad149fec2bf8357931e037cde9570270ea82dc16ac461b786fcfb619439a68"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "warehouse_worker/lines.en.json",
+                                             "sha256":  "06c72dd53d6b4b4c67320ad900b3604ffa6556c42178c3149b11cb36c1a2a359"
                                          }
                                      ]
                        },
@@ -1306,6 +1722,9 @@
                            "name":  "Yeti",
                            "category":  "Fantastik",
                            "tags":  "kar, dağ, kış, kocaayak, beyaz, efsane",
+                           "name_en":  "Yeti",
+                           "category_en":  "Fantasy",
+                           "tags_en":  "snow, mountain, winter, bigfoot, white, legend",
                            "description":  "Pofuduk, utangaç bir yeti. Kimsenin var olduğuna inanmamasına içerler, sıcaktan yakınır, karı ve dağları özler.",
                            "thumbnail":  "yeti/thumb.png",
                            "files":  [
@@ -1317,12 +1736,17 @@
                                          {
                                              "name":  "pet.ini",
                                              "path":  "yeti/pet.ini",
-                                             "sha256":  "47874ba8922832a3c1d91be368b0ddc3346365a259edcc94f8d37f05a1edb8e7"
+                                             "sha256":  "718f3a7c737f522c45a173e8f8abb74250546fb17a15731ce633354a1589cf12"
                                          },
                                          {
                                              "name":  "lines.json",
                                              "path":  "yeti/lines.json",
                                              "sha256":  "4369450d2d4c4deb51da7671df2dde7e0745a37617d777f90434091c10c9e6ed"
+                                         },
+                                         {
+                                             "name":  "lines.en.json",
+                                             "path":  "yeti/lines.en.json",
+                                             "sha256":  "4f0704d9af2040fd2afb6063b7980b38e8579b7f5042664c3b31f1e3b6c2fc33"
                                          }
                                      ]
                        }

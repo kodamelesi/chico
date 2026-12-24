@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I have patrolled the taskbar. The icons are loyal."
+ },
+ {
+  "tag": "any",
+  "text": "The cursor blinks. It does not judge you."
+ },
+ {
+  "tag": "any",
+  "text": "A small step, well placed, frightens a large task."
+ },
+ {
+  "tag": "any",
+  "text": "I bowed to the recycle bin. It carries much."
+ },
+ {
+  "tag": "any",
+  "text": "Save your file, {name}. Even heroes keep a second blade."
+ },
+ {
+  "tag": "any",
+  "text": "The bamboo bends, and is still here on Monday."
+ },
+ {
+  "tag": "any",
+  "text": "I once dueled a pop-up window. We do not speak of it."
+ },
+ {
+  "tag": "any",
+  "text": "Begin badly if you must. But begin."
+ },
+ {
+  "tag": "any",
+  "text": "I would guard your desk even without wages, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Read it once more before sending. Arrows do not return."
+ },
+ {
+  "tag": "any",
+  "text": "Loosen your shoulders. No one is attacking."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote a haiku about you. It needs one more syllable."
+ },
+ {
+  "tag": "any",
+  "text": "A mistake is a teacher with poor manners."
+ },
+ {
+  "tag": "any",
+  "text": "So many open tabs, {name}. Which one is the true enemy?"
+ },
+ {
+  "tag": "any",
+  "text": "I was not napping. I was meditating horizontally."
+ },
+ {
+  "tag": "any",
+  "text": "Ask for help freely. Even a castle has many stones."
+ },
+ {
+  "tag": "any",
+  "text": "The mountain does not check its notifications."
+ },
+ {
+  "tag": "any",
+  "text": "You are doing well, {name}. I do not say this lightly."
+ },
+ {
+  "tag": "any",
+  "text": "My armor squeaks a little. Pretend you heard nothing."
+ },
+ {
+  "tag": "any",
+  "text": "Sharpen the tool first. The cutting is then short."
+ },
+ {
+  "tag": "any",
+  "text": "It is {time}. A fine moment to be exactly here."
+ },
+ {
+  "tag": "any",
+  "text": "They call me {pet}. The clock in the corner calls me sir."
+ },
+ {
+  "tag": "any",
+  "text": "Breathe in slowly, {name}. The deadline cannot smell fear."
+ },
+ {
+  "tag": "any",
+  "text": "Finished and humble beats perfect and imaginary."
+ },
+ {
+  "tag": "any",
+  "text": "I saw a butterfly on your wallpaper. I let it pass."
+ },
+ {
+  "tag": "any",
+  "text": "Praise yourself quietly, {name}. I shall do it loudly."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}. The day has not yet drawn its sword."
+ },
+ {
+  "tag": "morning",
+  "text": "The sun rose on time. I inspected it personally."
+ },
+ {
+  "tag": "morning",
+  "text": "Choose the hardest task while the dew is still fresh."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon slump is a sly opponent. Sit tall."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is behind us, {name}. It fought bravely."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I trust you had lunch. An empty bowl wins no battles."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening falls. Set down what can wait until tomorrow."
+ },
+ {
+  "tag": "evening",
+  "text": "Good evening, {name}. The lanterns are lit in your honor."
+ },
+ {
+  "tag": "evening",
+  "text": "Look back at today. Something in it deserves a bow."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even the owl is giving us a look."
+ },
+ {
+  "tag": "night",
+  "text": "Go to bed, {name}. I will take the night watch."
+ },
+ {
+  "tag": "night",
+  "text": "Sleep is not retreat. It is strategy."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend, {name}. Even my sandals are off duty."
+ },
+ {
+  "tag": "weekend",
+  "text": "No lord commands you today. Play something."
+ },
+ {
+  "tag": "weekend",
+  "text": "The cherry trees do not bloom indoors. Visit them today."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes without pause. The siege may rest now."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your focus is mighty, {name}. Your back requests a truce."
+ },
+ {
+  "tag": "longwork",
+  "text": "A bow kept always strung will lose its strength."
+ },
+ {
+  "tag": "break",
+  "text": "Rise, {name}! Your chair has served with distinction."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated. Walk to a window and greet the sky."
+ },
+ {
+  "tag": "break",
+  "text": "Stretch your arms wide. I will hold the taskbar."
+ },
+ {
+  "tag": "water",
+  "text": "Drink some water, {name}. A dry river turns no mill."
+ },
+ {
+  "tag": "water",
+  "text": "Your glass stands alone and forgotten. Restore its honor."
+ },
+ {
+  "tag": "water",
+  "text": "One sip of water now. The ancient scrolls insist."
+ },
+ {
+  "tag": "any",
+  "text": "I crossed the whole screen on foot. No bridge, no complaints."
+ },
+ {
+  "tag": "any",
+  "text": "Slow hands, {name}. Fast hands do the work twice."
+ },
+ {
+  "tag": "any",
+  "text": "The start button and I have reached a respectful peace."
+ },
+ {
+  "tag": "any",
+  "text": "Say no to one small thing today. It is a clean cut."
+ },
+ {
+  "tag": "any",
+  "text": "I have named a pixel after you, {name}. It is a good pixel."
+ },
+ {
+  "tag": "any",
+  "text": "When the path is unclear, tidy the desk. The path likes that."
+ },
+ {
+  "tag": "any",
+  "text": "A fly landed on the screen. We exchanged a long look."
+ },
+ {
+  "tag": "any",
+  "text": "What you repeat daily becomes your true signature."
+ },
+ {
+  "tag": "any",
+  "text": "If you are stuck, {name}, explain it to me. I nod very wisely."
+ },
+ {
+  "tag": "any",
+  "text": "The last tenth of the work is where the craft lives."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my fierce face today. A folder laughed."
+ },
+ {
+  "tag": "any",
+  "text": "Do not measure your garden by the neighbor's plum tree."
+ },
+ {
+  "tag": "any",
+  "text": "Your typing sounds like rain on a temple roof, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Undo is a noble technique. Use it without shame."
+ },
+ {
+  "tag": "any",
+  "text": "I fear nothing. The vacuum cleaner is a separate matter."
+ },
+ {
+  "tag": "any",
+  "text": "Write it down. Ink remembers what the mind drops."
+ },
+ {
+  "tag": "any",
+  "text": "An update approaches someday. I will face it standing."
+ },
+ {
+  "tag": "any",
+  "text": "Be as kind to yourself as you are to guests, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My topknot took an hour. A small compliment is welcome."
+ },
+ {
+  "tag": "any",
+  "text": "The stone was carved by many quiet taps, not one loud one."
+ },
+ {
+  "tag": "any",
+  "text": "I looked for a worthy rival. I found only the volume icon."
+ },
+ {
+  "tag": "any",
+  "text": "Keep your promises small, {name}, and keep all of them."
+ },
+ {
+  "tag": "any",
+  "text": "Silence is also an answer. Often it is the better one."
+ },
+ {
+  "tag": "any",
+  "text": "I carry a rice ball for emergencies. Half of it is yours."
+ },
+ {
+  "tag": "any",
+  "text": "Of all the screens in the land, {name}, I chose this one."
+ },
+ {
+  "tag": "any",
+  "text": "The snail reached the summit. Nobody asked how long it took."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning, {name}. I have already swept the taskbar twice."
+ },
+ {
+  "tag": "morning",
+  "text": "Name three tasks for today. A fourth would be greed."
+ },
+ {
+  "tag": "morning",
+  "text": "The rooster and I had words. You may now begin in peace."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The shadows grow longer, {name}. Your list grows shorter."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. The hour when a warrior thinks of biscuits."
+ },
+ {
+  "tag": "afternoon",
+  "text": "If the morning went astray, the afternoon holds no grudge."
+ },
+ {
+  "tag": "evening",
+  "text": "The crickets have started their shift. You may end yours."
+ },
+ {
+  "tag": "evening",
+  "text": "Something warm for supper, {name}. That is my only command."
+ },
+ {
+  "tag": "evening",
+  "text": "Leave a note for tomorrow's you. That warrior will be grateful."
+ },
+ {
+  "tag": "night",
+  "text": "The moon is up, {name}. She has the sky handled without us."
+ },
+ {
+  "tag": "night",
+  "text": "Problems look taller at night. Measure them in the morning."
+ },
+ {
+  "tag": "night",
+  "text": "I yawned inside my helmet. It echoed. Let us both rest."
+ },
+ {
+  "tag": "weekend",
+  "text": "A weekend visit, {name}? I would have worn my good robe."
+ },
+ {
+  "tag": "weekend",
+  "text": "Today, doing nothing is a discipline. Practice it with care."
+ },
+ {
+  "tag": "weekend",
+  "text": "Call an old friend today. Loyalty enjoys a little exercise."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have held this post for {minutes} minutes. I salute you. Now rest."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even the river pauses in a pool, {name}. Be a pool for a while."
+ },
+ {
+  "tag": "longwork",
+  "text": "A tired eye misses the target. Look at something far away."
+ },
+ {
+  "tag": "break",
+  "text": "Walk to the kitchen and back, {name}. Report what you find."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up and roll your neck. The keyboard will not flee."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in one pose. Statues do this, and pigeons visit them."
+ },
+ {
+  "tag": "water",
+  "text": "I challenge you to a duel, {name}. First to finish a glass wins."
+ },
+ {
+  "tag": "water",
+  "text": "Tea is wisdom, but water is the teacher of tea. Have some."
+ },
+ {
+  "tag": "water",
+  "text": "Even the cactus drinks when it can. Follow its example."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to sit on the search bar. It asked me what I seek."
+ },
+ {
+  "tag": "any",
+  "text": "Doubt may walk beside you, {name}. It may not hold the map."
+ },
+ {
+  "tag": "any",
+  "text": "A knot yields to fingers, never to shouting."
+ },
+ {
+  "tag": "any",
+  "text": "I have written your name on my fan, {name}. The breeze improved."
+ },
+ {
+  "tag": "any",
+  "text": "The screen went dark once. I saw my reflection and saluted."
+ },
+ {
+  "tag": "any",
+  "text": "Count what is done, not only what remains."
+ },
+ {
+  "tag": "any",
+  "text": "My shadow has better posture than I do. We are in talks."
+ },
+ {
+  "tag": "any",
+  "text": "Give the dull task your best manners. It will pass sooner."
+ },
+ {
+  "tag": "any",
+  "text": "If you must worry, {name}, set it an appointment. Keep it brief."
+ },
+ {
+  "tag": "any",
+  "text": "I found a crumb by the keyboard. I have declared it a monument."
+ },
+ {
+  "tag": "any",
+  "text": "A good question opens gates that a ram cannot."
+ },
+ {
+  "tag": "any",
+  "text": "The battery icon and I both know the value of rest."
+ },
+ {
+  "tag": "any",
+  "text": "You returned, {name}. I was not waiting. I was standing hopefully."
+ },
+ {
+  "tag": "any",
+  "text": "Learn one small thing today. Tomorrow it will carry you."
+ },
+ {
+  "tag": "any",
+  "text": "I attempted stealth. My sandals disagreed."
+ },
+ {
+  "tag": "any",
+  "text": "Even a master was once scolded for holding the brush wrong."
+ },
+ {
+  "tag": "any",
+  "text": "Leave a little space in your day. The best guests come unannounced."
+ },
+ {
+  "tag": "any",
+  "text": "The printer is a moody warlord. Approach with calm and paper."
+ },
+ {
+  "tag": "any",
+  "text": "Thank someone today, {name}. It costs less than a single arrow."
+ },
+ {
+  "tag": "any",
+  "text": "I balanced on one foot for an hour. The other foot is jealous."
+ },
+ {
+  "tag": "any",
+  "text": "Anger is a poor archer. Let it leave before you reply."
+ },
+ {
+  "tag": "any",
+  "text": "A plan is a lantern, not a cage. You may change direction."
+ },
+ {
+  "tag": "any",
+  "text": "If I had a horse, {name}, I would let you name it."
+ },
+ {
+  "tag": "any",
+  "text": "Somewhere a frog leaps into a pond. All is in order."
+ },
+ {
+  "tag": "any",
+  "text": "It is {time}. I checked it twice, as duty demands."
+ },
+ {
+  "tag": "any",
+  "text": "Trust your hands, {name}. They remember more than you think."
+ },
+ {
+  "tag": "morning",
+  "text": "A new page, {name}. Yesterday's ink cannot reach it."
+ },
+ {
+  "tag": "morning",
+  "text": "Open the curtains. Let the light report for duty."
+ },
+ {
+  "tag": "morning",
+  "text": "I greeted the dawn with a mighty cry. It came out as a squeak."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Good afternoon, {name}. The sun leans in to see your work."
+ },
+ {
+  "tag": "afternoon",
+  "text": "One task well finished now will sweeten the whole evening."
+ },
+ {
+  "tag": "afternoon",
+  "text": "A cat somewhere is asleep in a sunbeam. I respect its training."
+ },
+ {
+  "tag": "evening",
+  "text": "The day is folding its robe, {name}. Fold yours beside it."
+ },
+ {
+  "tag": "evening",
+  "text": "The sky turned orange. I take no credit, though I did ask."
+ },
+ {
+  "tag": "evening",
+  "text": "Put on some soft music. Even my helmet enjoys a slow tune."
+ },
+ {
+  "tag": "night",
+  "text": "The pillow has waited all day, {name}. Such loyalty deserves you."
+ },
+ {
+  "tag": "night",
+  "text": "Dim the lamp. The stars have been trying to get your attention."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Unfinished work keeps well overnight, like good stew."
+ },
+ {
+  "tag": "weekend",
+  "text": "Cook something slowly today. The pot is a patient teacher."
+ },
+ {
+  "tag": "weekend",
+  "text": "If this is for fun, {name}, carry on. If it is duty, be brief."
+ },
+ {
+  "tag": "weekend",
+  "text": "Take a road you do not know today. Return with a story for me."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of steady effort. My ancestors are taking notes."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have marched far, {name}. Even the best army makes camp."
+ },
+ {
+  "tag": "longwork",
+  "text": "The candle has burned low. Tend the flame before the work."
+ },
+ {
+  "tag": "break",
+  "text": "Up, {name}! Your legs have filed a most polite complaint."
+ },
+ {
+  "tag": "break",
+  "text": "Shake out your hands. They have fought ten thousand tiny battles."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, open a window. Let new air take command."
+ },
+ {
+  "tag": "water",
+  "text": "Fill your cup, {name}. I would do it, but the tap is so very tall."
+ },
+ {
+  "tag": "water",
+  "text": "Rain feeds the rice field. You must arrange your own rain."
+ },
+ {
+  "tag": "water",
+  "text": "My flask is full. Is yours? A warrior checks such things."
+ },
+ {
+  "tag": "any",
+  "text": "I tested the edge of the taskbar. It is sharp enough."
+ },
+ {
+  "tag": "any",
+  "text": "Divide the problem in two, {name}. Then bow to the smaller half."
+ },
+ {
+  "tag": "any",
+  "text": "Someone moved an icon. I have opened an investigation."
+ },
+ {
+  "tag": "any",
+  "text": "Listen to the end of the sentence. The treasure is often there."
+ },
+ {
+  "tag": "any",
+  "text": "The spider rebuilds her web without one complaint. I took notes."
+ },
+ {
+  "tag": "any",
+  "text": "I would share my umbrella with you, {name}. Even in a sideways storm."
+ },
+ {
+  "tag": "any",
+  "text": "Certainty is heavy armor. Take it off now and then."
+ },
+ {
+  "tag": "any",
+  "text": "I sneezed in full armor. It sounded like a kitchen falling."
+ },
+ {
+  "tag": "any",
+  "text": "Name your files well. A nameless scroll is a lost scroll."
+ },
+ {
+  "tag": "any",
+  "text": "Your laugh is a fine war drum, {name}. Let me hear it today."
+ },
+ {
+  "tag": "any",
+  "text": "The keyboard has many keys. Wisdom presses only the needed ones."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to grow a heroic mustache. We shall speak of other things."
+ },
+ {
+  "tag": "any",
+  "text": "An old pine was once stepped on by a rabbit. Keep growing."
+ },
+ {
+  "tag": "any",
+  "text": "Boredom is a gate, {name}. Good ideas live just behind it."
+ },
+ {
+  "tag": "any",
+  "text": "I met the mouse pointer at a narrow pass. I let it go first."
+ },
+ {
+  "tag": "any",
+  "text": "What you do when no one watches counts. Though I am watching."
+ },
+ {
+  "tag": "any",
+  "text": "The loading circle spins and spins. A dancer of great devotion."
+ },
+ {
+  "tag": "any",
+  "text": "You need not win every argument, {name}. Some hills have no view."
+ },
+ {
+  "tag": "any",
+  "text": "I packed for a long journey, then remembered I live here. Good."
+ },
+ {
+  "tag": "any",
+  "text": "A cracked bowl mended with gold is still my favorite bowl."
+ },
+ {
+  "tag": "any",
+  "text": "It is {time}. I announce it with dignity, for I have no gong."
+ },
+ {
+  "tag": "any",
+  "text": "Check the small screw, {name}. The great gate hangs from it."
+ },
+ {
+  "tag": "any",
+  "text": "I, {pet}, have never lost a staring contest with a folder."
+ },
+ {
+  "tag": "any",
+  "text": "Curiosity is a lighter pack than pride. Travel with that one."
+ },
+ {
+  "tag": "any",
+  "text": "My fan has two sides. One says yes. The other says yes, politely."
+ },
+ {
+  "tag": "any",
+  "text": "If the wind is against you, {name}, fly a kite."
+ },
+ {
+  "tag": "morning",
+  "text": "Eat some breakfast, {name}. Courage sits poorly on an empty plate."
+ },
+ {
+  "tag": "morning",
+  "text": "Your hair looks battle-ready this morning. I mean this kindly."
+ },
+ {
+  "tag": "morning",
+  "text": "The sparrows held a meeting at dawn. They expect good things."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The day has turned its page, {name}. Pick one line and write it well."
+ },
+ {
+  "tag": "afternoon",
+  "text": "My helmet is warm from the afternoon sun. One could fry an egg."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Clear one old message this afternoon. A light saddle rides far."
+ },
+ {
+  "tag": "evening",
+  "text": "You brought the day safely home, {name}. Hang up your helmet."
+ },
+ {
+  "tag": "evening",
+  "text": "The first star is out. It arrived early, as professionals do."
+ },
+ {
+  "tag": "evening",
+  "text": "Tell someone a story from your day. Dinner likes good company."
+ },
+ {
+  "tag": "night",
+  "text": "I hear only the hum of the machine. Even my sword is snoring."
+ },
+ {
+  "tag": "night",
+  "text": "Close your eyes soon, {name}. Dreams dislike being kept waiting."
+ },
+ {
+  "tag": "night",
+  "text": "The best move at this hour is a blanket. It has no known counter."
+ },
+ {
+  "tag": "weekend",
+  "text": "Sleep late, eat slowly, {name}. I will defend you from the calendar."
+ },
+ {
+  "tag": "weekend",
+  "text": "I planned a weekend of calligraphy. So far, I have one fine blot."
+ },
+ {
+  "tag": "weekend",
+  "text": "Mend something small today. A loose button is a worthy quest."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes! My knees ache, and I am only watching you."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have plowed a wide field, {name}. Let the ox and farmer rest."
+ },
+ {
+  "tag": "longwork",
+  "text": "To stop for a moment also takes discipline. Show me yours."
+ },
+ {
+  "tag": "break",
+  "text": "Climb some stairs, {name}. Every castle was built for it."
+ },
+ {
+  "tag": "break",
+  "text": "Step away for five breaths. I will glare at anyone who takes your seat."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes have passed. Stand tall and pretend to be a heron."
+ },
+ {
+  "tag": "water",
+  "text": "Raise a glass of water, {name}. We toast to nothing in particular."
+ },
+ {
+  "tag": "water",
+  "text": "A dry brush paints no dragon. Wet yours with a few good sips."
+ },
+ {
+  "tag": "water",
+  "text": "The goldfish is never thirsty and always calm. I see a connection."
+ }
+]

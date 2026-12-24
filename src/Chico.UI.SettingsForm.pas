@@ -25,6 +25,7 @@ type
     FNoResult: TLabel;
     FPersonalities: TArray<string>;
     FMore: TChicoButton;
+    FLanguage: TChicoSegmented;
     FSelected: Integer;
     FAvatars: TArray<TChicoAvatar>;
     FTabs: TChicoSegmented;
@@ -50,6 +51,9 @@ type
     FOnChanged: TNotifyEvent;
     FOnMoreCharacters: TNotifyEvent;
     procedure MoreClick(Sender: TObject);
+    procedure LanguageChange(Sender: TObject);
+    function GetActiveTab: Integer;
+    procedure SetActiveTab(AValue: Integer);
     function AddHeading(AParent: TWinControl; const ACaption: string; ATop: Integer): TLabel;
     procedure ShowPage(AIndex: Integer);
     procedure TabChange(Sender: TObject);
@@ -85,6 +89,7 @@ type
     /// What the update row says and what its button offers.
     procedure SetUpdateState(const AText, AButton: string; AEnabled: Boolean);
     property OnUpdateClick: TNotifyEvent read FOnUpdateClick write FOnUpdateClick;
+    property ActiveTab: Integer read GetActiveTab write SetActiveTab;
     property OnSelectCharacter: TCharacterEvent read FOnSelectCharacter write FOnSelectCharacter;
     property OnChanged: TNotifyEvent read FOnChanged write FOnChanged;
     /// The user asked for the characters that can be downloaded.
@@ -349,6 +354,12 @@ begin
   FMore.Caption := SStoreTitle;
   FMore.OnClick := MoreClick;
   Place(FMore, Self, Pad, Y, MoreButtonWidth, ControlHeight);
+  // In the same corner on the behavior page: the language.
+  FLanguage := TChicoSegmented.Create(Self);
+  FLanguage.Items := [LanguageNames[lgTurkish], LanguageNames[lgEnglish]];
+  FLanguage.ItemIndex := Ord(CurrentLanguage);
+  FLanguage.OnChange := LanguageChange;
+  Place(FLanguage, Self, Pad, Y, MoreButtonWidth, ControlHeight);
   CloseButton := TChicoButton.Create(Self);
   CloseButton.Caption := SClose;
   CloseButton.Accent := True;
@@ -370,6 +381,7 @@ begin
     FPages[I].Visible := I = AIndex;
   // Belongs to the characters page.
   FMore.Visible := AIndex = 0;
+  FLanguage.Visible := AIndex = 1;
 end;
 
 procedure TSettingsWindow.ArrangeAvatars;
@@ -640,6 +652,23 @@ begin
   FUpdateStatus.Caption := AText;
   FUpdateButton.Caption := AButton;
   FUpdateButton.Enabled := AEnabled;
+end;
+
+procedure TSettingsWindow.LanguageChange(Sender: TObject);
+begin
+  FSettings.Language := LanguageCodes[TLanguage(FLanguage.ItemIndex)];
+  Changed;
+end;
+
+function TSettingsWindow.GetActiveTab: Integer;
+begin
+  Result := FTabs.ItemIndex;
+end;
+
+procedure TSettingsWindow.SetActiveTab(AValue: Integer);
+begin
+  FTabs.ItemIndex := EnsureRange(AValue, 0, High(FPages));
+  ShowPage(FTabs.ItemIndex);
 end;
 
 procedure TSettingsWindow.MoreClick(Sender: TObject);

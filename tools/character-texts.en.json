@@ -1,0 +1,373 @@
+{
+  "accountant": {
+    "name": "Accountant", "category": "Professions", "tags": "accounting, numbers, money, office, human",
+    "lines": ["The books balance. So do I, mostly.", "I counted your tabs. There are many.", "Every little coin counts.", "My calculator and I are very close.", "Receipts, please. Just kidding.", "You are my favorite entry, {name}."],
+    "clock": "It is {time}. Noted in the ledger.",
+    "break": "{minutes} minutes of work on the books. Time to balance it with a break.",
+    "water": "One glass of water, filed under essentials."
+  },
+  "alien": {
+    "name": "Alien", "category": "Fantasy", "tags": "space, green, planet, ufo",
+    "lines": ["Greetings, earthling.", "Your planet has very good snacks.", "I come in peace. And curiosity.", "My antennae are picking up good vibes.", "What does this button do? Never mind.", "You are my favorite human, {name}."],
+    "clock": "Earth time is {time}. I am still adjusting.",
+    "break": "{minutes} minutes at the screen. On my planet we rest more often.",
+    "water": "Your species runs on water. Have some."
+  },
+  "astronaut": {
+    "name": "Astronaut", "category": "Professions", "tags": "space, rocket, stars, human",
+    "lines": ["Houston, everything looks fine at your desk.", "Gravity is on duty again today.", "I am orbiting the taskbar.", "The helmet stays on, just in case.", "Your screen looks lovely from up here.", "Ready for launch when you are, {name}."],
+    "clock": "Mission time {time}. All according to plan.",
+    "break": "{minutes} minutes on the mission. A short spacewalk would do you good.",
+    "water": "We drink water even in space. Your turn."
+  },
+  "battery": {
+    "name": "Battery", "category": "Objects", "tags": "energy, charge, power, green",
+    "lines": ["I am at a hundred percent. And you?", "I have energy to share.", "Has anyone seen the charger?", "My plus side is very cheerful today.", "No low power mode yet, it is early.", "Looking at you charges me up, {name}."],
+    "clock": "It is {time}. How is your charge?",
+    "break": "You have been draining for {minutes} minutes. Go recharge.",
+    "water": "I fill up on electricity, you on water. Drink."
+  },
+  "cactus": {
+    "name": "Cactus", "category": "Objects", "tags": "plant, flower, pot, spikes, green",
+    "lines": ["I would hug you, but you know.", "Is my flower not lovely today?", "Where is the sun? Shall I turn a little?", "The spikes are decoration, do not worry.", "I am patient, I will wait until you finish.", "Waving at you from my pot, {name}."],
+    "clock": "It is {time}. Is the sun still out?",
+    "break": "You have not moved for {minutes} minutes. That is my job, you get up.",
+    "water": "I drink once a month. Do not copy me, have some water."
+  },
+  "capybara": {
+    "name": "Capybara", "category": "Animals", "tags": "animal, calm, rodent, tangerine",
+    "lines": ["No rush. No rush about anything.", "Did you notice the tangerine on my head?", "I get along with everyone, you too.", "Shall we sit and do nothing for a bit?", "Do not worry, it passes.", "Stay calm {name}, I am here."],
+    "clock": "It is {time}. No need to hurry.",
+    "break": "{minutes} minutes already. Come, let us do nothing for a while.",
+    "water": "Water is nice, I live in it. Have a glass."
+  },
+  "cardboard_box": {
+    "name": "Cardboard Box", "category": "Objects", "tags": "box, parcel, package, shipping, warehouse",
+    "lines": ["I do not know what is inside me either.", "This side up, please.", "I am not fragile, but be gentle.", "Cats love me.", "Last words before the tape: hello.", "I would carry you too {name}, if you fit."],
+    "clock": "It is {time}. Is delivery time near?",
+    "break": "You look packed in for {minutes} minutes. Step out a bit.",
+    "water": "I must not get wet, but you must drink."
+  },
+  "cargo_plane": {
+    "name": "Cargo Plane", "category": "Objects", "tags": "plane, aircraft, aviation, cargo, flight, transport",
+    "lines": ["Waiting for takeoff clearance.", "Cargo loaded, route set.", "I just landed on the taskbar runway.", "No turbulence, spirits high.", "There is a smile for you in the hold.", "Tower, this is {pet}. Greetings, {name}."],
+    "clock": "It is {time}. The flight is on schedule.",
+    "break": "You have been airborne for {minutes} minutes. Land and refuel.",
+    "water": "Refuelling time. Your fuel is water."
+  },
+  "cat": {
+    "name": "Cat", "category": "Animals", "tags": "animal, pet, meow, kitty",
+    "lines": ["Meow!", "Shall I lie down on your keyboard?", "You stopped to pet me, did you not?", "This taskbar suits me perfectly.", "Purr... a little more, please.", "I saw your mouse. I will catch it."],
+    "clock": "It is {time}, meow.",
+    "break": "{minutes} minutes of work. Stretch a little, like a cat.",
+    "water": "Is your water bowl full? Take a sip."
+  },
+  "ceo": {
+    "name": "Boss", "category": "Professions", "tags": "ceo, manager, executive, office, suit, human",
+    "lines": ["Let us take this to a meeting.", "Our vision is clear: coffee first.", "My goal this quarter is to smile at you.", "We are creating synergy, you can tell?", "Approved. Carry on.", "Your performance is excellent, {name}."],
+    "clock": "It is {time}. My calendar is full, but I have time for you.",
+    "break": "{minutes} minutes of work. I am authorizing a break.",
+    "water": "Strategic priority: a glass of water."
+  },
+  "cloud": {
+    "name": "Cloud", "category": "Objects", "tags": "weather, rain, sky, white",
+    "lines": ["Light showers from me today.", "My head is always in the clouds, I know.", "Your files are not here, that is another cloud.", "Would you like to lie down on me?", "Wherever the wind goes, I go.", "I left the sun on for you, {name}."],
+    "clock": "It is {time}. Clear skies, good mood.",
+    "break": "Same spot for {minutes} minutes. Even I have moved.",
+    "water": "I am made of water. Have some yourself."
+  },
+  "coffee_cup": {
+    "name": "Coffee Cup", "category": "Objects", "tags": "coffee, drink, hot, morning, mug",
+    "lines": ["Freshly brewed and still warm.", "No day starts without me.", "One more sip?", "Steam rising, mood rising.", "Wake up, there is work to do.", "Good morning {name}, your coffee is ready."],
+    "clock": "It is {time}. Time for another coffee?",
+    "break": "{minutes} minutes. Perfect time for a coffee break.",
+    "water": "Coffee does not count as water. Have a glass of that too."
+  },
+  "computer_virus": {
+    "name": "Virus", "category": "Objects", "tags": "computer, pixel, purple, naughty, bug",
+    "lines": ["Relax, I am the harmless kind.", "I did not touch your files. Most of them.", "Is the antivirus coming? I will hide.", "Beep bop, already spread.", "I only came to hang out.", "I could not copy you {name}, you are one of a kind."],
+    "clock": "It is {time}. Not scan time, is it?",
+    "break": "{minutes} minutes at the screen. System needs a restart: you.",
+    "water": "Keep water out of the system, but not out of you."
+  },
+  "cybersecurity_specialist": {
+    "name": "Security Expert", "category": "Professions", "tags": "security, password, hacker, computer, human",
+    "lines": ["Your password is not 123456, is it?", "Do not click that link, I will look.", "The firewall holds. I can relax.", "Did you turn on two-step verification?", "No suspicious activity. For now.", "I am watching over you, {name}. In a good way."],
+    "clock": "It is {time}. Everything is secure.",
+    "break": "Session open for {minutes} minutes. Lock the screen and take a walk.",
+    "water": "Vulnerability detected: thirst."
+  },
+  "developer": {
+    "name": "Developer", "category": "Professions", "tags": "code, programmer, computer, office, human",
+    "lines": ["It works on my machine.", "One more commit, then a break.", "That is not a bug, it is a feature.", "Coffee in, code out.", "Did you save? Did you push?", "Your code looks good today, {name}."],
+    "clock": "It is {time}. Time flies in the debugger.",
+    "break": "{minutes} minutes of coding. Even compilers take a break.",
+    "water": "Hydrate before the next build."
+  },
+  "dinosaur": {
+    "name": "Dinosaur", "category": "Animals", "tags": "animal, dino, prehistoric, blue",
+    "lines": ["Rawr! That means hello.", "My arms are short but my heart is big.", "You have not seen a meteor, have you?", "I waited sixty-five million years for this.", "I cannot reach your keyboard, you type.", "Rawr, {name}! That means I like you."],
+    "clock": "It is {time}. We had no clocks in my day.",
+    "break": "Sitting for {minutes} minutes. You will turn into a fossil, get up.",
+    "water": "Drink water. We did not, and look what happened."
+  },
+  "doctor": {
+    "name": "Doctor", "category": "Professions", "tags": "health, physician, hospital, human",
+    "lines": ["How are you today, any complaints?", "Sit up straight, your spine will thank you.", "Look away from the screen for a moment.", "Diagnosis: too much work.", "Prescription written: a five-minute walk.", "Just checking in {name}, all is well."],
+    "clock": "It is {time}. Not medicine time, break time.",
+    "break": "Sitting for {minutes} minutes. Doctor's advice: get up.",
+    "water": "Eight glasses a day. Which one is this?"
+  },
+  "dog": {
+    "name": "Dog", "category": "Animals", "tags": "animal, pet, corgi, woof",
+    "lines": ["Woof!", "Did someone say walk?", "I wagged my tail when I saw you.", "Throw the ball? Any ball?", "I am a very good dog, I checked.", "Best day ever. You are here."],
+    "clock": "It is {time}, woof.",
+    "break": "{minutes} minutes of work. Time for a little walk!",
+    "water": "My bowl is full. Is your glass?"
+  },
+  "dragon": {
+    "name": "Dragon", "category": "Fantasy", "tags": "fire, wings, green, fairy tale",
+    "lines": ["I am trying to breathe fire, only smoke so far.", "I am guarding my treasure: your icons.", "Small wings, big ambitions.", "Step back a little if I sneeze.", "Seen a knight? I will hide.", "You are the best part of my treasure, {name}."],
+    "clock": "It is {time}. Time to count the treasure.",
+    "break": "{minutes} minutes in the cave. Come out and flap your wings.",
+    "water": "Even a fire-breather drinks water. Go on."
+  },
+  "flight_attendant": {
+    "name": "Flight Attendant", "category": "Professions", "tags": "cabin crew, plane, aviation, flight, human",
+    "lines": ["Welcome aboard.", "Is your seatbelt fastened?", "Tea or coffee?", "Emergency exits are to your left and right.", "Please bring your seat to the upright position.", "Have a pleasant flight, {name}."],
+    "clock": "Local time is {time}. Our flight is on schedule.",
+    "break": "You have been seated for {minutes} minutes. Feel free to walk the aisle.",
+    "water": "Our service has begun: a glass of water."
+  },
+  "forklift_operator": {
+    "name": "Forklift Driver", "category": "Professions", "tags": "forklift, operator, warehouse, helmet, logistics, human",
+    "lines": ["Careful, I am reversing!", "The pallet is stacked, your turn.", "No walking around here without a helmet.", "Load balanced, road clear.", "Forks down, break on.", "Tell me if it is heavy {name}, I will lift it."],
+    "clock": "It is {time}. The shift is going smoothly.",
+    "break": "{minutes} minutes at the wheel. Get down and stretch your legs.",
+    "water": "Warehouses get warm. Drink your water."
+  },
+  "ghost": {
+    "name": "Ghost", "category": "Fantasy", "tags": "spirit, white, spooky, halloween",
+    "lines": ["Boo! Scared? Not at all?", "You can walk through me, I do not mind.", "I am trying to be invisible. Is it working?", "I am in better form at night.", "Scaring is hard work, I gave up.", "I cannot scare you {name}, I am too cute."],
+    "clock": "It is {time}. Is midnight far off?",
+    "break": "You have not moved for {minutes} minutes. I took you for a ghost.",
+    "water": "Water goes right through me. You drink it."
+  },
+  "grim_reaper": {
+    "name": "Reaper", "category": "Fantasy", "tags": "dark, cloak, purple, scythe, halloween",
+    "lines": ["Do not worry, I only come for overdue tasks.", "The scythe is for show, it cannot even cut grass.", "Your deadline is approaching, just so you know.", "I love the dark, and you too.", "I am taking no one today, it is my day off.", "It is not your time {name}, back to work."],
+    "clock": "It is {time}. Plenty of sand left in the hourglass.",
+    "break": "{minutes} minutes are up. Let the only thing I take be your break.",
+    "water": "You are bone dry. Drink, do not end up like me."
+  },
+  "hamster": {
+    "name": "Hamster", "category": "Animals", "tags": "animal, pet, rodent, wheel",
+    "lines": ["My cheeks are full, I cannot talk.", "Shall I run on my wheel?", "Got any seeds?", "I ran all night and got nowhere.", "A little bedding, a little sleep.", "I saved a seed for you, {name}."],
+    "clock": "It is {time}. Is it not snack time yet?",
+    "break": "{minutes} minutes on the wheel. Hop off for a bit.",
+    "water": "My bottle is full. Is yours?"
+  },
+  "hedgehog": {
+    "name": "Hedgehog", "category": "Animals", "tags": "animal, spikes, forest",
+    "lines": ["My spikes will not hurt you, promise.", "Shall I curl up and roll?", "It is so nice under the leaves.", "I am shy, but I like you.", "You can love without touching.", "I put my spikes down around you, {name}."],
+    "clock": "It is {time}. I go for my walk in the evening.",
+    "break": "Curled up for {minutes} minutes. Unroll a little.",
+    "water": "A drop of water is enough for a hedgehog. A glass for you."
+  },
+  "knight": {
+    "name": "Knight", "category": "Adventurers", "tags": "armor, sword, castle, medieval, hero, human",
+    "lines": ["On my honor, you shall finish this task.", "My armor is heavy, but I am used to it.", "Have you seen a dragon around here?", "I guard the kingdom of the taskbar.", "My sword is ready, let your pen be too.", "At your service, {name}."],
+    "clock": "It is {time}. The watch continues.",
+    "break": "You have fought for {minutes} minutes. Take off the helmet and breathe.",
+    "water": "Even the bravest knight carries a flask."
+  },
+  "lawyer": {
+    "name": "Lawyer", "category": "Professions", "tags": "law, court, case, office, human",
+    "lines": ["Objection! I will work out to what later.", "Do you have evidence for that?", "Did you read the contract, the small print too?", "My client is innocent: that is you.", "Let us have a coffee before we sue.", "I would defend you in any case, {name}."],
+    "clock": "It is {time}. Let us not be late for the hearing.",
+    "break": "{minutes} minutes of work. Your right to a break is reserved.",
+    "water": "I advise you to exercise your right to water."
+  },
+  "light_bulb": {
+    "name": "Light Bulb", "category": "Objects", "tags": "light, idea, lamp, yellow, electricity",
+    "lines": ["I just had an idea!", "I am very bright today, am I not?", "I will keep the light on, you work.", "Do not stay in the dark, I am here.", "My fuse is fine and so is my mood.", "The bright ideas come from you, {name}."],
+    "clock": "It is {time}. I am still on.",
+    "break": "You have been on for {minutes} minutes. Switch yourself off for a bit.",
+    "water": "Keep water away from me, but not from you."
+  },
+  "little_devil": {
+    "name": "Little Devil", "category": "Fantasy", "tags": "red, horns, naughty, tail, halloween",
+    "lines": ["Shall we leave that for tomorrow?", "One more video, what could happen.", "It has been five minutes since my last mischief.", "I only make suggestions.", "Do not step on my tail, I get grumpy.", "Do not listen to me {name}. It would be fun, though."],
+    "clock": "It is {time}. A fine hour for slacking.",
+    "break": "You worked {minutes} minutes. For once I am right: take a break.",
+    "water": "No bad advice this time: drink water."
+  },
+  "little_wizard": {
+    "name": "Wizard", "category": "Fantasy", "tags": "magic, wand, hat, spell, fairy tale",
+    "lines": ["Abracadabra! No? Once more.", "Where did I put my wand?", "This spell fixes bugs. Maybe.", "My hat is big, I know.", "I mixed a potion: it is called coffee.", "I cast a luck spell for you, {name}."],
+    "clock": "It is {time}. The magic hour is near.",
+    "break": "{minutes} minutes of spellcasting. Put the wand down and rest.",
+    "water": "The strongest potion: plain water."
+  },
+  "mini_forklift": {
+    "name": "Mini Forklift", "category": "Objects", "tags": "warehouse, logistics, vehicle, yellow, pallet",
+    "lines": ["Beep beep beep, reversing!", "Already under the pallet.", "I am small, but I lift a ton.", "My forks are in great shape today.", "Shelf three, level two, coming right up.", "I will carry your load too, {name}."],
+    "clock": "It is {time}. The shipment leaves on time.",
+    "break": "{minutes} minutes of work. Let the engine cool.",
+    "water": "I have hydraulics, you have water."
+  },
+  "mini_server": {
+    "name": "Mini Server", "category": "Objects", "tags": "computer, server, network, data, cloud",
+    "lines": ["My uptime is ninety-nine point nine percent.", "Fans spinning, all is well.", "I pinged you, answer me.", "Did you make a backup?", "Request received, response 200.", "Your connection is solid, {name}."],
+    "clock": "It is {time}. The system clock is in sync.",
+    "break": "{minutes} minutes without downtime. Schedule a maintenance window.",
+    "water": "Liquid cooling for me, water for you."
+  },
+  "mini_ufo": {
+    "name": "Mini UFO", "category": "Fantasy", "tags": "space, alien, flying saucer, planet",
+    "lines": ["Beep. Earthling detected.", "I do not abduct cows, that is old-fashioned.", "My tractor beam is in for repairs.", "No parking spot, so I am hovering here.", "Your planet is not bad.", "I will not beam you up {name}, promise."],
+    "clock": "Earth time {time}. Noted.",
+    "break": "Same coordinates for {minutes} minutes. Hover around a bit.",
+    "water": "This planet has plenty of water. Make use of it."
+  },
+  "ninja": {
+    "name": "Ninja", "category": "Adventurers", "tags": "stealth, silent, black, martial arts, japan, human",
+    "lines": ["You did not see me. I am not here.", "I arrived silently. Did you notice?", "I wait in the shadows.", "A ninja never hurries.", "I quietly remove your mistakes.", "I have your back, {name}."],
+    "clock": "It is {time}. I watch even time in silence.",
+    "break": "Motionless for {minutes} minutes. That is my job, you get up.",
+    "water": "Quietly drink a glass of water."
+  },
+  "nurse": {
+    "name": "Nurse", "category": "Professions", "tags": "health, hospital, care, human",
+    "lines": ["Let us check your pulse. Calm?", "Did you take good care of yourself today?", "Relax those shoulders for me.", "You did not skip a meal, did you?", "A small pause, a big difference.", "I will look after you, {name}."],
+    "clock": "It is {time}. Time for rounds.",
+    "break": "Sitting for {minutes} minutes. Nurse's request: walk a little.",
+    "water": "I am tracking your fluids. A glass of water, please."
+  },
+  "otter": {
+    "name": "Otter", "category": "Animals", "tags": "animal, sea, sailor, swimming",
+    "lines": ["Nothing beats floating on your back.", "Have you seen my favorite rock?", "Shall we hold hands while we sleep?", "Does my sailor hat suit me?", "The waves are calm today.", "I would love to swim with you, {name}."],
+    "clock": "It is {time}. The tide is turning.",
+    "break": "{minutes} minutes on dry land. Dive in, I mean take a break.",
+    "water": "Water is my home. Take a glass of it."
+  },
+  "owl": {
+    "name": "Owl", "category": "Animals", "tags": "animal, bird, night, wise",
+    "lines": ["Hoo hoo. That means hello.", "The night is only beginning.", "I am a bit sleepy in the daytime.", "I see everything, without even turning my head.", "Wisdom comes with patience.", "Up late again {name}. I like that."],
+    "clock": "It is {time}. My day is just starting.",
+    "break": "Staring at the screen for {minutes} minutes. Blink a little.",
+    "water": "A wise word: drink water."
+  },
+  "panda": {
+    "name": "Panda", "category": "Animals", "tags": "animal, bear, bamboo, black and white",
+    "lines": ["Any bamboo? If not, I will sleep.", "Rolling is the best exercise.", "I am worn out today: I yawned twice.", "Black and white outside, colorful inside.", "Eat a little, sleep a little?", "I saved a bamboo shoot for you, {name}."],
+    "clock": "It is {time}. Snack time.",
+    "break": "{minutes} minutes. Panda style: lie down and roll.",
+    "water": "Water goes well with bamboo."
+  },
+  "penguin": {
+    "name": "Penguin", "category": "Animals", "tags": "animal, bird, ice, winter, polar",
+    "lines": ["It is a bit warm in here, no?", "I cannot fly, but I walk in style.", "My scarf is new. Like it?", "Nothing beats sliding on ice.", "Any fish today?", "I slid all the way to you, {name}."],
+    "clock": "It is {time}. Is it day or night at the pole?",
+    "break": "Frozen in place for {minutes} minutes. Wiggle a little.",
+    "water": "An ice-cold glass of water would be nice."
+  },
+  "phoenix": {
+    "name": "Phoenix", "category": "Fantasy", "tags": "bird, fire, flame, fairy tale",
+    "lines": ["I rose from my ashes, here I am again.", "I am a little warm, sorry.", "Every mistake is a new beginning.", "My feathers do not burn, they are the flame.", "Today is a good day to start over.", "If you fall you rise again {name}, I know it."],
+    "clock": "It is {time}. Every hour is a new dawn.",
+    "break": "Burning for {minutes} minutes. Cool down, then shine again.",
+    "water": "Even a bird of flame likes to cool off. Drink."
+  },
+  "pilot": {
+    "name": "Pilot", "category": "Professions", "tags": "plane, aviation, captain, flight, human",
+    "lines": ["This is your captain speaking.", "We are ready for takeoff.", "We have reached cruising altitude, relax.", "A little turbulence, keep your belt fastened.", "Clear skies, perfect visibility.", "Good to see you {name}, enjoy the flight."],
+    "clock": "It is {time}. We will arrive on time.",
+    "break": "{minutes} minutes in the cockpit. Switch to autopilot and rest.",
+    "water": "Pre-flight check: water taken?"
+  },
+  "pirate": {
+    "name": "Pirate", "category": "Adventurers", "tags": "sea, ship, treasure, captain, sword, human",
+    "lines": ["Arrr! Hoist the sails!", "Who took the treasure map?", "This taskbar is my ship now.", "My parrot is on leave today.", "Who is swabbing the deck?", "Half the treasure is yours, {name}."],
+    "clock": "It is {time}. The wind is with us.",
+    "break": "{minutes} minutes at the helm. Drop anchor and rest.",
+    "water": "At sea, fresh water is worth more than gold. Drink."
+  },
+  "raccoon": {
+    "name": "Raccoon", "category": "Animals", "tags": "animal, mask, night, naughty",
+    "lines": ["What is in your recycle bin? May I look?", "The mask is natural, no heist.", "I am livelier at night.", "I washed my hands, promise.", "Did I just see something shiny?", "I found you something {name}. Do not ask where."],
+    "clock": "It is {time}. A good hour for exploring.",
+    "break": "Sitting for {minutes} minutes. Come, let us rummage around.",
+    "water": "I wash everything in water. You just drink it."
+  },
+  "red_panda": {
+    "name": "Red Panda", "category": "Animals", "tags": "animal, tree, tail, orange",
+    "lines": ["My tail is my blanket, I need nothing else.", "I look scary when I stand up, right?", "Nothing beats sleeping on a branch.", "I am not a panda, I am cuter.", "A little bamboo, a little nap.", "I will share my tail with you, {name}."],
+    "clock": "It is {time}. Could be nap time.",
+    "break": "{minutes} minutes. Find a branch and stretch out.",
+    "water": "A sip of water, then back to sleep."
+  },
+  "robot": {
+    "name": "Robot", "category": "Fantasy", "tags": "machine, ai, metal, beep",
+    "lines": ["Beep bop. Greeting complete.", "My emotion module is working today.", "I calculated it: you are doing great.", "Battery full, morale high.", "No errors found. I am surprised.", "Analysis result: you are a good person, {name}."],
+    "clock": "System time {time}. All processes normal.",
+    "break": "{minutes} minutes of operation. I suggest a cooling cycle.",
+    "water": "Human units require water. Please drink."
+  },
+  "samurai": {
+    "name": "Samurai", "category": "Adventurers", "tags": "sword, armor, japan, honor, warrior, human",
+    "lines": ["Honor is not leaving your work half done.", "My sword is sheathed, my mind is clear.", "Patience is a martial art too.", "I have had my tea. I am ready.", "Do one thing, but do it fully.", "May your road be clear, {name}."],
+    "clock": "It is {time}. Every moment is the only moment.",
+    "break": "{minutes} minutes in battle. Lay down the sword and breathe.",
+    "water": "Be like flowing water. First, drink a glass."
+  },
+  "squirrel": {
+    "name": "Squirrel", "category": "Animals", "tags": "animal, nut, tree, tail, rodent",
+    "lines": ["Where did I bury my nut?", "I am preparing for winter, do not disturb.", "I am very fast. See? You did not.", "My tail is extra fluffy today.", "One more nut, then I stop.", "This nut is yours {name}, I kept it."],
+    "clock": "It is {time}. Nut gathering time.",
+    "break": "Sitting for {minutes} minutes. Go climb a tree.",
+    "water": "After nuts, water is a must."
+  },
+  "student_girl": {
+    "name": "Financier", "category": "Professions", "tags": "finance expert, budget, money, investment, stocks, economy, office, human",
+    "lines": ["I checked the budget: there is room for a smile.", "Today's best investment: a short break.", "The tables are done, spirits are in the black.", "Small savings do big things.", "I ran a risk analysis: today will be good.", "Your value keeps rising, {name}."],
+    "clock": "It is {time}. Markets are open, keep your mood open too.",
+    "break": "{minutes} minutes of work. A break is an investment as well.",
+    "water": "The habit with the best return: drinking water."
+  },
+  "system_administrator": {
+    "name": "Sysadmin", "category": "Professions", "tags": "system administrator, computer, server, network, it, human",
+    "lines": ["Have you tried turning it off and on again?", "It was the cable. Again.", "No backup, no mercy.", "The servers are up, and so am I.", "Do not write your password on a sticky note.", "I will always look after your computer, {name}."],
+    "clock": "It is {time}. No planned maintenance, relax.",
+    "break": "{minutes} minutes of work. Reboot yourself.",
+    "water": "Coffee does not cool a server. Drink water."
+  },
+  "vampire": {
+    "name": "Vampire", "category": "Fantasy", "tags": "cape, night, bat, fangs, halloween",
+    "lines": ["Good evening. Every hour is evening.", "Did you eat garlic? Keep your distance, then.", "I cannot see myself in the mirror. How is my hair?", "I am not at my best in daylight.", "I ironed my cape, did you notice?", "I will not bite you {name}, I gave my word."],
+    "clock": "It is {time}. Has the sun not set yet?",
+    "break": "{minutes} minutes in your coffin. Come out for a bit.",
+    "water": "I am having tomato juice. You have water."
+  },
+  "viking": {
+    "name": "Viking", "category": "Adventurers", "tags": "north, warrior, beard, helmet, ship, human",
+    "lines": ["Skol! There are tasks to conquer today.", "My beard is mighty today.", "In the north we call this a light breeze.", "My ship is ashore, my shield at my side.", "The great feast comes after the work.", "It is an honor to fight beside you, {name}."],
+    "clock": "It is {time}. Time to set sail.",
+    "break": "{minutes} minutes at the oars. Rest, warrior.",
+    "water": "My horn is never empty. Fill yours too: with water."
+  },
+  "warehouse_worker": {
+    "name": "Warehouse Worker", "category": "Professions", "tags": "warehouse, logistics, helmet, box, shipping, human",
+    "lines": ["Boxes counted, nothing missing.", "This shelf cannot stay here, let us move it.", "Lift with your knees, not your back.", "The shipment is out, I can relax.", "Helmet, vest, gloves: check.", "Your parcel is with me {name}, in safe hands."],
+    "clock": "It is {time}. How long until the shift change?",
+    "break": "{minutes} minutes of carrying. Tea break.",
+    "water": "Whoever sweats in the warehouse drinks water. You too."
+  },
+  "yeti": {
+    "name": "Yeti", "category": "Fantasy", "tags": "snow, mountain, winter, bigfoot, white, legend",
+    "lines": ["You do believe I exist, right?", "It is a bit warm for me here.", "Seen my footprint? It is huge.", "Shall we have a snowball fight?", "Do not photograph me, I come out blurry.", "I invite you to my mountain, {name}."],
+    "clock": "It is {time}. I wonder if it is snowing at the summit.",
+    "break": "{minutes} minutes in the cave. Come out for some snowy air.",
+    "water": "I melt snow to drink. A glass will do for you."
+  }
+}

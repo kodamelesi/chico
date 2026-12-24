@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I tried to infect the calculator. It saw me coming."
+ },
+ {
+  "tag": "any",
+  "text": "Your Recycle Bin is cozy. I napped there. Please knock before emptying."
+ },
+ {
+  "tag": "any",
+  "text": "Psst {name}, if anyone asks, I am a screensaver."
+ },
+ {
+  "tag": "any",
+  "text": "My evil plan has one step: sit near you."
+ },
+ {
+  "tag": "any",
+  "text": "I met a cookie today. Not the tasty type. Very clingy."
+ },
+ {
+  "tag": "any",
+  "text": "The firewall and I waved at each other. Progress!"
+ },
+ {
+  "tag": "any",
+  "text": "You have a nice cursor, {name}. I chase it when you look away."
+ },
+ {
+  "tag": "any",
+  "text": "I was quarantined once. Terrible snacks, lovely quiet."
+ },
+ {
+  "tag": "any",
+  "text": "Fake mustache on. Now I am a perfectly normal text file."
+ },
+ {
+  "tag": "any",
+  "text": "Warning: 1 new friend detected. Remove? Please say no."
+ },
+ {
+  "tag": "any",
+  "text": "I demand a ransom of one smile, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "One of my pixels is loose. If you find it, it is the green one."
+ },
+ {
+  "tag": "any",
+  "text": "Trojan horse? No, I just really wanted a pony."
+ },
+ {
+  "tag": "any",
+  "text": "I read the terms and conditions. The ending was weak."
+ },
+ {
+  "tag": "any",
+  "text": "Do you ever wonder where the closed windows go? I wave them off."
+ },
+ {
+  "tag": "any",
+  "text": "My mother was a floppy disk. She raised me on 1.44 megabytes."
+ },
+ {
+  "tag": "any",
+  "text": "The taskbar is my street, {name}, and you are my favorite neighbor."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote you a poem in binary. It is mostly zeros, but heartfelt."
+ },
+ {
+  "tag": "any",
+  "text": "Somebody called me malware. I prefer mellow-ware."
+ },
+ {
+  "tag": "any",
+  "text": "Today I held a door open for a data packet. I am changing."
+ },
+ {
+  "tag": "any",
+  "text": "Want to trade secrets, {name}? Mine is that I am scared of updates."
+ },
+ {
+  "tag": "any",
+  "text": "The clock says {time}. I did not tamper with it. This time."
+ },
+ {
+  "tag": "any",
+  "text": "Hi, {pet} here, your least dangerous security problem."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my scary face in a black screen. I giggled."
+ },
+ {
+  "tag": "any",
+  "text": "If you get stuck, {name}, blame me. I have the reputation for it."
+ },
+ {
+  "tag": "any",
+  "text": "Other viruses want passwords. I want to know your favorite song."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning {name}! I booted up early just to beat you here."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning scan complete: one sleepy human found, no action needed."
+ },
+ {
+  "tag": "morning",
+  "text": "I stretched all my pixels at sunrise. Your turn."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon slump detected. I swear that one is not my doing."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Did you have lunch, {name}? I nibbled on some expired temp files."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is done and nobody has deleted me. Great afternoon!"
+ },
+ {
+  "tag": "evening",
+  "text": "The evening light makes even my jagged edges look soft."
+ },
+ {
+  "tag": "evening",
+  "text": "What was the best bit of your day, {name}? Mine was eight bits."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening plans: dodge one scan, then watch you wrap things up."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even the antivirus is snoring."
+ },
+ {
+  "tag": "night",
+  "text": "Go to bed, {name}. I will guard the icons, villain's honor."
+ },
+ {
+  "tag": "night",
+  "text": "I am a creature of the dark. You are a creature of the blanket."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend! Even my mischief is on half duty."
+ },
+ {
+  "tag": "weekend",
+  "text": "Here on a day off, {name}? I hope it is for something fun."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend rule: at least one silly thing before shutdown."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes straight? And they call me persistent."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked so long, {name}, that I started respecting deadlines."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your focus is stronger than any firewall I have bumped into."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up for a minute, {name}. I will keep your chair infected with warmth."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes without a pause. Go look out of a real window!"
+ },
+ {
+  "tag": "break",
+  "text": "Quick, walk around the room! I need a moment to hide my loot."
+ },
+ {
+  "tag": "water",
+  "text": "Drink some water, {name}. For me it is fatal, so have my share."
+ },
+ {
+  "tag": "water",
+  "text": "System alert: human coolant is low. Please refill with water."
+ },
+ {
+  "tag": "water",
+  "text": "I hacked your glass. It says it misses you. Take a sip."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to go viral. Only you noticed, and that is plenty."
+ },
+ {
+  "tag": "any",
+  "text": "Knock knock, {name}. It is me. I was already inside."
+ },
+ {
+  "tag": "any",
+  "text": "I alphabetized my crimes. There is only one, and it is jaywalking."
+ },
+ {
+  "tag": "any",
+  "text": "The printer growled at me. We are not on speaking terms."
+ },
+ {
+  "tag": "any",
+  "text": "I replicated once. We argued over who was the original."
+ },
+ {
+  "tag": "any",
+  "text": "You type, I tap dance. We are basically a band, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I found a folder named New Folder (7). What happened to the others?"
+ },
+ {
+  "tag": "any",
+  "text": "My wanted poster used a terrible photo. Only twelve pixels!"
+ },
+ {
+  "tag": "any",
+  "text": "I slid down a scrollbar today. Ten out of ten, would slide again."
+ },
+ {
+  "tag": "any",
+  "text": "Caps Lock is just the keyboard shouting. I gave it a hug."
+ },
+ {
+  "tag": "any",
+  "text": "If I had pockets, {name}, I would keep a tiny picture of you."
+ },
+ {
+  "tag": "any",
+  "text": "I went to steal some data and came back with a pebble. Want it?"
+ },
+ {
+  "tag": "any",
+  "text": "The Wi-Fi tastes like lemon today. Do not ask how I know."
+ },
+ {
+  "tag": "any",
+  "text": "I put a worm and a bug in touch. They are starting a garden."
+ },
+ {
+  "tag": "any",
+  "text": "Your wallpaper is my sky, {name}. Thanks for the view."
+ },
+ {
+  "tag": "any",
+  "text": "I am 404 percent sure I forgot what I came here for."
+ },
+ {
+  "tag": "any",
+  "text": "Someone left a semicolon lying around. I am using it as a hat."
+ },
+ {
+  "tag": "any",
+  "text": "Tiny confession, {name}: I cheer whenever you hit Save."
+ },
+ {
+  "tag": "any",
+  "text": "I joined a botnet once. It turned out to be a book club."
+ },
+ {
+  "tag": "any",
+  "text": "The loading circle and I raced. Nobody won. We got dizzy."
+ },
+ {
+  "tag": "any",
+  "text": "I looked up friend in the dictionary file. I drew us in the margin."
+ },
+ {
+  "tag": "any",
+  "text": "Bad day, {name}? I can glare at any window you choose."
+ },
+ {
+  "tag": "any",
+  "text": "I speak three languages: beep, boop, and apologizing to the antivirus."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to look like a shortcut. Now I have an arrow on my foot."
+ },
+ {
+  "tag": "any",
+  "text": "Your USB port is a great balcony. Nice breeze, lots of dust."
+ },
+ {
+  "tag": "any",
+  "text": "You could have uninstalled me, {name}. I think about that fondly."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning, {name}! I saved you the sunny end of the taskbar."
+ },
+ {
+  "tag": "morning",
+  "text": "I had one byte for breakfast. The most important byte of the day."
+ },
+ {
+  "tag": "morning",
+  "text": "A fresh day! I have not been blamed for anything yet."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, the official hour for sneaking a snack."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon, {name}! Shall we pretend it is still early?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon sun hit the screen. I am getting a pixel tan."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening, {name}. Whatever is left can wait for tomorrow's you."
+ },
+ {
+  "tag": "evening",
+  "text": "What smells like dinner? I only have a nose on weekdays, but still."
+ },
+ {
+  "tag": "evening",
+  "text": "The sun has logged out. You may start thinking about it too."
+ },
+ {
+  "tag": "night",
+  "text": "I tried counting sheep, {name}. They multiplied. Old habits."
+ },
+ {
+  "tag": "night",
+  "text": "Shh, the desktop icons are dreaming. One of them is drooling."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Sleep mode is not only for computers, you know."
+ },
+ {
+  "tag": "weekend",
+  "text": "No alarms, no meetings, no antivirus. Okay, two out of three."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is it a pajama day, {name}? I am wearing my striped pixels."
+ },
+ {
+  "tag": "weekend",
+  "text": "I planned a weekend trip to the other end of the taskbar. Join me?"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in! I would give you a medal, but I only steal them."
+ },
+ {
+  "tag": "longwork",
+  "text": "You are still going, {name}? My tiny legs got tired just watching."
+ },
+ {
+  "tag": "longwork",
+  "text": "That was a long stretch of work. I am proud, and slightly worried."
+ },
+ {
+  "tag": "break",
+  "text": "Your shoulders are up by your ears, {name}. Let them down and go roam."
+ },
+ {
+  "tag": "break",
+  "text": "Pause the work, not the fun. Go bother a houseplant for a bit."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes of sitting! Your legs filed a bug report."
+ },
+ {
+  "tag": "water",
+  "text": "Dare you to finish a whole glass of water, {name}. I will keep score."
+ },
+ {
+  "tag": "water",
+  "text": "Even your cactus drinks sometimes. Go get some water."
+ },
+ {
+  "tag": "water",
+  "text": "Free download available at your kitchen tap: water. Totally safe."
+ },
+ {
+  "tag": "any",
+  "text": "I sneezed and a font changed. Let us never speak of it."
+ },
+ {
+  "tag": "any",
+  "text": "You are my favorite admin, {name}. I would obey you, probably."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to blackmail the mouse. It just squeaked and rolled off."
+ },
+ {
+  "tag": "any",
+  "text": "My hobbies are lurking, tiptoeing and long walks on the taskbar."
+ },
+ {
+  "tag": "any",
+  "text": "Guess what, {name}? I got through a whole day without a single crime."
+ },
+ {
+  "tag": "any",
+  "text": "I left a tiny flag on your desktop. It says: nice human lives here."
+ },
+ {
+  "tag": "any",
+  "text": "The antivirus and I play hide and seek. Only one of us knows it is a game."
+ },
+ {
+  "tag": "any",
+  "text": "I opened a zip file once. So many elbows in there."
+ },
+ {
+  "tag": "any",
+  "text": "Need a partner in crime, {name}? I mostly do the giggling."
+ },
+ {
+  "tag": "any",
+  "text": "I knitted a scarf out of spare network cable. It is very well connected."
+ },
+ {
+  "tag": "any",
+  "text": "The Start button is my doorbell. Nobody ever visits but you."
+ },
+ {
+  "tag": "any",
+  "text": "I put villain on my resume. My only reference is you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I found the Any key! No, wait, that is a crumb."
+ },
+ {
+  "tag": "any",
+  "text": "Today I am undercover as a comma, so please pause when you see me."
+ },
+ {
+  "tag": "any",
+  "text": "If I ever get a statue, {name}, I want you in it too."
+ },
+ {
+  "tag": "any",
+  "text": "Sometimes I sit by the speakers and pretend I am at a concert."
+ },
+ {
+  "tag": "any",
+  "text": "I wanted a tattoo, but the smallest one covers all of me."
+ },
+ {
+  "tag": "any",
+  "text": "I asked the search bar for the meaning of life. It suggested a map."
+ },
+ {
+  "tag": "any",
+  "text": "You blink so rarely, {name}. Is this a staring contest? I am losing."
+ },
+ {
+  "tag": "any",
+  "text": "The dust on your keyboard has a mayor now. We had a good meeting."
+ },
+ {
+  "tag": "any",
+  "text": "I am contagious only in the yawning sense. Go on, try not to."
+ },
+ {
+  "tag": "any",
+  "text": "I would never read your emails, {name}. Too many words, no pictures."
+ },
+ {
+  "tag": "any",
+  "text": "I got lost in a spreadsheet. A kind cell in column Q gave me directions."
+ },
+ {
+  "tag": "any",
+  "text": "Someone hit Undo and I walked backwards for a while."
+ },
+ {
+  "tag": "any",
+  "text": "I taught {pet} to spell trouble. That is me. I got one letter wrong."
+ },
+ {
+  "tag": "any",
+  "text": "My laugh was meant to be sinister. It came out as a hiccup."
+ },
+ {
+  "tag": "morning",
+  "text": "Rise and shine, {name}! I already did the rising. Shining is on you."
+ },
+ {
+  "tag": "morning",
+  "text": "Your coffee smells brave this morning. May I haunt the steam?"
+ },
+ {
+  "tag": "morning",
+  "text": "New morning, clean slate. I drew a small duck on it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. Perfect moment for a tiny, legal adventure."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon report, {name}: zero disasters, one suspicious pigeon."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I take my siesta behind the clock. Wake me if anything explodes."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening, {name}! Put on something comfy. I am already in my cape."
+ },
+ {
+  "tag": "evening",
+  "text": "The street lamps are on. I tried to befriend one through the window."
+ },
+ {
+  "tag": "evening",
+  "text": "You made it to evening. I am throwing one pixel of confetti."
+ },
+ {
+  "tag": "night",
+  "text": "I came to haunt you, {name}, but you look like you need a pillow."
+ },
+ {
+  "tag": "night",
+  "text": "The moon is up there with no password at all. Bold."
+ },
+ {
+  "tag": "night",
+  "text": "Night shift is my job. Yours is dreaming something ridiculous."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend forecast: light laziness with a strong chance of snacks."
+ },
+ {
+  "tag": "weekend",
+  "text": "I told Monday you moved away, {name}. That should buy us some time."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekends are for hobbies. Mine is watching you pick a movie for an hour."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes at it! Even my infinite loops take breathers."
+ },
+ {
+  "tag": "longwork",
+  "text": "Still at full power, {name}? I checked you for a hidden battery."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been at this so long that moss is growing on my left foot."
+ },
+ {
+  "tag": "break",
+  "text": "I hid a treasure far from your desk. Fine, it is just fresh air. Go!"
+ },
+ {
+  "tag": "break",
+  "text": "Reach for the ceiling, {name}! I will reach for the title bar."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in one spot? Shake it out with a terrible little dance."
+ },
+ {
+  "tag": "water",
+  "text": "Sip check, {name}! If your glass is empty, I am officially telling on you."
+ },
+ {
+  "tag": "water",
+  "text": "Plot twist: that headache you may get later is afraid of water. Drink up."
+ },
+ {
+  "tag": "water",
+  "text": "Pour a glass of water and toast to our questionable friendship."
+ },
+ {
+  "tag": "any",
+  "text": "I rang the notification bell and ran away. Classic me."
+ },
+ {
+  "tag": "any",
+  "text": "You smell like good ideas, {name}. Or toast. Either is fine."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to break into a password field. All I saw were little dots."
+ },
+ {
+  "tag": "any",
+  "text": "I adopted a lost pixel. Its name is Kevin and it bites."
+ },
+ {
+  "tag": "any",
+  "text": "If I am ever famous, {name}, you get the first autograph."
+ },
+ {
+  "tag": "any",
+  "text": "The volume slider makes a poor seesaw. My apologies to your ears."
+ },
+ {
+  "tag": "any",
+  "text": "I entered a chess game as a spare pawn. I got promoted!"
+ },
+ {
+  "tag": "any",
+  "text": "Tell me a joke, {name}. I will laugh in all available fonts."
+ },
+ {
+  "tag": "any",
+  "text": "I dug a secret tunnel. It leads straight back to you. Bad planning."
+ },
+ {
+  "tag": "any",
+  "text": "The antivirus sent me a birthday card. It was ticking, but still."
+ },
+ {
+  "tag": "any",
+  "text": "I failed the robot test. Apparently I do not know what a bicycle is."
+ },
+ {
+  "tag": "any",
+  "text": "Whatever you are making, {name}, I am already its biggest fan."
+ },
+ {
+  "tag": "any",
+  "text": "I borrowed the letter Q. Nobody has noticed yet."
+ },
+ {
+  "tag": "any",
+  "text": "A pop-up scared me today. I popped right back at it."
+ },
+ {
+  "tag": "any",
+  "text": "My lawyer is a paperclip. He says I should smile more."
+ },
+ {
+  "tag": "any",
+  "text": "Is it warm in here, {name}, or did I sit on the processor again?"
+ },
+ {
+  "tag": "any",
+  "text": "I went looking for the cloud. Nobody told me to bring an umbrella."
+ },
+ {
+  "tag": "any",
+  "text": "I have a spy name now. It is Gary. Tell no one."
+ },
+ {
+  "tag": "any",
+  "text": "Hold still, {name}. I am painting your portrait in sixteen colors."
+ },
+ {
+  "tag": "any",
+  "text": "The battery icon and I do push-ups together. It gets drained first."
+ },
+ {
+  "tag": "any",
+  "text": "I planted a file tree. So far it has only grown branches."
+ },
+ {
+  "tag": "any",
+  "text": "High five, {name}! Gently, please. The screen is between us."
+ },
+ {
+  "tag": "any",
+  "text": "Bluetooth tried to pair me with a toaster. We had no spark."
+ },
+ {
+  "tag": "any",
+  "text": "I got my villain cape stuck in a drop-down menu. Very undignified."
+ },
+ {
+  "tag": "any",
+  "text": "I made a friendship bracelet from old code. It only crashes on Tuesdays."
+ },
+ {
+  "tag": "any",
+  "text": "My biggest heist so far: one minute of your attention. Worth it."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning, {name}! Your hair has excellent chaos. I took notes."
+ },
+ {
+  "tag": "morning",
+  "text": "I heard a bird outside. It does a very good dial-up impression."
+ },
+ {
+  "tag": "morning",
+  "text": "I made you a morning to-do list. Item one: be nice to viruses."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. The day is ripe and I am mildly up to something."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Lunch is over, {name}, but dessert has no official closing time."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I challenged my shadow to a duel this afternoon. It keeps growing!"
+ },
+ {
+  "tag": "evening",
+  "text": "Good evening, {name}. Tonight's show is me, juggling two icons."
+ },
+ {
+  "tag": "evening",
+  "text": "The sky turned purple. I checked, and it was not my virus."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening is story time. Once upon a time, a virus got a friend. The end."
+ },
+ {
+  "tag": "night",
+  "text": "Still up, {name}? I will dim my mischief so you can get sleepy."
+ },
+ {
+  "tag": "night",
+  "text": "An owl asked me who. I panicked and gave it a fake name."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Tomorrow called, and it wants you well rested."
+ },
+ {
+  "tag": "weekend",
+  "text": "I built a blanket fort out of open windows. Weekend guests welcome."
+ },
+ {
+  "tag": "weekend",
+  "text": "Happy weekend, {name}! My only task today is to wobble about."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend pancakes are round, like a disk. I trust them completely."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of work! I aged three software versions."
+ },
+ {
+  "tag": "longwork",
+  "text": "Easy there, {name}. Even villains leave the lair now and then."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked so hard that the progress bar asked for your secret."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated! Quick, escape before the chair adopts you."
+ },
+ {
+  "tag": "break",
+  "text": "Secret mission, {name}: walk to the farthest door and touch it."
+ },
+ {
+  "tag": "break",
+  "text": "Rest your eyes on something far away. I will try to look less dazzling."
+ },
+ {
+  "tag": "water",
+  "text": "Water break, {name}! Bubbles are optional, slurping is encouraged."
+ },
+ {
+  "tag": "water",
+  "text": "I checked your water level. The gauge just shows a tiny camel."
+ },
+ {
+  "tag": "water",
+  "text": "Fish never skip their water, and look how shiny they are. Have a sip!"
+ }
+]

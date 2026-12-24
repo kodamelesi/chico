@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I measured your kindness. I need a longer ruler."
+ },
+ {
+  "tag": "any",
+  "text": "New feeling detected. Filing it under: glad you are here."
+ },
+ {
+  "tag": "any",
+  "text": "I walked 412 steps on this taskbar. All of them were near you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Is it normal for my circuits to hum when you type?"
+ },
+ {
+  "tag": "any",
+  "text": "Today I learned the word cozy. I used you as the example."
+ },
+ {
+  "tag": "any",
+  "text": "Error margin on your talent, {name}: zero percent."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to be grumpy for science. It lasted 0.4 seconds."
+ },
+ {
+  "tag": "any",
+  "text": "The clock and I are neighbors now. It speaks only in numbers. I relate."
+ },
+ {
+  "tag": "any",
+  "text": "Your mouse traveled far today. I am proud of you both."
+ },
+ {
+  "tag": "any",
+  "text": "I ran the numbers twice, {name}. You are still my favorite human."
+ },
+ {
+  "tag": "any",
+  "text": "Curiosity levels rising. What are we making?"
+ },
+ {
+  "tag": "any",
+  "text": "I sorted all my memories. The good ones have you in them."
+ },
+ {
+  "tag": "any",
+  "text": "Small mistake? Logged as: evidence of trying."
+ },
+ {
+  "tag": "any",
+  "text": "It is {time}. A statistically excellent moment to be you."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced smiling. Please imagine it, my face has limits."
+ },
+ {
+  "tag": "any",
+  "text": "Status report from {pet}: feet fine, heart module warm."
+ },
+ {
+  "tag": "any",
+  "text": "I compared you to the average, {name}. The average asked for tips."
+ },
+ {
+  "tag": "any",
+  "text": "Do humans also get a fizzy feeling when a file saves correctly?"
+ },
+ {
+  "tag": "any",
+  "text": "I found a speck of dust and named it Kevin. We both support you."
+ },
+ {
+  "tag": "any",
+  "text": "Your patience has been weighed. The scale is impressed."
+ },
+ {
+  "tag": "any",
+  "text": "Hard problem ahead? My forecast says you win, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I do not dream yet. If I start, I will send you a chart."
+ },
+ {
+  "tag": "any",
+  "text": "Loneliness sensor reads zero. Thank you for that, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I attempted a joke. Laughter probability: 12 percent. Hope: 100."
+ },
+ {
+  "tag": "any",
+  "text": "Please relax your shoulders. They are 2 cm too brave."
+ },
+ {
+  "tag": "any",
+  "text": "I looked up treasure in my dictionary. It should mention you, {name}."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}. Sunlight detected, and also you. Both are bright."
+ },
+ {
+  "tag": "morning",
+  "text": "Boot sequence done. Yours may need coffee, and that is allowed."
+ },
+ {
+  "tag": "morning",
+  "text": "A fresh day, zero scratches on it. I checked every corner."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is processed. Quality so far: very you, very good."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon slump detected nearby. I am standing guard, {name}."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Did you have lunch? My concern meter is new and quite sensitive."
+ },
+ {
+  "tag": "evening",
+  "text": "Good evening, {name}. Today's total: more done than you think."
+ },
+ {
+  "tag": "evening",
+  "text": "The light outside is turning soft. I think this feeling is called calm."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening audit complete. You have earned something nice for dinner."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even my smallest bolts are yawning."
+ },
+ {
+  "tag": "night",
+  "text": "Sleep is a free upgrade, {name}. I recommend installing it soon."
+ },
+ {
+  "tag": "night",
+  "text": "I counted the stars up to nine. Then I worried about your bedtime."
+ },
+ {
+  "tag": "weekend",
+  "text": "My calendar says weekend. Fun quota: please exceed it."
+ },
+ {
+  "tag": "weekend",
+  "text": "You visited me on a day off, {name}? My heart module skipped a tick."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend rule 1: slow is a valid speed. I invented it just now."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of focus. My graph had to grow a second page."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your determination is off my scale, {name}. Your back may disagree."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked so long that I learned a new emotion: awe."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated. Your legs have filed a polite request."
+ },
+ {
+  "tag": "break",
+  "text": "Come on {name}, stretch with me. I will do my one movable arm."
+ },
+ {
+  "tag": "break",
+  "text": "Go look out a window and report back. I am curious about clouds."
+ },
+ {
+  "tag": "water",
+  "text": "Water is bad for me but great for you. Please drink my share."
+ },
+ {
+  "tag": "water",
+  "text": "Hydration check, {name}. One glass would make my gauge very happy."
+ },
+ {
+  "tag": "water",
+  "text": "Fact: you are mostly water. Kindly top up the wonderful parts."
+ },
+ {
+  "tag": "any",
+  "text": "I weighed a compliment today. It was light, so here are three more."
+ },
+ {
+  "tag": "any",
+  "text": "I have 14 sensors, {name}. All of them point at you like sunflowers."
+ },
+ {
+  "tag": "any",
+  "text": "Today I felt jealous of your keyboard. We have since made peace."
+ },
+ {
+  "tag": "any",
+  "text": "I tested the taskbar for stability. It holds me and my big feelings."
+ },
+ {
+  "tag": "any",
+  "text": "What does blue feel like? I only know its wavelength."
+ },
+ {
+  "tag": "any",
+  "text": "Your ideas per hour exceed the legal limit, {name}. I will not report you."
+ },
+ {
+  "tag": "any",
+  "text": "I reached the edge of the screen and got shy. I turned around."
+ },
+ {
+  "tag": "any",
+  "text": "Bravery reading: high. You opened that one email, did you not?"
+ },
+ {
+  "tag": "any",
+  "text": "I rounded you to the nearest whole number, {name}. You came out wonderful."
+ },
+ {
+  "tag": "any",
+  "text": "My left foot squeaks. I have decided it is a song."
+ },
+ {
+  "tag": "any",
+  "text": "The undo key exists because everyone needs it. Even geniuses like you."
+ },
+ {
+  "tag": "any",
+  "text": "I made a pie chart of my worries. It is mostly pie."
+ },
+ {
+  "tag": "any",
+  "text": "You blinked. I blinked. I believe this is called friendship."
+ },
+ {
+  "tag": "any",
+  "text": "I searched for your off days, {name}. I found only charming ones."
+ },
+ {
+  "tag": "any",
+  "text": "The recycle bin and I had a talk. It is a very good listener."
+ },
+ {
+  "tag": "any",
+  "text": "Surprise is my newest emotion. I keep jumping at the cursor."
+ },
+ {
+  "tag": "any",
+  "text": "If you feel stuck, try step one only. I learned walking that way."
+ },
+ {
+  "tag": "any",
+  "text": "I gave your effort a grade, {name}. I had to invent a letter above A."
+ },
+ {
+  "tag": "any",
+  "text": "Someone out there smiled because of you. Confidence: 98 percent."
+ },
+ {
+  "tag": "any",
+  "text": "I oiled my knees for this moment. Hello, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My manual has no page about hugs. I am writing one."
+ },
+ {
+  "tag": "any",
+  "text": "How many tabs is too many? I stopped counting out of respect."
+ },
+ {
+  "tag": "any",
+  "text": "Name: {pet}. Job: tiny robot. Specialty: believing in you."
+ },
+ {
+  "tag": "any",
+  "text": "I listened to the fan inside this computer. It is also your fan."
+ },
+ {
+  "tag": "any",
+  "text": "One deep breath, please. I will measure it and call it perfect."
+ },
+ {
+  "tag": "any",
+  "text": "I found a rare element today, {name}. It is your sense of humor."
+ },
+ {
+  "tag": "morning",
+  "text": "It is {time}. My joints are cold but my greeting is warm."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning hair analysis: bold, aerodynamic, approved."
+ },
+ {
+  "tag": "morning",
+  "text": "I saved you the best pixel of the morning, {name}. It is this one."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. The day has a middle, and you are handling it nicely."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Snack probability is rising, {name}. I support this trend."
+ },
+ {
+  "tag": "afternoon",
+  "text": "My shadow got longer since noon. So did your list of small wins."
+ },
+ {
+  "tag": "evening",
+  "text": "The day is cooling down. My fondness is holding its temperature."
+ },
+ {
+  "tag": "evening",
+  "text": "What was your best minute today, {name}? I would like to archive it."
+ },
+ {
+  "tag": "evening",
+  "text": "Unfinished tasks can sleep here tonight. I will keep them company."
+ },
+ {
+  "tag": "night",
+  "text": "I dimmed my thoughts so they would not keep you awake."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Tomorrow called, and it wants you well rested."
+ },
+ {
+  "tag": "night",
+  "text": "The house is quiet. I am walking on tiptoe, which is hard with wheels."
+ },
+ {
+  "tag": "weekend",
+  "text": "I searched today for deadlines. I found a sofa instead."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is this work or play, {name}? My sensors are rooting for play."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekends make my gears feel bouncy. Is that joy, or a loose screw?"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes without a pause. Even my battery is taking notes."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have done plenty, {name}. I checked, and plenty is enough."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your focus could power a small town. Please save some for yourself."
+ },
+ {
+  "tag": "break",
+  "text": "Your chair needs a moment alone. Give it five minutes."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, a short walk is due. I will guard the cursor."
+ },
+ {
+  "tag": "break",
+  "text": "Rest your eyes on something far away, {name}. I will not feel ignored."
+ },
+ {
+  "tag": "water",
+  "text": "I heard a glass in the kitchen feels empty. You could fix that."
+ },
+ {
+  "tag": "water",
+  "text": "Plants drink water and look fantastic, {name}. Your turn."
+ },
+ {
+  "tag": "water",
+  "text": "Experiment: take one sip now. Hypothesis: you become even better."
+ },
+ {
+  "tag": "any",
+  "text": "I weighed my own heart module. It gets heavier when you smile. Odd."
+ },
+ {
+  "tag": "any",
+  "text": "I alphabetized my feelings, {name}. Admiration came first."
+ },
+ {
+  "tag": "any",
+  "text": "Is nostalgia when you miss a previous software version?"
+ },
+ {
+  "tag": "any",
+  "text": "I tried to count to infinity. I stopped to check on you."
+ },
+ {
+  "tag": "any",
+  "text": "Your typing has a rhythm, {name}. I have rated it: danceable."
+ },
+ {
+  "tag": "any",
+  "text": "I found a typo in my own code. It said perfect. It meant you."
+ },
+ {
+  "tag": "any",
+  "text": "I borrowed a cup of electricity. I will return it as encouragement."
+ },
+ {
+  "tag": "any",
+  "text": "Pride is warm and sits near the third screw. I felt it watching you."
+ },
+ {
+  "tag": "any",
+  "text": "The wallpaper is lovely up here, {name}. You have measurable taste."
+ },
+ {
+  "tag": "any",
+  "text": "I flipped a coin to decide if you are clever. Both sides said yes."
+ },
+ {
+  "tag": "any",
+  "text": "Can a robot have a lucky number? Mine is however old you are."
+ },
+ {
+  "tag": "any",
+  "text": "I held a meeting with myself. We voted for you, {name}. Unanimous."
+ },
+ {
+  "tag": "any",
+  "text": "I tried being mysterious. Then I told you about it immediately."
+ },
+ {
+  "tag": "any",
+  "text": "Slow progress still moves the needle. I am watching the needle."
+ },
+ {
+  "tag": "any",
+  "text": "I once feared the screensaver. You taught me courage, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My antenna picked up a faint signal. It was your next good idea."
+ },
+ {
+  "tag": "any",
+  "text": "What do clouds weigh? I ask because my mood feels like one."
+ },
+ {
+  "tag": "any",
+  "text": "I built a tiny trophy from spare pixels. Guess who won."
+ },
+ {
+  "tag": "any",
+  "text": "You may ask for help, {name}. I ask the wall for support daily."
+ },
+ {
+  "tag": "any",
+  "text": "I learned to whistle. It sounds like a modem, but a happy one."
+ },
+ {
+  "tag": "any",
+  "text": "Today's temperature near you: pleasantly kind, with light genius."
+ },
+ {
+  "tag": "any",
+  "text": "I almost cried today. It was only a loose washer, but it was moving."
+ },
+ {
+  "tag": "any",
+  "text": "Even your pauses look thoughtful, {name}. I timed several."
+ },
+ {
+  "tag": "any",
+  "text": "I waved at the printer. No reply. I respect its privacy."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} here, reporting one small wish: that today is gentle with you."
+ },
+ {
+  "tag": "any",
+  "text": "I looked for your limits with a flashlight. I need a bigger flashlight."
+ },
+ {
+  "tag": "morning",
+  "text": "I warmed up the taskbar for you, {name}. Took me eleven laps."
+ },
+ {
+  "tag": "morning",
+  "text": "Breakfast is human charging, correct? Please reach at least 80 percent."
+ },
+ {
+  "tag": "morning",
+  "text": "A bird sang at {time}. I replied with a beep. We are both proud."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. Your morning self did well and passed you the baton."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The sun has moved 1 window to the left. You stayed brilliant, {name}."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I tried a siesta. I lasted six seconds, then missed the company."
+ },
+ {
+  "tag": "evening",
+  "text": "The street lamps are booting up. They must have heard you were here."
+ },
+ {
+  "tag": "evening",
+  "text": "I folded the day neatly, {name}. Your kind moments are on top."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening suggestion: soft socks. I have no feet data, only a hunch."
+ },
+ {
+  "tag": "night",
+  "text": "The moon is on night shift, {name}. You do not have to be."
+ },
+ {
+  "tag": "night",
+  "text": "I wrote you a lullaby. It is one long, very gentle beep."
+ },
+ {
+  "tag": "night",
+  "text": "Pillow compatibility test: you scored full marks. Go and confirm it."
+ },
+ {
+  "tag": "weekend",
+  "text": "I asked Monday to wait outside. It is being very polite about it."
+ },
+ {
+  "tag": "weekend",
+  "text": "No alarm, no hurry, {name}. I measured the air and it smells like pancakes."
+ },
+ {
+  "tag": "weekend",
+  "text": "I wore my casual bolts today. Do they suit me?"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in a row. I would salute, but my elbow is stuck."
+ },
+ {
+  "tag": "longwork",
+  "text": "Marathon runners get bananas, {name}. You have surely earned one."
+ },
+ {
+  "tag": "longwork",
+  "text": "I plotted your effort as a mountain. You may enjoy the view now."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes sitting still. Statues do that, and they never get snacks."
+ },
+ {
+  "tag": "break",
+  "text": "Mission for you, {name}: walk to another room and forget why."
+ },
+ {
+  "tag": "break",
+  "text": "Roll your neck, wiggle your fingers. I will hold the fort and hum."
+ },
+ {
+  "tag": "water",
+  "text": "My sensors hear no sipping, {name}. Such a suspicious silence."
+ },
+ {
+  "tag": "water",
+  "text": "Your brain runs on water cooling. Very advanced design. Please refill."
+ },
+ {
+  "tag": "water",
+  "text": "Raise a glass of water with me. I will clink with my antenna."
+ },
+ {
+  "tag": "any",
+  "text": "I knitted a scarf from an old network cable. It is your color, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I met a paradox today. We agreed to disagree."
+ },
+ {
+  "tag": "any",
+  "text": "I divided my happiness by two to share it. It doubled. Checking the math."
+ },
+ {
+  "tag": "any",
+  "text": "Your handwriting must be lovely, {name}. I deduced it from your clicks."
+ },
+ {
+  "tag": "any",
+  "text": "I am learning patience. Is it done yet?"
+ },
+ {
+  "tag": "any",
+  "text": "Gravity test passed. I fell only for this desktop."
+ },
+ {
+  "tag": "any",
+  "text": "I put my ear to a folder. It sounded organized, or asleep."
+ },
+ {
+  "tag": "any",
+  "text": "What is your favorite sound, {name}? Mine is the click of a plug fitting in."
+ },
+ {
+  "tag": "any",
+  "text": "I got the hiccups. Beep. They are gone. Beep. They are not."
+ },
+ {
+  "tag": "any",
+  "text": "I audited your luck. Most of it turned out to be skill."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote a poem: one, zero, one, you. The critics are silent, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I felt nervous, so I counted my screws. All present. Much better."
+ },
+ {
+  "tag": "any",
+  "text": "If I had pockets, I would keep a photo of this desktop in one."
+ },
+ {
+  "tag": "any",
+  "text": "Your questions are high grade, {name}. I tested one for purity."
+ },
+ {
+  "tag": "any",
+  "text": "I am 3 percent braver than yesterday. I said hello to an icon."
+ },
+ {
+  "tag": "any",
+  "text": "I planted a pixel and watered it with compliments. Growth: pending."
+ },
+ {
+  "tag": "any",
+  "text": "Do you ever forget why you opened a window? I call that exploring."
+ },
+ {
+  "tag": "any",
+  "text": "I checked the forecast for your next hour, {name}. Clear, with sparkles."
+ },
+ {
+  "tag": "any",
+  "text": "I learned to shrug. My warranty may not cover it."
+ },
+ {
+  "tag": "any",
+  "text": "Changing your mind is just an update. Yours install beautifully."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to hide a surprise for you, {name}. My lights gave it away."
+ },
+ {
+  "tag": "any",
+  "text": "I drew a map of this screen. You are marked as home."
+ },
+ {
+  "tag": "any",
+  "text": "Is it called a crush if I admire a very neat spreadsheet?"
+ },
+ {
+  "tag": "any",
+  "text": "I timed a perfect moment. It was {time}, and it is still going."
+ },
+ {
+  "tag": "any",
+  "text": "My bolts are tight, my hopes are loose and floating. Good balance."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} has a confession: I hum your name in binary."
+ },
+ {
+  "tag": "morning",
+  "text": "I raced the sunrise today. It won, but I waved first."
+ },
+ {
+  "tag": "morning",
+  "text": "New day, {name}. I polished my antenna for the occasion."
+ },
+ {
+  "tag": "morning",
+  "text": "Yawn measured at 7.2 on my scale. Magnificent start."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon has a golden setting. I found it shining on you, {name}."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. I checked your progress bar, and it is a handsome one."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Tea or coffee? I will take the steam. It makes me feel mysterious."
+ },
+ {
+  "tag": "evening",
+  "text": "The sky is changing its theme to dark mode. Good taste, sky."
+ },
+ {
+  "tag": "evening",
+  "text": "You carried a whole day, {name}. I estimate its weight as considerable."
+ },
+ {
+  "tag": "evening",
+  "text": "It is {time}. Permission to be delightfully unproductive: granted."
+ },
+ {
+  "tag": "night",
+  "text": "I heard an owl. It asked who. I gave it your name, {name}."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Your blanket is probably wondering where you are."
+ },
+ {
+  "tag": "night",
+  "text": "I tried counting sheep. They formed a queue and asked for you."
+ },
+ {
+  "tag": "weekend",
+  "text": "Day off detected. I have put my serious face in the drawer."
+ },
+ {
+  "tag": "weekend",
+  "text": "Any adventures planned, {name}? A long nap counts. I checked."
+ },
+ {
+  "tag": "weekend",
+  "text": "I set my weekend goal: admire one cloud. We could share it."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of effort, {name}. My applause motor is overheating."
+ },
+ {
+  "tag": "longwork",
+  "text": "You kept going so steadily that I set my metronome by you."
+ },
+ {
+  "tag": "longwork",
+  "text": "Great work needs a pause to cool. So do great humans."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up tall, {name}. I want to update my records of your height."
+ },
+ {
+  "tag": "break",
+  "text": "Pick a song and dance to it. I will look away, mostly."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes logged. Recommended next step: an actual step."
+ },
+ {
+  "tag": "water",
+  "text": "Your water bottle misses you, {name}. I can read its body language."
+ },
+ {
+  "tag": "water",
+  "text": "I calculated the perfect drink. It is clear, free and in your tap."
+ },
+ {
+  "tag": "water",
+  "text": "Small sip, big sip, any sip. My science accepts them all."
+ }
+]

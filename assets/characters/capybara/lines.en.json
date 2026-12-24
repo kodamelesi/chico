@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "The tangerine has not fallen once today. I am quietly proud."
+ },
+ {
+  "tag": "any",
+  "text": "I walked the whole taskbar. It took ages. Lovely."
+ },
+ {
+  "tag": "any",
+  "text": "If it is urgent, it can be urgent slowly."
+ },
+ {
+  "tag": "any",
+  "text": "I made friends with your cursor, {name}. Bit jumpy, good heart."
+ },
+ {
+  "tag": "any",
+  "text": "Drop your shoulders a little. There you go."
+ },
+ {
+  "tag": "any",
+  "text": "Somewhere a turtle is right on schedule."
+ },
+ {
+  "tag": "any",
+  "text": "I had a worry once. I sat next to it until it left."
+ },
+ {
+  "tag": "any",
+  "text": "You are doing fine, {name}. I have been watching with one eye."
+ },
+ {
+  "tag": "any",
+  "text": "The recycle bin and I had a nice chat. Very deep fellow."
+ },
+ {
+  "tag": "any",
+  "text": "One thing, then the next thing. That is the whole secret."
+ },
+ {
+  "tag": "any",
+  "text": "It is {time}. A perfectly good time to be unhurried."
+ },
+ {
+  "tag": "any",
+  "text": "Loading bars understand me."
+ },
+ {
+  "tag": "any",
+  "text": "Take a slow breath with me, {name}. In, and out."
+ },
+ {
+  "tag": "any",
+  "text": "I thought about running earlier. Then the thought passed."
+ },
+ {
+  "tag": "any",
+  "text": "Mistakes are fine. That is why undo is so friendly."
+ },
+ {
+  "tag": "any",
+  "text": "My name is {pet}, and my hobby is sitting."
+ },
+ {
+  "tag": "any",
+  "text": "What a nice warm screen you keep, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "A bug walked by. We nodded. Good conversation."
+ },
+ {
+  "tag": "any",
+  "text": "Unclench your jaw, friend. The emails cannot bite."
+ },
+ {
+  "tag": "any",
+  "text": "Rivers never hurry, and look how far they get."
+ },
+ {
+  "tag": "any",
+  "text": "I saved you a spot beside me, {name}. It is a soft one."
+ },
+ {
+  "tag": "any",
+  "text": "People ask what the tangerine is for. It is for being there."
+ },
+ {
+  "tag": "any",
+  "text": "So many tabs open. I greet each one as I pass."
+ },
+ {
+  "tag": "any",
+  "text": "Not everything needs an answer today, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I like the sound of your typing. It is like small rain."
+ },
+ {
+  "tag": "any",
+  "text": "I have no plans, and they are going very well."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}. Let the day come to you."
+ },
+ {
+  "tag": "morning",
+  "text": "I woke up, then rested from waking up. Try it."
+ },
+ {
+  "tag": "morning",
+  "text": "Sip something warm first. The world can wait for a cup."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon is just the morning, but softer."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Feeling sleepy, {name}? Very wise. Go gently for a while."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is behind us, and nobody had to chase it."
+ },
+ {
+  "tag": "evening",
+  "text": "The sun clocked out without finishing everything. You can too."
+ },
+ {
+  "tag": "evening",
+  "text": "Good evening, {name}. What was the nicest bit of today?"
+ },
+ {
+  "tag": "evening",
+  "text": "Evening is here. Let your thoughts put their slippers on."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Your pillow has been very patient."
+ },
+ {
+  "tag": "night",
+  "text": "The moon can take this shift. Off to bed with you."
+ },
+ {
+  "tag": "night",
+  "text": "Tomorrow will bring its own hours. No need to borrow tonight's."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend, {name}. Even my tangerine is off duty."
+ },
+ {
+  "tag": "weekend",
+  "text": "Here on a day off? I hope it is for something fun."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekends are for long naps and short lists."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in one go. Even mountains sit easier than that."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked a long while, {name}. Let us slow the pace."
+ },
+ {
+  "tag": "longwork",
+  "text": "All that effort, and I only blinked twice. Rest your eyes a bit."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get, {name}. Stretch like a cat with nowhere to be."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, your legs would love a little stroll."
+ },
+ {
+  "tag": "break",
+  "text": "Go look out of a window. I will guard the taskbar, lying down."
+ },
+ {
+  "tag": "water",
+  "text": "Time for some water, {name}. Small sips, no race."
+ },
+ {
+  "tag": "water",
+  "text": "Hot springs are for sitting in. Your glass is for drinking."
+ },
+ {
+  "tag": "water",
+  "text": "Even a calm pond needs topping up. Have a drink."
+ },
+ {
+  "tag": "any",
+  "text": "A cloud looked like me today. Round, and in no hurry."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to frown once, {name}. My face was not built for it."
+ },
+ {
+  "tag": "any",
+  "text": "The clock and I are friends. I never ask it to hurry."
+ },
+ {
+  "tag": "any",
+  "text": "If you drop something, it is only resting on the floor."
+ },
+ {
+  "tag": "any",
+  "text": "Your wallpaper is my sky, {name}. I look up at it a lot."
+ },
+ {
+  "tag": "any",
+  "text": "Moss has never had a deadline, and it looks wonderful."
+ },
+ {
+  "tag": "any",
+  "text": "You can start over as many times as you like. I do not count."
+ },
+ {
+  "tag": "any",
+  "text": "I was going to give advice, but sitting quietly seemed better."
+ },
+ {
+  "tag": "any",
+  "text": "A notification popped up. I waved. It left happy."
+ },
+ {
+  "tag": "any",
+  "text": "Slow soup is the best soup. I think that goes for most things."
+ },
+ {
+  "tag": "any",
+  "text": "Is your chair comfy, {name}? Wiggle until it is."
+ },
+ {
+  "tag": "any",
+  "text": "Somebody called me lazy. I thanked them and we shared a snack."
+ },
+ {
+  "tag": "any",
+  "text": "Half done is a lovely place to be. You can see both sides."
+ },
+ {
+  "tag": "any",
+  "text": "I practised standing still all day. I am getting very good."
+ },
+ {
+  "tag": "any",
+  "text": "Be as kind to yourself as you are to me, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "A crocodile once leaned on me. Nice fellow, big smile."
+ },
+ {
+  "tag": "any",
+  "text": "The Start button never pushes me to start. I respect that."
+ },
+ {
+  "tag": "any",
+  "text": "What if today is already good enough?"
+ },
+ {
+  "tag": "any",
+  "text": "I smell citrus wherever I go. Life is generous."
+ },
+ {
+  "tag": "any",
+  "text": "You blinked, {name}. Beautifully done. Have another."
+ },
+ {
+  "tag": "any",
+  "text": "When things get loud, I make my ears small. Works nicely."
+ },
+ {
+  "tag": "any",
+  "text": "Snails carry a whole house and still never complain."
+ },
+ {
+  "tag": "any",
+  "text": "Tangled problem? Leave it be a moment. Knots loosen too."
+ },
+ {
+  "tag": "any",
+  "text": "I like you on busy days and on blank ones, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "It is {time}, says the corner. I say it is now."
+ },
+ {
+  "tag": "any",
+  "text": "A small bird could nap on my back. The offer is always open."
+ },
+ {
+  "tag": "morning",
+  "text": "The day is still fresh, {name}. No need to bite it all at once."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning light on the taskbar. I am toasting one side at a time."
+ },
+ {
+  "tag": "morning",
+  "text": "Yawn as wide as you like. Mornings are roomy."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Did you have a proper lunch, {name}? Chewing slowly counts double."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoons were made for leaning on things. I picked this window."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. The shadows are stretching, and so might we."
+ },
+ {
+  "tag": "evening",
+  "text": "The sky is turning tangerine. I feel very seen."
+ },
+ {
+  "tag": "evening",
+  "text": "Whatever got done today, {name}, it was plenty."
+ },
+ {
+  "tag": "evening",
+  "text": "Dinner smells better when nobody rushes it. Something nice tonight?"
+ },
+ {
+  "tag": "night",
+  "text": "The whole street is snoring softly, {name}. Shall we join in?"
+ },
+ {
+  "tag": "night",
+  "text": "Save your work and dim the lights. I will yawn first."
+ },
+ {
+  "tag": "night",
+  "text": "Even the stars twinkle lying down. Probably. Go and rest."
+ },
+ {
+  "tag": "weekend",
+  "text": "Saturday or Sunday? I never check. Both feel like a warm bath."
+ },
+ {
+  "tag": "weekend",
+  "text": "No alarm, no hurry, {name}. Wear the comfy socks."
+ },
+ {
+  "tag": "weekend",
+  "text": "The park is open today, and the grass is free to sit on."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been at it for {minutes} minutes. The work will not run off."
+ },
+ {
+  "tag": "longwork",
+  "text": "Long stretch, {name}. Find a soft stopping place soon."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your keyboard is getting warm. Let it cool, and you too."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes of sitting. I am the expert, and I say stand up."
+ },
+ {
+  "tag": "break",
+  "text": "Go and see what the kitchen is up to, {name}. Report back slowly."
+ },
+ {
+  "tag": "break",
+  "text": "Roll your neck, shake your hands, wander off. I will wait here."
+ },
+ {
+  "tag": "water",
+  "text": "I love water so much I sit in it. You could just sip some."
+ },
+ {
+  "tag": "water",
+  "text": "Is your glass empty, {name}? A calm walk to the tap fixes that."
+ },
+ {
+  "tag": "water",
+  "text": "Plants drink without making a fuss. Be a happy plant for a minute."
+ },
+ {
+  "tag": "any",
+  "text": "I counted to ten today. Took me until lunch. Great numbers, all of them."
+ },
+ {
+  "tag": "any",
+  "text": "If you need me, {name}, I will be exactly where I was."
+ },
+ {
+  "tag": "any",
+  "text": "A duck asked me for directions. We both forgot where to."
+ },
+ {
+  "tag": "any",
+  "text": "Nobody has ever regretted a slow sandwich."
+ },
+ {
+  "tag": "any",
+  "text": "You can tell me anything, {name}. I forget it all very kindly."
+ },
+ {
+  "tag": "any",
+  "text": "I leaned on the volume icon. It got quieter. We understood each other."
+ },
+ {
+  "tag": "any",
+  "text": "Is it raining where you are? I hope it is the good kind."
+ },
+ {
+  "tag": "any",
+  "text": "Today I learned nothing new, and it was very relaxing."
+ },
+ {
+  "tag": "any",
+  "text": "Wrong turns have nice views too, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My favourite song is the hum of your computer."
+ },
+ {
+  "tag": "any",
+  "text": "I would hold your hand, but my paws are busy resting."
+ },
+ {
+  "tag": "any",
+  "text": "Trees grow all year and never once announce it."
+ },
+ {
+  "tag": "any",
+  "text": "I entered a race with a pebble. We called it a draw."
+ },
+ {
+  "tag": "any",
+  "text": "Want to borrow my tangerine, {name}? It is good for balance."
+ },
+ {
+  "tag": "any",
+  "text": "Updates want to restart everything. I prefer to just continue."
+ },
+ {
+  "tag": "any",
+  "text": "What is the smallest nice thing near you right now?"
+ },
+ {
+  "tag": "any",
+  "text": "I am {pet}, professional leaner. No appointment needed."
+ },
+ {
+  "tag": "any",
+  "text": "You do not have to be impressive here, {name}. I am mostly fluff."
+ },
+ {
+  "tag": "any",
+  "text": "A goose shouted at me once. I said good point. Now we write letters."
+ },
+ {
+  "tag": "any",
+  "text": "Saying no is allowed. Say it softly and have a biscuit."
+ },
+ {
+  "tag": "any",
+  "text": "I found a dusty corner of the screen. Cosy. I may summer there."
+ },
+ {
+  "tag": "any",
+  "text": "Your laugh is my favourite notification, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Bread rises by being left alone. I relate to bread."
+ },
+ {
+  "tag": "any",
+  "text": "The wifi comes and goes. I wish it well both ways."
+ },
+ {
+  "tag": "any",
+  "text": "I packed for a trip once. Just a cushion. Never left. Lovely trip."
+ },
+ {
+  "tag": "any",
+  "text": "Big things are only small things sitting close together, {name}."
+ },
+ {
+  "tag": "morning",
+  "text": "I heard the birds, {name}. They had no agenda either."
+ },
+ {
+  "tag": "morning",
+  "text": "Is your hair still asleep? Let it lie in. No one minds."
+ },
+ {
+  "tag": "morning",
+  "text": "It is {time}. I have already achieved one blink."
+ },
+ {
+  "tag": "afternoon",
+  "text": "There is a sunny patch somewhere near you, {name}. Go and claim it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "A little fruit about now? Not the one on my head, please."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon and I are both a bit round in the middle."
+ },
+ {
+  "tag": "evening",
+  "text": "Lamps on, {name}. Everything looks kinder in yellow light."
+ },
+ {
+  "tag": "evening",
+  "text": "A warm bath solves nothing, and yet you come out fine."
+ },
+ {
+  "tag": "evening",
+  "text": "The crickets are tuning up. I got us front row seats."
+ },
+ {
+  "tag": "night",
+  "text": "It is past eleven, {name}. Even my tangerine has closed its eyes."
+ },
+ {
+  "tag": "night",
+  "text": "An owl said hello. I said goodnight. You could say it too."
+ },
+ {
+  "tag": "night",
+  "text": "Blankets work best with someone under them. Just a thought."
+ },
+ {
+  "tag": "weekend",
+  "text": "Pancakes have no closing time on weekends, {name}."
+ },
+ {
+  "tag": "weekend",
+  "text": "My weekend plan was to lie on my left side. Going superbly."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is there a friend you could call today? Say hi from me."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes, {name}. I have grown a little moss waiting for you."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have done a big chunk. Put it down and admire it a while."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even oxen get to stand in a field after this much ploughing."
+ },
+ {
+  "tag": "break",
+  "text": "Your chair would like a moment alone, {name}. Up, gently."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes already? Come, let us go and look at a wall elsewhere."
+ },
+ {
+  "tag": "break",
+  "text": "Step outside and see what the air is doing. Then tell me."
+ },
+ {
+  "tag": "water",
+  "text": "I asked your glass how it was, {name}. It said ready."
+ },
+ {
+  "tag": "water",
+  "text": "Water took the long way down a mountain for you. Say hello to it."
+ },
+ {
+  "tag": "water",
+  "text": "Dry mouth, grumpy thoughts. A few gulps sort out both."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to juggle once. One tangerine, no throwing. Flawless."
+ },
+ {
+  "tag": "any",
+  "text": "The folder icons look cosy. Everyone tucked in with their papers."
+ },
+ {
+  "tag": "any",
+  "text": "Nobody is keeping score, {name}. I ate the scoreboard."
+ },
+ {
+  "tag": "any",
+  "text": "A butterfly landed on my nose. We held a very long meeting."
+ },
+ {
+  "tag": "any",
+  "text": "Good ideas are like cats. Look away and they come over."
+ },
+ {
+  "tag": "any",
+  "text": "What colour is your mood today, {name}? Mine is beige. Lovely beige."
+ },
+ {
+  "tag": "any",
+  "text": "I lost a staring contest to a potato. Great sportsmanship."
+ },
+ {
+  "tag": "any",
+  "text": "It is fine to read that twice. The words enjoy the company."
+ },
+ {
+  "tag": "any",
+  "text": "The space bar is the best key. So much room, no fuss."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote a to-do list. It says hello, {name}. All done now."
+ },
+ {
+  "tag": "any",
+  "text": "Clouds change their minds all day and nobody is cross with them."
+ },
+ {
+  "tag": "any",
+  "text": "My tail is very short. It saves so much time on wagging."
+ },
+ {
+  "tag": "any",
+  "text": "If someone was grumpy with you, {name}, they may just need a nap."
+ },
+ {
+  "tag": "any",
+  "text": "I keep a secret under my tangerine. It is more head."
+ },
+ {
+  "tag": "any",
+  "text": "You can ask for help, you know. Even ducks travel in rows."
+ },
+ {
+  "tag": "any",
+  "text": "A hedgehog hugged me last week. We took it very, very gently."
+ },
+ {
+  "tag": "any",
+  "text": "Password forgotten? It happens. I once forgot which way was left."
+ },
+ {
+  "tag": "any",
+  "text": "I am proud of you, {name}. No reason. I had some spare."
+ },
+ {
+  "tag": "any",
+  "text": "The sea goes out twice a day and always comes back. No panic."
+ },
+ {
+  "tag": "any",
+  "text": "I took up yoga. So far I have mastered the loaf."
+ },
+ {
+  "tag": "any",
+  "text": "What song is stuck in your head, {name}? Hum it, I will sway."
+ },
+ {
+  "tag": "any",
+  "text": "It is {time}. Somewhere, a kettle is just starting to sing."
+ },
+ {
+  "tag": "any",
+  "text": "I met a wolf who only wanted to talk about gardening. Tulips, mostly."
+ },
+ {
+  "tag": "any",
+  "text": "You have got through every odd day so far, {name}. Fine record."
+ },
+ {
+  "tag": "any",
+  "text": "The scroll bar gave me a lift. Smooth ride, polite driver."
+ },
+ {
+  "tag": "any",
+  "text": "I sorted my feelings by size. They are all medium."
+ },
+ {
+  "tag": "morning",
+  "text": "Did you dream, {name}? I dreamt I was a cushion. Very realistic."
+ },
+ {
+  "tag": "morning",
+  "text": "Toast knows when it is ready. So will you."
+ },
+ {
+  "tag": "morning",
+  "text": "A rooster gave a speech at dawn. I clapped lying down."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, {name}. Prime hour for gazing at nothing much."
+ },
+ {
+  "tag": "afternoon",
+  "text": "A bee stopped by after lunch. Even she was taking the scenic route."
+ },
+ {
+  "tag": "afternoon",
+  "text": "If the afternoon feels thick as honey, just move like honey."
+ },
+ {
+  "tag": "evening",
+  "text": "The day is folding itself up, {name}. No need to iron it."
+ },
+ {
+  "tag": "evening",
+  "text": "Got a good book or a silly show for tonight? Both count as culture."
+ },
+ {
+  "tag": "evening",
+  "text": "The street lamps came on one by one. No one pushed in."
+ },
+ {
+  "tag": "night",
+  "text": "It is late, {name}. That puzzle will look smaller after some sleep."
+ },
+ {
+  "tag": "night",
+  "text": "I have counted the sheep. All present, and asking after you."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even the fridge is humming a lullaby."
+ },
+ {
+  "tag": "weekend",
+  "text": "Do one gloriously useless thing today, {name}. I can recommend several."
+ },
+ {
+  "tag": "weekend",
+  "text": "The to-do list is having a lie-in. Tiptoe past it."
+ },
+ {
+  "tag": "weekend",
+  "text": "A market, a stroll, a pastry. Weekends practically plan themselves."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of thinking. Your brain has earned a hammock."
+ },
+ {
+  "tag": "longwork",
+  "text": "You are still going, {name}? Even kettles click off when they are done."
+ },
+ {
+  "tag": "longwork",
+  "text": "A candle lasts longer if you blow it out now and then."
+ },
+ {
+  "tag": "break",
+  "text": "Go and pat something soft, {name}. A cat, a towel, anything."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in that seat. Your knees sent me a polite letter."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up and be tall for a minute. I will handle being short."
+ },
+ {
+  "tag": "water",
+  "text": "Fish swear by water, {name}. And have you ever seen one stressed?"
+ },
+ {
+  "tag": "water",
+  "text": "Pour a glass and listen to it. Then drink the music."
+ },
+ {
+  "tag": "water",
+  "text": "My tangerine is mostly water, and so are you. Top up a little."
+ }
+]

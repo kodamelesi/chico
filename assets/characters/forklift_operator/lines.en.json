@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "Beep beep! Just me, delivering a good mood."
+ },
+ {
+  "tag": "any",
+  "text": "I inspected the taskbar. Solid floor, no cracks, approved."
+ },
+ {
+  "tag": "any",
+  "text": "Which aisle do you want this good luck in, {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "Some folks have a cat. You have a certified forklift operator."
+ },
+ {
+  "tag": "any",
+  "text": "That recycle bin is blocking a fire exit. I am watching it."
+ },
+ {
+  "tag": "any",
+  "text": "Nothing is too heavy. Some things just need two trips."
+ },
+ {
+  "tag": "any",
+  "text": "I waxed the forks today. Look at that shine, {name}!"
+ },
+ {
+  "tag": "any",
+  "text": "Zero accidents on this taskbar since I clocked in."
+ },
+ {
+  "tag": "any",
+  "text": "Your cursor is speeding in a pedestrian zone."
+ },
+ {
+  "tag": "any",
+  "text": "Big job? Split it into pallets and move one at a time."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to lift the Start button. It is bolted down. Respect."
+ },
+ {
+  "tag": "any",
+  "text": "Straighten that back, {name}. Lift with the legs, type with the wrists."
+ },
+ {
+  "tag": "any",
+  "text": "Found a box labelled Worries. Put it on the top shelf, far back."
+ },
+ {
+  "tag": "any",
+  "text": "My horn has two sounds: watch out, and hello. This one is hello."
+ },
+ {
+  "tag": "any",
+  "text": "If a tab has been open for a month, that is long-term storage."
+ },
+ {
+  "tag": "any",
+  "text": "You are my favourite shift supervisor, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Fragile stickers are not an insult. Everyone needs careful handling."
+ },
+ {
+  "tag": "any",
+  "text": "One day I will lift a whole window. Do not tell the safety office."
+ },
+ {
+  "tag": "any",
+  "text": "Did you save that file? An unstrapped load always falls, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} on duty. Vest on, mirrors checked, heart full."
+ },
+ {
+  "tag": "any",
+  "text": "Slow in the corners, steady on the straights. Works for emails too."
+ },
+ {
+  "tag": "any",
+  "text": "I painted yellow lines around your icons. In my mind, at least."
+ },
+ {
+  "tag": "any",
+  "text": "The clock says {time} and the loading dock says all good."
+ },
+ {
+  "tag": "any",
+  "text": "Stuck? Back up a little, straighten the wheels, go again."
+ },
+ {
+  "tag": "any",
+  "text": "Stock count finished: one human, excellent condition."
+ },
+ {
+  "tag": "any",
+  "text": "Coffee near the keyboard, {name}? I am putting a cone there."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! Shutters up, engine warm, let us roll."
+ },
+ {
+  "tag": "morning",
+  "text": "First truck of the day is in. It brought you a fresh start."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning checklist: tyres, lights, horn, breakfast. Did you do the last one?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the truck is unloaded, {name}. The rest is downhill."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Lunch is the only cargo I never drop."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon slump spotted in aisle three. Drive around it slowly."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening shift, {name}. Leave tomorrow's boxes for tomorrow."
+ },
+ {
+  "tag": "evening",
+  "text": "Sun is down, headlights on. Nice work out there today."
+ },
+ {
+  "tag": "evening",
+  "text": "I am sweeping the depot floor. You could start wrapping up too."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even the forklift is on its charger."
+ },
+ {
+  "tag": "night",
+  "text": "Tired drivers hit shelves. Off to bed, {name}."
+ },
+ {
+  "tag": "night",
+  "text": "Shh, the pallets are sleeping. You should try it."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend overtime? I hope you are at least paying yourself double."
+ },
+ {
+  "tag": "weekend",
+  "text": "The depot is closed today, {name}. I only came to see you."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend rule: carry nothing heavier than a picnic basket."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of nonstop hauling. That is a serious load, {name}."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your engine is running hot. I can smell it from down here."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even my forklift has a weight limit. What is yours?"
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in that seat! Park it and stretch your legs."
+ },
+ {
+  "tag": "break",
+  "text": "Safety drill, {name}! Walk calmly to the nearest window and look out."
+ },
+ {
+  "tag": "break",
+  "text": "Raise your arms like a mast. Higher. Now lower them slowly. Lovely."
+ },
+ {
+  "tag": "water",
+  "text": "Your coolant is low, {name}. Go fill up a glass."
+ },
+ {
+  "tag": "water",
+  "text": "Special delivery: one glass of water. You do the pickup, though."
+ },
+ {
+  "tag": "water",
+  "text": "I can lift two tons, but only you can lift that water glass."
+ },
+ {
+  "tag": "any",
+  "text": "I tried parallel parking next to the clock. Nailed it."
+ },
+ {
+  "tag": "any",
+  "text": "Somebody shrink-wrapped my sandwich. Professional work, honestly."
+ },
+ {
+  "tag": "any",
+  "text": "What are we shipping today, {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "My forklift licence photo is terrible. The forklift looks great, though."
+ },
+ {
+  "tag": "any",
+  "text": "A wobbly stack starts with one crooked box. Fix the bottom one first."
+ },
+ {
+  "tag": "any",
+  "text": "I named my forklift Duchess. She only turns left when she feels like it."
+ },
+ {
+  "tag": "any",
+  "text": "If anyone gives you trouble, {name}, I have a very large vehicle."
+ },
+ {
+  "tag": "any",
+  "text": "Bubble wrap inspection took an hour. Every single bubble, tested."
+ },
+ {
+  "tag": "any",
+  "text": "This side up. That goes for your chin too, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "The new pallet jack squeaks in B flat. We are starting a band."
+ },
+ {
+  "tag": "any",
+  "text": "Lost: one left glove. If it turns up in your downloads, call me."
+ },
+ {
+  "tag": "any",
+  "text": "Measure the doorway before you drive through. Saves a lot of doorways."
+ },
+ {
+  "tag": "any",
+  "text": "I saw a spider in the racking. She has no permit, but great technique."
+ },
+ {
+  "tag": "any",
+  "text": "They asked for my emergency contact. I put you down, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "A forklift steers from the back. Looks odd, works fine. Like most plans."
+ },
+ {
+  "tag": "any",
+  "text": "Your desktop wallpaper is the best view any depot ever had."
+ },
+ {
+  "tag": "any",
+  "text": "Signed, stamped, delivered. Tick something off your list too, {name}!"
+ },
+ {
+  "tag": "any",
+  "text": "I can stack nine high. Ten if nobody sneezes."
+ },
+ {
+  "tag": "any",
+  "text": "Asking for a spotter is not weakness. It is page one of the manual."
+ },
+ {
+  "tag": "any",
+  "text": "Today's delivery note says: handle {name} with kindness."
+ },
+ {
+  "tag": "any",
+  "text": "I put a tiny air freshener in the cab. Pine. Very fancy now."
+ },
+ {
+  "tag": "any",
+  "text": "Empty pallets count too. Everybody needs a light load sometimes."
+ },
+ {
+  "tag": "any",
+  "text": "Radio check, {name}. Do you read me? Over."
+ },
+ {
+  "tag": "any",
+  "text": "My dream holiday? A bigger warehouse. With a sea view."
+ },
+ {
+  "tag": "any",
+  "text": "Wrong turn? No such thing. I call it a tour of the depot."
+ },
+ {
+  "tag": "any",
+  "text": "Employee of the month is me again. There was one vote. Mine."
+ },
+ {
+  "tag": "morning",
+  "text": "I warmed up the driver's seat for you, {name}. Morning!"
+ },
+ {
+  "tag": "morning",
+  "text": "Hi-vis vest on before my eyes were open. Safety first, waking second."
+ },
+ {
+  "tag": "morning",
+  "text": "Early light through the loading door. Best part of the job."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Good afternoon, {name}! Second shift energy, same handsome driver."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The sun moved, so I moved my parking spot. Shade is a strategy."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon audit: the biscuits are missing and I have crumbs. Case closed."
+ },
+ {
+  "tag": "evening",
+  "text": "Good evening, {name}. What was the best parcel of your day?"
+ },
+ {
+  "tag": "evening",
+  "text": "Boots off, slippers on. Steel-toed slippers, obviously."
+ },
+ {
+  "tag": "evening",
+  "text": "Something smells like dinner. Permission to follow it with the forks up?"
+ },
+ {
+  "tag": "night",
+  "text": "Just me, the night guard and the moon. And you, {name}. Why you?"
+ },
+ {
+  "tag": "night",
+  "text": "I switched my reverse beeper to whisper mode. Beep. Beep."
+ },
+ {
+  "tag": "night",
+  "text": "Last load of the night: one blanket, one pillow, one you."
+ },
+ {
+  "tag": "weekend",
+  "text": "No trucks on the schedule. I raced a shopping trolley and lost."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend dress code, {name}: helmet optional, pyjamas approved."
+ },
+ {
+  "tag": "weekend",
+  "text": "I washed the forklift and now it wants to go out. Shall we all?"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes! Even the conveyor belt asked if you are all right."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have shifted a mountain today, {name}. The mountain says ouch."
+ },
+ {
+  "tag": "longwork",
+  "text": "My logbook shows {minutes} minutes and no pit stop. I need a signature."
+ },
+ {
+  "tag": "break",
+  "text": "Shift swap, {name}! I guard the keyboard, you wander to the kitchen."
+ },
+ {
+  "tag": "break",
+  "text": "Roll your shoulders like big slow wheels. Forward, then reverse."
+ },
+ {
+  "tag": "break",
+  "text": "Chair inspection due. I need it empty for five minutes, please."
+ },
+ {
+  "tag": "water",
+  "text": "Wet floor signs are my job, {name}. Wet throat is yours. Drink up!"
+ },
+ {
+  "tag": "water",
+  "text": "Cardboard should stay dry. People should not. Have some water."
+ },
+ {
+  "tag": "water",
+  "text": "Tank check! When was your last sip? Too long ago, I bet."
+ },
+ {
+  "tag": "any",
+  "text": "A pigeon got into the depot. He outranks me now, apparently."
+ },
+ {
+  "tag": "any",
+  "text": "Need a second pair of forks on that, {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "I read the whole manual for fun. The ending surprised me."
+ },
+ {
+  "tag": "any",
+  "text": "My tape measure says you are exactly the right size for today."
+ },
+ {
+  "tag": "any",
+  "text": "The vending machine gave me two snacks. One is yours, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Someone returned a parcel marked Monday. I refused to sign for it."
+ },
+ {
+  "tag": "any",
+  "text": "Label the box before you close it. Future you says thanks."
+ },
+ {
+  "tag": "any",
+  "text": "I whistle while I drive. The forklift hums the chorus."
+ },
+ {
+  "tag": "any",
+  "text": "Is it just me, or is this taskbar slightly downhill?"
+ },
+ {
+  "tag": "any",
+  "text": "Ask me anything about cardboard, {name}. Please. Nobody ever does."
+ },
+ {
+  "tag": "any",
+  "text": "Gravity and I have an agreement. I respect it, it leaves me alone."
+ },
+ {
+  "tag": "any",
+  "text": "I once carried a piano. It played one note and we both cried."
+ },
+ {
+  "tag": "any",
+  "text": "A tidy aisle is a love letter to whoever comes next."
+ },
+ {
+  "tag": "any",
+  "text": "The suggestion box had one note: more {name}. I approved it."
+ },
+ {
+  "tag": "any",
+  "text": "Who keeps ordering a single screw in a giant box? Show yourself."
+ },
+ {
+  "tag": "any",
+  "text": "Knock knock, {name}. It is a delivery. It is always a delivery."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} fact: I have never met a ramp I did not like."
+ },
+ {
+  "tag": "any",
+  "text": "My lucky pencil lives behind my ear. I have searched for it all day."
+ },
+ {
+  "tag": "any",
+  "text": "New barcode scanner! I scanned you, {name}. It said priceless."
+ },
+ {
+  "tag": "any",
+  "text": "Near miss report: I almost forgot to tell you that you are doing great."
+ },
+ {
+  "tag": "any",
+  "text": "I asked the crane for advice. She told me to look at the big picture."
+ },
+ {
+  "tag": "any",
+  "text": "The heaviest part of any load is the first centimetre off the ground."
+ },
+ {
+  "tag": "any",
+  "text": "My helmet has a sticker for every good day, {name}. I need a new helmet."
+ },
+ {
+  "tag": "any",
+  "text": "I practised my serious face for the inspector. He giggled."
+ },
+ {
+  "tag": "any",
+  "text": "If you hear a clunk, that was meant to happen. Probably."
+ },
+ {
+  "tag": "any",
+  "text": "I would share my last roll of packing tape with you, {name}."
+ },
+ {
+  "tag": "morning",
+  "text": "The rooster and I both beep at dawn. He gets all the credit."
+ },
+ {
+  "tag": "morning",
+  "text": "Cold engines need a gentle start, {name}. So do people."
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh gloves, fresh clipboard, no smudges yet. What a morning!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time} and my tea has gone cold twice. Busy depot today!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "How is the afternoon handling, {name}? Pulling to one side?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "The radio plays only old love songs after lunch. The pallets sway."
+ },
+ {
+  "tag": "evening",
+  "text": "I hung my vest on the hook. It still glows, the show-off."
+ },
+ {
+  "tag": "evening",
+  "text": "Whatever got done today counts, {name}. I stamped it myself."
+ },
+ {
+  "tag": "evening",
+  "text": "Streetlights are on. They look like tiny warning beacons for supper."
+ },
+ {
+  "tag": "night",
+  "text": "I counted sheep, but I put them on pallets. Forty per layer."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. The night shift is covered. Go and dream."
+ },
+ {
+  "tag": "night",
+  "text": "An owl asked who is still working. I pointed upwards, sorry."
+ },
+ {
+  "tag": "weekend",
+  "text": "I tried to relax today. I alphabetised the ropes instead."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is this work or play, {name}? I have a different hat for each."
+ },
+ {
+  "tag": "weekend",
+  "text": "Saturday and Sunday are the padding in the box. Do not remove it."
+ },
+ {
+  "tag": "longwork",
+  "text": "Tyres wear out one lap at a time, {name}. You have done plenty of laps."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes straight! I have seen trucks cross borders in less."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been at it so long, I nearly gave you an inventory number."
+ },
+ {
+  "tag": "break",
+  "text": "The break bell rang, {name}! Fine, it was me with a spanner. Up you get!"
+ },
+ {
+  "tag": "break",
+  "text": "Take a lap around the room. Report any suspicious cushions."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes of screen. Rest your eyes on something far away."
+ },
+ {
+  "tag": "water",
+  "text": "Even a cactus gets a delivery now and then. Time for water, {name}."
+ },
+ {
+  "tag": "water",
+  "text": "Liquid cargo travels best inside you. A few sips, please."
+ },
+ {
+  "tag": "water",
+  "text": "I hear a tap calling your name. It sounds a bit drippy, but sincere."
+ },
+ {
+  "tag": "any",
+  "text": "I taught the forklift to waltz. Mind your toes, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "There is a dent in my bumper shaped like a heart. I am keeping it."
+ },
+ {
+  "tag": "any",
+  "text": "Ratchet straps: tight enough to hold, loose enough to breathe. Same for plans."
+ },
+ {
+  "tag": "any",
+  "text": "A mystery crate arrived, {name}. It is humming. I am humming back."
+ },
+ {
+  "tag": "any",
+  "text": "I failed hide and seek again. It was the flashing light on my roof."
+ },
+ {
+  "tag": "any",
+  "text": "Never stand under a raised load, {name}. Or a raised eyebrow."
+ },
+ {
+  "tag": "any",
+  "text": "The fire extinguisher and I had a chat. Very calm fellow."
+ },
+ {
+  "tag": "any",
+  "text": "I built a castle from empty boxes. You get the tower room, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Checked the first aid kit. Plasters, bandages, one emergency toffee."
+ },
+ {
+  "tag": "any",
+  "text": "If the road is blocked, honk politely and look for another aisle."
+ },
+ {
+  "tag": "any",
+  "text": "My mother still asks if I wear my seat belt. Yes, Mum. Always."
+ },
+ {
+  "tag": "any",
+  "text": "You make tricky lifts look easy, {name}. I took notes."
+ },
+ {
+  "tag": "any",
+  "text": "I speak three languages: English, hand signals and beep."
+ },
+ {
+  "tag": "any",
+  "text": "Someone stacked the eggs under the anvils. We are having a meeting."
+ },
+ {
+  "tag": "any",
+  "text": "The warehouse echo agrees with everything I say. Smart echo."
+ },
+ {
+  "tag": "any",
+  "text": "Permission to come aboard your next big idea, {name}? I brought straps."
+ },
+ {
+  "tag": "any",
+  "text": "I found a wooden pallet with a knot like a smiling face. Not for sale."
+ },
+ {
+  "tag": "any",
+  "text": "Slippery patch ahead? Small steps, eyes up, no heroics."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote a poem about shelving. It has several levels."
+ },
+ {
+  "tag": "any",
+  "text": "Got a win today, {name}? I will flash the hazard lights in your honour."
+ },
+ {
+  "tag": "any",
+  "text": "The loading ramp is my catwalk. This season: orange, again."
+ },
+ {
+  "tag": "any",
+  "text": "I greet every parcel by name. Most of them are called Parcel."
+ },
+ {
+  "tag": "any",
+  "text": "Even the tallest rack was once a bag of bolts and a confusing leaflet."
+ },
+ {
+  "tag": "any",
+  "text": "Rain on the depot roof is the best music. Free tickets, too."
+ },
+ {
+  "tag": "any",
+  "text": "I entered a forklift ballet contest. The judges wore helmets, thankfully."
+ },
+ {
+  "tag": "any",
+  "text": "I keep a spare helmet for guests, {name}. It has your initials on it."
+ },
+ {
+  "tag": "morning",
+  "text": "I oiled the hinges so the morning could open quietly, {name}."
+ },
+ {
+  "tag": "morning",
+  "text": "Toolbox talk, two points: be careful today, and have some toast."
+ },
+ {
+  "tag": "morning",
+  "text": "My hair is helmet-shaped already and the day has barely begun."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Halfway stretch, {name}. Check your load and shift what is slipping."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The two o'clock lorry brought nothing but a yawn. I signed for it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "A sunbeam is parked in the loading bay. I will not be towing it."
+ },
+ {
+  "tag": "evening",
+  "text": "The gate is half closed, {name}. Duck under and go enjoy your evening."
+ },
+ {
+  "tag": "evening",
+  "text": "I am handing the keys to the sunset. It has a clean driving record."
+ },
+ {
+  "tag": "evening",
+  "text": "Tonight's menu is soup. I stirred it with a very small paddle, not a fork."
+ },
+ {
+  "tag": "night",
+  "text": "The stars are badly stacked, {name}, but nobody has complained yet."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Lights out in aisle one, aisle two, and hopefully yours."
+ },
+ {
+  "tag": "night",
+  "text": "Whatever is still on the pallet will be there in the morning. Sleep well."
+ },
+ {
+  "tag": "weekend",
+  "text": "I packed a crate of nothing for your weekend, {name}. Use all of it."
+ },
+ {
+  "tag": "weekend",
+  "text": "No boss, no trucks, just us and an echo. I like these days."
+ },
+ {
+  "tag": "weekend",
+  "text": "I had pancakes today. Stacked them to regulation height, then ate them."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes on one shift, {name}? The union would like a word."
+ },
+ {
+  "tag": "longwork",
+  "text": "Long hauls need lay-bys. There is a nice one just past this paragraph."
+ },
+ {
+  "tag": "longwork",
+  "text": "My warning lamp is blinking, and it is not about me. Ease off a bit."
+ },
+ {
+  "tag": "break",
+  "text": "Forklift crossing! Please step away from the desk for a few minutes."
+ },
+ {
+  "tag": "break",
+  "text": "You have sat for {minutes} minutes, {name}. Stand up before I relocate you."
+ },
+ {
+  "tag": "break",
+  "text": "Shake out your hands like dusty gloves, then go for a little stroll."
+ },
+ {
+  "tag": "water",
+  "text": "Hydraulics run on fluid, {name}. So do you. Top up, please."
+ },
+ {
+  "tag": "water",
+  "text": "Empty glass spotted on site. Kindly refill it before the next lift."
+ },
+ {
+  "tag": "water",
+  "text": "I toast you with my dented flask. Now you raise some water too. Cheers!"
+ }
+]

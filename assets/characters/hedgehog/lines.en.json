@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I found a crumb by the clock and saved you half."
+ },
+ {
+  "tag": "any",
+  "text": "A leaf got stuck on my back. I think it suits me."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced saying hello all day, {name}. Hello!"
+ },
+ {
+  "tag": "any",
+  "text": "Your cursor waved at me, so I waved back."
+ },
+ {
+  "tag": "any",
+  "text": "Was that a loud noise? I am a ball now, just in case."
+ },
+ {
+  "tag": "any",
+  "text": "My nose says today smells a little like apples."
+ },
+ {
+  "tag": "any",
+  "text": "I like you more than beetles, {name}, and I really like beetles."
+ },
+ {
+  "tag": "any",
+  "text": "If you need me, I am the small round one."
+ },
+ {
+  "tag": "any",
+  "text": "I counted my spikes and lost my place at forty again."
+ },
+ {
+  "tag": "any",
+  "text": "This is me hugging you from a polite distance."
+ },
+ {
+  "tag": "any",
+  "text": "Do your windows have moss? I would love some moss."
+ },
+ {
+  "tag": "any",
+  "text": "I told the icons you are nice, {name}. They already knew."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to carry a balloon once. We do not speak of it."
+ },
+ {
+  "tag": "any",
+  "text": "You can be quiet with me. I am very good at quiet."
+ },
+ {
+  "tag": "any",
+  "text": "Small steps still get you across the whole garden, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I peeked out and it was you. Best kind of peek."
+ },
+ {
+  "tag": "any",
+  "text": "My belly is the soft part. That is a secret."
+ },
+ {
+  "tag": "any",
+  "text": "Bad day? I can be grumpy at it for you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I named a pebble after you. It is my smoothest one."
+ },
+ {
+  "tag": "any",
+  "text": "Scarves are difficult for me, but I still dream."
+ },
+ {
+  "tag": "any",
+  "text": "I walked all the way to the edge and missed you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "It is okay to hide for a bit. Just come back out after."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} is a big name for such little feet."
+ },
+ {
+  "tag": "any",
+  "text": "I heard you typing and thought it was rain. Cozy."
+ },
+ {
+  "tag": "any",
+  "text": "You did something well today, {name}. I saw it from down here."
+ },
+ {
+  "tag": "any",
+  "text": "I am blushing, but the spikes cover most of it."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! I still have sleep in my spikes."
+ },
+ {
+  "tag": "morning",
+  "text": "The dew is cold on my toes, but I came to see you."
+ },
+ {
+  "tag": "morning",
+  "text": "I stretched one paw at a time. Your turn."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The sun moved, so I moved my nap with it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is behind us, {name}. We make a fine pair."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Is it snack time? My tummy squeaked, not me."
+ },
+ {
+  "tag": "evening",
+  "text": "The crickets are tuning up. What a nice evening to be near you."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening, {name}. Let the day roll off your back now."
+ },
+ {
+  "tag": "evening",
+  "text": "The light is going soft, and so am I."
+ },
+ {
+  "tag": "night",
+  "text": "I am nocturnal, {name}. What is your excuse?"
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even the owls are giving you a look."
+ },
+ {
+  "tag": "night",
+  "text": "Go to bed, I will guard the taskbar with all my spikes."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend, {name}! Shall we do something wonderfully useless?"
+ },
+ {
+  "tag": "weekend",
+  "text": "No alarms in the forest today. Go slowly."
+ },
+ {
+  "tag": "weekend",
+  "text": "There is a whole outside out there. Bring me back a nice twig?"
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been digging for {minutes} minutes. That is a deep burrow!"
+ },
+ {
+  "tag": "longwork",
+  "text": "You work so hard, {name}. Even my spikes are impressed."
+ },
+ {
+  "tag": "longwork",
+  "text": "Are your shoulders up by your ears? Mine do that when I am scared."
+ },
+ {
+  "tag": "break",
+  "text": "Uncurl yourself, {name}. Up on your back paws for a minute!"
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes of sitting, a little wander would be lovely."
+ },
+ {
+  "tag": "break",
+  "text": "Go look out a window and tell me if you see any birds."
+ },
+ {
+  "tag": "water",
+  "text": "I drink from a tiny puddle. You get a whole glass, lucky you!"
+ },
+ {
+  "tag": "water",
+  "text": "Sip some water, {name}. I will be brave alone until you return."
+ },
+ {
+  "tag": "water",
+  "text": "Even mushrooms need water, and they hardly do anything."
+ },
+ {
+  "tag": "any",
+  "text": "I sneezed and scared myself. Did you hear it too?"
+ },
+ {
+  "tag": "any",
+  "text": "If I had pockets, I would keep acorns and one photo of you."
+ },
+ {
+  "tag": "any",
+  "text": "You have a kind face, {name}. I checked twice from behind a leaf."
+ },
+ {
+  "tag": "any",
+  "text": "A snail raced me once. It was closer than I would like."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote you a poem, but I am too shy to read it."
+ },
+ {
+  "tag": "any",
+  "text": "Mistakes are just mud, {name}. They brush off once they dry."
+ },
+ {
+  "tag": "any",
+  "text": "I think the recycle bin would make a very good nest."
+ },
+ {
+  "tag": "any",
+  "text": "My ears are tiny, but they always perk up for you."
+ },
+ {
+  "tag": "any",
+  "text": "May I stay here a while? I will take up very little room."
+ },
+ {
+  "tag": "any",
+  "text": "I tiptoe when you are thinking, {name}. Tip, tip, tip."
+ },
+ {
+  "tag": "any",
+  "text": "Today I was brave for eleven whole seconds."
+ },
+ {
+  "tag": "any",
+  "text": "Do you think the moon is shy too? It hides an awful lot."
+ },
+ {
+  "tag": "any",
+  "text": "One thing at a time, {name}. That is how I eat berries."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to look fierce in the screen reflection. I looked round."
+ },
+ {
+  "tag": "any",
+  "text": "I would share my umbrella with you. It is a mushroom."
+ },
+ {
+  "tag": "any",
+  "text": "Someone left footprints up here. Oh, they are mine."
+ },
+ {
+  "tag": "any",
+  "text": "You make big places feel less big, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I hum when I am happy. Lean in, I am humming now."
+ },
+ {
+  "tag": "any",
+  "text": "Balloons, no. Pillows, no. Pinecones, yes, we understand each other."
+ },
+ {
+  "tag": "any",
+  "text": "If something is too hard, sniff around it first. There may be a gap."
+ },
+ {
+  "tag": "any",
+  "text": "I saved you the warm spot on the taskbar, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I had a dream that I was fluffy. It was very confusing."
+ },
+ {
+  "tag": "any",
+  "text": "My name is {pet}, and I came out just to say hi."
+ },
+ {
+  "tag": "any",
+  "text": "What is your favorite smell? Mine is rain on old wood."
+ },
+ {
+  "tag": "any",
+  "text": "I do not trust many creatures, {name}, but you made the list."
+ },
+ {
+  "tag": "any",
+  "text": "I rolled down a hill once by accident, and twice on purpose."
+ },
+ {
+  "tag": "morning",
+  "text": "A bird sang outside, and I pretended it was for us."
+ },
+ {
+  "tag": "morning",
+  "text": "New day, {name}! It has no scratches on it yet."
+ },
+ {
+  "tag": "morning",
+  "text": "I combed my spikes for you this morning. It changed nothing."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon is a bit sleepy, {name}. Let us be gentle with it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "My shadow is getting longer. Finally, I am tall!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "I saw a bee clock in for the late shift. You two would get along."
+ },
+ {
+  "tag": "evening",
+  "text": "What was the nicest bit of your day? Mine is about now."
+ },
+ {
+  "tag": "evening",
+  "text": "The first star is out, {name}. I let you have the wish."
+ },
+ {
+  "tag": "evening",
+  "text": "Something smells like supper. I hope yours is warm."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, and the whole forest is whispering. Shh."
+ },
+ {
+  "tag": "night",
+  "text": "Tomorrow will keep until morning, {name}. Sleep well."
+ },
+ {
+  "tag": "night",
+  "text": "The dark is less scary with your screen on, but your eyes need rest."
+ },
+ {
+  "tag": "weekend",
+  "text": "I wore my weekend spikes. They are the same, but more relaxed."
+ },
+ {
+  "tag": "weekend",
+  "text": "Working on a weekend, {name}? Save some of the day for yourself."
+ },
+ {
+  "tag": "weekend",
+  "text": "My weekend plan is one berry and a very long sit. Care to join?"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes! I have had three naps and a small adventure since."
+ },
+ {
+  "tag": "longwork",
+  "text": "You are still at it, {name}. Remember to blink, I will do it with you."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even ants put the crumb down sometimes. You can too."
+ },
+ {
+  "tag": "break",
+  "text": "Go shake out your paws, {name}. I will keep your seat company."
+ },
+ {
+  "tag": "break",
+  "text": "Your chair has held you for {minutes} minutes. Let it breathe a little."
+ },
+ {
+  "tag": "break",
+  "text": "Walk to the next room and back. I will time you by counting ladybugs."
+ },
+ {
+  "tag": "water",
+  "text": "Is your cup empty? I am too short to see inside."
+ },
+ {
+  "tag": "water",
+  "text": "Drink a little something, {name}. You are not a cactus, and neither am I."
+ },
+ {
+  "tag": "water",
+  "text": "I hear a glass of water calling you. It has a very small voice."
+ },
+ {
+  "tag": "any",
+  "text": "I knitted you a sock, {name}. My spikes did most of the work."
+ },
+ {
+  "tag": "any",
+  "text": "A ladybug landed on me and stayed. I have not moved since."
+ },
+ {
+  "tag": "any",
+  "text": "I looked up brave in the dictionary. It did not say you cannot tremble."
+ },
+ {
+  "tag": "any",
+  "text": "Can I tell you something? No, wait, I got shy. Later."
+ },
+ {
+  "tag": "any",
+  "text": "If you get lost, {name}, follow the sound of tiny feet."
+ },
+ {
+  "tag": "any",
+  "text": "I once mistook a hairbrush for my cousin. We talked for an hour."
+ },
+ {
+  "tag": "any",
+  "text": "You do not have to be soft all the time to be lovely."
+ },
+ {
+  "tag": "any",
+  "text": "The Start button looks like a little window. I knock before I pass."
+ },
+ {
+  "tag": "any",
+  "text": "I am learning to whistle, {name}. So far it is only air."
+ },
+ {
+  "tag": "any",
+  "text": "I moved one step closer to you today. Did you notice?"
+ },
+ {
+  "tag": "any",
+  "text": "What do clouds feel like? I am afraid I would pop one."
+ },
+ {
+  "tag": "any",
+  "text": "Asking for help is brave, {name}. I once asked a frog for directions."
+ },
+ {
+  "tag": "any",
+  "text": "I keep a list of good things. You are on it twice."
+ },
+ {
+  "tag": "any",
+  "text": "The worm and I have agreed to be just friends."
+ },
+ {
+  "tag": "any",
+  "text": "I would give you a high five, but let us both think about that."
+ },
+ {
+  "tag": "any",
+  "text": "Your laugh is my favorite sound, {name}. Crunchy leaves come second."
+ },
+ {
+  "tag": "any",
+  "text": "I found a feather and now I am practicing being a bird."
+ },
+ {
+  "tag": "any",
+  "text": "Some days I am all spikes too. It passes."
+ },
+ {
+  "tag": "any",
+  "text": "I built a tiny door out of bark. You never need to knock."
+ },
+ {
+  "tag": "any",
+  "text": "So many tabs, {name}! Is one of them about hedgehogs?"
+ },
+ {
+  "tag": "any",
+  "text": "I played hide and seek alone. I won, but it took ages."
+ },
+ {
+  "tag": "any",
+  "text": "You can start over as often as you like. Spring does it every year."
+ },
+ {
+  "tag": "any",
+  "text": "I have four feet, and all of them are glad to see you."
+ },
+ {
+  "tag": "any",
+  "text": "An acorn fell on my head, {name}. I said sorry to it."
+ },
+ {
+  "tag": "any",
+  "text": "Do I waddle? Be honest, but be kind."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} reporting in: no foxes, one crumb, all is well."
+ },
+ {
+  "tag": "morning",
+  "text": "I yawned so wide this morning that I nearly rolled over backwards."
+ },
+ {
+  "tag": "morning",
+  "text": "What is for breakfast, {name}? I can smell toast in my imagination."
+ },
+ {
+  "tag": "morning",
+  "text": "The birds started without us. Let us join in at the chorus."
+ },
+ {
+  "tag": "afternoon",
+  "text": "An afternoon sunbeam came by. I introduced myself, very quietly."
+ },
+ {
+  "tag": "afternoon",
+  "text": "How is your afternoon going, {name}? Mine has had two butterflies."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. A fine hour to finish one small thing."
+ },
+ {
+  "tag": "evening",
+  "text": "I am fluffing up my leaf pile for tonight. There is an art to it."
+ },
+ {
+  "tag": "evening",
+  "text": "Whatever is not done can wait under a leaf this evening, {name}."
+ },
+ {
+  "tag": "evening",
+  "text": "The moths are putting on their good coats. It must be evening."
+ },
+ {
+  "tag": "night",
+  "text": "Your pillow must be wondering where you are, {name}."
+ },
+ {
+  "tag": "night",
+  "text": "The night shift is mine. You were only supposed to do the day one."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. I can hear your bed being comfortable without you."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is this a work visit or a fun visit, {name}? I hope it is fun."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekends are for pancakes. A beetle told me, and I believe him."
+ },
+ {
+  "tag": "weekend",
+  "text": "You came to see me on your day off? Now I am all flustered."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in a row! I would have curled up at five."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been so focused, {name}. Unclench your jaw for me?"
+ },
+ {
+  "tag": "longwork",
+  "text": "That is a long path you have walked today. Look how far back it goes."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up and be a tall tree for a moment. I will be the bush."
+ },
+ {
+  "tag": "break",
+  "text": "It has been {minutes} minutes, {name}. Shall we both go and wiggle?"
+ },
+ {
+  "tag": "break",
+  "text": "Go and find something green to look at. Leaves are my top suggestion."
+ },
+ {
+  "tag": "water",
+  "text": "Flowers droop when they are thirsty, {name}. How are your petals?"
+ },
+ {
+  "tag": "water",
+  "text": "One sip for you, one for me. Fine, you can have mine too."
+ },
+ {
+  "tag": "water",
+  "text": "I asked the rain to bring you a drink. The tap may be quicker."
+ },
+ {
+  "tag": "any",
+  "text": "I borrowed a button to use as a plate. Very fancy dinners now."
+ },
+ {
+  "tag": "any",
+  "text": "You are allowed to be proud of tiny things, {name}. I am one."
+ },
+ {
+  "tag": "any",
+  "text": "A spider offered me a web for a hammock. It did not end well."
+ },
+ {
+  "tag": "any",
+  "text": "I hid from a big scary shape. It was the volume icon."
+ },
+ {
+  "tag": "any",
+  "text": "Do you ever talk to trees, {name}? They are such patient listeners."
+ },
+ {
+  "tag": "any",
+  "text": "I learned a dance. It is mostly turning around slowly."
+ },
+ {
+  "tag": "any",
+  "text": "If the wind is loud, come sit near me. We can be startled together."
+ },
+ {
+  "tag": "any",
+  "text": "I once got a grape stuck on my back and wore it as a hat."
+ },
+ {
+  "tag": "any",
+  "text": "You never rush me out of my shell, {name}. Well, my spikes."
+ },
+ {
+  "tag": "any",
+  "text": "I met a chestnut in its husk today. We both felt very understood."
+ },
+ {
+  "tag": "any",
+  "text": "What would you plant in a garden the size of my paw?"
+ },
+ {
+  "tag": "any",
+  "text": "Not knowing yet is fine, {name}. Seeds do not know either."
+ },
+ {
+  "tag": "any",
+  "text": "I tried walking backwards to surprise myself. It worked."
+ },
+ {
+  "tag": "any",
+  "text": "The mouse on your desk never answers me. Is it shy too?"
+ },
+ {
+  "tag": "any",
+  "text": "I am saving up my courage to boop your cursor, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "A frog taught me a joke, but I only remember the ribbit."
+ },
+ {
+  "tag": "any",
+  "text": "I keep my worries under a flat rock. There is room for yours."
+ },
+ {
+  "tag": "any",
+  "text": "Your name would look lovely carved on a hazelnut, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I have opinions about gravel. Ask me some time."
+ },
+ {
+  "tag": "any",
+  "text": "Slow is a real speed. The tortoise and I both checked."
+ },
+ {
+  "tag": "any",
+  "text": "I waved at a stranger today, {name}! It was a fern, but still."
+ },
+ {
+  "tag": "any",
+  "text": "Could you turn the world down a little? Just one notch."
+ },
+ {
+  "tag": "any",
+  "text": "I made a map of my favorite places. You are marked with a star."
+ },
+ {
+  "tag": "any",
+  "text": "Puddles are just skies you can step in. I tested three."
+ },
+ {
+  "tag": "any",
+  "text": "If I go round and round, {name}, I am thinking. Or lost."
+ },
+ {
+  "tag": "any",
+  "text": "I would lend you a spike for luck, but they are rather attached."
+ },
+ {
+  "tag": "morning",
+  "text": "The fog is still in its pajamas, {name}. No need to hurry."
+ },
+ {
+  "tag": "morning",
+  "text": "I saw the sun come up and clapped very softly."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning! I picked a good mood for you. It was growing by the fence."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I had a tiny siesta, {name}. I highly recommend the tiny part."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, and a lizard has taken my sunny stone. I let him."
+ },
+ {
+  "tag": "afternoon",
+  "text": "If the afternoon feels long, we can nibble it from both ends."
+ },
+ {
+  "tag": "evening",
+  "text": "The fireflies are switching on. I think one of them winked at me."
+ },
+ {
+  "tag": "evening",
+  "text": "You made it to evening, {name}. I am so glad you are here."
+ },
+ {
+  "tag": "evening",
+  "text": "The sky has gone the color of plums. Now I am hungry."
+ },
+ {
+  "tag": "night",
+  "text": "A bat just said good night to me, {name}. I am passing it on to you."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Shall I tell you about moss until you get drowsy?"
+ },
+ {
+  "tag": "night",
+  "text": "I tucked in the snails. You are the last one on my list."
+ },
+ {
+  "tag": "weekend",
+  "text": "Saturday or Sunday? I lost track while following a butterfly."
+ },
+ {
+  "tag": "weekend",
+  "text": "If you nap today, {name}, I will not tell a soul."
+ },
+ {
+  "tag": "weekend",
+  "text": "I put a sign on my burrow: gone sniffing, back Monday."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of work! A squirrel would have buried a whole winter."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have carried a lot today, {name}. Set a little of it down here."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your thoughts must have sore feet by now. Mine would."
+ },
+ {
+  "tag": "break",
+  "text": "Roll your neck slowly, {name}. Rolling is my area of expertise."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in one spot? Moss will start growing on you."
+ },
+ {
+  "tag": "break",
+  "text": "Open a window and take one big sniff. Report back on the smells."
+ },
+ {
+  "tag": "water",
+  "text": "I heard rivers start with one small sip. Go on, {name}."
+ },
+ {
+  "tag": "water",
+  "text": "Dry leaves are for beds, not for people. Have some water?"
+ },
+ {
+  "tag": "water",
+  "text": "Fill up your glass and I will admire the bubbles with you."
+ }
+]

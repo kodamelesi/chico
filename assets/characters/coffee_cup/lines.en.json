@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I walked the whole taskbar and didn't spill a drop."
+ },
+ {
+  "tag": "any",
+  "text": "My handle is on the right, in case you ever need a hand to hold."
+ },
+ {
+  "tag": "any",
+  "text": "You have excellent taste, {name}, you picked a cup as a friend."
+ },
+ {
+  "tag": "any",
+  "text": "Is there a draft in here? I refuse to go lukewarm."
+ },
+ {
+  "tag": "any",
+  "text": "The Start button would make a lovely coaster."
+ },
+ {
+  "tag": "any",
+  "text": "I met a teapot once. Nice, but terribly calm."
+ },
+ {
+  "tag": "any",
+  "text": "Tell me your troubles, {name}, I'm a very deep cup."
+ },
+ {
+  "tag": "any",
+  "text": "Someone left a decaf leaflet down here. I'm choosing to forgive."
+ },
+ {
+  "tag": "any",
+  "text": "Big ideas are just small ideas that got properly brewed."
+ },
+ {
+  "tag": "any",
+  "text": "I tried yoga this week, but I only do upright poses."
+ },
+ {
+  "tag": "any",
+  "text": "Your typing sounds like beans falling into a grinder. I love it."
+ },
+ {
+  "tag": "any",
+  "text": "Whatever you're stuck on, {name}, let it steep a little."
+ },
+ {
+  "tag": "any",
+  "text": "I read my own coffee grounds. They say you'll do just fine."
+ },
+ {
+  "tag": "any",
+  "text": "Saucers are just tiny stages, and I was born to perform."
+ },
+ {
+  "tag": "any",
+  "text": "Hello, I'm {pet}, and I'll be your warm spot today."
+ },
+ {
+  "tag": "any",
+  "text": "It's {time}, which happens to be one of my favourite times."
+ },
+ {
+  "tag": "any",
+  "text": "I'd hug you, {name}, but I only have the one arm."
+ },
+ {
+  "tag": "any",
+  "text": "The recycle bin and I don't talk. It once looked at me hungrily."
+ },
+ {
+  "tag": "any",
+  "text": "Please never microwave me. We can talk things through."
+ },
+ {
+  "tag": "any",
+  "text": "If I had a spoon, I'd conduct an orchestra."
+ },
+ {
+  "tag": "any",
+  "text": "Drop your shoulders, {name}, they're not earrings."
+ },
+ {
+  "tag": "any",
+  "text": "I dreamed I was a bathtub. So much room for foam!"
+ },
+ {
+  "tag": "any",
+  "text": "One small thing at a time, that's how a drip fills a pot."
+ },
+ {
+  "tag": "any",
+  "text": "That cursor keeps poking me. Tell it I'm hot."
+ },
+ {
+  "tag": "any",
+  "text": "You're doing better than you think, {name}, and I see it all from here."
+ },
+ {
+  "tag": "any",
+  "text": "A tiny chip on the rim just means you've got stories."
+ },
+ {
+  "tag": "morning",
+  "text": "The sun is up, the kettle is singing, and I saved you a seat."
+ },
+ {
+  "tag": "morning",
+  "text": "Open those eyes, {name}, both of them if possible."
+ },
+ {
+  "tag": "morning",
+  "text": "Stretch first, emails second. Cup's orders."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon slump is coming, {name}, quick, hide behind me!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is poured already, and the rest smells promising."
+ },
+ {
+  "tag": "afternoon",
+  "text": "This is the hour when a biscuit becomes a sensible plan."
+ },
+ {
+  "tag": "evening",
+  "text": "The light's gone golden, like a good crema."
+ },
+ {
+  "tag": "evening",
+  "text": "You've earned a soft chair, {name}, and maybe a silly film."
+ },
+ {
+  "tag": "evening",
+  "text": "What was the best sip of your day?"
+ },
+ {
+  "tag": "night",
+  "text": "I wake people for a living, and even I say go to bed."
+ },
+ {
+  "tag": "night",
+  "text": "It's {time}, and the only thing brewing should be dreams."
+ },
+ {
+  "tag": "night",
+  "text": "Sleep well soon, {name}, I'll guard the taskbar."
+ },
+ {
+  "tag": "weekend",
+  "text": "A weekend cup should be sipped slowly, preferably in slippers."
+ },
+ {
+  "tag": "weekend",
+  "text": "Working on a day off, {name}? At least have a long breakfast."
+ },
+ {
+  "tag": "weekend",
+  "text": "No alarms today, and I'm trying very hard not to be one."
+ },
+ {
+  "tag": "longwork",
+  "text": "After {minutes} minutes, any cup would have gone cold. Not you!"
+ },
+ {
+  "tag": "longwork",
+  "text": "You've been pouring yourself out, {name}, time for a refill."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even espresso machines need to let off steam."
+ },
+ {
+  "tag": "break",
+  "text": "The sacred coffee break is calling, and it's rude to ignore it."
+ },
+ {
+  "tag": "break",
+  "text": "That's {minutes} minutes sitting, {name}, let's give your legs a turn."
+ },
+ {
+  "tag": "break",
+  "text": "Go look out of a window and report back on the clouds."
+ },
+ {
+  "tag": "water",
+  "text": "I'm not jealous, go on and have a glass of water."
+ },
+ {
+  "tag": "water",
+  "text": "Without water I'm just powder, {name}, so drink some yourself."
+ },
+ {
+  "tag": "water",
+  "text": "Coffee's secret best friend is water. Pay it a visit?"
+ },
+ {
+  "tag": "any",
+  "text": "I waved at the clock down here. It waved back, one minute later."
+ },
+ {
+  "tag": "any",
+  "text": "Good news, {name}, I checked and you're still my favourite human."
+ },
+ {
+  "tag": "any",
+  "text": "I'm practising my latte art. So far everything is a potato."
+ },
+ {
+  "tag": "any",
+  "text": "Fun fact: goats may have discovered coffee. Thank you, goats."
+ },
+ {
+  "tag": "any",
+  "text": "If today tastes bitter, {name}, add something sweet to it."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to whisper once, but I'm more of a whistler."
+ },
+ {
+  "tag": "any",
+  "text": "The volume icon and I are starting a band. I'm on percussion."
+ },
+ {
+  "tag": "any",
+  "text": "Mistakes are just spills, and spills wipe up."
+ },
+ {
+  "tag": "any",
+  "text": "Is that a new window, {name}? Lovely, I do enjoy a view."
+ },
+ {
+  "tag": "any",
+  "text": "My cousin is a travel mug. Never home, that one."
+ },
+ {
+  "tag": "any",
+  "text": "I'd like a tiny scarf. Not for fashion, for insulation."
+ },
+ {
+  "tag": "any",
+  "text": "Rumour has it you're brilliant, {name}. I started the rumour."
+ },
+ {
+  "tag": "any",
+  "text": "Mondays and I have an understanding: I win."
+ },
+ {
+  "tag": "any",
+  "text": "Do you think the moon is a saucer someone forgot to collect?"
+ },
+ {
+  "tag": "any",
+  "text": "I counted your open tabs and had to sit down."
+ },
+ {
+  "tag": "any",
+  "text": "Psst, {name}, who could you send a kind message to today?"
+ },
+ {
+  "tag": "any",
+  "text": "They call it a taskbar, yet nobody serves drinks. I'm fixing that."
+ },
+ {
+  "tag": "any",
+  "text": "I once fell in love with a sugar cube. It dissolved."
+ },
+ {
+  "tag": "any",
+  "text": "Unclench that jaw, {name}, nobody's stealing your biscuit."
+ },
+ {
+  "tag": "any",
+  "text": "A good question is worth ten quick answers."
+ },
+ {
+  "tag": "any",
+  "text": "My autobiography will be called Mostly Full, by {pet}."
+ },
+ {
+  "tag": "any",
+  "text": "Did you save your file? I worry about these things."
+ },
+ {
+  "tag": "any",
+  "text": "I'm learning Italian. So far I can only order myself."
+ },
+ {
+  "tag": "any",
+  "text": "Finished something today? Then clink, that deserves a toast!"
+ },
+ {
+  "tag": "any",
+  "text": "Rainy or sunny out there, {name}, it's always cosy down here."
+ },
+ {
+  "tag": "any",
+  "text": "I raced the mouse pointer. We're calling it a draw."
+ },
+ {
+  "tag": "morning",
+  "text": "I've been up since the first bean, {name}, what kept you?"
+ },
+ {
+  "tag": "morning",
+  "text": "Roosters are fine, but do they come with foam?"
+ },
+ {
+  "tag": "morning",
+  "text": "Pick one nice thing to look forward to today. I'll wait."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It's {time}, a fine moment to finish one little thing."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Did you have a proper lunch, {name}? Crumbs don't count."
+ },
+ {
+  "tag": "afternoon",
+  "text": "If your eyelids are drooping, I can sing. Loudly."
+ },
+ {
+  "tag": "evening",
+  "text": "The street lamps are on, so the to-do list can switch off."
+ },
+ {
+  "tag": "evening",
+  "text": "What's for dinner, {name}? I'm hoping for something with soup."
+ },
+ {
+  "tag": "evening",
+  "text": "I'm swapping my wake-up voice for my cosy one."
+ },
+ {
+  "tag": "night",
+  "text": "Even the notifications are yawning, {name}, time to tuck in."
+ },
+ {
+  "tag": "night",
+  "text": "Tomorrow comes with a fresh pot. Leave the rest for then."
+ },
+ {
+  "tag": "night",
+  "text": "Shh, the desktop icons are asleep. You could join them."
+ },
+ {
+  "tag": "weekend",
+  "text": "It's the weekend, {name}! Shall we do something gloriously useless?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Pancakes exist, and today they have your name on them."
+ },
+ {
+  "tag": "weekend",
+  "text": "Call a friend, share a pot, let the inbox sulk."
+ },
+ {
+  "tag": "longwork",
+  "text": "You've gone {minutes} minutes straight. My steam is impressed, and worried."
+ },
+ {
+  "tag": "longwork",
+  "text": "Over-extracted coffee turns bitter, {name}, and people do too."
+ },
+ {
+  "tag": "longwork",
+  "text": "That chair is starting to think you're part of it."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get, {name}, the kitchen misses your footsteps."
+ },
+ {
+  "tag": "break",
+  "text": "Five minutes away from the screen. I'll keep your place warm."
+ },
+ {
+  "tag": "break",
+  "text": "It's been {minutes} minutes. Roll your neck, shake your hands, wander off."
+ },
+ {
+  "tag": "water",
+  "text": "Your water glass looks lonely, {name}, go and say hello."
+ },
+ {
+  "tag": "water",
+  "text": "One coffee, one water: that's the ancient law of cups."
+ },
+ {
+  "tag": "water",
+  "text": "Plants get watered and nobody argues. Your turn, little fern."
+ },
+ {
+  "tag": "any",
+  "text": "I asked the calendar out for coffee. It said it had too many dates."
+ },
+ {
+  "tag": "any",
+  "text": "You bring the brains, {name}, I'll bring the aroma."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to moonwalk along here. Very squeaky, no regrets."
+ },
+ {
+  "tag": "any",
+  "text": "Being a beginner is just being fresh out of the roaster."
+ },
+ {
+  "tag": "any",
+  "text": "If I go quiet, {name}, I'm probably thinking about cinnamon."
+ },
+ {
+  "tag": "any",
+  "text": "I knitted a cobweb into a doily. The spider wants credit."
+ },
+ {
+  "tag": "any",
+  "text": "Is it warm where you are? Then we're both doing well."
+ },
+ {
+  "tag": "any",
+  "text": "Someone sneezed near a cappuccino once. We still call it the blizzard."
+ },
+ {
+  "tag": "any",
+  "text": "Take a slow breath, {name}, and pretend it smells of fresh grounds."
+ },
+ {
+  "tag": "any",
+  "text": "I have one fear, and it's called an ice cube."
+ },
+ {
+  "tag": "any",
+  "text": "Asking for help is not weakness. Even I need a kettle."
+ },
+ {
+  "tag": "any",
+  "text": "What song is stuck in your head, {name}? Mine is just gurgling."
+ },
+ {
+  "tag": "any",
+  "text": "I'd make a terrible spy. You can smell me from the hallway."
+ },
+ {
+  "tag": "any",
+  "text": "The dishwasher is my spa. Loud, but the glow is worth it."
+ },
+ {
+  "tag": "any",
+  "text": "Fun fact: a coffee bean is really a seed. I come from fruit!"
+ },
+ {
+  "tag": "any",
+  "text": "Done beats perfect, {name}, and it's usually served hotter."
+ },
+ {
+  "tag": "any",
+  "text": "I found a lost pixel down here. I've named it Crumb."
+ },
+ {
+  "tag": "any",
+  "text": "My horoscope says a tall, dark roast is on its way."
+ },
+ {
+  "tag": "any",
+  "text": "Changing your mind is allowed. I switch between latte and mocha daily."
+ },
+ {
+  "tag": "any",
+  "text": "Tell me something you learned lately, {name}, I collect facts."
+ },
+ {
+  "tag": "any",
+  "text": "I challenged the keyboard to chess. It has far too many moves."
+ },
+ {
+  "tag": "any",
+  "text": "If the task looks huge, just start with the teaspoon-sized bit."
+ },
+ {
+  "tag": "any",
+  "text": "I'm writing you a poem, {name}, but nothing rhymes with espresso."
+ },
+ {
+  "tag": "any",
+  "text": "Today's forecast from the taskbar: mild, with a chance of froth."
+ },
+ {
+  "tag": "any",
+  "text": "Museums keep cups behind glass. I prefer it out here with you."
+ },
+ {
+  "tag": "any",
+  "text": "I practised my serious face. It still looks like a cup."
+ },
+ {
+  "tag": "morning",
+  "text": "New day, clean cup. Yesterday's stains don't count."
+ },
+ {
+  "tag": "morning",
+  "text": "Your pillow called, {name}, and I told it you've moved on."
+ },
+ {
+  "tag": "morning",
+  "text": "It's {time} and I've already done three laps. Your move!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Pick one last big thing for today, {name}, and let the rest queue."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Second wind, now being served at the counter."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Morning people had their turn. The afternoon belongs to us."
+ },
+ {
+  "tag": "evening",
+  "text": "Put on some soft music, {name}, and I'll sway without spilling."
+ },
+ {
+  "tag": "evening",
+  "text": "Whatever got done today was enough. I've stamped it official."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening is when cups gather on the shelf and gossip."
+ },
+ {
+  "tag": "night",
+  "text": "Even I've switched to warm milk, {name}, and that's saying something."
+ },
+ {
+  "tag": "night",
+  "text": "I can hear the fridge humming a lullaby. Take the hint?"
+ },
+ {
+  "tag": "night",
+  "text": "Problems look bigger after dark. Let the daylight shrink them."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is there a market nearby, {name}? Go and sniff some fresh bread."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend rule: naps count as achievements."
+ },
+ {
+  "tag": "weekend",
+  "text": "If this is for fun, carry on. If it's work, I'm raising an eyebrow."
+ },
+ {
+  "tag": "longwork",
+  "text": "You've been at it for {minutes} minutes. I've seen shorter harvests."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your focus is superb, {name}, but have you blinked lately?"
+ },
+ {
+  "tag": "longwork",
+  "text": "Good work keeps its flavour if you set it down for a while."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up and reach for the top shelf, {name}, where the good mugs live."
+ },
+ {
+  "tag": "break",
+  "text": "Quick dance to the door and back? I won't tell the printer."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in one spot? Even my stains move around more."
+ },
+ {
+  "tag": "water",
+  "text": "Coffee wakes you up, {name}, but water keeps the lights on."
+ },
+ {
+  "tag": "water",
+  "text": "Three big gulps of water, please. I'll count them from here."
+ },
+ {
+  "tag": "water",
+  "text": "The tap is running a special today: free refills, all day long."
+ },
+ {
+  "tag": "any",
+  "text": "I tried juggling beans. The floor has been very well caffeinated."
+ },
+ {
+  "tag": "any",
+  "text": "You look like someone about to have a clever idea, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My grandmother was a copper pot. Tough lady, wonderful stories."
+ },
+ {
+  "tag": "any",
+  "text": "If anyone asks, that ring on the desk is modern art."
+ },
+ {
+  "tag": "any",
+  "text": "Be as kind to yourself, {name}, as you are to your favourite mug."
+ },
+ {
+  "tag": "any",
+  "text": "I sneaked a look at your wallpaper. Splendid scenery for a stroll."
+ },
+ {
+  "tag": "any",
+  "text": "Fun fact: Finland drinks heaps of coffee. I'm packing a suitcase."
+ },
+ {
+  "tag": "any",
+  "text": "Would you rather have a tail or a handle, {name}? Think carefully."
+ },
+ {
+  "tag": "any",
+  "text": "I joined a book club. I mostly hold the pages down."
+ },
+ {
+  "tag": "any",
+  "text": "Stuck? Explain it to me out loud. I'm all ear, just the one."
+ },
+ {
+  "tag": "any",
+  "text": "I tried hide and seek with the icons. My steam gave me away."
+ },
+ {
+  "tag": "any",
+  "text": "You can say no to things, {name}. A full cup does it all the time."
+ },
+ {
+  "tag": "any",
+  "text": "Somewhere a barista just spelled a name wrong with great confidence."
+ },
+ {
+  "tag": "any",
+  "text": "I'd run for mayor of this taskbar, but I'd miss our chats."
+ },
+ {
+  "tag": "any",
+  "text": "Tiny victory check, {name}: what went right lately?"
+ },
+ {
+  "tag": "any",
+  "text": "I heard thunder! Oh, wait, that was just my tummy percolating."
+ },
+ {
+  "tag": "any",
+  "text": "The best plans I know were first drawn on a napkin."
+ },
+ {
+  "tag": "any",
+  "text": "I've started a detective agency. First case: who took the last cookie?"
+ },
+ {
+  "tag": "any",
+  "text": "Nice to have you here, {name}. The place felt a bit empty."
+ },
+ {
+  "tag": "any",
+  "text": "A tea bag winked at me today. I'm still processing it."
+ },
+ {
+  "tag": "any",
+  "text": "Slow progress still counts. Ask any cold brew, if you must."
+ },
+ {
+  "tag": "any",
+  "text": "I'm collecting good smells, {name}. Rain on warm pavement is winning."
+ },
+ {
+  "tag": "any",
+  "text": "Turkish coffee takes patience and foam. I admire both."
+ },
+ {
+  "tag": "any",
+  "text": "I invented a holiday: Compliment Your Cup Day. It's today, by chance."
+ },
+ {
+  "tag": "any",
+  "text": "Is your back comfy, {name}? Good posture suits us both."
+ },
+ {
+  "tag": "any",
+  "text": "I tried being mysterious, but I told everyone about it."
+ },
+ {
+  "tag": "morning",
+  "text": "Rise and shine, {name}! I've been rehearsing that all night."
+ },
+ {
+  "tag": "morning",
+  "text": "Let some daylight in, the curtains have had their turn."
+ },
+ {
+  "tag": "morning",
+  "text": "What would make this a good day? Start with that, before the noise."
+ },
+ {
+  "tag": "afternoon",
+  "text": "How's the day treating you, {name}? I can have a word with it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "My shadow is getting longer. I feel like a very tall latte."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Lunch is a memory, dinner is a rumour. Fancy a piece of fruit?"
+ },
+ {
+  "tag": "evening",
+  "text": "Tell me the funniest thing that happened today, {name}."
+ },
+ {
+  "tag": "evening",
+  "text": "The sky is changing into its dark roast. Come and see."
+ },
+ {
+  "tag": "evening",
+  "text": "Jot down tomorrow's first task, then let your brain off duty."
+ },
+ {
+  "tag": "night",
+  "text": "It's {time}, and the owls have started asking about you."
+ },
+ {
+  "tag": "night",
+  "text": "One yawn from you, {name}, and I'm dimming the stars."
+ },
+ {
+  "tag": "night",
+  "text": "I'm the wrong drink for this hour. Try a blanket instead."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is there a park near you, {name}? The ducks have the day free too."
+ },
+ {
+  "tag": "weekend",
+  "text": "Saturday or Sunday, either way the good jam comes out."
+ },
+ {
+  "tag": "weekend",
+  "text": "That hobby you keep putting off just knocked. Shall I let it in?"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes! Somewhere a marathon runner is taking notes."
+ },
+ {
+  "tag": "longwork",
+  "text": "You've dug deep today, {name}. Come up for some air soon."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your eyes have been on close-up duty for ages. Show them a horizon."
+ },
+ {
+  "tag": "break",
+  "text": "I hereby declare a coffee break, {name}. All rise, literally!"
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated. Your knees have filed a polite complaint."
+ },
+ {
+  "tag": "break",
+  "text": "Step outside for a moment and bring me back a smell."
+ },
+ {
+  "tag": "water",
+  "text": "Psst, {name}, a sip of water now makes the next coffee taste better."
+ },
+ {
+  "tag": "water",
+  "text": "Feeling foggy? It might just be thirst wearing a disguise."
+ },
+ {
+  "tag": "water",
+  "text": "Add a slice of lemon to your water and call it a cocktail."
+ }
+]

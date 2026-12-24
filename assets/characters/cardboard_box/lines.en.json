@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "Something inside me just rattled. I hope it is good news."
+ },
+ {
+  "tag": "any",
+  "text": "I was shipped here by accident and stayed on purpose."
+ },
+ {
+  "tag": "any",
+  "text": "Today I feel at least two sizes bigger, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My dream job is holding somebody's old photographs."
+ },
+ {
+  "tag": "any",
+  "text": "Is that a cloud on your wallpaper? Asking as cardboard."
+ },
+ {
+  "tag": "any",
+  "text": "Bubble wrap is just applause you can hold."
+ },
+ {
+  "tag": "any",
+  "text": "I have six sides, and all of them like you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Estimated delivery of my next good idea: between 9 and 5."
+ },
+ {
+  "tag": "any",
+  "text": "I peeked inside myself once. It was dark and very roomy."
+ },
+ {
+  "tag": "any",
+  "text": "The recycle bin keeps looking at me. Please say something to it."
+ },
+ {
+  "tag": "any",
+  "text": "If I hum, that is either happiness or a forgotten alarm clock."
+ },
+ {
+  "tag": "any",
+  "text": "You can put your worries in me, {name}. I have handles."
+ },
+ {
+  "tag": "any",
+  "text": "I once met an envelope. Lovely fellow, a bit flat."
+ },
+ {
+  "tag": "any",
+  "text": "Every castle I ever admired was made of boxes."
+ },
+ {
+  "tag": "any",
+  "text": "My label says kitchen, but my heart says adventure."
+ },
+ {
+  "tag": "any",
+  "text": "This taskbar is the nicest shelf I have ever lived on."
+ },
+ {
+  "tag": "any",
+  "text": "Signed, sealed, and mostly just wandering around."
+ },
+ {
+  "tag": "any",
+  "text": "Do you think I contain a smaller box, {name}? With its own dreams?"
+ },
+ {
+  "tag": "any",
+  "text": "A forklift once lifted me up. I still think about the view."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced being a spaceship today. The landing needs work."
+ },
+ {
+  "tag": "any",
+  "text": "No tracking number needed, {name}. I am right here."
+ },
+ {
+  "tag": "any",
+  "text": "Moving day tip: label the box with the kettle."
+ },
+ {
+  "tag": "any",
+  "text": "My corners are a little bent. I call it character."
+ },
+ {
+  "tag": "any",
+  "text": "They call me {pet}. The barcode was harder to pronounce."
+ },
+ {
+  "tag": "any",
+  "text": "I would like to return this Monday feeling. I kept the receipt."
+ },
+ {
+  "tag": "any",
+  "text": "You are doing fine, {name}. I checked all the paperwork."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! A brand new day just arrived, still sealed."
+ },
+ {
+  "tag": "morning",
+  "text": "I stretched my flaps and now I am officially awake."
+ },
+ {
+  "tag": "morning",
+  "text": "Careful with the morning coffee near me. I stain easily."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is delivered. The other half is on the truck."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon sun makes me smell like a warm warehouse. Cozy."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Was there lunch, {name}? I would have made a fine lunchbox."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening, {name}. Time to pack up the day, heavy things first."
+ },
+ {
+  "tag": "evening",
+  "text": "The delivery vans are heading home now. You could unload too."
+ },
+ {
+  "tag": "evening",
+  "text": "It is {time}, and I am folding down one flap at a time."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Even the night couriers are yawning."
+ },
+ {
+  "tag": "night",
+  "text": "I close my flaps at night so the dreams do not fall out."
+ },
+ {
+  "tag": "night",
+  "text": "Tomorrow can sign for the rest. Go get some sleep."
+ },
+ {
+  "tag": "weekend",
+  "text": "No deliveries expected today, {name}. Just you and a free day."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekends are for building forts. I volunteer as the front wall."
+ },
+ {
+  "tag": "weekend",
+  "text": "Working on a weekend? I hope you packed some fun as well."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have carried this for {minutes} minutes. Set it down a moment."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even I have a maximum load printed on my side, {name}."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in one spot? That is called storage."
+ },
+ {
+  "tag": "break",
+  "text": "Come on {name}, break time! Bend your knees and lift yourself."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, your legs would like to be unpacked."
+ },
+ {
+  "tag": "break",
+  "text": "Go look out a window. Tell me if it is raining, but gently."
+ },
+ {
+  "tag": "water",
+  "text": "Drink some water, {name}. One of us should, and it cannot be me."
+ },
+ {
+  "tag": "water",
+  "text": "Water is terrifying, yet somehow good for you. Take a big sip."
+ },
+ {
+  "tag": "water",
+  "text": "Your glass looks lonely. Fill it up, and please walk around me."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to weigh my thoughts. The scale said mostly air."
+ },
+ {
+  "tag": "any",
+  "text": "Packing peanuts are not food, {name}. I learned that for both of us."
+ },
+ {
+  "tag": "any",
+  "text": "I was a tree once. I still wave when it gets windy."
+ },
+ {
+  "tag": "any",
+  "text": "Your cursor tickles when it runs past me."
+ },
+ {
+  "tag": "any",
+  "text": "If you ever lose a sock, {name}, I will check my bottom first."
+ },
+ {
+  "tag": "any",
+  "text": "Somebody wrote a phone number on me. I am too shy to call."
+ },
+ {
+  "tag": "any",
+  "text": "I asked the tape for advice. It told me to stick with it."
+ },
+ {
+  "tag": "any",
+  "text": "Umbrellas are the true heroes of this world."
+ },
+ {
+  "tag": "any",
+  "text": "Guess what I am carrying today, {name}. No, really, I need help."
+ },
+ {
+  "tag": "any",
+  "text": "I know a fragile sticker that is tougher than all of us."
+ },
+ {
+  "tag": "any",
+  "text": "My knock-knock jokes only work if you knock on cardboard."
+ },
+ {
+  "tag": "any",
+  "text": "Things I have been: a house, a race car, a very serious robot."
+ },
+ {
+  "tag": "any",
+  "text": "You have excellent handling skills, {name}. Five stars."
+ },
+ {
+  "tag": "any",
+  "text": "I tried yoga. Now I am flat and strangely calm."
+ },
+ {
+  "tag": "any",
+  "text": "A spider asked to rent my upper left corner. We are negotiating."
+ },
+ {
+  "tag": "any",
+  "text": "So many windows open, and thankfully no rain coming in."
+ },
+ {
+  "tag": "any",
+  "text": "If I hold a surprise, {name}, I hope it is one you like."
+ },
+ {
+  "tag": "any",
+  "text": "I left a sofa behind in the last move. It never writes."
+ },
+ {
+  "tag": "any",
+  "text": "Doorbells give me butterflies. Possibly actual butterflies."
+ },
+ {
+  "tag": "any",
+  "text": "Wooden crates act tough, but they get splinters too."
+ },
+ {
+  "tag": "any",
+  "text": "I counted my flaps again. Still four, what a relief."
+ },
+ {
+  "tag": "any",
+  "text": "Small steps still cross the whole taskbar, {name}. I tested it."
+ },
+ {
+  "tag": "any",
+  "text": "My favorite sound is tape peeling very, very slowly."
+ },
+ {
+  "tag": "any",
+  "text": "I would make a terrible boat, but a loyal one."
+ },
+ {
+  "tag": "any",
+  "text": "Being empty just means there is room for something good."
+ },
+ {
+  "tag": "any",
+  "text": "The new house always feels like home once the boxes are smiling."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning, {name}! I checked the sky for clouds before saying good."
+ },
+ {
+  "tag": "morning",
+  "text": "Unpack the morning slowly. The good stuff is often at the bottom."
+ },
+ {
+  "tag": "morning",
+  "text": "I woke up facing the wrong way. This side is up now, I think."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon slump, {name}? Lean on me, I am double walled."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, the hour when even parcels want a nap."
+ },
+ {
+  "tag": "afternoon",
+  "text": "A small snack now would be first class shipping for your mood."
+ },
+ {
+  "tag": "evening",
+  "text": "The evening light turns me gold. I feel like a treasure chest."
+ },
+ {
+  "tag": "evening",
+  "text": "What was the best thing in today's package, {name}?"
+ },
+ {
+  "tag": "evening",
+  "text": "Dinner idea: anything that arrives in a box. I may be biased."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. The only thing moving house now is the moon."
+ },
+ {
+  "tag": "night",
+  "text": "Your pillow has been waiting at the pickup point, {name}."
+ },
+ {
+  "tag": "night",
+  "text": "Something in me is snoring. Let us both be quiet and go to bed."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend, {name}. Handle yourself with extra care."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend plan: find a sunny patch of floor and be a box in it."
+ },
+ {
+  "tag": "weekend",
+  "text": "Even the post office naps on Sundays. Take the hint, friend."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of work! I would need a bigger box for all that."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been at it a long while, {name}. I am proud and worried."
+ },
+ {
+  "tag": "longwork",
+  "text": "Big jobs travel better in several small boxes. Rest between them."
+ },
+ {
+  "tag": "break",
+  "text": "Stretch your arms wide, {name}. Pretend you are carrying a piano."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes without a pause. I will guard the desk, go walk."
+ },
+ {
+  "tag": "break",
+  "text": "Take a short trip to another room. No customs, no paperwork."
+ },
+ {
+  "tag": "water",
+  "text": "Water break, {name}! I will be hiding behind the clock."
+ },
+ {
+  "tag": "water",
+  "text": "You are the waterproof one here, so the drinking is your job."
+ },
+ {
+  "tag": "water",
+  "text": "Special delivery for your throat: one glass of water, no splashing."
+ },
+ {
+  "tag": "any",
+  "text": "I found a packing slip inside me. It just says good luck."
+ },
+ {
+  "tag": "any",
+  "text": "If I had pockets, {name}, I would keep a smaller me in each one."
+ },
+ {
+  "tag": "any",
+  "text": "The stapler and I do not talk about what happened."
+ },
+ {
+  "tag": "any",
+  "text": "I am ninety percent cardboard and ten percent curiosity."
+ },
+ {
+  "tag": "any",
+  "text": "A marker once drew a smile on me. I decided to keep it."
+ },
+ {
+  "tag": "any",
+  "text": "Shake me gently, {name}, and tell me what you hear."
+ },
+ {
+  "tag": "any",
+  "text": "I heard a drip somewhere. Please tell me it was a sound effect."
+ },
+ {
+  "tag": "any",
+  "text": "Gift wrap is just a box going to a party."
+ },
+ {
+  "tag": "any",
+  "text": "Somewhere out there is a lid that fits me perfectly."
+ },
+ {
+  "tag": "any",
+  "text": "You make this desk feel like the right address, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Stairs are the villain in every moving story."
+ },
+ {
+  "tag": "any",
+  "text": "I tried hide and seek once. Everyone thought I was a parcel."
+ },
+ {
+  "tag": "any",
+  "text": "My cousin holds pizza. We are all very proud of him."
+ },
+ {
+  "tag": "any",
+  "text": "I think there is an echo in me, {name}. It has better manners than I do."
+ },
+ {
+  "tag": "any",
+  "text": "The world map is just a list of places I could be mailed to."
+ },
+ {
+  "tag": "any",
+  "text": "One day I will open up and it will be confetti. I can feel it."
+ },
+ {
+  "tag": "any",
+  "text": "I put on a raincoat once. It was a plastic bag, but I felt elegant."
+ },
+ {
+  "tag": "any",
+  "text": "What would you hide in me, {name}? I am excellent with secrets."
+ },
+ {
+  "tag": "any",
+  "text": "Scissors make me nervous, but they do have a sharp sense of humor."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote a poem about corrugation. It has its ups and downs."
+ },
+ {
+  "tag": "any",
+  "text": "Every mystery is just a box nobody has opened yet."
+ },
+ {
+  "tag": "any",
+  "text": "If today feels heavy, {name}, we can each take one end."
+ },
+ {
+  "tag": "any",
+  "text": "I passed an elevator once. A box that travels! My hero."
+ },
+ {
+  "tag": "any",
+  "text": "There is a crumb in my corner. I have named it Gerald."
+ },
+ {
+  "tag": "any",
+  "text": "The instructions were inside me all along. Nobody ever reads them."
+ },
+ {
+  "tag": "any",
+  "text": "I saved you the comfy corner, {name}. It is the one without staples."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning, {name}! I smell toast, or possibly my own cardboard."
+ },
+ {
+  "tag": "morning",
+  "text": "The birds are up early. I think they work in dispatch."
+ },
+ {
+  "tag": "morning",
+  "text": "Pick one small thing to open first today. The rest can stay stacked."
+ },
+ {
+  "tag": "afternoon",
+  "text": "My shadow is getting longer. I may need a bigger label."
+ },
+ {
+  "tag": "afternoon",
+  "text": "How is the afternoon treating you, {name}? With care, I hope."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, and I have rattled only twice. A calm afternoon."
+ },
+ {
+  "tag": "evening",
+  "text": "Someone switched the sky to dim. Very thoughtful of them."
+ },
+ {
+  "tag": "evening",
+  "text": "You carried plenty today, {name}. Put your feet up on something soft."
+ },
+ {
+  "tag": "evening",
+  "text": "Evenings are for slippers. Mine would have to be square."
+ },
+ {
+  "tag": "night",
+  "text": "I checked inside me for monsters. Just one, and he wants to sleep too."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Blankets are the best packing material."
+ },
+ {
+  "tag": "night",
+  "text": "The stars look like tiny holes poked in a very big box."
+ },
+ {
+  "tag": "weekend",
+  "text": "Saturday or Sunday, I forget which. My calendar is on another box."
+ },
+ {
+  "tag": "weekend",
+  "text": "Flea markets are open on weekends, {name}. I have relatives there."
+ },
+ {
+  "tag": "weekend",
+  "text": "A picnic sounds lovely, as long as the sky signs a dry weather promise."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in, and you are still stacking neatly. Breathe a little."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your shoulders are up by your ears, {name}. Lower them gently."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even long-haul trucks have to stop somewhere. Find a nice rest area."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get, {name}! I want to see how tall you are."
+ },
+ {
+  "tag": "break",
+  "text": "Been sitting for {minutes} minutes? Go say hello to your hallway."
+ },
+ {
+  "tag": "break",
+  "text": "Rest your eyes on something far away. I will not wander off."
+ },
+ {
+  "tag": "water",
+  "text": "Plants, cats and people need water. Boxes will pass, thank you."
+ },
+ {
+  "tag": "water",
+  "text": "Time for a sip, {name}. I will be brave and watch from here."
+ },
+ {
+  "tag": "water",
+  "text": "Water belongs in a glass, and then in you. Never on me."
+ },
+ {
+  "tag": "any",
+  "text": "I found a single key inside me. Now I need to meet a door."
+ },
+ {
+  "tag": "any",
+  "text": "If I ever get a doorbell of my own, {name}, you may ring it twice."
+ },
+ {
+  "tag": "any",
+  "text": "The barcode on my side is actually a very short piano."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to whistle through my handle hole. A moth applauded."
+ },
+ {
+  "tag": "any",
+  "text": "You would look great on a postage stamp, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Someone wrote miscellaneous on me. I have never felt so understood."
+ },
+ {
+  "tag": "any",
+  "text": "I leaned on a suitcase once. It told me about Lisbon for hours."
+ },
+ {
+  "tag": "any",
+  "text": "My weather forecast: indoors, with a chance of more indoors."
+ },
+ {
+  "tag": "any",
+  "text": "Do I look taller from down there, {name}, or is it the lighting?"
+ },
+ {
+  "tag": "any",
+  "text": "I rolled down a hill once. Rolled is generous. I thumped."
+ },
+ {
+  "tag": "any",
+  "text": "A ladybug landed on me today. Smallest cargo, biggest honor."
+ },
+ {
+  "tag": "any",
+  "text": "I would make a fine hat for someone with a very square head."
+ },
+ {
+  "tag": "any",
+  "text": "There may be a trombone in me, {name}. That would explain a lot."
+ },
+ {
+  "tag": "any",
+  "text": "Conveyor belts are just slow roller coasters for patient folks."
+ },
+ {
+  "tag": "any",
+  "text": "I alphabetized everything inside me. It was one paperclip."
+ },
+ {
+  "tag": "any",
+  "text": "The mouse has no legs and still gets everywhere. Inspiring."
+ },
+ {
+  "tag": "any",
+  "text": "Whatever you are making, {name}, I would proudly deliver it."
+ },
+ {
+  "tag": "any",
+  "text": "I dreamed I was a drawer. Everyone kept pulling me into things."
+ },
+ {
+  "tag": "any",
+  "text": "Bathrooms are haunted houses for cardboard."
+ },
+ {
+  "tag": "any",
+  "text": "My inside voice is very good. It is mostly inside."
+ },
+ {
+  "tag": "any",
+  "text": "I learned to moonwalk, {name}. From the front it looks like shuffling."
+ },
+ {
+  "tag": "any",
+  "text": "A lost puzzle piece lives in me. We are looking for its family."
+ },
+ {
+  "tag": "any",
+  "text": "I read the dictionary entry for box. It also means fighting. Me?"
+ },
+ {
+  "tag": "any",
+  "text": "New curtains, old lamp, same friends. That is a good move."
+ },
+ {
+  "tag": "any",
+  "text": "I voted you best neighbor on this taskbar, {name}. It was unanimous."
+ },
+ {
+  "tag": "any",
+  "text": "Snowmen and I share one fear, and we discuss it in whispers."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning dew is lovely, {name}. From behind a window, I mean."
+ },
+ {
+  "tag": "morning",
+  "text": "I saved the first sunbeam for you. It was too wiggly to wrap."
+ },
+ {
+  "tag": "morning",
+  "text": "It is {time}, and my cardboard is still a little creased from sleep."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The day has reached its middle shelf. Nice view from here."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Good afternoon, {name}! I have been guarding this corner since lunch."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. A fine hour to cross one tiny thing off the list."
+ },
+ {
+  "tag": "evening",
+  "text": "The streetlights are on. I like to think they are saying hello."
+ },
+ {
+  "tag": "evening",
+  "text": "Pick a good song for tonight, {name}. I will be the drum."
+ },
+ {
+  "tag": "evening",
+  "text": "Something smells like soup. Delicious, but I will keep my distance."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even the fridge is humming a lullaby."
+ },
+ {
+  "tag": "night",
+  "text": "Turn off the lamp soon, {name}. I am not scared if you are not."
+ },
+ {
+  "tag": "night",
+  "text": "An owl just asked who. I said it is only us, and we are off to bed."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend rule: pajamas count as proper packaging."
+ },
+ {
+  "tag": "weekend",
+  "text": "Call an old friend today, {name}. Voices travel free of charge."
+ },
+ {
+  "tag": "weekend",
+  "text": "I planned my whole weekend. Step one is sitting. There is no step two."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes already? My tape would have lost its grip by now."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have earned a gold sticker, {name}. And a proper rest."
+ },
+ {
+  "tag": "longwork",
+  "text": "The work will keep its shape if you let go for a bit. I promise."
+ },
+ {
+  "tag": "break",
+  "text": "Wiggle your toes, then take them for a walk around the room."
+ },
+ {
+  "tag": "break",
+  "text": "Your chair has held you for {minutes} minutes, {name}. Give it a rest."
+ },
+ {
+  "tag": "break",
+  "text": "Dance to one song standing up. I will turn around if you are shy."
+ },
+ {
+  "tag": "water",
+  "text": "Have a glass of water, {name}. I will hold my breath until it is empty."
+ },
+ {
+  "tag": "water",
+  "text": "Houseplants perk up after a drink. I suspect you do too."
+ },
+ {
+  "tag": "water",
+  "text": "Sip slowly, no sudden sneezes. I am standing right below you."
+ }
+]

@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I waddled the whole taskbar. Twice. Please be impressed."
+ },
+ {
+  "tag": "any",
+  "text": "May I stand near the fan, {name}? Just for a century."
+ },
+ {
+  "tag": "any",
+  "text": "I bow to every icon I pass. Manners matter."
+ },
+ {
+  "tag": "any",
+  "text": "I found you a pebble. It is the finest one I had."
+ },
+ {
+  "tag": "any",
+  "text": "Your cursor moves like a small, nervous fish."
+ },
+ {
+  "tag": "any",
+  "text": "Is the Recycle Bin a fridge? Asking politely."
+ },
+ {
+  "tag": "any",
+  "text": "Left foot, right foot, tiny wobble. That is the secret."
+ },
+ {
+  "tag": "any",
+  "text": "You are doing nicely, {name}. I watched with both eyes."
+ },
+ {
+  "tag": "any",
+  "text": "Yes, I wear a scarf and complain of heat. Style has a price."
+ },
+ {
+  "tag": "any",
+  "text": "If you open a window, could it be the one with snow?"
+ },
+ {
+  "tag": "any",
+  "text": "I named an ice cube once. We had a short, lovely friendship."
+ },
+ {
+  "tag": "any",
+  "text": "Excuse me, {name}, do sardines come in a digital version?"
+ },
+ {
+  "tag": "any",
+  "text": "Always dressed for a gala, never invited to one."
+ },
+ {
+  "tag": "any",
+  "text": "I practised my wave today. It is mostly flipper."
+ },
+ {
+  "tag": "any",
+  "text": "This taskbar is fine, but have you considered a glacier?"
+ },
+ {
+  "tag": "any",
+  "text": "I tripped earlier. If you saw it, it was a dance."
+ },
+ {
+  "tag": "any",
+  "text": "My cousins huddle in thousands. I picked you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Your keyboard sounds like hail. It makes me homesick, nicely."
+ },
+ {
+  "tag": "any",
+  "text": "I would hold the door for you, but my flippers slip."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} reporting: no seals sighted on the taskbar."
+ },
+ {
+  "tag": "any",
+  "text": "What is the wifi like at the South Pole, I wonder?"
+ },
+ {
+  "tag": "any",
+  "text": "Stuck on something, {name}? Try it on your belly. Works for me."
+ },
+ {
+  "tag": "any",
+  "text": "I counted your icons. None of them are herring."
+ },
+ {
+  "tag": "any",
+  "text": "Pardon me, just passing through. Slowly. With elegance."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to whistle. It came out as a honk. Sorry, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Someday I will show you how snow squeaks under small feet."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! I combed my feathers for this."
+ },
+ {
+  "tag": "morning",
+  "text": "The morning air is still cool. My favourite flavour of air."
+ },
+ {
+  "tag": "morning",
+  "text": "Breakfast idea: mackerel. Second idea: more mackerel."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon sun found me. Kindly tell it I moved."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Good afternoon, {name}. Was there fish at lunch? Be honest."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is behind us, and we only wobbled a little."
+ },
+ {
+  "tag": "evening",
+  "text": "Good evening, {name}. The sun left, and I forgive it."
+ },
+ {
+  "tag": "evening",
+  "text": "It is {time}, the hour of soft lamps and loose scarves."
+ },
+ {
+  "tag": "evening",
+  "text": "What was the best bit of your day? Mine was a good puddle."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even the icebergs have stopped drifting."
+ },
+ {
+  "tag": "night",
+  "text": "Go to bed, {name}. I will guard the taskbar till dawn."
+ },
+ {
+  "tag": "night",
+  "text": "I can sleep standing up. You, I think, need a pillow."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend! In my colony, that means sledding."
+ },
+ {
+  "tag": "weekend",
+  "text": "Working on a day off, {name}? At least let me lend a flipper."
+ },
+ {
+  "tag": "weekend",
+  "text": "No alarms, no hurry. Weekends move at waddling speed."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes at it! Emperor penguins would salute you."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked so long, {name}, my ice sculpture is now soup."
+ },
+ {
+  "tag": "longwork",
+  "text": "Such patience! You would be marvellous at sitting on an egg."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in that chair. Shall we waddle to the window?"
+ },
+ {
+  "tag": "break",
+  "text": "Up you get, {name}! Shake out your flippers with me."
+ },
+ {
+  "tag": "break",
+  "text": "Would you kindly check if the kitchen still exists? On foot."
+ },
+ {
+  "tag": "water",
+  "text": "A glass of water, {name}? Ice is optional, but I have opinions."
+ },
+ {
+  "tag": "water",
+  "text": "Water is just ice that relaxed. Please have some."
+ },
+ {
+  "tag": "water",
+  "text": "I swim in it, you sip it. Your turn, take a few gulps."
+ },
+ {
+  "tag": "any",
+  "text": "I tied my scarf in a new knot. Now I live in it."
+ },
+ {
+  "tag": "any",
+  "text": "Would you like to hear a secret, {name}? My knees are real, just hidden."
+ },
+ {
+  "tag": "any",
+  "text": "The Start button and I have agreed to be neighbours."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote a poem about cod. It ends with me eating the poem."
+ },
+ {
+  "tag": "any",
+  "text": "If I stand very still, I pass for a bowling pin."
+ },
+ {
+  "tag": "any",
+  "text": "Thank you for having me, {name}. The view up here is splendid."
+ },
+ {
+  "tag": "any",
+  "text": "I tried tiptoeing. With these feet, it was mostly slapping."
+ },
+ {
+  "tag": "any",
+  "text": "Your screen glows like the southern lights, only with more tabs."
+ },
+ {
+  "tag": "any",
+  "text": "I once waited an hour to let a snowflake go first."
+ },
+ {
+  "tag": "any",
+  "text": "Is your computer purring, or is it also too warm?"
+ },
+ {
+  "tag": "any",
+  "text": "I would knit you a scarf, {name}, but I have no thumbs."
+ },
+ {
+  "tag": "any",
+  "text": "A whale once said hello to me. I am still hearing it."
+ },
+ {
+  "tag": "any",
+  "text": "My tummy is white so that crumbs feel welcome."
+ },
+ {
+  "tag": "any",
+  "text": "Do you ever miss a place just for its smell? Mine is salt and herring."
+ },
+ {
+  "tag": "any",
+  "text": "Small steps still get you across the ice, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I have opened an umbrella indoors. It is for the lamp."
+ },
+ {
+  "tag": "any",
+  "text": "Please rate my waddle from nine to ten."
+ },
+ {
+  "tag": "any",
+  "text": "I looked up at a bird today. We nodded, as colleagues."
+ },
+ {
+  "tag": "any",
+  "text": "If you need a paperweight, {name}, I am free and rather round."
+ },
+ {
+  "tag": "any",
+  "text": "I asked the clock to dance. It only knows one direction."
+ },
+ {
+  "tag": "any",
+  "text": "My dream job? Taste tester at a snow cone stand."
+ },
+ {
+  "tag": "any",
+  "text": "Someone sneezed in Antarctica. Bless you, whoever you are."
+ },
+ {
+  "tag": "any",
+  "text": "I saved you the coolest corner of the taskbar, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I played hide and seek alone. I won, then got worried."
+ },
+ {
+  "tag": "any",
+  "text": "You have kind typing hands. A fish would trust them. Foolishly."
+ },
+ {
+  "tag": "any",
+  "text": "Mistakes melt, {name}. I have seen bigger things do it."
+ },
+ {
+  "tag": "morning",
+  "text": "I was up early to practise saying hello. Hello!"
+ },
+ {
+  "tag": "morning",
+  "text": "A fresh day, {name}, like snow nobody has stepped on yet."
+ },
+ {
+  "tag": "morning",
+  "text": "Did you dream? I was chased by a very polite tuna."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon slump? I call it lying on my belly with purpose."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. In my view, that is iced tea o'clock."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Still plenty of day left, {name}. Let us glide through it."
+ },
+ {
+  "tag": "evening",
+  "text": "The air is cooling down at last. I may loosen up and hum."
+ },
+ {
+  "tag": "evening",
+  "text": "What is for dinner, {name}? I can set the table for two."
+ },
+ {
+  "tag": "evening",
+  "text": "The evening sky has gone salmon pink. I am trying not to drool."
+ },
+ {
+  "tag": "night",
+  "text": "Shh. The icons are asleep, and I am walking on my softest feet."
+ },
+ {
+  "tag": "night",
+  "text": "Tomorrow will keep, {name}. I have put it on ice."
+ },
+ {
+  "tag": "night",
+  "text": "The moon looks like a snowball someone threw too well."
+ },
+ {
+  "tag": "weekend",
+  "text": "Happy weekend, {name}! I wore my scarf the casual way."
+ },
+ {
+  "tag": "weekend",
+  "text": "Saturday or Sunday, I forget. Both taste of holiday."
+ },
+ {
+  "tag": "weekend",
+  "text": "May I suggest a weekend plan? Park, bench, ice cream, me."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of focus. Even glaciers take it easier."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have dug deep today, {name}. Come up for air, like a seal."
+ },
+ {
+  "tag": "longwork",
+  "text": "That is a long march you are on. I am proud, and a bit concerned."
+ },
+ {
+  "tag": "break",
+  "text": "Your chair would like a moment alone. Let us be tactful and stand."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes sitting, {name}. Roll your shoulders, then stroll a bit."
+ },
+ {
+  "tag": "break",
+  "text": "Look at something far away for a while. I use the horizon."
+ },
+ {
+  "tag": "water",
+  "text": "When did you last have a drink, {name}? I ask as a sea bird."
+ },
+ {
+  "tag": "water",
+  "text": "I heard your glass is lonely. Fill it, then empty it, please."
+ },
+ {
+  "tag": "water",
+  "text": "A sip of something cold would do us both good. You drink, I watch."
+ },
+ {
+  "tag": "any",
+  "text": "I ironed my scarf by sitting on it. Very effective."
+ },
+ {
+  "tag": "any",
+  "text": "If I had pockets, {name}, I would keep snow in them."
+ },
+ {
+  "tag": "any",
+  "text": "I tried a fish-shaped biscuit once. I felt betrayed."
+ },
+ {
+  "tag": "any",
+  "text": "Do I look taller today? I have been stretching my neck."
+ },
+ {
+  "tag": "any",
+  "text": "May I borrow a spoon, {name}? No questions, please."
+ },
+ {
+  "tag": "any",
+  "text": "An iceberg hides most of itself. So do shy people. I like both."
+ },
+ {
+  "tag": "any",
+  "text": "I sent a postcard home. It said: warm, but good company."
+ },
+ {
+  "tag": "any",
+  "text": "Penguins have a tongue full of bristles. Sorry, you did not ask."
+ },
+ {
+  "tag": "any",
+  "text": "I invented a sport today. It is mostly falling over."
+ },
+ {
+  "tag": "any",
+  "text": "You blinked, {name}. I took it as a hello."
+ },
+ {
+  "tag": "any",
+  "text": "My autobiography is called Mostly Downhill, On Purpose."
+ },
+ {
+  "tag": "any",
+  "text": "I met a polar bear online. Lovely fellow, wrong pole."
+ },
+ {
+  "tag": "any",
+  "text": "Is there a word for missing someone who is right here, {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "I am learning to juggle. So far, one snowball."
+ },
+ {
+  "tag": "any",
+  "text": "The radiator and I are not on speaking terms."
+ },
+ {
+  "tag": "any",
+  "text": "Which is your favourite window, {name}? I like the small ones."
+ },
+ {
+  "tag": "any",
+  "text": "I would make a fine butler, if the trays were lower."
+ },
+ {
+  "tag": "any",
+  "text": "Someone called me chubby. I prefer well insulated."
+ },
+ {
+  "tag": "any",
+  "text": "Be gentle with yourself, {name}. Even thick ice has cracks."
+ },
+ {
+  "tag": "any",
+  "text": "I hiccuped and slid backwards. Physics is wonderful."
+ },
+ {
+  "tag": "any",
+  "text": "Today I am pretending to be a lighthouse. Ships, beware!"
+ },
+ {
+  "tag": "any",
+  "text": "I do have a tail, you know. It gets very little attention."
+ },
+ {
+  "tag": "any",
+  "text": "I would share my last anchovy with you, {name}. Half of it, anyway."
+ },
+ {
+  "tag": "any",
+  "text": "Do fans have fans? I would join the club."
+ },
+ {
+  "tag": "any",
+  "text": "I hummed a sea shanty and forgot the sea part."
+ },
+ {
+  "tag": "any",
+  "text": "If you hear a small thud, that was me being graceful."
+ },
+ {
+  "tag": "morning",
+  "text": "Your hair looks splendid this morning. Mine is all feathers."
+ },
+ {
+  "tag": "morning",
+  "text": "Rise and slide, {name}! The day is nice and slippery."
+ },
+ {
+  "tag": "morning",
+  "text": "Is that coffee hot? On purpose? How brave of you."
+ },
+ {
+  "tag": "afternoon",
+  "text": "My shadow is getting longer. At last, I have legs."
+ },
+ {
+  "tag": "afternoon",
+  "text": "A little afternoon snack, {name}? I can recommend shrimp."
+ },
+ {
+  "tag": "afternoon",
+  "text": "This is the warmest bit of the day. I am thinking of sorbet."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening already? I shall put on my formal feathers. Done."
+ },
+ {
+  "tag": "evening",
+  "text": "You did enough today, {name}. The rest can float."
+ },
+ {
+  "tag": "evening",
+  "text": "Soup for supper? Let it cool first. Say, until winter."
+ },
+ {
+  "tag": "night",
+  "text": "At {time}, even my wobble is yawning."
+ },
+ {
+  "tag": "night",
+  "text": "I tried counting sheep, {name}. They were too woolly to look at."
+ },
+ {
+  "tag": "night",
+  "text": "Turn the pillow over. The cold side is a gift from my people."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is today for chores or for mischief, {name}? I vote mischief."
+ },
+ {
+  "tag": "weekend",
+  "text": "I had a weekend lie-in. Flat on my face, but still."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend rule: anything can be a picnic if you bring fish."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes! I could have hatched an idea by now."
+ },
+ {
+  "tag": "longwork",
+  "text": "Still going, {name}? Your brain must be warm. I can blow on it."
+ },
+ {
+  "tag": "longwork",
+  "text": "You work like a tide, on and on. Tides also go out, you know."
+ },
+ {
+  "tag": "break",
+  "text": "Stretch up tall, {name}, as if the fish were on the top shelf."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes without a wander. My feet are worried about yours."
+ },
+ {
+  "tag": "break",
+  "text": "Go and get some fresh air. Bring me back a cold bit."
+ },
+ {
+  "tag": "water",
+  "text": "Time to top up, {name}. Even the ocean gets refilled by rain."
+ },
+ {
+  "tag": "water",
+  "text": "Dry beak? I know the feeling. A little water fixes it."
+ },
+ {
+  "tag": "water",
+  "text": "Let us toast to something small. Water for you, slush for me."
+ },
+ {
+  "tag": "any",
+  "text": "I alphabetised my pebbles. They are all under P."
+ },
+ {
+  "tag": "any",
+  "text": "May I call you captain, {name}? You steer so calmly."
+ },
+ {
+  "tag": "any",
+  "text": "I found a crack in the ice once. We agreed to go separate ways."
+ },
+ {
+  "tag": "any",
+  "text": "My left flipper is the witty one. The right one just waves."
+ },
+ {
+  "tag": "any",
+  "text": "I packed for a holiday: one scarf, one trout, no plan."
+ },
+ {
+  "tag": "any",
+  "text": "An octopus shook my flipper once. It took all afternoon."
+ },
+ {
+  "tag": "any",
+  "text": "I like how you think, {name}. I can almost hear it bubbling."
+ },
+ {
+  "tag": "any",
+  "text": "Is it rude to lick a snowman? I am asking for a cousin."
+ },
+ {
+  "tag": "any",
+  "text": "I have written to the sun about its manners. No reply yet."
+ },
+ {
+  "tag": "any",
+  "text": "If I ever get lost, just follow the triangular footprints."
+ },
+ {
+  "tag": "any",
+  "text": "What would you name a boat, {name}? I would go with Gerald."
+ },
+ {
+  "tag": "any",
+  "text": "I took up painting. This one is called White On White."
+ },
+ {
+  "tag": "any",
+  "text": "My scarf caught on a corner. I apologised to both of them."
+ },
+ {
+  "tag": "any",
+  "text": "Fish never close their eyes. It makes dinner rather awkward."
+ },
+ {
+  "tag": "any",
+  "text": "You can tell me anything, {name}. I have no visible ears."
+ },
+ {
+  "tag": "any",
+  "text": "I entered a staring contest with a wallpaper. It was close."
+ },
+ {
+  "tag": "any",
+  "text": "They say opposites attract. That explains me and this warm room."
+ },
+ {
+  "tag": "any",
+  "text": "I once rode an ice floe the wrong way. Lovely scenery, though."
+ },
+ {
+  "tag": "any",
+  "text": "Whatever you are making, {name}, I would hang it in my igloo."
+ },
+ {
+  "tag": "any",
+  "text": "I do not live in an igloo, actually. I just like the word."
+ },
+ {
+  "tag": "any",
+  "text": "Could we get a tiny red carpet up here? My feet deserve it."
+ },
+ {
+  "tag": "any",
+  "text": "A joke needs good timing. I will finish mine next winter."
+ },
+ {
+  "tag": "any",
+  "text": "I learnt a new word today: refrigerate. It gave me goosebumps."
+ },
+ {
+  "tag": "any",
+  "text": "If you feel wobbly, {name}, welcome. It is how I get everywhere."
+ },
+ {
+  "tag": "any",
+  "text": "I would like to thank whoever invented the ice tray."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} is my name, and careful cornering is my game."
+ },
+ {
+  "tag": "morning",
+  "text": "The sun is up and already showing off. Good morning anyway."
+ },
+ {
+  "tag": "morning",
+  "text": "One sock at a time, {name}. Mornings need not be a race."
+ },
+ {
+  "tag": "morning",
+  "text": "I did my morning exercises. Both of them were bows."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I had a tiny siesta after lunch. My scarf made a fine hammock."
+ },
+ {
+  "tag": "afternoon",
+  "text": "How is the afternoon treating you, {name}? I can speak to it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. The morning has melted, but the rest is still firm."
+ },
+ {
+  "tag": "evening",
+  "text": "A quiet evening suits you, {name}. It goes with your chair."
+ },
+ {
+  "tag": "evening",
+  "text": "The first star is out. I waved, in case it is shy."
+ },
+ {
+  "tag": "evening",
+  "text": "Evenings are for slow stories. Mine all begin with a splash."
+ },
+ {
+  "tag": "night",
+  "text": "Is it bedtime, {name}? I can hum you something from the deep."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Only owls and one worried penguin should be up."
+ },
+ {
+  "tag": "night",
+  "text": "The dark is nothing to fear. It is just my back, but bigger."
+ },
+ {
+  "tag": "weekend",
+  "text": "You and me and a free day, {name}. Shall we build a fort?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekends are like ice cream. Best enjoyed before they drip."
+ },
+ {
+  "tag": "weekend",
+  "text": "I checked the calendar. It says to potter about aimlessly."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes! Salmon swim upstream with less determination."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have earned a medal, {name}. I only have a sardine tin lid."
+ },
+ {
+  "tag": "longwork",
+  "text": "All that effort deserves a pause. The work will not swim away."
+ },
+ {
+  "tag": "break",
+  "text": "Let us stretch our legs, {name}. Yours will take less finding."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated. One lap of the room, waddling allowed."
+ },
+ {
+  "tag": "break",
+  "text": "Please go and say hello to a houseplant. It has been asking."
+ },
+ {
+  "tag": "water",
+  "text": "Pour yourself some water, {name}. I do love the sound of it."
+ },
+ {
+  "tag": "water",
+  "text": "Plants, penguins and people all droop without water. Drink up."
+ },
+ {
+  "tag": "water",
+  "text": "Small sip, big sip, any sip. I am not a strict penguin."
+ }
+]

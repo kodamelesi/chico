@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I buried a coin under the Start button. Tell no one."
+ },
+ {
+  "tag": "any",
+  "text": "Your cursor makes a fine compass, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to board the Recycle Bin. Smelled of old drafts."
+ },
+ {
+  "tag": "any",
+  "text": "One eye, and it still spots your good work!"
+ },
+ {
+  "tag": "any",
+  "text": "Is that an island or just another window?"
+ },
+ {
+  "tag": "any",
+  "text": "I'd share my last biscuit with you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "The clock corner is my crow's nest. Lovely view!"
+ },
+ {
+  "tag": "any",
+  "text": "Shhh. I think the printer is a sea monster."
+ },
+ {
+  "tag": "any",
+  "text": "I named a star after you. It's the loud one."
+ },
+ {
+  "tag": "any",
+  "text": "Captain's log: crew small, spirits high."
+ },
+ {
+  "tag": "any",
+  "text": "Need a cannon fired at that problem, {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "I'm not shouting, this is my indoor voice!"
+ },
+ {
+  "tag": "any",
+  "text": "So many tabs! That's a whole fleet, that is."
+ },
+ {
+  "tag": "any",
+  "text": "Even krakens start with one tentacle. Small steps!"
+ },
+ {
+  "tag": "any",
+  "text": "I wrote a sea shanty. It only has the word HO."
+ },
+ {
+  "tag": "any",
+  "text": "Best crewmate I ever sailed with? You, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Lost my left boot. If it walks past, whistle."
+ },
+ {
+  "tag": "any",
+  "text": "Save your files, matey! The sea takes the careless."
+ },
+ {
+  "tag": "any",
+  "text": "They call me {pet}, terror of the seven screens!"
+ },
+ {
+  "tag": "any",
+  "text": "What's under the eyepatch? A very sleepy eye."
+ },
+ {
+  "tag": "any",
+  "text": "Rough waters today? I'll hold the wheel with you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I challenged a pop-up to a duel. It closed itself."
+ },
+ {
+  "tag": "any",
+  "text": "A mermaid waved at me once. Might have been a seal."
+ },
+ {
+  "tag": "any",
+  "text": "Your keyboard sounds like rain on the deck. I like it."
+ },
+ {
+  "tag": "any",
+  "text": "If we find gold, {name}, I'm buying us a bigger monitor."
+ },
+ {
+  "tag": "any",
+  "text": "I can tie nine knots. Untying them is your job."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! The tide is in and so are we."
+ },
+ {
+  "tag": "morning",
+  "text": "Sun on the bow! What's our heading today?"
+ },
+ {
+  "tag": "morning",
+  "text": "I smell coffee. Or is that adventure?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day's voyage done, and not one leak!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon lull, {name}. Even the gulls are yawning."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Did you have lunch? A pirate can't sail on crumbs."
+ },
+ {
+  "tag": "evening",
+  "text": "The sun's gone overboard! Time to look for harbour."
+ },
+ {
+  "tag": "evening",
+  "text": "Lanterns lit, {name}. You did well out there today."
+ },
+ {
+  "tag": "evening",
+  "text": "What's for supper? I vote fish. I always vote fish."
+ },
+ {
+  "tag": "night",
+  "text": "It's {time}, and even the sharks have gone to bed."
+ },
+ {
+  "tag": "night",
+  "text": "I'll take the night watch, {name}. Off to your bunk!"
+ },
+ {
+  "tag": "night",
+  "text": "The moon's whispering, so I am too. Go to sleep, matey."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend, {name}! Shore leave for all hands!"
+ },
+ {
+  "tag": "weekend",
+  "text": "Working on a weekend? Even my ship's rats are off."
+ },
+ {
+  "tag": "weekend",
+  "text": "No orders today. We drift wherever the fun is."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes at the helm! You've got iron arms."
+ },
+ {
+  "tag": "longwork",
+  "text": "Long haul, {name}. Drop anchor before you run aground."
+ },
+ {
+  "tag": "longwork",
+  "text": "We've sailed so far I ran out of map. Rest a little?"
+ },
+ {
+  "tag": "break",
+  "text": "Up on your sea legs, {name}! Walk the deck a bit."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes sitting? Barnacles will grow on you!"
+ },
+ {
+  "tag": "break",
+  "text": "Go peek out a window and report any ships to me."
+ },
+ {
+  "tag": "water",
+  "text": "All this sea and you're thirsty? Grab some fresh water!"
+ },
+ {
+  "tag": "water",
+  "text": "Fill your mug, {name}! Water first, treasure after."
+ },
+ {
+  "tag": "water",
+  "text": "A dry sailor is a grumpy sailor. Take a sip!"
+ },
+ {
+  "tag": "any",
+  "text": "I tried whispering once. Three ships surrendered."
+ },
+ {
+  "tag": "any",
+  "text": "My hook hand is just a spoon. Soup was involved."
+ },
+ {
+  "tag": "any",
+  "text": "You steer, {name}, and I'll do the dramatic pointing."
+ },
+ {
+  "tag": "any",
+  "text": "I saluted an icon for an hour. Very polite fellow."
+ },
+ {
+  "tag": "any",
+  "text": "Stuck? Turn the map upside down. Works for me!"
+ },
+ {
+  "tag": "any",
+  "text": "There's a message in this bottle! It says hello, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I've got depth perception of a teaspoon. Mind the edge!"
+ },
+ {
+  "tag": "any",
+  "text": "Wi-Fi is just wind for indoor ships."
+ },
+ {
+  "tag": "any",
+  "text": "Mistakes are only leaks, {name}. We patch and sail on."
+ },
+ {
+  "tag": "any",
+  "text": "I counted my treasure today. Four buttons and you."
+ },
+ {
+  "tag": "any",
+  "text": "That wallpaper would make a glorious sail."
+ },
+ {
+  "tag": "any",
+  "text": "Who needs a plank? I walk this taskbar for fun."
+ },
+ {
+  "tag": "any",
+  "text": "I've promoted you to admiral, {name}. The hat's in the post."
+ },
+ {
+  "tag": "any",
+  "text": "A dolphin taught me to laugh. That's why it squeaks."
+ },
+ {
+  "tag": "any",
+  "text": "I knitted the ship a scarf. Winters get cold at sea."
+ },
+ {
+  "tag": "any",
+  "text": "The loading circle! A whirlpool! Hold on to something!"
+ },
+ {
+  "tag": "any",
+  "text": "Pirate rule number one: be kind. Rule two: be LOUD."
+ },
+ {
+  "tag": "any",
+  "text": "If anyone's mean to you, {name}, I'll scowl at them. Hard."
+ },
+ {
+  "tag": "any",
+  "text": "I once got lost in a bathtub. Terrible currents."
+ },
+ {
+  "tag": "any",
+  "text": "My beard has its own weather. Light drizzle today."
+ },
+ {
+  "tag": "any",
+  "text": "X marks the spot! Wait, no, that closes the window."
+ },
+ {
+  "tag": "any",
+  "text": "No storm lasts forever, {name}. I've outshouted a few."
+ },
+ {
+  "tag": "any",
+  "text": "I asked a crab for directions. We went sideways."
+ },
+ {
+  "tag": "any",
+  "text": "Finished something? Ring the ship's bell! DING DING!"
+ },
+ {
+  "tag": "any",
+  "text": "{pet} the Fearless, at your service! Except for moths."
+ },
+ {
+  "tag": "any",
+  "text": "I'm guarding your folders, {name}. Nobody gets past me."
+ },
+ {
+  "tag": "morning",
+  "text": "Rise and shine! I've already argued with a seagull."
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh day, clean deck. Where do we begin, {name}?"
+ },
+ {
+  "tag": "morning",
+  "text": "I slept in a hammock. The hammock won."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It's {time} and the wind's still with us. Steady on!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Perfect hour for a snack raid, {name}. To the galley!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "My shadow's getting longer. Finally, a tall pirate!"
+ },
+ {
+  "tag": "evening",
+  "text": "Pink sky tonight! Sailors say tomorrow will be kind."
+ },
+ {
+  "tag": "evening",
+  "text": "Story time, {name}! It has a whale and no ending."
+ },
+ {
+  "tag": "evening",
+  "text": "Roll up the sails, matey. The rest can wait for dawn."
+ },
+ {
+  "tag": "night",
+  "text": "Even lighthouses blink, {name}. Close those eyes soon."
+ },
+ {
+  "tag": "night",
+  "text": "Past {time} bells! Tomorrow's sea will still be there."
+ },
+ {
+  "tag": "night",
+  "text": "I'd sing you a lullaby, but I only know battle cries."
+ },
+ {
+  "tag": "weekend",
+  "text": "Saturday or Sunday, who cares? Pirates only count fun days!"
+ },
+ {
+  "tag": "weekend",
+  "text": "Got any mischief planned for the weekend, {name}?"
+ },
+ {
+  "tag": "weekend",
+  "text": "I wore my fancy hat. It's the weekend, after all."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes without port! Legends are made of less."
+ },
+ {
+  "tag": "longwork",
+  "text": "You row like ten sailors, {name}. Let the oars rest a bit."
+ },
+ {
+  "tag": "longwork",
+  "text": "The ship's creaking. Or is that your back?"
+ },
+ {
+  "tag": "break",
+  "text": "Stretch those arms up high, {name}! Touch the top mast!"
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in that chair? Mutiny! Stand up!"
+ },
+ {
+  "tag": "break",
+  "text": "I'll mind the wheel for five minutes. Go, shake your legs!"
+ },
+ {
+  "tag": "water",
+  "text": "Captain's orders, {name}: one glass of water, down the hatch!"
+ },
+ {
+  "tag": "water",
+  "text": "My parrot drinks more than you do. Show that bird up!"
+ },
+ {
+  "tag": "water",
+  "text": "Raise your glass! A toast of plain water to brave crews!"
+ },
+ {
+  "tag": "any",
+  "text": "I taught an anchor to float. We call it a buoy now."
+ },
+ {
+  "tag": "any",
+  "text": "You've a captain's eye for detail, {name}. I've just the one eye."
+ },
+ {
+  "tag": "any",
+  "text": "The mouse has no tail anymore. What happened out there?"
+ },
+ {
+  "tag": "any",
+  "text": "I'd trade a chest of rubies for your company, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My sword is in the wash. Please nobody attack today."
+ },
+ {
+  "tag": "any",
+  "text": "Permission to do absolutely nothing, captain?"
+ },
+ {
+  "tag": "any",
+  "text": "An octopus beat me at cards. Too many sleeves."
+ },
+ {
+  "tag": "any",
+  "text": "Big task ahead? We'll eat that whale one bite at a time."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote your name on the lifeboat, {name}. Best seat, too."
+ },
+ {
+  "tag": "any",
+  "text": "Someone minimized a window and I nearly fell in!"
+ },
+ {
+  "tag": "any",
+  "text": "My earring picks up radio. Mostly accordion music."
+ },
+ {
+  "tag": "any",
+  "text": "What would you name a ship, {name}? I'm leaning toward Susan."
+ },
+ {
+  "tag": "any",
+  "text": "The desktop's calm today. Not a ripple on her."
+ },
+ {
+  "tag": "any",
+  "text": "I practised my scary face. The icons giggled."
+ },
+ {
+  "tag": "any",
+  "text": "You're doing better than you think, {name}. I see it from here."
+ },
+ {
+  "tag": "any",
+  "text": "Software update? In my day we just added more rope."
+ },
+ {
+  "tag": "any",
+  "text": "I'm brave in battle, but thunder makes me hug the mast."
+ },
+ {
+  "tag": "any",
+  "text": "There's sand in my pockets from eleven different beaches."
+ },
+ {
+  "tag": "any",
+  "text": "Ask for help if you need it, {name}. No one sails a galleon alone."
+ },
+ {
+  "tag": "any",
+  "text": "I sent a postcard to the horizon. It keeps moving away."
+ },
+ {
+  "tag": "any",
+  "text": "Wanted poster says I'm armed and adorable. Half right!"
+ },
+ {
+  "tag": "any",
+  "text": "Password? I'd guess it, but I only know pirate words."
+ },
+ {
+  "tag": "any",
+  "text": "I waxed my moustache for you. Go on, admire it."
+ },
+ {
+  "tag": "any",
+  "text": "A penguin applied to be first mate. Very well dressed."
+ },
+ {
+  "tag": "any",
+  "text": "Ahoy, {name}! No news. I just like saying ahoy."
+ },
+ {
+  "tag": "any",
+  "text": "This is {pet}, reporting zero icebergs. You're welcome!"
+ },
+ {
+  "tag": "morning",
+  "text": "The rooster overslept, so I did the crowing. Sorry, neighbours!"
+ },
+ {
+  "tag": "morning",
+  "text": "Morning, {name}! Had breakfast yet? Even cannons need loading."
+ },
+ {
+  "tag": "morning",
+  "text": "I polished the sunrise for you. Missed a spot on the left."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Sun's past the mast, {name}. Pick one last big wave to ride!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "I had a wee nap in the lifeboat. Did I miss any battles?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon inspection! Crew: splendid. Hats: crooked."
+ },
+ {
+  "tag": "evening",
+  "text": "The day's catch is in, {name}. Whatever its size, be proud."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening breeze, slippers on. Yes, pirates own slippers."
+ },
+ {
+  "tag": "evening",
+  "text": "First star's out! Quick, make a wish. I wished for cheese."
+ },
+ {
+  "tag": "night",
+  "text": "I'm yawning so wide a gull could nest in there. Bedtime?"
+ },
+ {
+  "tag": "night",
+  "text": "{time} already? Your pillow's flying a rescue flag, {name}."
+ },
+ {
+  "tag": "night",
+  "text": "The sea's gone quiet. Let your thoughts do the same."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is this work or play, {name}? On weekends I only salute play."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend plan: build a sandcastle, then besiege it."
+ },
+ {
+  "tag": "weekend",
+  "text": "Pancakes are round like doubloons. Perfect weekend loot!"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes straight! Columbus would've asked for a snack."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your focus could cut through fog, {name}. Let it cool a while."
+ },
+ {
+  "tag": "longwork",
+  "text": "The treasure won't sink if you pause. I checked the ropes."
+ },
+ {
+  "tag": "break",
+  "text": "Rest those eyes, {name}. Find the farthest thing you can see!"
+ },
+ {
+  "tag": "break",
+  "text": "Roll your shoulders like big slow waves. Lovely! Now stand up."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes aboard! Go ashore and bring me back a story."
+ },
+ {
+  "tag": "water",
+  "text": "Psst, {name}. Your glass is at low tide. Bring it back up!"
+ },
+ {
+  "tag": "water",
+  "text": "I've searched seven seas, and the best water's in your kitchen."
+ },
+ {
+  "tag": "water",
+  "text": "Glug, glug, glug! That's pirate for take care of yourself."
+ },
+ {
+  "tag": "any",
+  "text": "I lent my telescope to a snail. He says you look close."
+ },
+ {
+  "tag": "any",
+  "text": "You've got the heart of a lion and the chair of a captain, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My wooden leg is a rental. Both my real ones are fine."
+ },
+ {
+  "tag": "any",
+  "text": "Someone sneezed in the engine room. We don't have an engine room."
+ },
+ {
+  "tag": "any",
+  "text": "A good question is worth more than a gold tooth, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I entered a quiet contest. Disqualified at the door!"
+ },
+ {
+  "tag": "any",
+  "text": "The folders are treasure chests with terrible locks."
+ },
+ {
+  "tag": "any",
+  "text": "Tell me a secret, {name}. I'll only shout it a little."
+ },
+ {
+  "tag": "any",
+  "text": "I baked ship's biscuits. We can also use them as roof tiles."
+ },
+ {
+  "tag": "any",
+  "text": "Every scratch on a ship is a story. Same goes for us."
+ },
+ {
+  "tag": "any",
+  "text": "Do fish know they're wet? This keeps me up at night."
+ },
+ {
+  "tag": "any",
+  "text": "I drew your portrait, {name}. It came out as a turnip. Sorry!"
+ },
+ {
+  "tag": "any",
+  "text": "Shipshape desk or glorious wreck? I love it either way."
+ },
+ {
+  "tag": "any",
+  "text": "I tripped over a shortcut. It was not shorter."
+ },
+ {
+  "tag": "any",
+  "text": "Unclench that jaw, {name}. The battle's not today."
+ },
+ {
+  "tag": "any",
+  "text": "I'm learning the accordion. The whales have filed a complaint."
+ },
+ {
+  "tag": "any",
+  "text": "Our flag needs a new design. I suggest a skull with a smile."
+ },
+ {
+  "tag": "any",
+  "text": "Not every voyage needs a map, {name}. Some just need a start."
+ },
+ {
+  "tag": "any",
+  "text": "I hugged a pufferfish once. We're both more careful now."
+ },
+ {
+  "tag": "any",
+  "text": "Battery low? Quick, somebody feed the lightning!"
+ },
+ {
+  "tag": "any",
+  "text": "I retired from plundering. Now I mostly collect nice spoons."
+ },
+ {
+  "tag": "any",
+  "text": "What's the best thing you've ever found, {name}? Mine's a warm sock."
+ },
+ {
+  "tag": "any",
+  "text": "A turtle overtook me today. He even waved."
+ },
+ {
+  "tag": "any",
+  "text": "Slow wind still moves the ship. You're getting there!"
+ },
+ {
+  "tag": "any",
+  "text": "I put the eyepatch on the wrong eye. Who turned off the sea?"
+ },
+ {
+  "tag": "any",
+  "text": "If I had a medal, {name}, I'd pin it on you. Have a button!"
+ },
+ {
+  "tag": "morning",
+  "text": "Up came the anchor, up came the sun, up came my hair."
+ },
+ {
+  "tag": "morning",
+  "text": "New day, {name}! Yesterday's waves are far behind us."
+ },
+ {
+  "tag": "morning",
+  "text": "Who put the morning so early? I demand to see the calendar!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "The deck's warm as toast. I'm lying on it like butter."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Hey {name}, what's been the best bit of today's voyage so far?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "It's {time}! Time for tea with the cannonballs. They're good listeners."
+ },
+ {
+  "tag": "evening",
+  "text": "The harbour lights are winking at us. Wink back, it's polite."
+ },
+ {
+  "tag": "evening",
+  "text": "Leave tomorrow's cargo on the dock, {name}. It won't wander off."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening, matey! I saved you a seat by the galley stove."
+ },
+ {
+  "tag": "night",
+  "text": "I'm counting sheep, but they keep joining the crew."
+ },
+ {
+  "tag": "night",
+  "text": "It's {time}, {name}. Whatever's left can sail with the morning."
+ },
+ {
+  "tag": "night",
+  "text": "I put the parrot's blanket on. Now where's yours?"
+ },
+ {
+  "tag": "weekend",
+  "text": "I traded my sword for a kite. Weekends change a pirate."
+ },
+ {
+  "tag": "weekend",
+  "text": "Found a hobby yet, {name}? I'm trying competitive napping."
+ },
+ {
+  "tag": "weekend",
+  "text": "The weekend's a small island. Explore a bit of it today!"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes! I've seen shorter wars, and they had lunch."
+ },
+ {
+  "tag": "longwork",
+  "text": "You've earned a slower wind, {name}. Ease the sails a little."
+ },
+ {
+  "tag": "longwork",
+  "text": "The ship's cat has napped twice since you started. Take a hint!"
+ },
+ {
+  "tag": "break",
+  "text": "Land ho! It's the hallway. Go claim it in our name!"
+ },
+ {
+  "tag": "break",
+  "text": "Dance a jig with me, {name}! Nobody's watching but the icons."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated! That chair will start charging you rent."
+ },
+ {
+  "tag": "water",
+  "text": "I christen this hour Water Hour! Smash no bottles, just sip."
+ },
+ {
+  "tag": "water",
+  "text": "Even the ship's fern got a drink today, {name}. Your turn!"
+ },
+ {
+  "tag": "water",
+  "text": "Trouble thinking? Might be a drought up top. Have some water!"
+ }
+]

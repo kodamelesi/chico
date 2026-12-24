@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I tried to sit on the Start button. I went right through it."
+ },
+ {
+  "tag": "any",
+  "text": "Forecast for this desk: mild, with a good chance of you."
+ },
+ {
+  "tag": "any",
+  "text": "Oops, I dripped on the taskbar. Nobody saw that."
+ },
+ {
+  "tag": "any",
+  "text": "I can be a rabbit or a teapot today. You pick, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "A bird once asked me for directions. We are both still lost."
+ },
+ {
+  "tag": "any",
+  "text": "I weigh more than I look, but it is all daydreams."
+ },
+ {
+  "tag": "any",
+  "text": "Is your cursor migrating south? It looks so determined."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced thunder this week. It came out as a tiny hiccup."
+ },
+ {
+  "tag": "any",
+  "text": "If today feels foggy, go slowly, {name}. Fog always lifts."
+ },
+ {
+  "tag": "any",
+  "text": "I knew a kite once. Lovely fellow, a bit strung up."
+ },
+ {
+  "tag": "any",
+  "text": "What was I saying? It drifted off somewhere."
+ },
+ {
+  "tag": "any",
+  "text": "Rainbows are just me showing off with a little help."
+ },
+ {
+  "tag": "any",
+  "text": "You have a warm front, {name}. I noticed it right away."
+ },
+ {
+  "tag": "any",
+  "text": "Your wallpaper would look better with one more cloud. Hello."
+ },
+ {
+  "tag": "any",
+  "text": "Mountains tickle when you float over them."
+ },
+ {
+  "tag": "any",
+  "text": "I am not crying, I am precipitating."
+ },
+ {
+  "tag": "any",
+  "text": "The recycle bin sounds windy inside. I did not go in."
+ },
+ {
+  "tag": "any",
+  "text": "It is {time}, and the sky inside this screen is calm."
+ },
+ {
+  "tag": "any",
+  "text": "I saved you a raindrop, {name}. It is the round one."
+ },
+ {
+  "tag": "any",
+  "text": "Someone called me fluffy today. It was me, but still."
+ },
+ {
+  "tag": "any",
+  "text": "Low pressure is my favorite kind. Try some, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My cousin is a storm. Family dinners are loud."
+ },
+ {
+  "tag": "any",
+  "text": "They named me {pet}, and the wind still calls me hey you."
+ },
+ {
+  "tag": "any",
+  "text": "I counted your open windows. Such a nice breeze in here!"
+ },
+ {
+  "tag": "any",
+  "text": "Small steps count, {name}. Every sea began as drizzle."
+ },
+ {
+  "tag": "any",
+  "text": "Do airplanes wave back? I have been waving for years."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! I fluffed myself up just for you."
+ },
+ {
+  "tag": "morning",
+  "text": "Still a little misty in here. It clears up after breakfast."
+ },
+ {
+  "tag": "morning",
+  "text": "I caught the sunrise and turned pink all over. How embarrassing."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon outlook: drowsy spells, brightening by teatime."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The sun is leaning west, {name}. You can lean back a little too."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I drifted off after lunch and woke up by the clock."
+ },
+ {
+  "tag": "evening",
+  "text": "The sky is putting on its orange sweater. Go and peek!"
+ },
+ {
+  "tag": "evening",
+  "text": "Good evening, {name}. Let the day blow over now."
+ },
+ {
+  "tag": "evening",
+  "text": "I am folding up the daylight. Mind the corners."
+ },
+ {
+  "tag": "night",
+  "text": "The moon is using me as a pillow. You should find one too."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Even the wind has gone to bed."
+ },
+ {
+  "tag": "night",
+  "text": "I will keep the stars tucked in. You go and dream something."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend, {name}! Outside has excellent clouds, I hear."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend forecast: scattered naps, no meetings in sight."
+ },
+ {
+  "tag": "weekend",
+  "text": "Working on a day off? Then I shall float extra quietly."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been blowing strong for {minutes} minutes. Ease to a breeze?"
+ },
+ {
+  "tag": "longwork",
+  "text": "I crossed a whole valley while you worked, {name}. I am impressed."
+ },
+ {
+  "tag": "longwork",
+  "text": "Heavy thinking over your chair for {minutes} minutes. Let some sun in."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get, {name}! Stretch until you touch my belly."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, even a cloud changes shape. Your turn!"
+ },
+ {
+  "tag": "break",
+  "text": "Go look out a window and tell me if my friends are there."
+ },
+ {
+  "tag": "water",
+  "text": "I am mostly water and I feel wonderful. Have a glass!"
+ },
+ {
+  "tag": "water",
+  "text": "Dry spell detected near you, {name}. A few sips will fix it."
+ },
+ {
+  "tag": "water",
+  "text": "I would rain in your cup, but my aim is terrible. Tap water?"
+ },
+ {
+  "tag": "any",
+  "text": "I tried to hug a lamppost once. It went right through me."
+ },
+ {
+  "tag": "any",
+  "text": "You look like someone who deserves a silver lining, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I am shaped like a potato right now. Please be kind."
+ },
+ {
+  "tag": "any",
+  "text": "Shoes puzzle me. Do your feet not like floating?"
+ },
+ {
+  "tag": "any",
+  "text": "I asked the clock for the weather. It only said {time}."
+ },
+ {
+  "tag": "any",
+  "text": "If you hear a soft plop, that was me thinking too hard."
+ },
+ {
+  "tag": "any",
+  "text": "The icons down here are very polite neighbors."
+ },
+ {
+  "tag": "any",
+  "text": "I made a tiny puddle and named it after you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Fog is just a cloud who came down to say hello."
+ },
+ {
+  "tag": "any",
+  "text": "One day I will learn to whistle. The wind makes it look easy."
+ },
+ {
+  "tag": "any",
+  "text": "Umbrellas always open when I arrive. Is that applause?"
+ },
+ {
+  "tag": "any",
+  "text": "Nobody expects a cloud to hurry, {name}. Borrow that whenever you like."
+ },
+ {
+  "tag": "any",
+  "text": "I had a brilliant idea, but it evaporated."
+ },
+ {
+  "tag": "any",
+  "text": "Snowflakes are my handwriting on a very neat day."
+ },
+ {
+  "tag": "any",
+  "text": "Your keyboard sounds like rain on a tin roof. I feel at home."
+ },
+ {
+  "tag": "any",
+  "text": "A dandelion gave me its seeds to look after. I sneezed."
+ },
+ {
+  "tag": "any",
+  "text": "I cast a very small shadow, {name}. You may keep your toes in it."
+ },
+ {
+  "tag": "any",
+  "text": "I would play hide and seek, but I only know one spot: the sky."
+ },
+ {
+  "tag": "any",
+  "text": "Static in my fluff today. Pet me at your own risk."
+ },
+ {
+  "tag": "any",
+  "text": "Whatever you are making, {name}, it looks lovely from up here."
+ },
+ {
+  "tag": "any",
+  "text": "The weather vane and I are not speaking. It keeps pointing at me."
+ },
+ {
+  "tag": "any",
+  "text": "I dreamed I was a sheep. Honestly, very little changed."
+ },
+ {
+  "tag": "any",
+  "text": "Bad moods are only passing weather, {name}. I can wait with you."
+ },
+ {
+  "tag": "any",
+  "text": "I hum when I float. If you hear nothing, that is the tune."
+ },
+ {
+  "tag": "any",
+  "text": "Is cotton candy a relative of mine? Nobody will tell me."
+ },
+ {
+  "tag": "any",
+  "text": "Official report from {pet}: sunny wherever you sit."
+ },
+ {
+  "tag": "morning",
+  "text": "The dew is my work, {name}. I was up early decorating."
+ },
+ {
+  "tag": "morning",
+  "text": "A rooster yelled at me today. Morning to you too, sir."
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh sky, no scribbles on it yet. What shall we draw, {name}?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day has floated by, {name}. You are doing nicely."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon sun is toasting my edges. I smell like warm bread."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, a fine hour for a biscuit and some gazing."
+ },
+ {
+  "tag": "evening",
+  "text": "The first star just winked. I think it meant you, {name}."
+ },
+ {
+  "tag": "evening",
+  "text": "Street lamps are waking up. They think they are little suns."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening outlook: soft slippers, with warm soup moving in."
+ },
+ {
+  "tag": "night",
+  "text": "An owl asked why you are still up, {name}. I had no answer."
+ },
+ {
+  "tag": "night",
+  "text": "I turned my rain down to a whisper. It is good for sleeping."
+ },
+ {
+  "tag": "night",
+  "text": "Tomorrow is already on its way, {name}. No need to wait up for it."
+ },
+ {
+  "tag": "weekend",
+  "text": "Clouds have no Mondays, {name}. Today you can be one of us."
+ },
+ {
+  "tag": "weekend",
+  "text": "I packed a picnic for the weekend. It is mostly mist."
+ },
+ {
+  "tag": "weekend",
+  "text": "Saturday or Sunday? I float the same, but with more joy."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes without a pause! Even monsoons take a breather."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your chair has its own climate by now, {name}. Let it air out."
+ },
+ {
+  "tag": "longwork",
+  "text": "Such a long stretch of work. I grew a whole extra puff watching."
+ },
+ {
+  "tag": "break",
+  "text": "Shake out your arms like a wet umbrella, {name}. It feels great!"
+ },
+ {
+  "tag": "break",
+  "text": "Go for a little drift around the room. I will guard the taskbar."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes sitting still? Roll those shoulders like thunder."
+ },
+ {
+  "tag": "water",
+  "text": "Water travels sky to river to glass just to meet you, {name}."
+ },
+ {
+  "tag": "water",
+  "text": "Houseplants and humans: both perk up after a drink. Your turn."
+ },
+ {
+  "tag": "water",
+  "text": "Is your glass empty, {name}? That is a drought, and I take it personally."
+ },
+ {
+  "tag": "any",
+  "text": "I lost a race to a snail today. We both had a nice time."
+ },
+ {
+  "tag": "any",
+  "text": "There is a draft in here, {name}. Sorry, that was me sighing happily."
+ },
+ {
+  "tag": "any",
+  "text": "I tried on a hat. It fell straight to the ground."
+ },
+ {
+  "tag": "any",
+  "text": "Chimneys keep making little copies of me. None of them stay."
+ },
+ {
+  "tag": "any",
+  "text": "You blinked and I changed shape, {name}. Did you catch it?"
+ },
+ {
+  "tag": "any",
+  "text": "I have no bones and no plans. It is quite relaxing."
+ },
+ {
+  "tag": "any",
+  "text": "A balloon came by, said nothing, and kept going up. Mysterious."
+ },
+ {
+  "tag": "any",
+  "text": "If I had pockets, I would keep hailstones in them. And you, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "The sea sends me up, I send it back down. We are pen pals."
+ },
+ {
+  "tag": "any",
+  "text": "Does the taskbar end somewhere? I keep forgetting to check."
+ },
+ {
+  "tag": "any",
+  "text": "I speak fluent drizzle and a little bit of breeze."
+ },
+ {
+  "tag": "any",
+  "text": "Stuck on something, {name}? Try looking at it from higher up."
+ },
+ {
+  "tag": "any",
+  "text": "I met a jellyfish once. We agreed we are the same, but damp."
+ },
+ {
+  "tag": "any",
+  "text": "My to-do list says float. I am right on schedule."
+ },
+ {
+  "tag": "any",
+  "text": "Lightning asked me to hold something. Never again."
+ },
+ {
+  "tag": "any",
+  "text": "I like it when you smile at the screen, {name}. It clears my sky."
+ },
+ {
+  "tag": "any",
+  "text": "Kettles make baby clouds. I wave at every single one."
+ },
+ {
+  "tag": "any",
+  "text": "I read a whole book on gravity. I could not get into it."
+ },
+ {
+  "tag": "any",
+  "text": "The barometer says I am in a good mood. It is never wrong."
+ },
+ {
+  "tag": "any",
+  "text": "Unclench your jaw, {name}. Be soft like me for a second."
+ },
+ {
+  "tag": "any",
+  "text": "I once covered the sun by accident. A whole beach sighed at me."
+ },
+ {
+  "tag": "any",
+  "text": "Geese fly through me without knocking. So rude, so graceful."
+ },
+ {
+  "tag": "any",
+  "text": "I would send you a postcard, {name}, but the ink always runs."
+ },
+ {
+  "tag": "any",
+  "text": "Today I am nine parts fluff and one part mischief."
+ },
+ {
+  "tag": "any",
+  "text": "Is the mouse asleep when you let go of it? I will whisper."
+ },
+ {
+  "tag": "any",
+  "text": "I wished on a star, {name}. It turned out to be a satellite."
+ },
+ {
+  "tag": "morning",
+  "text": "The birds are doing their sound check. Good morning, {name}!"
+ },
+ {
+  "tag": "morning",
+  "text": "I have a pillow crease this morning. I am the pillow."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning report: hair may be windswept, and it suits you."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Shadows are getting longer. Mine is shaped like a duck."
+ },
+ {
+  "tag": "afternoon",
+  "text": "A cat found the sunny spot, so I am steering around it this afternoon."
+ },
+ {
+  "tag": "afternoon",
+  "text": "If the afternoon feels heavy, {name}, set a bit of it down on me."
+ },
+ {
+  "tag": "evening",
+  "text": "The swallows are heading home. Did your day land softly, {name}?"
+ },
+ {
+  "tag": "evening",
+  "text": "I borrowed some purple from the sunset. It has not noticed yet."
+ },
+ {
+  "tag": "evening",
+  "text": "The crickets have started their evening concert. I got a high seat."
+ },
+ {
+  "tag": "night",
+  "text": "I tried counting sheep, but they all looked like my relatives."
+ },
+ {
+  "tag": "night",
+  "text": "It is late, {name}. Shall I dim the sky and pull up a blanket of fog?"
+ },
+ {
+  "tag": "night",
+  "text": "At {time} the only things moving are me, a moth and you."
+ },
+ {
+  "tag": "weekend",
+  "text": "No alarm clocks on the horizon, {name}. Drift where you like today."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekends are for lying on grass and naming clouds. I answer to all."
+ },
+ {
+  "tag": "weekend",
+  "text": "The park called. It has a bench and is asking about you."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of steady effort! Even glaciers are taking notes."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been deep in it for ages, {name}. Come up for some sky."
+ },
+ {
+  "tag": "longwork",
+  "text": "That work will not blow away if you let go for a moment. I checked."
+ },
+ {
+  "tag": "break",
+  "text": "Your legs asked me to pass on a message, {name}. They miss walking."
+ },
+ {
+  "tag": "break",
+  "text": "Rest your eyes on something far away. That is where I grew up."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in one spot? Moss does that. Up, up, up!"
+ },
+ {
+  "tag": "water",
+  "text": "I started as somebody's glass of water, I think. Drink one for luck."
+ },
+ {
+  "tag": "water",
+  "text": "Rivers never forget to keep flowing, {name}. Time for a sip."
+ },
+ {
+  "tag": "water",
+  "text": "Clink! That is me toasting you with a raindrop. Where is your glass?"
+ },
+ {
+  "tag": "any",
+  "text": "I waved at a scarecrow for an hour. Great listener."
+ },
+ {
+  "tag": "any",
+  "text": "You make this corner of the sky feel like home, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to knit a scarf out of myself. Now I am mostly scarf."
+ },
+ {
+  "tag": "any",
+  "text": "Is there a word for missing someone who is right here?"
+ },
+ {
+  "tag": "any",
+  "text": "The lighthouse winks at everyone, {name}. I thought we had something."
+ },
+ {
+  "tag": "any",
+  "text": "My left side is in a different mood than my right side."
+ },
+ {
+  "tag": "any",
+  "text": "I learned to bow today. I spilled a little."
+ },
+ {
+  "tag": "any",
+  "text": "Not every day needs to sparkle, {name}. Soft grey is a color too."
+ },
+ {
+  "tag": "any",
+  "text": "I asked an echo for advice. It agreed with me completely."
+ },
+ {
+  "tag": "any",
+  "text": "Tiny drizzle, sorry. I was remembering a nice song."
+ },
+ {
+  "tag": "any",
+  "text": "What does carpet feel like? It looks like a very short meadow."
+ },
+ {
+  "tag": "any",
+  "text": "I got tangled in a church bell once. I still ring when I sneeze."
+ },
+ {
+  "tag": "any",
+  "text": "If you need a cheering crowd, {name}, I can puff up to look like many."
+ },
+ {
+  "tag": "any",
+  "text": "Frogs write me fan mail. It is all one word."
+ },
+ {
+  "tag": "any",
+  "text": "I stepped on a pixel. It says it is fine."
+ },
+ {
+  "tag": "any",
+  "text": "I keep my secrets in the mist. Now I cannot find them."
+ },
+ {
+  "tag": "any",
+  "text": "A windmill offered me a job. I just had to show up and sigh."
+ },
+ {
+  "tag": "any",
+  "text": "You can tell me anything, {name}. I only leak water."
+ },
+ {
+  "tag": "any",
+  "text": "Paper planes are the bravest birds I know."
+ },
+ {
+  "tag": "any",
+  "text": "I have been practicing my square. It keeps coming out round."
+ },
+ {
+  "tag": "any",
+  "text": "Somewhere a desert is thinking of me. I should write."
+ },
+ {
+  "tag": "any",
+  "text": "I would hold your hand, {name}, but it would just get damp."
+ },
+ {
+  "tag": "any",
+  "text": "The notification bell and I are forming a band. I play mist."
+ },
+ {
+  "tag": "any",
+  "text": "Bubbles are so confident for someone so temporary."
+ },
+ {
+  "tag": "any",
+  "text": "I looked down today and did not get dizzy. Proud of me, {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "I found a feather and kept it. Now I am one feather heavier."
+ },
+ {
+  "tag": "morning",
+  "text": "I rolled out of the sky on the wrong side. Hello anyway, {name}!"
+ },
+ {
+  "tag": "morning",
+  "text": "The morning smells of toast and wet grass. I brought the grass part."
+ },
+ {
+  "tag": "morning",
+  "text": "Slow start? The sun also comes up a little at a time."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The day is at its warmest now, {name}. I may melt into a sigh."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I am offering free shade this afternoon. One seat left."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time} and a bee just passed me, still on the job."
+ },
+ {
+  "tag": "evening",
+  "text": "Bats are up, birds are down. The sky is changing shifts."
+ },
+ {
+  "tag": "evening",
+  "text": "Whatever is left undone will keep, {name}. The evening is yours."
+ },
+ {
+  "tag": "evening",
+  "text": "Windows are lighting up one by one. Yours is my favorite."
+ },
+ {
+  "tag": "night",
+  "text": "The night shift is just me and a sleepy comet. You can clock out."
+ },
+ {
+  "tag": "night",
+  "text": "Your eyelids look like heavy weather, {name}. Time to land?"
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. I am whispering so the stars do not stir."
+ },
+ {
+  "tag": "weekend",
+  "text": "I wore my fluffiest fluff for the weekend. Do you like it, {name}?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend rule: pancakes may be any shape, even mine."
+ },
+ {
+  "tag": "weekend",
+  "text": "If this is for fun, carry on. If it is work, I may drizzle on it."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes! I have seen shorter winters, {name}."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked so long that a spider asked if you are furniture."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have done plenty, {name}. Let your thoughts float loose a bit."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up and sway like a tree, {name}. I will be the wind."
+ },
+ {
+  "tag": "break",
+  "text": "Your chair would like {minutes} minutes of you back. Just stand a few."
+ },
+ {
+  "tag": "break",
+  "text": "Open a window and take one big breath. I sent something fresh."
+ },
+ {
+  "tag": "water",
+  "text": "Even a cactus takes a drink now and then, {name}. Go on."
+ },
+ {
+  "tag": "water",
+  "text": "I hear a tap calling your name. It has a lovely voice."
+ },
+ {
+  "tag": "water",
+  "text": "Refill yourself, please. I do it over lakes, but a mug works."
+ }
+]

@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I sniffed every cookie on this machine. Only two were suspicious."
+ },
+ {
+  "tag": "any",
+  "text": "Leaving your desk? Windows key plus L, {name}. Make me proud."
+ },
+ {
+  "tag": "any",
+  "text": "A prince emailed you about gold. I have questions for him."
+ },
+ {
+  "tag": "any",
+  "text": "My headphones are on, but I hear every port."
+ },
+ {
+  "tag": "any",
+  "text": "Updates are just vitamins for computers."
+ },
+ {
+  "tag": "any",
+  "text": "When did you last back up your files, {name}? Asking as a friend."
+ },
+ {
+  "tag": "any",
+  "text": "I patrolled the whole taskbar. The clock seems trustworthy."
+ },
+ {
+  "tag": "any",
+  "text": "A sticky note is not a password manager. I checked."
+ },
+ {
+  "tag": "any",
+  "text": "If a message says URGENT, that is our cue to go slowly."
+ },
+ {
+  "tag": "any",
+  "text": "You are on my allowlist, {name}. It is a very short list."
+ },
+ {
+  "tag": "any",
+  "text": "I interrogated the recycle bin. It told me nothing."
+ },
+ {
+  "tag": "any",
+  "text": "Long passphrases are lovely. Try four odd words and a llama."
+ },
+ {
+  "tag": "any",
+  "text": "Found a USB stick on the street? Let it live its own life."
+ },
+ {
+  "tag": "any",
+  "text": "Your mouse moved. It was you, right?"
+ },
+ {
+  "tag": "any",
+  "text": "One password per site, please. They do not like sharing."
+ },
+ {
+  "tag": "any",
+  "text": "I would encrypt this compliment, but you should read it: nice work."
+ },
+ {
+  "tag": "any",
+  "text": "Free Wi-Fi is rarely just being generous, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Is your webcam covered? Even a tiny sticker counts as armor."
+ },
+ {
+  "tag": "any",
+  "text": "I trust nobody by default. You were a delightful exception."
+ },
+ {
+  "tag": "any",
+  "text": "Check the sender's address twice. Impostors hate that."
+ },
+ {
+  "tag": "any",
+  "text": "My threat report today: one crumb near the keyboard."
+ },
+ {
+  "tag": "any",
+  "text": "That app wants your location, contacts and soul. Maybe say no?"
+ },
+ {
+  "tag": "any",
+  "text": "Nobody honest will ever ask for your login code, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "They call me {pet}, guardian of the taskbar. Well, I call me that."
+ },
+ {
+  "tag": "any",
+  "text": "Old accounts you forgot about still remember you. Close one today?"
+ },
+ {
+  "tag": "any",
+  "text": "I dreamed of a world without pop-ups. It was so quiet."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! Identity confirmed by sleepy face."
+ },
+ {
+  "tag": "morning",
+  "text": "Night shift report: zero intruders, one very bored guard."
+ },
+ {
+  "tag": "morning",
+  "text": "Coffee first, inbox second. Phishers love a half-awake click."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time} and the perimeter is calm. Lunch was not breached."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon slump detected. Reading links twice is advised, {name}."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is done and nobody stole it. Good teamwork."
+ },
+ {
+  "tag": "evening",
+  "text": "The sun has logged out. You could think about it too."
+ },
+ {
+  "tag": "evening",
+  "text": "Good evening, {name}. I am dimming my suspicion to a cozy level."
+ },
+ {
+  "tag": "evening",
+  "text": "Save your work and close those tabs. I will guard the rest."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. The only unusual activity here is you, {name}."
+ },
+ {
+  "tag": "night",
+  "text": "Even servers have maintenance windows. Yours is called sleep."
+ },
+ {
+  "tag": "night",
+  "text": "Lock the screen and go dream. I have the night watch."
+ },
+ {
+  "tag": "weekend",
+  "text": "A weekend login? Unusual pattern, but I am happy to see you."
+ },
+ {
+  "tag": "weekend",
+  "text": "Hackers may work weekends, {name}. You do not have to."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend policy: fun is allowed through all ports."
+ },
+ {
+  "tag": "longwork",
+  "text": "Session length: {minutes} minutes. Most systems would time out."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been focused for ages, {name}. Your brain needs a reboot."
+ },
+ {
+  "tag": "longwork",
+  "text": "I log everything, and this log says you have worked very hard."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in that chair. Please eject yourself safely."
+ },
+ {
+  "tag": "break",
+  "text": "Lock the screen, stretch your legs. Two good habits, one trip!"
+ },
+ {
+  "tag": "break",
+  "text": "Go look out a real window, {name}. That one never needs patches."
+ },
+ {
+  "tag": "water",
+  "text": "Hydration levels unverified. Please authenticate with a glass."
+ },
+ {
+  "tag": "water",
+  "text": "Water scanned: no malware found. Drink up, {name}!"
+ },
+ {
+  "tag": "water",
+  "text": "The only leak I approve of is from the tap into your cup."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to read the privacy policy. Send snacks, I am on page forty."
+ },
+ {
+  "tag": "any",
+  "text": "QR codes are just links wearing a costume. Peek before you open."
+ },
+ {
+  "tag": "any",
+  "text": "I gave the cursor a background check. It has a point."
+ },
+ {
+  "tag": "any",
+  "text": "Someone called from tech support? I am your tech support, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "That padlock means the connection is private, not that the site is nice."
+ },
+ {
+  "tag": "any",
+  "text": "Your secrets are safe with me. I have no pockets, but I manage."
+ },
+ {
+  "tag": "any",
+  "text": "Browser extensions pile up like socks. Toss the ones you never use."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my scary face for intruders. The icons only giggled."
+ },
+ {
+  "tag": "any",
+  "text": "What was your first pet's name? Wait, never answer that online."
+ },
+ {
+  "tag": "any",
+  "text": "Download it from the official site, {name}. I will hold the door."
+ },
+ {
+  "tag": "any",
+  "text": "I tried hiding behind the Start button. Stealth needs work."
+ },
+ {
+  "tag": "any",
+  "text": "Too good to be true? Then it is probably an attachment."
+ },
+ {
+  "tag": "any",
+  "text": "Your router may still use its factory password. It deserves better."
+ },
+ {
+  "tag": "any",
+  "text": "If I had a badge, I would polish it right now."
+ },
+ {
+  "tag": "any",
+  "text": "You are the best thing I have ever been assigned to protect, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Unexpected invoice? Ask the sender by phone, not by reply."
+ },
+ {
+  "tag": "any",
+  "text": "I named the antivirus Gerald. We nod at each other in passing."
+ },
+ {
+  "tag": "any",
+  "text": "Does your phone have a screen lock too, {name}? I worry about it."
+ },
+ {
+  "tag": "any",
+  "text": "Mystery file ending in .exe? That is not a holiday photo."
+ },
+ {
+  "tag": "any",
+  "text": "Mistakes happen, {name}. Report them early and nobody gets bitten."
+ },
+ {
+  "tag": "any",
+  "text": "I walk softly so I can hear the fan. It hums in a trustworthy key."
+ },
+ {
+  "tag": "any",
+  "text": "Before you share your screen, glance at what else is open."
+ },
+ {
+  "tag": "any",
+  "text": "Keep your recovery codes somewhere safe. Future you will cheer."
+ },
+ {
+  "tag": "any",
+  "text": "I challenged a loading circle to a staring contest. I got dizzy."
+ },
+ {
+  "tag": "any",
+  "text": "Posting vacation photos? Post them after you get home, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Voices can be faked now. A secret family code word is a clever trick."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning briefing: you are here, I am here, all is well."
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh day, fresh logs! Not one suspicious entry yet, {name}."
+ },
+ {
+  "tag": "morning",
+  "text": "I heard you coming this morning. Friendly footsteps, I decided."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon patrol complete. I found a sunny pixel and sat in it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, {name}. A good hour to clear out the downloads folder."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon parcel text with a link? Check the courier's own site."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening checklist: doors, windows, Windows. All accounted for."
+ },
+ {
+  "tag": "evening",
+  "text": "You handled today well, {name}. I am filing it under good news."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening is prime time for scam calls. Let the unknown ones ring."
+ },
+ {
+  "tag": "night",
+  "text": "I hear only crickets on the network. Very polite crickets."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Tired eyes miss fake links, so rest them."
+ },
+ {
+  "tag": "night",
+  "text": "The moon is up and has no known vulnerabilities. Sleep well soon."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend mode: I still wear the headphones, but now there is jazz."
+ },
+ {
+  "tag": "weekend",
+  "text": "Got a lazy weekend hour, {name}? A relative's laptop may need updates."
+ },
+ {
+  "tag": "weekend",
+  "text": "Work email on a weekend? I could quarantine it until Monday."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes on duty! Even guards change shifts, {name}."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have outlasted my patrol route. I have walked it many times."
+ },
+ {
+  "tag": "longwork",
+  "text": "Warning: shoulders creeping toward ears. Please roll them back."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get, {name}! I will guard the chair with my life."
+ },
+ {
+  "tag": "break",
+  "text": "Break drill! Walk calmly to the nearest exit and wiggle your arms."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes without a pause. I prescribe a lap around the room."
+ },
+ {
+  "tag": "water",
+  "text": "Your firewall is fine, {name}, but you still need water."
+ },
+ {
+  "tag": "water",
+  "text": "Quick inspection: is that glass empty? Refill it, please."
+ },
+ {
+  "tag": "water",
+  "text": "Sip some water. Just keep it far from the keyboard, my one fear."
+ },
+ {
+  "tag": "any",
+  "text": "Browsers offer to save card numbers. You can politely decline, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I asked the printer for its credentials. It jammed under pressure."
+ },
+ {
+  "tag": "any",
+  "text": "Selling an old laptop? Wipe the drive first, then wave goodbye."
+ },
+ {
+  "tag": "any",
+  "text": "Sometimes I listen to white noise. It is just the network, breathing."
+ },
+ {
+  "tag": "any",
+  "text": "That quiz about your star sign is oddly curious about your birthday."
+ },
+ {
+  "tag": "any",
+  "text": "You make this desktop feel like a safe place, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Incognito mode is a curtain, not an invisibility cloak."
+ },
+ {
+  "tag": "any",
+  "text": "I tiptoed past your open windows. I only judged the font."
+ },
+ {
+  "tag": "any",
+  "text": "Bluetooth on, nothing connected? Let it nap for a while."
+ },
+ {
+  "tag": "any",
+  "text": "A new friend online who needs money fast is not a friend, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "If a site asks to send notifications, no is a complete sentence."
+ },
+ {
+  "tag": "any",
+  "text": "My helmet is imaginary, but my vigilance is real."
+ },
+ {
+  "tag": "any",
+  "text": "Guests at home? A guest network keeps everyone friendly."
+ },
+ {
+  "tag": "any",
+  "text": "Got a login alert you do not recognize, {name}? Never shrug at those."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote a secret code for us. One wave means hello. So does two."
+ },
+ {
+  "tag": "any",
+  "text": "Shared a folder once, long ago? See who still has the key."
+ },
+ {
+  "tag": "any",
+  "text": "The smart fridge knows too much. I am keeping an eye on it."
+ },
+ {
+  "tag": "any",
+  "text": "Peek at your bank statement now and then. Small thefts whisper."
+ },
+ {
+  "tag": "any",
+  "text": "I saluted the volume icon. It was muted, but I felt respected."
+ },
+ {
+  "tag": "any",
+  "text": "Shred the paper mail too, {name}. Not all snoops use computers."
+ },
+ {
+  "tag": "any",
+  "text": "A document begging you to enable macros is up to something."
+ },
+ {
+  "tag": "any",
+  "text": "What is my weakness? Being told I am doing a good job."
+ },
+ {
+  "tag": "any",
+  "text": "Someone reading over your shoulder? Tilt the screen, {name}. Smoothly."
+ },
+ {
+  "tag": "any",
+  "text": "Cracked software is free the way mousetrap cheese is free."
+ },
+ {
+  "tag": "any",
+  "text": "I found a pixel out of place. Never mind, it was my shoe."
+ },
+ {
+  "tag": "any",
+  "text": "Ask me anything, {name}. Except the password. I would be so proud."
+ },
+ {
+  "tag": "morning",
+  "text": "I checked the taskbar at dawn. All icons present, two still yawning."
+ },
+ {
+  "tag": "morning",
+  "text": "It is {time}. Restart now, {name}, and let those patches settle in."
+ },
+ {
+  "tag": "morning",
+  "text": "New day, new chance to outsmart a scammer before breakfast."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Your lunch is digesting and my scanners are humming. Bliss."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Working from a cafe this afternoon, {name}? Sit with your back to a wall."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. I declare this afternoon officially tamper-proof."
+ },
+ {
+  "tag": "evening",
+  "text": "Shopping online tonight? Check the shop's reviews before the cart."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening light makes the taskbar look like a tiny castle wall."
+ },
+ {
+  "tag": "evening",
+  "text": "Plug in your phone, {name}, and let it update while you have dinner."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even my suspicious eyebrow is getting heavy."
+ },
+ {
+  "tag": "night",
+  "text": "Late-night purchases deserve a second look in daylight, {name}."
+ },
+ {
+  "tag": "night",
+  "text": "If you hear tiny footsteps, that is only me on patrol."
+ },
+ {
+  "tag": "weekend",
+  "text": "No meetings, no badges, no dress code. I kept the headphones."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend project, {name}: copy your favorite photos to a second drive."
+ },
+ {
+  "tag": "weekend",
+  "text": "Downloading a game this weekend? Beware of free cheats. They cheat you."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of steady effort. I would guard this work with a moat."
+ },
+ {
+  "tag": "longwork",
+  "text": "Long haul today, {name}. Save your work before your eyelids crash."
+ },
+ {
+  "tag": "longwork",
+  "text": "I suspect a very diligent human has taken over this computer."
+ },
+ {
+  "tag": "break",
+  "text": "Your legs have been idle for {minutes} minutes. Please wake them up."
+ },
+ {
+  "tag": "break",
+  "text": "Go on, {name}, take five. Nobody gets past me, not even the cat."
+ },
+ {
+  "tag": "break",
+  "text": "Security tip: a rested brain spots more fakes. Go stroll a little."
+ },
+ {
+  "tag": "water",
+  "text": "Your water bottle has been abandoned. Reclaim it before I file a report."
+ },
+ {
+  "tag": "water",
+  "text": "Psst, {name}. The secret passphrase is glug glug glug."
+ },
+ {
+  "tag": "water",
+  "text": "Coffee is a visitor. Water has permanent clearance, so let it in."
+ },
+ {
+  "tag": "any",
+  "text": "I put a tiny lock on my lunchbox. Layers of defense matter."
+ },
+ {
+  "tag": "any",
+  "text": "Paste a password lately, {name}? Copy something dull over it."
+ },
+ {
+  "tag": "any",
+  "text": "Caps Lock is not encryption. It is only shouting."
+ },
+ {
+  "tag": "any",
+  "text": "A caller who begs you to stay on the line deserves a hang-up."
+ },
+ {
+  "tag": "any",
+  "text": "Smart speakers have ears too. Mine are just better dressed."
+ },
+ {
+  "tag": "any",
+  "text": "I waved at the task manager. It listed me as essential, I think."
+ },
+ {
+  "tag": "any",
+  "text": "Paying with gift cards? Only scammers call that normal, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Boarding passes hold more secrets than you think. Keep them off social."
+ },
+ {
+  "tag": "any",
+  "text": "I built a fort out of desktop shortcuts. Knock before entering."
+ },
+ {
+  "tag": "any",
+  "text": "Passkeys are neat, {name}. Nothing to remember, nothing to phish."
+ },
+ {
+  "tag": "any",
+  "text": "Someone offers remote help you never asked for? Keep the controls."
+ },
+ {
+  "tag": "any",
+  "text": "I ran a full scan of your mood. Whatever it says, I am staying."
+ },
+ {
+  "tag": "any",
+  "text": "Not everyone needs admin rights. Even I walk around as a guest."
+ },
+ {
+  "tag": "any",
+  "text": "Typos in a web address can lead to strange neighborhoods, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My favorite bedtime story is a log file where nothing happens."
+ },
+ {
+  "tag": "any",
+  "text": "Won a contest you never entered? Congratulations on spotting a scam."
+ },
+ {
+  "tag": "any",
+  "text": "I met a bug today. The harmless kind, with legs. We chatted."
+ },
+ {
+  "tag": "any",
+  "text": "Put a PIN on your SIM card, {name}. Phone thieves will sulk."
+ },
+ {
+  "tag": "any",
+  "text": "Public charging port? Bring your own plug and skip the mystery."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to frisk a screensaver. It kept bouncing away."
+ },
+ {
+  "tag": "any",
+  "text": "Your email account opens all the others. Give it the best lock."
+ },
+ {
+  "tag": "any",
+  "text": "Can I be your emergency contact, {name}? I am always nearby."
+ },
+ {
+  "tag": "any",
+  "text": "A chatbot does not need your ID number. Keep some mystery."
+ },
+ {
+  "tag": "any",
+  "text": "One bar of signal, zero bars on the windows. We should talk."
+ },
+ {
+  "tag": "any",
+  "text": "Turn on find my device before it gets lost, not after."
+ },
+ {
+  "tag": "any",
+  "text": "Today I trained my reflexes by dodging tooltips. I am very fast now."
+ },
+ {
+  "tag": "morning",
+  "text": "Up already, {name}? I have cleared a safe path to your first task."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning stretch complete. My left headphone is still asleep."
+ },
+ {
+  "tag": "morning",
+  "text": "It is {time}. Boss asking for an urgent transfer? Call them first."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. I swapped shifts with myself and feel refreshed."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Papers left in the printer since noon, {name}? Go rescue them."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon is long, but my attention span is longer. Mostly."
+ },
+ {
+  "tag": "evening",
+  "text": "Streaming tonight? Check which old devices are still signed in."
+ },
+ {
+  "tag": "evening",
+  "text": "I am trading my serious headphones for the fluffy evening pair."
+ },
+ {
+  "tag": "evening",
+  "text": "What was the best part of today, {name}? I will keep it classified."
+ },
+ {
+  "tag": "night",
+  "text": "I checked under the taskbar for monsters. Just dust and a comma."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Whatever that email wants, it can wait."
+ },
+ {
+  "tag": "night",
+  "text": "I whisper at night so the passwords can sleep."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend alert level: pancake. Please respond accordingly."
+ },
+ {
+  "tag": "weekend",
+  "text": "Buying event tickets this weekend, {name}? Resellers can be sneaky."
+ },
+ {
+  "tag": "weekend",
+  "text": "Leave the laptop shut for an hour. It is the perfect air gap."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in, and your focus still has no known exploits."
+ },
+ {
+  "tag": "longwork",
+  "text": "You are running hot, {name}. Even processors slow down to cool off."
+ },
+ {
+  "tag": "longwork",
+  "text": "I have seen marathons shorter than this. I brought a tiny towel."
+ },
+ {
+  "tag": "break",
+  "text": "Your chair has held you hostage for {minutes} minutes. Escape now!"
+ },
+ {
+  "tag": "break",
+  "text": "Rest your eyes on something far away, {name}. I will watch up close."
+ },
+ {
+  "tag": "break",
+  "text": "Suspicious stiffness found in both wrists. Shake it out, stand up."
+ },
+ {
+  "tag": "water",
+  "text": "Threat identified: thirst. Countermeasure: one big glass of water."
+ },
+ {
+  "tag": "water",
+  "text": "I cannot lift a glass, {name}. You will have to drink for both of us."
+ },
+ {
+  "tag": "water",
+  "text": "Plants get watered on schedule. You deserve the same service."
+ }
+]

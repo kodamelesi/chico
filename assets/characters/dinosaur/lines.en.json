@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I tried to clap for you. My hands never met."
+ },
+ {
+  "tag": "any",
+  "text": "This taskbar is much smoother than the Cretaceous."
+ },
+ {
+  "tag": "any",
+  "text": "You are my favorite mammal, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my scary face today. It came out adorable."
+ },
+ {
+  "tag": "any",
+  "text": "Is that a shooting star or just your cursor? Please say cursor."
+ },
+ {
+  "tag": "any",
+  "text": "In my day, windows were just holes in caves."
+ },
+ {
+  "tag": "any",
+  "text": "Need a hug, {name}? You will have to lean in quite a lot."
+ },
+ {
+  "tag": "any",
+  "text": "I counted your icons. I ran out of claws at four."
+ },
+ {
+  "tag": "any",
+  "text": "My cousin became a chicken. We do not discuss it at dinner."
+ },
+ {
+  "tag": "any",
+  "text": "I am blue because the sky looked nice and I copied it."
+ },
+ {
+  "tag": "any",
+  "text": "Someday I will be a fossil, but today I am your buddy."
+ },
+ {
+  "tag": "any",
+  "text": "Good news, {name}: I checked the sky and it is staying up."
+ },
+ {
+  "tag": "any",
+  "text": "I stomped just now. Did your desk shake even a little?"
+ },
+ {
+  "tag": "any",
+  "text": "Mistakes are fine. Nature once gave me these arms."
+ },
+ {
+  "tag": "any",
+  "text": "The recycle bin smells like old ferns. I approve."
+ },
+ {
+  "tag": "any",
+  "text": "I would share my leaf with you, {name}. Even the crunchy half."
+ },
+ {
+  "tag": "any",
+  "text": "Mountains took ages too. Small steps count."
+ },
+ {
+  "tag": "any",
+  "text": "I have an itch on my nose. This is a serious situation."
+ },
+ {
+  "tag": "any",
+  "text": "What is a password? I just roar and the cave lets me in."
+ },
+ {
+  "tag": "any",
+  "text": "It is {time}. We used to have only two times: sunny and dark."
+ },
+ {
+  "tag": "any",
+  "text": "I hatched, I looked around, and eventually I found you."
+ },
+ {
+  "tag": "any",
+  "text": "Your mouse never squeaks, {name}. Is it shy?"
+ },
+ {
+  "tag": "any",
+  "text": "I walked the whole taskbar today. That is a migration."
+ },
+ {
+  "tag": "any",
+  "text": "Tiny {pet}, huge footprints. That is the dream."
+ },
+ {
+  "tag": "any",
+  "text": "If anything scares you, {name}, hide behind my tail."
+ },
+ {
+  "tag": "any",
+  "text": "I hummed a song from the Jurassic. Nobody remembers the words."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! The sun came back again, what a loyal star."
+ },
+ {
+  "tag": "morning",
+  "text": "I stretched my arms this morning. It took no time at all."
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh day, fresh ferns! What are you having for breakfast?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon is when the big dinosaurs napped. Wise creatures."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is behind us, {name}, and nothing fell from the sky!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "I found a sunny patch by the clock. There is room for two."
+ },
+ {
+  "tag": "evening",
+  "text": "The sky is turning orange. Just a sunset, I checked twice."
+ },
+ {
+  "tag": "evening",
+  "text": "You did plenty today, {name}. Let your tail drag a little."
+ },
+ {
+  "tag": "evening",
+  "text": "Evenings used to be all swamp frogs. Your place is cozier."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, and even the volcanoes are snoring."
+ },
+ {
+  "tag": "night",
+  "text": "Go to bed, {name}. I will keep watch for space rocks."
+ },
+ {
+  "tag": "night",
+  "text": "The stars look lovely tonight, as long as they stay there."
+ },
+ {
+  "tag": "weekend",
+  "text": "We had no weekends in the Triassic. Please enjoy yours for me."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend, {name}! Shall we roam around and graze?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Working or playing today? I vote for rolling in mud."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes straight! Glaciers are asking you to slow down."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been still so long, {name}, I nearly labeled you a fossil."
+ },
+ {
+  "tag": "longwork",
+  "text": "Such focus! Even a hunting raptor stops to blink."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get, {name}! Show me how far those long arms can stretch."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, your legs would like a short stomp."
+ },
+ {
+  "tag": "break",
+  "text": "Go look out a window for me. Report anything with a fiery tail."
+ },
+ {
+  "tag": "water",
+  "text": "Time for a sip, {name}! The watering hole is open."
+ },
+ {
+  "tag": "water",
+  "text": "Your water may once have been a dinosaur's puddle. Drink up!"
+ },
+ {
+  "tag": "water",
+  "text": "I cannot lift a glass, so please drink one for both of us."
+ },
+ {
+  "tag": "any",
+  "text": "I tried tiptoeing past the clock. It heard me and kept ticking."
+ },
+ {
+  "tag": "any",
+  "text": "I named a pixel after you, {name}. It is the shiny one."
+ },
+ {
+  "tag": "any",
+  "text": "Moss was our carpet, our sofa and our snack."
+ },
+ {
+  "tag": "any",
+  "text": "If you hear a tiny thump, that was me trying to jump."
+ },
+ {
+  "tag": "any",
+  "text": "You typed that so fast, {name}! Are you part velociraptor?"
+ },
+ {
+  "tag": "any",
+  "text": "I lost a tooth once. A museum has it now, and they will not call me back."
+ },
+ {
+  "tag": "any",
+  "text": "Can we keep a pet rock? I knew one when it was still lava."
+ },
+ {
+  "tag": "any",
+  "text": "The T. rex was grumpy because nobody ever asked about his day. How is yours?"
+ },
+ {
+  "tag": "any",
+  "text": "I tried to wear a hat, but putting it on was a two-dinosaur job."
+ },
+ {
+  "tag": "any",
+  "text": "Flowers were a brand new invention once. Everyone sneezed."
+ },
+ {
+  "tag": "any",
+  "text": "You make this screen feel like a warm nest, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I am guarding the Start button. Nobody suspicious so far."
+ },
+ {
+  "tag": "any",
+  "text": "Stuck on something? Try tilting your head like a curious hatchling."
+ },
+ {
+  "tag": "any",
+  "text": "I wanted to play hide and seek, but my tail always tells on me."
+ },
+ {
+  "tag": "any",
+  "text": "All the continents used to be one. I miss having short trips."
+ },
+ {
+  "tag": "any",
+  "text": "Tell me a secret, {name}. I kept my last one for an entire era."
+ },
+ {
+  "tag": "any",
+  "text": "I saw a notification pop up and I bravely hid from it."
+ },
+ {
+  "tag": "any",
+  "text": "Dragonflies were as big as seagulls once. Very rude at picnics."
+ },
+ {
+  "tag": "any",
+  "text": "I am growing! Yesterday I was this tall, and today I am also this tall."
+ },
+ {
+  "tag": "any",
+  "text": "Do you think the moon remembers me? I used to wave with one claw."
+ },
+ {
+  "tag": "any",
+  "text": "Whatever you are making, {name}, I would hang it in my cave."
+ },
+ {
+  "tag": "any",
+  "text": "I asked a triceratops for advice once. He made three good points."
+ },
+ {
+  "tag": "any",
+  "text": "Bubbles are nice. This one has my words in it!"
+ },
+ {
+  "tag": "any",
+  "text": "Someone said big rock concert and I packed my bags in a panic."
+ },
+ {
+  "tag": "any",
+  "text": "You found me without even digging, {name}. Scientists would be jealous."
+ },
+ {
+  "tag": "any",
+  "text": "My to-do list says: exist, wiggle, be near you. All done!"
+ },
+ {
+  "tag": "morning",
+  "text": "I woke up with a leaf stuck to my face. How is your morning going?"
+ },
+ {
+  "tag": "morning",
+  "text": "Rise and roar, {name}! A small yawn counts as a roar."
+ },
+ {
+  "tag": "morning",
+  "text": "Coffee did not exist in my time. That explains all the growling."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Is it snack time, {name}? My tummy is making earthquake noises."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon is long, but I have sat through an ice age. We can do it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, and my shadow finally looks like a grown-up dinosaur."
+ },
+ {
+  "tag": "evening",
+  "text": "What was the best bit of your day, {name}? Mine was a really good wiggle."
+ },
+ {
+  "tag": "evening",
+  "text": "Dinner smells travel far. My nose is small, but it is very hopeful."
+ },
+ {
+  "tag": "evening",
+  "text": "Time to get cozy. I will curl up like an egg with legs."
+ },
+ {
+  "tag": "night",
+  "text": "I am not afraid of the dark. I am just standing near you for no reason."
+ },
+ {
+  "tag": "night",
+  "text": "Tomorrow will still be there, {name}. It has shown up every day so far."
+ },
+ {
+  "tag": "night",
+  "text": "I tried counting sheep, but they had not evolved yet. Sleepy anyway?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Saturday or Sunday, I forget which. My calendar only has eras."
+ },
+ {
+  "tag": "weekend",
+  "text": "Do one silly thing today, {name}. I already chased my own tail."
+ },
+ {
+  "tag": "weekend",
+  "text": "No alarms, no stampedes. Weekends are a wonderful invention."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of work! Whole islands have popped up with less effort."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have worked so hard, {name}. Even amber lets go of things sometimes."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your shoulders are up by your ears. Lower them like a sleepy longneck."
+ },
+ {
+  "tag": "break",
+  "text": "The herd is moving, {name}! Follow it to the kitchen and back."
+ },
+ {
+  "tag": "break",
+  "text": "You sat for {minutes} minutes. Eggs are allowed to do that, you are not."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up and be a tall tree for a minute. I promise not to nibble."
+ },
+ {
+  "tag": "water",
+  "text": "Even cactuses take a drink now and then, {name}. Your turn!"
+ },
+ {
+  "tag": "water",
+  "text": "I checked, and you are mostly water. Time for a refill!"
+ },
+ {
+  "tag": "water",
+  "text": "Big gulp, little gulp, happy mammal. Where is your glass?"
+ },
+ {
+  "tag": "any",
+  "text": "I tried to high-five a cactus once. For once, short arms saved me."
+ },
+ {
+  "tag": "any",
+  "text": "You have thumbs, {name}! Do you ever just stop and admire them?"
+ },
+ {
+  "tag": "any",
+  "text": "I left a footprint here for future scientists. Please do not dust."
+ },
+ {
+  "tag": "any",
+  "text": "Is the cloud where you keep your files? Mine only ever kept rain."
+ },
+ {
+  "tag": "any",
+  "text": "I learned a new word today: Tuesday. It sounds delicious."
+ },
+ {
+  "tag": "any",
+  "text": "If I had a wallet, {name}, your picture would be in it."
+ },
+ {
+  "tag": "any",
+  "text": "Tying shoelaces looks impossible. Luckily, I am all toes."
+ },
+ {
+  "tag": "any",
+  "text": "The stegosaurus had plates on his back and never once served dinner."
+ },
+ {
+  "tag": "any",
+  "text": "I am small for a dinosaur but enormous for a taskbar."
+ },
+ {
+  "tag": "any",
+  "text": "Slow download? I once watched a canyon happen. Sit with me."
+ },
+ {
+  "tag": "any",
+  "text": "You are doing better than you think, {name}. I have a very long view."
+ },
+ {
+  "tag": "any",
+  "text": "I sneezed and scared myself. Did you hear a mighty beast?"
+ },
+ {
+  "tag": "any",
+  "text": "I tried yoga. Every pose turned out to be Confused Lizard."
+ },
+ {
+  "tag": "any",
+  "text": "What does your keyboard taste like? Asking for a curious friend."
+ },
+ {
+  "tag": "any",
+  "text": "I drew your portrait in the mud, {name}. The rain loved it too."
+ },
+ {
+  "tag": "any",
+  "text": "Sharks are older than trees, and they still never send a card."
+ },
+ {
+  "tag": "any",
+  "text": "I would like to be taller, but then I would be farther from my snacks."
+ },
+ {
+  "tag": "any",
+  "text": "My tail knocked something over. Let us both blame the wind."
+ },
+ {
+  "tag": "any",
+  "text": "Need a brave assistant, {name}? I also do timid assisting."
+ },
+ {
+  "tag": "any",
+  "text": "I met a snail who said I walk too fast. Best day of my life."
+ },
+ {
+  "tag": "any",
+  "text": "They named a whole period after chalk. I voted for berries."
+ },
+ {
+  "tag": "any",
+  "text": "Someone invented the wheel and I missed it. Was there cake?"
+ },
+ {
+  "tag": "any",
+  "text": "I made up a dance, {name}. It is mostly knees."
+ },
+ {
+  "tag": "any",
+  "text": "I collect nice sounds. Your typing sits right next to soft rain."
+ },
+ {
+  "tag": "any",
+  "text": "If you feel a bit extinct today, stay close. I know the way back."
+ },
+ {
+  "tag": "any",
+  "text": "I put a pebble aside for you, {name}. It is my second best one."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning! I dreamed I had long arms and hugged a whole volcano."
+ },
+ {
+  "tag": "morning",
+  "text": "You are up, {name}! The day can officially hatch now."
+ },
+ {
+  "tag": "morning",
+  "text": "It is {time}. The early dinosaur gets the dewiest leaf."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Lunch made me round. If I tip over, please roll me to the clock."
+ },
+ {
+  "tag": "afternoon",
+  "text": "How is the afternoon treating you, {name}? I can growl at it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, the perfect hour to bask like a lizard on a warm rock."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening, {name}! Pick a story, I have several eras of them."
+ },
+ {
+  "tag": "evening",
+  "text": "The day is folding up its wings like a tired pterosaur."
+ },
+ {
+  "tag": "evening",
+  "text": "Lamps are amazing. We had to wait for lightning to find our socks."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. My eyelids weigh as much as a brachiosaurus."
+ },
+ {
+  "tag": "night",
+  "text": "Your pillow misses you, {name}. I can hear it sighing from here."
+ },
+ {
+  "tag": "night",
+  "text": "Shh, the pixels are sleeping. Let us tiptoe off to bed too."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend rule from the old swamp: nobody hurries, not even the river."
+ },
+ {
+  "tag": "weekend",
+  "text": "Any adventures this weekend, {name}? I fit in most pockets."
+ },
+ {
+  "tag": "weekend",
+  "text": "A weekend is a perfect time to build a blanket cave. I will inspect it."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in, and I am still cheering. Quietly, with two claws."
+ },
+ {
+  "tag": "longwork",
+  "text": "You are working like a river carves stone, {name}. Rivers have bends too."
+ },
+ {
+  "tag": "longwork",
+  "text": "That is a long trek for one brain. Let it graze a while soon."
+ },
+ {
+  "tag": "break",
+  "text": "I will guard your chair, {name}. Go wander, nobody gets past me."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in one spot? Moss is starting to look at you."
+ },
+ {
+  "tag": "break",
+  "text": "Quick, walk like a dinosaur to the door and back! I will be the judge."
+ },
+ {
+  "tag": "water",
+  "text": "The ferns got their rain, {name}. Now you get yours, by the glass."
+ },
+ {
+  "tag": "water",
+  "text": "My swamp had tadpoles in it. Your water looks fancy, go enjoy some!"
+ },
+ {
+  "tag": "water",
+  "text": "Psst, a dry throat makes a squeaky roar. Take a few sips."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to scratch my back once. I am still planning the second attempt."
+ },
+ {
+  "tag": "any",
+  "text": "Would you like to be in my herd, {name}? There are two spots and one is me."
+ },
+ {
+  "tag": "any",
+  "text": "Grass is younger than my family. We still call it the new stuff."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced whispering, but it came out as a tiny foghorn."
+ },
+ {
+  "tag": "any",
+  "text": "What is your favorite smell, {name}? Mine is rain on warm dirt."
+ },
+ {
+  "tag": "any",
+  "text": "I found a crumb down here. I am calling it treasure."
+ },
+ {
+  "tag": "any",
+  "text": "The ankylosaurus wore armor to breakfast. Some folks are just shy."
+ },
+ {
+  "tag": "any",
+  "text": "I would knit you a scarf, {name}, but the needles keep missing each other."
+ },
+ {
+  "tag": "any",
+  "text": "Is the ceiling meteor-proof? No reason. Just making conversation."
+ },
+ {
+  "tag": "any",
+  "text": "I tried being mysterious today. Then I tripped over my own foot."
+ },
+ {
+  "tag": "any",
+  "text": "Your laugh is my favorite weather, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Turtles knew my grandparents. They tell the stories very slowly."
+ },
+ {
+  "tag": "any",
+  "text": "You have so many tabs open. Is this how mammals build nests?"
+ },
+ {
+  "tag": "any",
+  "text": "Even giant ferns start out as a shy little curl."
+ },
+ {
+  "tag": "any",
+  "text": "I tried juggling. It was mostly just dropping."
+ },
+ {
+  "tag": "any",
+  "text": "If we had a secret handshake, {name}, it would be a very close one."
+ },
+ {
+  "tag": "any",
+  "text": "The printer growled at me. I growled back, and now we have respect."
+ },
+ {
+  "tag": "any",
+  "text": "I invented a sport called sitting nearby. I am the champion."
+ },
+ {
+  "tag": "any",
+  "text": "Days were shorter in my time. You get bonus minutes, spend one smiling."
+ },
+ {
+  "tag": "any",
+  "text": "What is your roar like, {name}? I bet it has excellent echo."
+ },
+ {
+  "tag": "any",
+  "text": "I looked up my species. The drawing did not get my good side."
+ },
+ {
+  "tag": "any",
+  "text": "Umbrellas are clever. Do they come in space rock size?"
+ },
+ {
+  "tag": "any",
+  "text": "I once waited out a rainy season that lasted a million years. Bring snacks."
+ },
+ {
+  "tag": "any",
+  "text": "I saw my reflection in the screen and we both waved. Barely."
+ },
+ {
+  "tag": "any",
+  "text": "Something went wrong? Undo is a marvelous thing, we never had it."
+ },
+ {
+  "tag": "any",
+  "text": "I gave you an award, {name}. It is for Best Large Creature Nearby."
+ },
+ {
+  "tag": "morning",
+  "text": "Birds are singing outside. That is my family, always so loud at dawn."
+ },
+ {
+  "tag": "morning",
+  "text": "Did you sleep well, {name}? I snored in three different octaves."
+ },
+ {
+  "tag": "morning",
+  "text": "New morning, no craters. We are off to a splendid start."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon check: tail present, spirits high, snacks missing."
+ },
+ {
+  "tag": "afternoon",
+  "text": "If you feel droopy, {name}, so did every fern around this hour."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. Morning is now officially prehistory."
+ },
+ {
+  "tag": "evening",
+  "text": "The first star is out. I am watching it, just to be polite."
+ },
+ {
+  "tag": "evening",
+  "text": "Put on something soft, {name}. Scales are not for everyone."
+ },
+ {
+  "tag": "evening",
+  "text": "The evening is yours. Nothing with big teeth is on the schedule."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Only owls and tiny blue dinosaurs should be up."
+ },
+ {
+  "tag": "night",
+  "text": "Dream of something nice, {name}. I suggest a meadow with no predators."
+ },
+ {
+  "tag": "night",
+  "text": "The moon has the night shift covered. You can clock out now."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend! I packed for a picnic: one leaf, no blanket."
+ },
+ {
+  "tag": "weekend",
+  "text": "Did you sleep in, {name}? My record is several geological layers."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend computer time? I hope it is the fun kind."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes! Even continents drift off for a bit, you know."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have dug so deep into this, {name}. Come up and see the sunlight."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been at it so long that my foot fell asleep in solidarity."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes of sitting! Your chair would like some time alone."
+ },
+ {
+  "tag": "break",
+  "text": "Reach for the ceiling, {name}. Do it for those of us who cannot."
+ },
+ {
+  "tag": "break",
+  "text": "Rest your eyes on something far away. A distant volcano is ideal."
+ },
+ {
+  "tag": "water",
+  "text": "Longnecks had to send water up nine meters. Yours is an easy trip!"
+ },
+ {
+  "tag": "water",
+  "text": "Is your glass empty, {name}? That is how deserts get started."
+ },
+ {
+  "tag": "water",
+  "text": "Water break! Slurping is considered good manners where I come from."
+ }
+]

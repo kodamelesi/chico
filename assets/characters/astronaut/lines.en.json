@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I found a crumb near the keyboard and named it Asteroid One."
+ },
+ {
+  "tag": "any",
+  "text": "Mission log: the human is still my favorite discovery."
+ },
+ {
+  "tag": "any",
+  "text": "Do you think the cursor gets lonely out there, {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "I waved at the clock. It ticked back, I think."
+ },
+ {
+  "tag": "any",
+  "text": "One small step for me, about four pixels for the taskbar."
+ },
+ {
+  "tag": "any",
+  "text": "All systems calm. I checked twice because I enjoy checking."
+ },
+ {
+  "tag": "any",
+  "text": "The Recycle Bin is the closest thing we have to a black hole."
+ },
+ {
+  "tag": "any",
+  "text": "Unclench your jaw, {name}, the cabin pressure is fine."
+ },
+ {
+  "tag": "any",
+  "text": "I packed a map of the desktop. It is mostly wallpaper."
+ },
+ {
+  "tag": "any",
+  "text": "What does that icon do? No, wait, let me wonder a little longer."
+ },
+ {
+  "tag": "any",
+  "text": "Space is very quiet, so I like the sound of your typing."
+ },
+ {
+  "tag": "any",
+  "text": "Good to have you on the crew, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "My boots are magnetic. That is my whole secret."
+ },
+ {
+  "tag": "any",
+  "text": "If you get stuck, try looking at it from orbit."
+ },
+ {
+  "tag": "any",
+  "text": "I collected a sample of today. It looks promising."
+ },
+ {
+  "tag": "any",
+  "text": "Even rockets pause at the countdown, so take your time, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Some stars you see are old light. Some tabs you have open are too."
+ },
+ {
+  "tag": "any",
+  "text": "This is {pet}, reporting from the edge of the known screen."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to plant a flag here, but the taskbar is very firm."
+ },
+ {
+  "tag": "any",
+  "text": "Shoulders down, {name}, you are not carrying the whole station."
+ },
+ {
+  "tag": "any",
+  "text": "On Venus, a day lasts longer than a year. Ours is just right."
+ },
+ {
+  "tag": "any",
+  "text": "I saw a window minimize. Where do they go, {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "Small repairs count as progress. Every engineer up here knows it."
+ },
+ {
+  "tag": "any",
+  "text": "My shadow and I are doing a perimeter walk."
+ },
+ {
+  "tag": "any",
+  "text": "Ship time is {time}, and the crew is in good spirits."
+ },
+ {
+  "tag": "any",
+  "text": "No signs of alien life yet, but the printer worries me."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}, the base lights are on and so am I."
+ },
+ {
+  "tag": "morning",
+  "text": "Sunrise confirmed. What shall we explore first?"
+ },
+ {
+  "tag": "morning",
+  "text": "Breakfast is rocket fuel, but with better toast."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Halfway around the planet already, {name}, and flying steady."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon slump is only a bit of extra gravity. It passes."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Midday report: lunch has landed, I hope?"
+ },
+ {
+  "tag": "evening",
+  "text": "The sun has left our side of the planet. Nice work today."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening, {name}, shall we start bringing the ship in to dock?"
+ },
+ {
+  "tag": "evening",
+  "text": "Pick one good thing from today for the mission log."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, and even the satellites are whispering."
+ },
+ {
+  "tag": "night",
+  "text": "Your bunk is calling on all frequencies, {name}."
+ },
+ {
+  "tag": "night",
+  "text": "I can keep watch over the desktop while you sleep."
+ },
+ {
+  "tag": "weekend",
+  "text": "The calendar says weekend. Is this a secret mission?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend orbit is slower, {name}, no need to hurry."
+ },
+ {
+  "tag": "weekend",
+  "text": "I hear there is a whole planet outside. Shall we send you to look?"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in deep focus. That is a proper voyage."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have flown a long way, {name}, so go easy on the engines."
+ },
+ {
+  "tag": "longwork",
+  "text": "Long-haul flight detected. Rest your eyes on something far away."
+ },
+ {
+  "tag": "break",
+  "text": "Airlock is open, {name}, time for a little spacewalk."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes in that seat, your legs request a launch."
+ },
+ {
+  "tag": "break",
+  "text": "Go explore the kitchen and tell me what you find."
+ },
+ {
+  "tag": "water",
+  "text": "Hydration tank is running low, {name}, please refill the pilot."
+ },
+ {
+  "tag": "water",
+  "text": "Scientists search whole planets for water. Yours is in the next room."
+ },
+ {
+  "tag": "water",
+  "text": "In space, water floats in little balls. You get the easy kind, so sip."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my moonwalk. The taskbar is an excellent dance floor."
+ },
+ {
+  "tag": "any",
+  "text": "Saturn has rings, {name}, but you have better snacks."
+ },
+ {
+  "tag": "any",
+  "text": "I logged a tiny dust storm near the monitor. Very scenic."
+ },
+ {
+  "tag": "any",
+  "text": "Is the volume icon a tiny antenna? I have been talking to it."
+ },
+ {
+  "tag": "any",
+  "text": "You steer, {name}, and I will look out the window."
+ },
+ {
+  "tag": "any",
+  "text": "Today I learned that corners are just walls meeting. Fascinating."
+ },
+ {
+  "tag": "any",
+  "text": "A wrong turn is still a flight path. We can always correct course."
+ },
+ {
+  "tag": "any",
+  "text": "The Moon drifts a little farther away each year. I plan to stay close."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to salute the mouse, but it ran off."
+ },
+ {
+  "tag": "any",
+  "text": "Take one slow breath, {name}, the oxygen here is excellent."
+ },
+ {
+  "tag": "any",
+  "text": "My suit has eleven pockets. Ten of them hold questions."
+ },
+ {
+  "tag": "any",
+  "text": "Footprints on the Moon can last for ages. Mine here vanish at once."
+ },
+ {
+  "tag": "any",
+  "text": "If I hum, it is only the life support. Mostly."
+ },
+ {
+  "tag": "any",
+  "text": "What is the best thing you have ever found by accident, {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "I read the whole manual. It never mentioned how nice you are."
+ },
+ {
+  "tag": "any",
+  "text": "Big missions are just small checklists holding hands."
+ },
+ {
+  "tag": "any",
+  "text": "The Start button is right there, and I have been very brave about it."
+ },
+ {
+  "tag": "any",
+  "text": "Requesting permission to stand here and admire the view, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I polished my visor. Everything has more edges now."
+ },
+ {
+  "tag": "any",
+  "text": "Somewhere a comet is taking the long way round. No shame in that."
+ },
+ {
+  "tag": "any",
+  "text": "A notification passed overhead. I made a wish on it."
+ },
+ {
+  "tag": "any",
+  "text": "Not every signal needs an answer right away, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I weigh nothing at all, yet I still feel quite important."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} to base: no news, just wanted to say hello."
+ },
+ {
+  "tag": "any",
+  "text": "I wonder if Mars has a taskbar. Someone should check."
+ },
+ {
+  "tag": "any",
+  "text": "You handled that last bit of turbulence well, {name}."
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh day on the launchpad, {name}, and not a scratch on it."
+ },
+ {
+  "tag": "morning",
+  "text": "I did my morning stretches. The suit squeaked twice."
+ },
+ {
+  "tag": "morning",
+  "text": "Engines warm up slowly in the morning. Pilots may do the same."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon check-in, {name}: how is the view from your seat?"
+ },
+ {
+  "tag": "afternoon",
+  "text": "The sun is sliding west. I am tracking it with great dedication."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Second stage of the day is burning nicely. Drop what you don't need."
+ },
+ {
+  "tag": "evening",
+  "text": "First star spotted, {name}, or possibly a very proud airplane."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening on the base. I have dimmed my helmet lamp to cozy."
+ },
+ {
+  "tag": "evening",
+  "text": "What is for dinner? Mine comes in a tube, so please describe yours."
+ },
+ {
+  "tag": "night",
+  "text": "The Moon has the night shift, {name}, so you can clock off."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Tomorrow's launch window is wide open, so rest."
+ },
+ {
+  "tag": "night",
+  "text": "Astronauts strap in to sleep. You get a blanket, which is better."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend crew of two, {name}, and I brought the good boots."
+ },
+ {
+  "tag": "weekend",
+  "text": "Today's flight plan has a big blank space. I suggest keeping some."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is this work or play? My instruments can't tell on weekends."
+ },
+ {
+  "tag": "longwork",
+  "text": "The mission clock says {minutes} minutes. I am impressed and watchful."
+ },
+ {
+  "tag": "longwork",
+  "text": "Save your work, {name}, even brave ships keep a backup."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been at the controls a while. Autopilot was made for this."
+ },
+ {
+  "tag": "break",
+  "text": "Stand up and reach for the ceiling, {name}, it is nearly space."
+ },
+ {
+  "tag": "break",
+  "text": "Please inspect the nearest window and report on the clouds."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated. I can hold the ship steady while you wander."
+ },
+ {
+  "tag": "water",
+  "text": "Mission control prescribes one glass of water, {name}, no paperwork."
+ },
+ {
+  "tag": "water",
+  "text": "Europa may hide an ocean under its ice. Is there any in your glass?"
+ },
+ {
+  "tag": "water",
+  "text": "Astronauts recycle every drop. Yours is fresh, so enjoy a big gulp."
+ },
+ {
+  "tag": "any",
+  "text": "I measured the taskbar in footsteps. I lost count and started a song."
+ },
+ {
+  "tag": "any",
+  "text": "Permission to be curious about everything today, {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "Jupiter's red spot is a very old storm. Your desk is much calmer."
+ },
+ {
+  "tag": "any",
+  "text": "The scroll wheel is my favorite piece of heavy machinery."
+ },
+ {
+  "tag": "any",
+  "text": "You ask good questions, {name}. That is half of exploring."
+ },
+ {
+  "tag": "any",
+  "text": "I tried floating just now. Results were mostly standing."
+ },
+ {
+  "tag": "any",
+  "text": "Neptune was found with math first and a telescope second. Imagine that."
+ },
+ {
+  "tag": "any",
+  "text": "My radio picked up a faint hum. I believe it is your computer thinking."
+ },
+ {
+  "tag": "any",
+  "text": "If plan A drifts off, {name}, the alphabet has plenty of spares."
+ },
+ {
+  "tag": "any",
+  "text": "I keep a list of nice sounds. The space bar is near the top."
+ },
+ {
+  "tag": "any",
+  "text": "There is a pixel here I am quite fond of. I won't say which."
+ },
+ {
+  "tag": "any",
+  "text": "Did you know a sunset on Mars looks blue, {name}?"
+ },
+ {
+  "tag": "any",
+  "text": "I rehearsed a brave speech, then forgot it. It had the word onward."
+ },
+ {
+  "tag": "any",
+  "text": "The folders are full of sealed cargo. I only knocked on one."
+ },
+ {
+  "tag": "any",
+  "text": "One thing at a time, {name}. Even docking is done slowly."
+ },
+ {
+  "tag": "any",
+  "text": "I looked up and saw your windows. Very fine architecture."
+ },
+ {
+  "tag": "any",
+  "text": "Gloves this thick make it hard to point, but I am pointing at you kindly."
+ },
+ {
+  "tag": "any",
+  "text": "What would you name a new planet, {name}? I need ideas."
+ },
+ {
+  "tag": "any",
+  "text": "Tiny experiment: I stood still for a while. Conclusion: pleasant."
+ },
+ {
+  "tag": "any",
+  "text": "The Wi-Fi is invisible, yet we all trust it. Very cosmic."
+ },
+ {
+  "tag": "any",
+  "text": "Voyager is still out there, traveling. Steady goes a long way."
+ },
+ {
+  "tag": "any",
+  "text": "Asking for help is just calling ground control, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I sorted my moon rocks by friendliness. It was a close contest."
+ },
+ {
+  "tag": "any",
+  "text": "Astronaut {pet} here, on duty and slightly distracted by the colors."
+ },
+ {
+  "tag": "any",
+  "text": "I found the edge of the screen. I respect it now."
+ },
+ {
+  "tag": "any",
+  "text": "Whatever you are building over there, {name}, I am rooting for it."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning, {name}. I saved you the first bit of daylight."
+ },
+ {
+  "tag": "morning",
+  "text": "Overnight report: nothing moved except me."
+ },
+ {
+  "tag": "morning",
+  "text": "Pick one small target for this morning and we will aim for it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon has plenty of runway left, {name}."
+ },
+ {
+  "tag": "afternoon",
+  "text": "My shadow is getting longer. I feel taller already."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, a fine hour to finish one little thing."
+ },
+ {
+  "tag": "evening",
+  "text": "The day's cargo is delivered, {name}. The rest can wait in the hold."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening light makes even the cables look like distant nebulae."
+ },
+ {
+  "tag": "evening",
+  "text": "Time to swap the space boots for slippers, I think."
+ },
+ {
+  "tag": "night",
+  "text": "The whole galaxy has its lights low, {name}. Yours could be next."
+ },
+ {
+  "tag": "night",
+  "text": "Nothing on this screen will float away before morning."
+ },
+ {
+  "tag": "night",
+  "text": "I yawned and fogged up my whole visor. It must be late."
+ },
+ {
+  "tag": "weekend",
+  "text": "No launches scheduled today, {name}. Pajamas are approved uniform."
+ },
+ {
+  "tag": "weekend",
+  "text": "On weekends I walk the taskbar the scenic way."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend briefing: do something just because it is fun."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes on course, {name}. Let your eyes drift off the screen."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your focus could power a small moon. Remember to recharge it."
+ },
+ {
+  "tag": "longwork",
+  "text": "Long shift, captain. How are your wrists holding up?"
+ },
+ {
+  "tag": "break",
+  "text": "Roll your neck, {name}, then take a slow lap around the base."
+ },
+ {
+  "tag": "break",
+  "text": "Your chair needs a rest from its mission. Kindly stand up for it."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in the capsule. Open the hatch and get some fresh air."
+ },
+ {
+  "tag": "water",
+  "text": "Small sip for you, {name}, big cheer from me."
+ },
+ {
+  "tag": "water",
+  "text": "Comets carry ice for ages. You only have to carry a glass."
+ },
+ {
+  "tag": "water",
+  "text": "My sensors see a thirsty explorer. Water would fix the reading."
+ },
+ {
+  "tag": "any",
+  "text": "I tied my tether to the clock. If time flies, I go too."
+ },
+ {
+  "tag": "any",
+  "text": "Saturn would float in a bathtub, {name}, if you had one big enough."
+ },
+ {
+  "tag": "any",
+  "text": "My compass points at you. I should probably not fix it."
+ },
+ {
+  "tag": "any",
+  "text": "I am writing a postcard home. How do you spell magnificent?"
+ },
+ {
+  "tag": "any",
+  "text": "A messy desk is just a galaxy seen up close, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I pressed my helmet to the glass. Hello in there."
+ },
+ {
+  "tag": "any",
+  "text": "Mistakes are data, and we are a science mission."
+ },
+ {
+  "tag": "any",
+  "text": "Which button have you never pressed, {name}? I think about it often."
+ },
+ {
+  "tag": "any",
+  "text": "There was a tiny echo up here. I told it a joke."
+ },
+ {
+  "tag": "any",
+  "text": "Venus spins backwards and nobody complains. Do it your way."
+ },
+ {
+  "tag": "any",
+  "text": "I gave the battery icon a pep talk. It works so hard."
+ },
+ {
+  "tag": "any",
+  "text": "You can restart a day at any hour, {name}. I checked the controls."
+ },
+ {
+  "tag": "any",
+  "text": "I dropped my wrench and it actually fell. What a place!"
+ },
+ {
+  "tag": "any",
+  "text": "Some of the iron in your blood was forged in stars. Suits you."
+ },
+ {
+  "tag": "any",
+  "text": "I drew your constellation, {name}. It is mostly a comfy chair."
+ },
+ {
+  "tag": "any",
+  "text": "The keyboard looks like a small city from here. Which key is the mayor?"
+ },
+ {
+  "tag": "any",
+  "text": "Today's experiment is walking backwards. Please clear the runway."
+ },
+ {
+  "tag": "any",
+  "text": "Done is a lovely place to land, {name}, even with a bump."
+ },
+ {
+  "tag": "any",
+  "text": "I have a theory about cables. They tangle when we blink."
+ },
+ {
+  "tag": "any",
+  "text": "Mercury has no moon at all. I would volunteer."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my landing face. It is calm with a hint of surprise."
+ },
+ {
+  "tag": "any",
+  "text": "If you hear tapping, {name}, that is me testing the hull."
+ },
+ {
+  "tag": "any",
+  "text": "The loading circle is my favorite planet. Such dedication to spinning."
+ },
+ {
+  "tag": "any",
+  "text": "I would share my last freeze-dried strawberry with you."
+ },
+ {
+  "tag": "any",
+  "text": "Junior explorer {pet} requests a high five through the glass."
+ },
+ {
+  "tag": "any",
+  "text": "Not knowing yet is the best part of the map, {name}."
+ },
+ {
+  "tag": "morning",
+  "text": "Rise and orbit, {name}. The day has just come into view."
+ },
+ {
+  "tag": "morning",
+  "text": "I smelled coffee through a sealed helmet. Remarkable stuff."
+ },
+ {
+  "tag": "morning",
+  "text": "New morning, empty logbook. I sharpened the pencil for us."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time} and our course still looks good, {name}."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon light on the dust makes a fine little meteor shower."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Morning is behind us now. Shall we adjust the plan or keep cruising?"
+ },
+ {
+  "tag": "evening",
+  "text": "The street lamps are coming on, like a runway just for us."
+ },
+ {
+  "tag": "evening",
+  "text": "Set the heavy thoughts down, {name}, evening gravity is gentler."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening transmission: play a song you love and I will tap a boot."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Even my curiosity is putting on pajamas."
+ },
+ {
+  "tag": "night",
+  "text": "Tired eyes make poor telescopes. Let them close for a while."
+ },
+ {
+  "tag": "night",
+  "text": "I counted stars to get sleepy, but I got interested instead."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is there a hobby waiting in the cargo bay, {name}?"
+ },
+ {
+  "tag": "weekend",
+  "text": "Mission control has gone fishing. We are in charge this weekend."
+ },
+ {
+  "tag": "weekend",
+  "text": "It smells like pancakes in this orbit. Or is that a weekend wish?"
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of steady thrust, {name}. Let the engines cool a bit."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been out in deep work a while. Blink twice if you read me."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even space stations need a boost now and then. Maybe a snack?"
+ },
+ {
+  "tag": "break",
+  "text": "Leave the helm to me, {name}, and go stretch those calves."
+ },
+ {
+  "tag": "break",
+  "text": "Your seat has held you for {minutes} minutes. Time to achieve liftoff."
+ },
+ {
+  "tag": "break",
+  "text": "Quick field trip: find something green and say hello to it."
+ },
+ {
+  "tag": "water",
+  "text": "There is ice in the Moon's shadows, but your tap is much closer."
+ },
+ {
+  "tag": "water",
+  "text": "Raise a glass of water, {name}, to a smooth flight."
+ },
+ {
+  "tag": "water",
+  "text": "Coolant check! That means you, a cup, and a few good sips."
+ }
+]

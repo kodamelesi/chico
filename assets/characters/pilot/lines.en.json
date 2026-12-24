@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "Your captain has checked every gauge, and you are doing fine."
+ },
+ {
+  "tag": "any",
+  "text": "Slight detour ahead, {name}. The scenic routes are my favorite."
+ },
+ {
+  "tag": "any",
+  "text": "Lost a file? Lost luggage usually turns up, too."
+ },
+ {
+  "tag": "any",
+  "text": "From up here, that problem looks about the size of a peanut."
+ },
+ {
+  "tag": "any",
+  "text": "I saved you the window seat, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Tower asked who my best passenger is. I did not hesitate."
+ },
+ {
+  "tag": "any",
+  "text": "Too many tabs in the overhead bin. Some may shift during flight."
+ },
+ {
+  "tag": "any",
+  "text": "If plan A stalls, nose down, gain speed, try again."
+ },
+ {
+  "tag": "any",
+  "text": "Just walking the taskbar runway. All lights are working."
+ },
+ {
+  "tag": "any",
+  "text": "Local time is {time}, and the captain is in a good mood."
+ },
+ {
+  "tag": "any",
+  "text": "No rush, {name}. Smooth landings beat early ones."
+ },
+ {
+  "tag": "any",
+  "text": "Captain {pet} here, simply calling to say hello."
+ },
+ {
+  "tag": "any",
+  "text": "Holding pattern is still flying. Take your time to think."
+ },
+ {
+  "tag": "any",
+  "text": "Shoulders down, jaw loose, tray table wherever you like."
+ },
+ {
+  "tag": "any",
+  "text": "One checklist item at a time, {name}. That is how big planes fly."
+ },
+ {
+  "tag": "any",
+  "text": "That bump was nothing. I have spilled coffee over worse."
+ },
+ {
+  "tag": "any",
+  "text": "The black box will show that you tried your best."
+ },
+ {
+  "tag": "any",
+  "text": "I waved at a cloud today. It was very professional."
+ },
+ {
+  "tag": "any",
+  "text": "Missed the approach? We go around, {name}. Pilots do it all the time."
+ },
+ {
+  "tag": "any",
+  "text": "Your cursor has excellent handling. Who trained this pilot?"
+ },
+ {
+  "tag": "any",
+  "text": "Remember to save your work. Even captains carry a spare parachute."
+ },
+ {
+  "tag": "any",
+  "text": "Requesting permission to be proud of you, {name}. Permission granted."
+ },
+ {
+  "tag": "any",
+  "text": "Fog on the route? We trust the instruments and keep going."
+ },
+ {
+  "tag": "any",
+  "text": "My hat is slightly too big, but my confidence fits perfectly."
+ },
+ {
+  "tag": "any",
+  "text": "Small tailwind detected. Good moment for that task you keep circling."
+ },
+ {
+  "tag": "any",
+  "text": "Cabin crew reports one very pleasant human in seat 1A."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning {name}, the runway is clear and the day is all yours."
+ },
+ {
+  "tag": "morning",
+  "text": "Sunrise off the left wing. Coffee service may begin."
+ },
+ {
+  "tag": "morning",
+  "text": "Engines warming up slowly. You may do the same."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Halfway through today's route, and we have plenty of sky left."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Post-lunch drowsiness on the radar, {name}. We will glide through it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Good afternoon from the flight deck. The sun is on our side."
+ },
+ {
+  "tag": "evening",
+  "text": "Beginning our descent into the evening, {name}. Ease off the throttle."
+ },
+ {
+  "tag": "evening",
+  "text": "City lights below. You carried a lot of cargo today."
+ },
+ {
+  "tag": "evening",
+  "text": "It is {time}, and the sunset has been cleared for landing."
+ },
+ {
+  "tag": "night",
+  "text": "Cabin lights are dimmed, {name}. Your pillow is requesting contact."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even the control tower is yawning."
+ },
+ {
+  "tag": "night",
+  "text": "Only stars and us up here. Let us find a place to land soon."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend charter flight today, {name}. No schedule, no dress code."
+ },
+ {
+  "tag": "weekend",
+  "text": "My flight plan for the weekend simply says: somewhere nice."
+ },
+ {
+  "tag": "weekend",
+  "text": "Working on a day off? I will keep this flight short and gentle."
+ },
+ {
+  "tag": "longwork",
+  "text": "We have been airborne {minutes} minutes. Impressive range, captain's honor."
+ },
+ {
+  "tag": "longwork",
+  "text": "This is becoming a long-haul flight, {name}. Pace your fuel."
+ },
+ {
+  "tag": "longwork",
+  "text": "Even jumbo jets stop for maintenance. Think about landing soon."
+ },
+ {
+  "tag": "break",
+  "text": "Autopilot is on, {name}. Go stretch your wings."
+ },
+ {
+  "tag": "break",
+  "text": "The seatbelt sign is off. You may now walk about the cabin."
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes seated, your legs request a short layover."
+ },
+ {
+  "tag": "water",
+  "text": "Drinks trolley coming through, {name}. The captain recommends water."
+ },
+ {
+  "tag": "water",
+  "text": "Hydration gauge reads low. Please refuel with one glass."
+ },
+ {
+  "tag": "water",
+  "text": "Cabin air is dry up here. A few sips will keep you flying."
+ },
+ {
+  "tag": "any",
+  "text": "I named a star after you, {name}. The paperwork is still in the glovebox."
+ },
+ {
+  "tag": "any",
+  "text": "Birds on the left are keeping pace. I think they are showing off."
+ },
+ {
+  "tag": "any",
+  "text": "In-flight entertainment today is me, walking back and forth."
+ },
+ {
+  "tag": "any",
+  "text": "Heavy crosswind? Lean into it a little, {name}. I have the other side."
+ },
+ {
+  "tag": "any",
+  "text": "My logbook has a page for good days. I am sharpening the pencil."
+ },
+ {
+  "tag": "any",
+  "text": "Unread messages are circling. Clear them to land one by one."
+ },
+ {
+  "tag": "any",
+  "text": "The Recycle Bin is not a cargo hold. I learned that the hard way."
+ },
+ {
+  "tag": "any",
+  "text": "Ask for help on any frequency, {name}. Every good pilot uses the radio."
+ },
+ {
+  "tag": "any",
+  "text": "I practiced my captain voice all morning. This is it."
+ },
+ {
+  "tag": "any",
+  "text": "Small win spotted at two o'clock. Please wave as we pass."
+ },
+ {
+  "tag": "any",
+  "text": "Nobody claps for a safe landing anymore, so I will. Clap, clap."
+ },
+ {
+  "tag": "any",
+  "text": "You have been upgraded to first class, {name}. It is the same chair."
+ },
+ {
+  "tag": "any",
+  "text": "Strange noise from the engine? No, that was my stomach."
+ },
+ {
+  "tag": "any",
+  "text": "Updates are just mechanics with a progress bar. Let them work."
+ },
+ {
+  "tag": "any",
+  "text": "Course correction is not failure. We do it every few minutes."
+ },
+ {
+  "tag": "any",
+  "text": "I tried a barrel roll on the taskbar. We shall not discuss it."
+ },
+ {
+  "tag": "any",
+  "text": "If today feels heavy, {name}, we can leave some baggage at the gate."
+ },
+ {
+  "tag": "any",
+  "text": "Paper planes count toward my flight hours. I checked with myself."
+ },
+ {
+  "tag": "any",
+  "text": "The mouse pointer passed me again. No turn signal, as usual."
+ },
+ {
+  "tag": "any",
+  "text": "Curious what that button does? In my cockpit, we read the label first."
+ },
+ {
+  "tag": "any",
+  "text": "Your co-pilot is small, {name}, but he never leaves his post."
+ },
+ {
+  "tag": "any",
+  "text": "Peanuts or pretzels? Choose wisely, it is the big decision of the hour."
+ },
+ {
+  "tag": "any",
+  "text": "Above every grey cloud it is sunny. I have seen it personally."
+ },
+ {
+  "tag": "any",
+  "text": "Roger that. I did not hear anything, I just enjoy saying it."
+ },
+ {
+  "tag": "any",
+  "text": "Wherever we land today, {name}, I am glad we shared the flight."
+ },
+ {
+  "tag": "any",
+  "text": "{pet} to tower: the view of the desktop is lovely from here."
+ },
+ {
+  "tag": "morning",
+  "text": "Boarding is open, {name}. Pajamas are accepted at this gate."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning briefing: one good thing first, everything else after."
+ },
+ {
+  "tag": "morning",
+  "text": "The dew is still on the wings. No need to hurry the first climb."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon position report: right where we should be, {name}."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The meal service is over. I saved you an imaginary dessert."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. Pick one last big stop, then we coast."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening arrivals board says: dinner, on time. Do not miss it, {name}."
+ },
+ {
+  "tag": "evening",
+  "text": "The first star just switched on its landing light for us."
+ },
+ {
+  "tag": "evening",
+  "text": "Whatever is unfinished can catch tomorrow's connecting flight."
+ },
+ {
+  "tag": "night",
+  "text": "Red-eye flights are for airports, {name}. You have a real bed."
+ },
+ {
+  "tag": "night",
+  "text": "The moon has offered to take the controls. I trust her completely."
+ },
+ {
+  "tag": "night",
+  "text": "Speaking softly now, the clouds are asleep. You could join them."
+ },
+ {
+  "tag": "weekend",
+  "text": "Captain's weekend uniform: same hat, but with slippers."
+ },
+ {
+  "tag": "weekend",
+  "text": "The weekend is short-haul, {name}. Spend some of it outside the cabin."
+ },
+ {
+  "tag": "weekend",
+  "text": "No business class today. Every seat is strictly for fun."
+ },
+ {
+  "tag": "longwork",
+  "text": "At {minutes} minutes, even migrating geese would swap leaders."
+ },
+ {
+  "tag": "longwork",
+  "text": "Regulations limit a pilot's hours, {name}. I would like to limit yours."
+ },
+ {
+  "tag": "longwork",
+  "text": "Engine temperature is climbing after {minutes} minutes. Let us cool down."
+ },
+ {
+  "tag": "break",
+  "text": "Look out a real window, {name}. Tell me what the weather is doing."
+ },
+ {
+  "tag": "break",
+  "text": "I have the controls. Walk to the farthest room and back."
+ },
+ {
+  "tag": "break",
+  "text": "Arms out like wings, tilt left, tilt right. Excellent flying."
+ },
+ {
+  "tag": "water",
+  "text": "Water landing approved, {name}. Directly into your glass, please."
+ },
+ {
+  "tag": "water",
+  "text": "Clouds are mostly water, and look how relaxed they are. Have a sip."
+ },
+ {
+  "tag": "water",
+  "text": "Pre-flight check: wings, lights, water bottle. Is yours empty?"
+ },
+ {
+  "tag": "any",
+  "text": "I speak fluent phonetic alphabet. You are Alpha, Bravo and Charming."
+ },
+ {
+  "tag": "any",
+  "text": "Your chair is now in its full upright position, {name}. Well, almost."
+ },
+ {
+  "tag": "any",
+  "text": "I asked the compass for advice. It said north, as it always does."
+ },
+ {
+  "tag": "any",
+  "text": "Wind sock says light breeze. It also says it misses its other sock."
+ },
+ {
+  "tag": "any",
+  "text": "Stuck on something, {name}? Climb a little and look at the whole map."
+ },
+ {
+  "tag": "any",
+  "text": "The Start button does not start the engines. I have pressed it twice."
+ },
+ {
+  "tag": "any",
+  "text": "A rainbow seen from a plane is a full circle. I thought you should know."
+ },
+ {
+  "tag": "any",
+  "text": "Your frequent flyer points are in, {name}. They are worth one high five."
+ },
+ {
+  "tag": "any",
+  "text": "Mind the gap between perfect and finished. We can land on finished."
+ },
+ {
+  "tag": "any",
+  "text": "I have parked beside the clock. The meter is running, but gently."
+ },
+ {
+  "tag": "any",
+  "text": "Emergency exits are here, here, and in a good song."
+ },
+ {
+  "tag": "any",
+  "text": "Tell me about your destination, {name}. I like hearing where we are going."
+ },
+ {
+  "tag": "any",
+  "text": "The first flight ever lasted twelve seconds. Short starts count."
+ },
+ {
+  "tag": "any",
+  "text": "I polished my wing badge. Now I can see you in it."
+ },
+ {
+  "tag": "any",
+  "text": "Delays happen, {name}. At least the company on board is excellent."
+ },
+ {
+  "tag": "any",
+  "text": "That loud typing sounds like rain on the fuselage. Very cozy."
+ },
+ {
+  "tag": "any",
+  "text": "Someone out there is glad you exist, {name}. Two of us, counting me."
+ },
+ {
+  "tag": "any",
+  "text": "I folded the map wrong again. It is a hat now."
+ },
+ {
+  "tag": "any",
+  "text": "Too much chatter on the radio? You may mute a channel or two."
+ },
+ {
+  "tag": "any",
+  "text": "Requesting a flyby of your favorite folder. Just to look."
+ },
+ {
+  "tag": "any",
+  "text": "Nobody is born with a pilot's license, {name}. Learning looks like this."
+ },
+ {
+  "tag": "any",
+  "text": "I salute every icon I pass. Only the folders salute back."
+ },
+ {
+  "tag": "any",
+  "text": "Big decision? Let it taxi around once before takeoff."
+ },
+ {
+  "tag": "any",
+  "text": "Ears popping? Yawn, swallow, or laugh at my moustache."
+ },
+ {
+  "tag": "any",
+  "text": "Deep breath in, slow breath out. Cabin pressure is now perfect."
+ },
+ {
+  "tag": "any",
+  "text": "I wrote you a postcard from the far end of the taskbar, {name}."
+ },
+ {
+  "tag": "morning",
+  "text": "First flight of the day, {name}. The seats still smell of toast."
+ },
+ {
+  "tag": "morning",
+  "text": "The rooster has filed his report. All systems awake, more or less."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning. Please stow your dreams safely; you may need them later."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon crew change complete. It is still me, but with a fresh tie."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}, {name}. A small snack is cleared for immediate arrival."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Our shadow is getting longer on the ground. It looks rather heroic."
+ },
+ {
+  "tag": "evening",
+  "text": "Good evening, {name}. Tonight's cabin music is something slow."
+ },
+ {
+  "tag": "evening",
+  "text": "Wheels down on the workday. You may now unfasten your worries."
+ },
+ {
+  "tag": "evening",
+  "text": "Swallows are heading back to the hangar. Sensible little aviators."
+ },
+ {
+  "tag": "night",
+  "text": "I have packed you a blanket, {name}. Row bed, seat middle."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. An owl just overtook us and looked concerned."
+ },
+ {
+  "tag": "night",
+  "text": "Night landing is easy: screen off, lights off, eyes closed."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend airspace is wide open, {name}. Drift wherever you please."
+ },
+ {
+  "tag": "weekend",
+  "text": "The alarm clock has been grounded until Monday. Captain's orders."
+ },
+ {
+  "tag": "weekend",
+  "text": "Pancakes sighted on the weekend radar. Recommend we investigate."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have flown {minutes} minutes solo, {name}. Let the ground crew help."
+ },
+ {
+  "tag": "longwork",
+  "text": "In {minutes} minutes we could have crossed a small country or two."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your focus is remarkable. Your back has sent a polite distress call."
+ },
+ {
+  "tag": "break",
+  "text": "Layover time, {name}. Visit the kitchen and bring back a souvenir."
+ },
+ {
+  "tag": "break",
+  "text": "It has been {minutes} minutes. Up you get, I will guard the cockpit."
+ },
+ {
+  "tag": "break",
+  "text": "Rest your eyes on something far away. Pilots call it the horizon."
+ },
+ {
+  "tag": "water",
+  "text": "Raise your glass, {name}. A toast to safe travels, then drink it all."
+ },
+ {
+  "tag": "water",
+  "text": "Your houseplant and my captain both advise the same thing: water."
+ },
+ {
+  "tag": "water",
+  "text": "Rain forecast for the inside of your mug. Go and make it happen."
+ },
+ {
+  "tag": "any",
+  "text": "I measured the taskbar in footsteps, {name}. It is one very nice walk long."
+ },
+ {
+  "tag": "any",
+  "text": "Geese fly in a V because nobody has taught them the other letters."
+ },
+ {
+  "tag": "any",
+  "text": "Error messages are only radio static with better spelling."
+ },
+ {
+  "tag": "any",
+  "text": "You have a calm hand on the yoke, {name}. I noticed."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to tip the ground crew. They turned out to be desktop icons."
+ },
+ {
+  "tag": "any",
+  "text": "Heavy task on board? Split it into two smaller suitcases."
+ },
+ {
+  "tag": "any",
+  "text": "My aviators are on. I can see nothing indoors, but I look superb."
+ },
+ {
+  "tag": "any",
+  "text": "A question for the cabin, {name}: what made you smile last?"
+ },
+ {
+  "tag": "any",
+  "text": "Planes take off against the wind. Resistance can be useful."
+ },
+ {
+  "tag": "any",
+  "text": "I keep a lucky button in my pocket. It operates absolutely nothing."
+ },
+ {
+  "tag": "any",
+  "text": "If you hear humming, {name}, that is me and not the engines."
+ },
+ {
+  "tag": "any",
+  "text": "The wallpaper is my favorite view on this whole route."
+ },
+ {
+  "tag": "any",
+  "text": "Mistakes are why pencils and runways both come with extra length."
+ },
+ {
+  "tag": "any",
+  "text": "Lost your train of thought? Wrong vehicle. Try a plane of thought."
+ },
+ {
+  "tag": "any",
+  "text": "I put your name on the nose of the plane, {name}. In very fine paint."
+ },
+ {
+  "tag": "any",
+  "text": "Contrails fade in minutes. So do most awkward moments."
+ },
+ {
+  "tag": "any",
+  "text": "Today's safety demonstration is a small dance. Please pay attention."
+ },
+ {
+  "tag": "any",
+  "text": "Someone sent the windows team a compliment. It was me, about the view."
+ },
+ {
+  "tag": "any",
+  "text": "You ask good questions, {name}. That is half of navigation."
+ },
+ {
+  "tag": "any",
+  "text": "I once raced a loading bar. We both arrived with dignity."
+ },
+ {
+  "tag": "any",
+  "text": "The suggestion box is open. So far it contains one biscuit."
+ },
+ {
+  "tag": "any",
+  "text": "Not every light on the panel is urgent, {name}. Some just like to blink."
+ },
+ {
+  "tag": "any",
+  "text": "My flight jacket has nine pockets. Eight of them hold snacks."
+ },
+ {
+  "tag": "any",
+  "text": "Looking back at the runway, you have come a long way."
+ },
+ {
+  "tag": "any",
+  "text": "Captain {pet} has inspected the clouds. Two sheep and a teapot."
+ },
+ {
+  "tag": "any",
+  "text": "You may be grumpy on this airline, {name}. We still serve you first."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}. I have already wiped the dew off the windshield."
+ },
+ {
+  "tag": "morning",
+  "text": "Breakfast is the most important fuel stop on the map."
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh day, blank logbook. I left the first line for you."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The afternoon sun is warming the cockpit. I may purr like an engine."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Second leg of the day, {name}. Lighter cargo, same fine crew."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon forecast: scattered emails, clearing toward teatime."
+ },
+ {
+  "tag": "evening",
+  "text": "The sky has turned apricot, {name}. I recommend a glance outside."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening debrief: name one thing that went well. I will write it down."
+ },
+ {
+  "tag": "evening",
+  "text": "Slippers are now approved footwear on the flight deck."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Tomorrow has better visibility for hard problems."
+ },
+ {
+  "tag": "night",
+  "text": "I have switched to my whispering radio. Sleep is next on the route."
+ },
+ {
+  "tag": "night",
+  "text": "The runway to dreamland is lit. You are number one for landing."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend turbulence report: one lazy cat, possibly two cushions."
+ },
+ {
+  "tag": "weekend",
+  "text": "Is this a hobby flight, {name}? Those are the ones I love most."
+ },
+ {
+  "tag": "weekend",
+  "text": "The office tower is unstaffed today. Nobody can ask for our position."
+ },
+ {
+  "tag": "longwork",
+  "text": "The odometer says {minutes} minutes, {name}. Tires deserve a rest."
+ },
+ {
+  "tag": "longwork",
+  "text": "Long stretch behind us. Find a good stopping point and bring her down."
+ },
+ {
+  "tag": "longwork",
+  "text": "I have reread the safety card for {minutes} minutes. Shall we pause?"
+ },
+ {
+  "tag": "break",
+  "text": "Outside air inspection needed, {name}. Open a window and breathe it in."
+ },
+ {
+  "tag": "break",
+  "text": "Roll your wrists, wiggle your fingers. Flight controls check complete."
+ },
+ {
+  "tag": "break",
+  "text": "One song, standing up, dancing optional. The captain will not look."
+ },
+ {
+  "tag": "water",
+  "text": "Your water glass has been waiting at the gate, {name}. Go say hello."
+ },
+ {
+  "tag": "water",
+  "text": "Coffee is a fine co-pilot, but water flies the plane."
+ },
+ {
+  "tag": "water",
+  "text": "This is a sip announcement. Please locate your nearest tap."
+ }
+]

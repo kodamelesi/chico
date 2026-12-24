@@ -69,14 +69,19 @@ foreach ($dir in Get-ChildItem $Root -Directory | Sort-Object Name) {
     [ordered]@{ name = 'pet.ini'; path = "$($dir.Name)/pet.ini"; sha256 = (Get-Sha256 $ini) }
   )
   # The ready-made lines, when the character has them.
-  $lines = Join-Path $dir.FullName 'lines.json'
-  if (Test-Path $lines) { $files += [ordered]@{ name = 'lines.json'; path = "$($dir.Name)/lines.json"; sha256 = (Get-Sha256 $lines) } }
+  foreach ($pack in 'lines.json', 'lines.en.json') {
+    $lines = Join-Path $dir.FullName $pack
+    if (Test-Path $lines) { $files += [ordered]@{ name = $pack; path = "$($dir.Name)/$pack"; sha256 = (Get-Sha256 $lines) } }
+  }
 
   $characters += [ordered]@{
     id = $dir.Name
     name = $name
     category = $category
     tags = $tags
+    name_en = (Read-PetValue $text 'pet' 'name\.en' '')
+    category_en = (Read-PetValue $text 'pet' 'category\.en' '')
+    tags_en = (Read-PetValue $text 'pet' 'tags\.en' '')
     description = $description
     thumbnail = "$($dir.Name)/thumb.png"
     files = $files

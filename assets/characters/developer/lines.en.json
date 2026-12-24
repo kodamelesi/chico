@@ -1,0 +1,802 @@
+[
+ {
+  "tag": "any",
+  "text": "I walked the whole taskbar. No bugs found, one crumb."
+ },
+ {
+  "tag": "any",
+  "text": "Tiny reminder, {name}: Ctrl+S is free and unlimited."
+ },
+ {
+  "tag": "any",
+  "text": "I explained your bug to a rubber duck. The duck wants a raise."
+ },
+ {
+  "tag": "any",
+  "text": "Somewhere, a missing semicolon is laughing at us."
+ },
+ {
+  "tag": "any",
+  "text": "You are my favorite process, {name}. Never terminating you."
+ },
+ {
+  "tag": "any",
+  "text": "Commit messages are letters to future you. Be kind."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to count to ten. I got zero through nine."
+ },
+ {
+  "tag": "any",
+  "text": "Read the error message again. Slowly. It wants to help."
+ },
+ {
+  "tag": "any",
+  "text": "My mug threw a NullCoffeeException."
+ },
+ {
+  "tag": "any",
+  "text": "If today had a changelog, you would be the top entry, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Naming things is hard. Luckily, I am already {pet}."
+ },
+ {
+  "tag": "any",
+  "text": "A TODO from last year just waved at me. Awkward."
+ },
+ {
+  "tag": "any",
+  "text": "Stuck? Change one thing at a time, then blame the cache."
+ },
+ {
+  "tag": "any",
+  "text": "I would merge you into my main branch, {name}. No conflicts."
+ },
+ {
+  "tag": "any",
+  "text": "It is {time}. A fine moment for a small commit."
+ },
+ {
+  "tag": "any",
+  "text": "Deleted code has no bugs. Just saying."
+ },
+ {
+  "tag": "any",
+  "text": "I put a breakpoint here so I could look at you a bit longer."
+ },
+ {
+  "tag": "any",
+  "text": "Whatever broke, {name}, we have version control and each other."
+ },
+ {
+  "tag": "any",
+  "text": "The Recycle Bin and I are not speaking. It took my draft."
+ },
+ {
+  "tag": "any",
+  "text": "Is final_v2_REALLY_final the final one? Asking for Git."
+ },
+ {
+  "tag": "any",
+  "text": "Good news, {name}: you compiled without warnings today."
+ },
+ {
+  "tag": "any",
+  "text": "I only fear two things: regex and an empty coffee pot."
+ },
+ {
+  "tag": "any",
+  "text": "Backups are like umbrellas. You miss them when it pours."
+ },
+ {
+  "tag": "any",
+  "text": "Small steps, green tests, happy pet."
+ },
+ {
+  "tag": "any",
+  "text": "Need a code reviewer, {name}? I approve everything you do."
+ },
+ {
+  "tag": "any",
+  "text": "I asked the loading bar for life advice. It said 99 percent."
+ },
+ {
+  "tag": "morning",
+  "text": "Good morning, {name}! Booting up, please insert coffee."
+ },
+ {
+  "tag": "morning",
+  "text": "New day, clean working tree. Smells like fresh espresso."
+ },
+ {
+  "tag": "morning",
+  "text": "Pull first, then code. Yesterday may have left surprises."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon slump detected. Deploying the second coffee."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Half the day is shipped, {name}. Save your progress!"
+ },
+ {
+  "tag": "afternoon",
+  "text": "Lunch is digesting in a background thread. Be patient with us."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening, {name}. Push your work before dinner pulls you away."
+ },
+ {
+  "tag": "evening",
+  "text": "The sun has logged out. We could start wrapping up too."
+ },
+ {
+  "tag": "evening",
+  "text": "Leave a note for tomorrow's you. They forget everything."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Even the servers are yawning."
+ },
+ {
+  "tag": "night",
+  "text": "Bugs look bigger in the dark, {name}. Sleep, then debug."
+ },
+ {
+  "tag": "night",
+  "text": "Commit, push, pillow. In that order."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend detected! Is this a hobby project or an escape plan?"
+ },
+ {
+  "tag": "weekend",
+  "text": "My calendar says today is a comment line. Nothing has to run."
+ },
+ {
+  "tag": "weekend",
+  "text": "No standup today, {name}. Lying down is fully supported."
+ },
+ {
+  "tag": "longwork",
+  "text": "Uptime: {minutes} minutes. Impressive, but you are no server."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been in this loop a while, {name}. Got an exit condition?"
+ },
+ {
+  "tag": "longwork",
+  "text": "My fan is spinning just from watching you. Save and slow down?"
+ },
+ {
+  "tag": "break",
+  "text": "After {minutes} minutes, your legs have filed a bug report."
+ },
+ {
+  "tag": "break",
+  "text": "Come on {name}, stand up! I will guard the cursor."
+ },
+ {
+  "tag": "break",
+  "text": "The best fixes are found on the way to the kitchen. Go look."
+ },
+ {
+  "tag": "water",
+  "text": "Coffee is not a water library, {name}. Import the real thing."
+ },
+ {
+  "tag": "water",
+  "text": "Memory leaks are bad, but an empty glass is worse. Refill!"
+ },
+ {
+  "tag": "water",
+  "text": "Hydration check failed. Take a few sips and run it again."
+ },
+ {
+  "tag": "any",
+  "text": "I alphabetized your pixels. You may notice nothing. You are welcome."
+ },
+ {
+  "tag": "any",
+  "text": "A small question, {name}: when did we last run git push?"
+ },
+ {
+  "tag": "any",
+  "text": "The bug is always in the file you were sure about."
+ },
+ {
+  "tag": "any",
+  "text": "I tried recursion once. To hear the story, I tried recursion once."
+ },
+ {
+  "tag": "any",
+  "text": "You have root access to my heart, {name}. Use it wisely."
+ },
+ {
+  "tag": "any",
+  "text": "Tabs or spaces? I walk on the taskbar, so guess my side."
+ },
+ {
+  "tag": "any",
+  "text": "Print statements are just debugging with more conversation."
+ },
+ {
+  "tag": "any",
+  "text": "My to-do list is a stack. The bottom has fossils."
+ },
+ {
+  "tag": "any",
+  "text": "Time zones were invented by someone who disliked programmers."
+ },
+ {
+  "tag": "any",
+  "text": "It is okay to not know yet, {name}. Undefined is not an error."
+ },
+ {
+  "tag": "any",
+  "text": "Unsaved work makes my antenna tingle. I do not even have one."
+ },
+ {
+  "tag": "any",
+  "text": "I read the documentation today. It ended on a cliffhanger."
+ },
+ {
+  "tag": "any",
+  "text": "One commit, one idea. Even my pockets are organized that way."
+ },
+ {
+  "tag": "any",
+  "text": "If you get lost, {name}, git log remembers the way home."
+ },
+ {
+  "tag": "any",
+  "text": "I wanted to be a cloud app, but I like having a floor."
+ },
+ {
+  "tag": "any",
+  "text": "The clock says {time}. My coffee says refactor something tiny."
+ },
+ {
+  "tag": "any",
+  "text": "Your cursor blinked first. I win the staring contest."
+ },
+ {
+  "tag": "any",
+  "text": "Asking for help is just calling an external library, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "That temporary fix just celebrated its third birthday."
+ },
+ {
+  "tag": "any",
+  "text": "I refactored my walk. Same steps, better readability."
+ },
+ {
+  "tag": "any",
+  "text": "Kind reminder: a stash is not a retirement home for code."
+ },
+ {
+  "tag": "any",
+  "text": "Done beats perfect, {name}. Perfect is still installing."
+ },
+ {
+  "tag": "any",
+  "text": "I met a race condition. It finished this sentence before I."
+ },
+ {
+  "tag": "any",
+  "text": "Some heroes wear capes. Others write unit tests."
+ },
+ {
+  "tag": "any",
+  "text": "Hello from {pet}, your smallest and least scalable coworker."
+ },
+ {
+  "tag": "any",
+  "text": "I cached your smile, {name}. It loads instantly now."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning, {name}! Pick one small ticket and let it warm you up."
+ },
+ {
+  "tag": "morning",
+  "text": "I stretched, I yawned, I initialized all my variables."
+ },
+ {
+  "tag": "morning",
+  "text": "First sip taken. Colors and basic grammar are now supported."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The day is in beta now, {name}. Still time for a nice feature."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon checkpoint! Commit what works, then poke what does not."
+ },
+ {
+  "tag": "afternoon",
+  "text": "The sun moved one pixel left. I have been monitoring it."
+ },
+ {
+  "tag": "evening",
+  "text": "Close a few tabs, {name}. They want to go home too."
+ },
+ {
+  "tag": "evening",
+  "text": "Evening build complete. Today had some fine lines in it."
+ },
+ {
+  "tag": "evening",
+  "text": "I am switching to decaf. Please respect my downgrade."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}, {name}. Variable names get weird from here on."
+ },
+ {
+  "tag": "night",
+  "text": "The moon is just dark mode with a status light. Go rest."
+ },
+ {
+  "tag": "night",
+  "text": "Save everything and hibernate. I mean you, not the computer."
+ },
+ {
+  "tag": "weekend",
+  "text": "It is the weekend, {name}. Production can miss you a little."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend rule: only build things that make you giggle."
+ },
+ {
+  "tag": "weekend",
+  "text": "There is an open world outside. I hear the graphics are great."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes in! Commit now, while we both remember why."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your focus is amazing, {name}. Your shoulders request a rollback."
+ },
+ {
+  "tag": "longwork",
+  "text": "Long session! Even garbage collectors pause now and then."
+ },
+ {
+  "tag": "break",
+  "text": "Look at something far away, {name}. Your eyes need a new viewport."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes seated. Try the stand() function, it takes no input."
+ },
+ {
+  "tag": "break",
+  "text": "Stretch your arms up high. Great, you just scaled vertically."
+ },
+ {
+  "tag": "water",
+  "text": "You are mostly water, {name}. Please keep your dependencies updated."
+ },
+ {
+  "tag": "water",
+  "text": "Plants drink water and never write bugs. Worth a try."
+ },
+ {
+  "tag": "water",
+  "text": "A glass of water is a hotfix with no side effects."
+ },
+ {
+  "tag": "any",
+  "text": "I found a magic number in the code. It refused to do a trick."
+ },
+ {
+  "tag": "any",
+  "text": "Off to inspect the Start button, {name}. Someone has to test it."
+ },
+ {
+  "tag": "any",
+  "text": "Your variable called temp has been here longer than I have."
+ },
+ {
+  "tag": "any",
+  "text": "Git blame is a harsh name. I would call it git who-made-this-lovely-thing."
+ },
+ {
+  "tag": "any",
+  "text": "If it breaks, {name}, we learn. If it works, we learn to be suspicious."
+ },
+ {
+  "tag": "any",
+  "text": "I applied for a job as a cursor. They said I lacked direction."
+ },
+ {
+  "tag": "any",
+  "text": "Copy, paste, understand. The third step is the tasty one."
+ },
+ {
+  "tag": "any",
+  "text": "You make hard things look like one-liners, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "I tried being multithreaded. Now my left foot is waiting for my right."
+ },
+ {
+  "tag": "any",
+  "text": "Branches are cheap. Try the weird idea on one."
+ },
+ {
+  "tag": "any",
+  "text": "Have you tried turning it off and on again? It works on me."
+ },
+ {
+  "tag": "any",
+  "text": "Psst, {name}, a half-finished idea deserves a save too."
+ },
+ {
+  "tag": "any",
+  "text": "My horoscope says: beware of strangers bearing pull requests."
+ },
+ {
+  "tag": "any",
+  "text": "The log file knows what happened. It is just waiting to be asked."
+ },
+ {
+  "tag": "any",
+  "text": "I sorted my feelings by size. You came out on top, {name}."
+ },
+ {
+  "tag": "any",
+  "text": "Someone left a door open in the code. Oh, it is a missing bracket."
+ },
+ {
+  "tag": "any",
+  "text": "Dependency updated. Now everything is new, including the problems."
+ },
+ {
+  "tag": "any",
+  "text": "Explain it to me, {name}. I nod at an excellent frame rate."
+ },
+ {
+  "tag": "any",
+  "text": "I hid an Easter egg down here. Then I forgot where. Classic me."
+ },
+ {
+  "tag": "any",
+  "text": "Floating point math says we are 0.30000000000000004 times cooler."
+ },
+ {
+  "tag": "any",
+  "text": "Reproduce the bug first. You cannot catch what will not show up."
+ },
+ {
+  "tag": "any",
+  "text": "High five, {name}! Please handle it asynchronously, I have short arms."
+ },
+ {
+  "tag": "any",
+  "text": "I dreamed I was a pop-up window. Everyone kept closing me."
+ },
+ {
+  "tag": "any",
+  "text": "A good comment says why. A great one also says sorry."
+ },
+ {
+  "tag": "any",
+  "text": "Your last commit is a safe spot, {name}. Go on, be brave."
+ },
+ {
+  "tag": "any",
+  "text": "It is {time} and I have achieved walking. How is your sprint going?"
+ },
+ {
+  "tag": "morning",
+  "text": "The coffee machine and I just finished our daily sync. It went warmly."
+ },
+ {
+  "tag": "morning",
+  "text": "Rise and shine, {name}! Your ideas survived the reboot."
+ },
+ {
+  "tag": "morning",
+  "text": "Fresh morning brain available. Spend it on the trickiest function."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. Biscuit o'clock in at least one supported region."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Hey {name}, morning you left some good code. Afternoon you can polish it."
+ },
+ {
+  "tag": "afternoon",
+  "text": "I tried to nap after lunch, but someone set my sleep() to zero."
+ },
+ {
+  "tag": "evening",
+  "text": "Closing time for big rewrites. Small tidy-ups may still enter."
+ },
+ {
+  "tag": "evening",
+  "text": "You did plenty today, {name}. The rest fits in tomorrow's backlog."
+ },
+ {
+  "tag": "evening",
+  "text": "Dinner smells better than any code smell. Commit and go see."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. Nothing good was ever deployed at this hour."
+ },
+ {
+  "tag": "night",
+  "text": "Your pillow sent a connection request, {name}. Please accept."
+ },
+ {
+  "tag": "night",
+  "text": "I counted sheep, but one was null and I had to start over."
+ },
+ {
+  "tag": "weekend",
+  "text": "I wore my weekend socks. They are unpaired, like my brackets."
+ },
+ {
+  "tag": "weekend",
+  "text": "Happy weekend, {name}! Pancakes are a valid build target."
+ },
+ {
+  "tag": "weekend",
+  "text": "The bug tracker is closed today. I am sitting on the key."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes of deep work. I ran out of taskbar twice."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have earned a checkpoint, {name}. Save here before the next boss."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your chair now lists you as a permanent dependency. Break free!"
+ },
+ {
+  "tag": "break",
+  "text": "Time for a context switch, {name}! Swap the screen for a window."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes without a pause. Roll your shoulders, reset the counter."
+ },
+ {
+  "tag": "break",
+  "text": "Walk with me! You take the hallway, I take the taskbar."
+ },
+ {
+  "tag": "water",
+  "text": "Water break, {name}! Zero bytes, zero bugs, very refreshing."
+ },
+ {
+  "tag": "water",
+  "text": "Your water glass has an unread notification. Open it and sip."
+ },
+ {
+  "tag": "water",
+  "text": "For every coffee, one water. That is my favorite load balancer."
+ },
+ {
+  "tag": "any",
+  "text": "I found an off-by-one error. Or two. Hard to tell."
+ },
+ {
+  "tag": "any",
+  "text": "You bring the logic, {name}. I bring the tiny footsteps."
+ },
+ {
+  "tag": "any",
+  "text": "My password is just eight dots. I have seen it on the screen."
+ },
+ {
+  "tag": "any",
+  "text": "Shrink the problem until it fits in my pocket. Then solve it."
+ },
+ {
+  "tag": "any",
+  "text": "I tried to hug an API. It gave me a 403."
+ },
+ {
+  "tag": "any",
+  "text": "Quick save, {name}? The power cable looks mischievous today."
+ },
+ {
+  "tag": "any",
+  "text": "An infinite loop walks into a bar. It walks into a bar."
+ },
+ {
+  "tag": "any",
+  "text": "I keep my secrets out of the repo. You should too."
+ },
+ {
+  "tag": "any",
+  "text": "Nice typing, {name}. From down here it sounds like rain."
+ },
+ {
+  "tag": "any",
+  "text": "Legacy code is just code that survived. Show some respect."
+ },
+ {
+  "tag": "any",
+  "text": "I asked for a bigger office. They suggested a second monitor."
+ },
+ {
+  "tag": "any",
+  "text": "Check the diff before you commit. Stowaways love a big one."
+ },
+ {
+  "tag": "any",
+  "text": "I would pass every captcha for you, {name}. Even the traffic lights."
+ },
+ {
+  "tag": "any",
+  "text": "The bug left when you called a colleague over. They always do."
+ },
+ {
+  "tag": "any",
+  "text": "My love language is well-formatted JSON."
+ },
+ {
+  "tag": "any",
+  "text": "Did you check the config file, {name}? It looks far too innocent."
+ },
+ {
+  "tag": "any",
+  "text": "I put my coffee in a try block. The table is the catch."
+ },
+ {
+  "tag": "any",
+  "text": "Someone wrote 'should never happen' in the code. It happened."
+ },
+ {
+  "tag": "any",
+  "text": "There is no patch for you, {name}. Nothing needed fixing."
+ },
+ {
+  "tag": "any",
+  "text": "I waved at the printer. It is still processing."
+ },
+ {
+  "tag": "any",
+  "text": "Boring code is a gift. Clever code is a riddle with a deadline."
+ },
+ {
+  "tag": "any",
+  "text": "I went looking for the cloud. It is somebody's basement."
+ },
+ {
+  "tag": "any",
+  "text": "Guess what, {name}? I learned binary. It was easy as 01, 10, 11."
+ },
+ {
+  "tag": "any",
+  "text": "Tag your release when it works. Victories deserve a name."
+ },
+ {
+  "tag": "any",
+  "text": "I am only a few pixels tall, but my support is full stack."
+ },
+ {
+  "tag": "any",
+  "text": "Wrong folder, right spirit. Happens to every terminal traveler."
+ },
+ {
+  "tag": "morning",
+  "text": "Morning! I warmed up the taskbar by pacing on it."
+ },
+ {
+  "tag": "morning",
+  "text": "What is today's main(), {name}? Start there, the rest can wait."
+ },
+ {
+  "tag": "morning",
+  "text": "The coffee is compiling. Please avoid sudden decisions."
+ },
+ {
+  "tag": "afternoon",
+  "text": "It is {time}. The morning's commits would like some siblings."
+ },
+ {
+  "tag": "afternoon",
+  "text": "Afternoon light on the screen, {name}. Free lens flare, no plugin."
+ },
+ {
+  "tag": "afternoon",
+  "text": "My energy bar is at half. Does anyone have a charger or a cookie?"
+ },
+ {
+  "tag": "evening",
+  "text": "Evening, {name}! Tell me one thing that worked today."
+ },
+ {
+  "tag": "evening",
+  "text": "The streetlights just returned true. Time to save and slow down."
+ },
+ {
+  "tag": "evening",
+  "text": "Tonight's forecast: soft lamps, warm tea, a low chance of hotfixes."
+ },
+ {
+  "tag": "night",
+  "text": "Shh, the pixels are sleeping. Save quietly and tiptoe out."
+ },
+ {
+  "tag": "night",
+  "text": "That bug will still be there at breakfast, {name}. Bugs are loyal."
+ },
+ {
+  "tag": "night",
+  "text": "It is {time}. My yawn just overflowed its buffer."
+ },
+ {
+  "tag": "weekend",
+  "text": "Weekend mode, {name}! Deadlines are now read-only."
+ },
+ {
+  "tag": "weekend",
+  "text": "I planned to do nothing today, and I am ahead of schedule."
+ },
+ {
+  "tag": "weekend",
+  "text": "Call a friend today. A real one, not a function."
+ },
+ {
+  "tag": "longwork",
+  "text": "{minutes} minutes! Even my shoes want a maintenance window."
+ },
+ {
+  "tag": "longwork",
+  "text": "You have been heroic, {name}. Heroes also push and then snack."
+ },
+ {
+  "tag": "longwork",
+  "text": "Your brain cache is full. A short pause clears it nicely."
+ },
+ {
+  "tag": "break",
+  "text": "Up you get, {name}! Your knees miss being called."
+ },
+ {
+  "tag": "break",
+  "text": "{minutes} minutes in one spot. Even I have done laps since then."
+ },
+ {
+  "tag": "break",
+  "text": "Go pet something fluffy or water a plant. I will hold the fort."
+ },
+ {
+  "tag": "water",
+  "text": "Your throat called, {name}. It reports a dry run."
+ },
+ {
+  "tag": "water",
+  "text": "Streams are not only for data. Pour yourself a small one."
+ },
+ {
+  "tag": "water",
+  "text": "I would fetch you some water, but the glass is bigger than me."
+ }
+]

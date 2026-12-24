@@ -6,7 +6,7 @@ uses
   Winapi.Windows, Winapi.Messages, System.Classes, System.Types,
   Vcl.Controls, Vcl.Forms, Vcl.ExtCtrls,
   Chico.App.Settings, Chico.Characters.Pack, Chico.Characters.Thumbnails, Chico.UI.Theme,
-  Chico.UI.Controls;
+  Chico.UI.Controls, Chico.App.Strings;
 
 type
   TCharacterEvent = procedure(const AId: string) of object;
@@ -21,6 +21,8 @@ type
     FAvatars: TArray<TChicoAvatar>;
     FPause: TChicoToggle;
     FReminders: TChicoToggle;
+    FLanguage: TChicoSegmented;
+    FOnLanguage: TNotifyEvent;
     FWatch: TTimer;
     FOpenedAt: Cardinal;
     FWasForeground: Boolean;
@@ -32,6 +34,8 @@ type
     procedure AvatarClick(Sender: TObject);
     procedure PauseChange(Sender: TObject);
     procedure RemindersChange(Sender: TObject);
+    procedure LanguageChange(Sender: TObject);
+    function GetLanguage: TLanguage;
     procedure SettingsClick(Sender: TObject);
     procedure ExitClick(Sender: TObject);
     procedure WatchUser(Sender: TObject);
@@ -51,6 +55,9 @@ type
     property OnSelectCharacter: TCharacterEvent read FOnSelectCharacter write FOnSelectCharacter;
     property OnTogglePause: TNotifyEvent read FOnTogglePause write FOnTogglePause;
     property OnToggleReminders: TNotifyEvent read FOnToggleReminders write FOnToggleReminders;
+    /// The language picked in the panel; OnLanguage fires when it changes.
+    property Language: TLanguage read GetLanguage;
+    property OnLanguage: TNotifyEvent read FOnLanguage write FOnLanguage;
     property OnSettings: TNotifyEvent read FOnSettings write FOnSettings;
     property OnExit: TNotifyEvent read FOnExit write FOnExit;
   end;
@@ -58,7 +65,7 @@ type
 implementation
 
 uses
-  System.SysUtils, System.Math, Chico.App.Strings;
+  System.SysUtils, System.Math;
 
 const
   Pad = 12;
@@ -129,6 +136,13 @@ begin
   FReminders.OnChange := RemindersChange;
   Place(FReminders, Pad, Y, InnerWidth, RowHeight);
   Inc(Y, RowHeight + Gap);
+
+  FLanguage := TChicoSegmented.Create(Self);
+  FLanguage.Items := [LanguageNames[lgTurkish], LanguageNames[lgEnglish]];
+  FLanguage.ItemIndex := Ord(CurrentLanguage);
+  FLanguage.OnChange := LanguageChange;
+  Place(FLanguage, Pad, Y, InnerWidth, ButtonHeight);
+  Inc(Y, ButtonHeight + Gap);
 
   Half := (InnerWidth - Gap) div 2;
   Settings := TChicoButton.Create(Self);
@@ -249,6 +263,17 @@ procedure TQuickPanel.RemindersChange(Sender: TObject);
 begin
   if Assigned(FOnToggleReminders) then
     FOnToggleReminders(Self);
+end;
+
+procedure TQuickPanel.LanguageChange(Sender: TObject);
+begin
+  if Assigned(FOnLanguage) then
+    FOnLanguage(Self);
+end;
+
+function TQuickPanel.GetLanguage: TLanguage;
+begin
+  Result := TLanguage(FLanguage.ItemIndex);
 end;
 
 procedure TQuickPanel.SettingsClick(Sender: TObject);

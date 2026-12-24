@@ -54,7 +54,8 @@ procedure InstallStoreEntry(const AEntry: TStoreEntry; const ATargetRoot: string
 implementation
 
 uses
-  System.IOUtils, System.JSON, System.Hash, System.Generics.Collections, System.Net.HttpClient;
+  System.IOUtils, System.JSON, System.Hash, System.Generics.Collections, System.Net.HttpClient,
+  Chico.Characters.Pack;
 
 const
   MaxIndexBytes = 1024 * 1024;
@@ -140,7 +141,8 @@ var
   Characters, Files: TJSONArray;
   Entry: TStoreEntry;
   Part: TStoreFile;
-  HasSheet, HasIni, HasLines, Usable: Boolean;
+  HasSheet, HasIni, HasLines, HasLocalLines, Usable: Boolean;
+  Local: string;
 begin
   Result := nil;
   Json := TJSONObject.ParseJSONValue(TEncoding.UTF8.GetString(Fetch(ASource, MaxIndexBytes)));
@@ -158,6 +160,17 @@ begin
       Entry.Category := Trim(Item.GetValue<string>('category', ''));
       Entry.Tags := Item.GetValue<string>('tags', '');
       Entry.Description := Item.GetValue<string>('description', '');
+      // Shown in the application's language where the catalog has it.
+      if PackLanguage = 'en' then
+      begin
+        Local := Trim(Item.GetValue<string>('name_en', ''));
+        if Local <> '' then
+          Entry.Name := Local;
+        Local := Trim(Item.GetValue<string>('category_en', ''));
+        if Local <> '' then
+          Entry.Category := Local;
+        Entry.Tags := Entry.Tags + ' ' + Item.GetValue<string>('tags_en', '');
+      end;
       Entry.ThumbnailLocation := Resolve(ASource, Item.GetValue<string>('thumbnail', ''));
       if not IsValidId(Entry.Id) or not Item.TryGetValue<TJSONArray>('files', Files) then
         Continue;
@@ -165,6 +178,7 @@ begin
       HasSheet := False;
       HasIni := False;
       HasLines := False;
+      HasLocalLines := False;
       Usable := True;
       for FileItem in Files do
       begin
@@ -179,11 +193,13 @@ begin
           HasIni := True
         else if (Part.Name = 'lines.json') and not HasLines then
           HasLines := True
+        else if (Part.Name = 'lines.en.json') and not HasLocalLines then
+          HasLocalLines := True
         else
           Usable := False;
         Entry.Files := Entry.Files + [Part];
       end;
-      if Usable and HasSheet and HasIni and (Length(Entry.Files) = 2 + Ord(HasLines)) then
+      if Usable and HasSheet and HasIni and (Length(Entry.Files) = 2 + Ord(HasLines) + Ord(HasLocalLines)) then
         Result := Result + [Entry];
     end;
   finally
@@ -231,7 +247,7 @@ begin
     begin
       if Part.Name = 'sheet.png' then
         Bytes := Fetch(Part.Location, MaxSheetBytes)
-      else if Part.Name = 'lines.json' then
+      else if Part.Name.StartsWith('lines.') then
         Bytes := Fetch(Part.Location, MaxLinesBytes)
       else
         Bytes := Fetch(Part.Location, MaxIniBytes);
