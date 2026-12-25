@@ -5,7 +5,12 @@
 ; Yönetici hakkı istemez; yalnızca kuran kullanıcı için kurulur.
 
 #define AppName "Chico"
-#define AppVersion "1.3.0"
+#define AppVersion "1.4.0"
+; Where the built program is; ISCC /DExeDir=... picks another folder, for
+; packaging while the one in bin is running.
+#ifndef ExeDir
+  #define ExeDir "..\bin"
+#endif
 
 [Setup]
 AppId={{6C2B8E5A-3F0D-4E57-9A41-7C1D5B8E2F90}
@@ -40,7 +45,7 @@ english.StartApp=Start {#AppName}
 turkish.StartApp={#AppName} uygulamasını başlat
 
 [Files]
-Source: "..\bin\Chico.exe"; DestDir: "{app}"; Flags: ignoreversion
+Source: "{#ExeDir}\Chico.exe"; DestDir: "{app}"; Flags: ignoreversion
 ; Pakete birkaç karakter girer; kalanı uygulamadaki "Daha fazla karakter"
 ; penceresinden, depodaki katalogdan indirilir. Kaynak çizimler (sheet1.png)
 ; ve eski yedekler (sheet.96.png) pakete girmez.
