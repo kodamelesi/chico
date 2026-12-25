@@ -53,6 +53,8 @@ Sürüm yayımlarken etiketi `vX.Y.Z` biçiminde verin ve sürüm numarasını h
 
 Bir karakter, içinde bir kare sayfası (`sheet.png`) ve bir tanım dosyası (`pet.ini`) bulunan bir klasördür. `assets\characters` içine bırakılan klasör, uygulama çalışırken kendiliğinden tanınır. Dosya biçimi, indirme kataloğu ve replik paketleri [assets/characters/README.md](assets/characters/README.md) içinde anlatılır.
 
+Karakterinizi herkesle paylaşmak için [CONTRIBUTING.tr.md](CONTRIBUTING.tr.md) dosyasını izleyin; içinde bir şablon ve çalışmanızı denetleyen bir betik var.
+
 ## Lisans
 
 [MIT](LICENSE)

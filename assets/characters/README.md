@@ -2,7 +2,9 @@
 
 Bu klasördeki her alt klasör bir karakterdir. Klasör adı karakterin kimliğidir; içinde bir sprite sheet ve bir `pet.ini` bulunur. Yeni karakter eklemek için klasörü buraya koyup uygulamayı yeniden başlatmak yeterlidir.
 
-Geçersiz bir paket atlanır, diğer karakterler çalışmaya devam eder.
+Geçersiz bir paket atlanır, diğer karakterler çalışmaya devam eder. Bir karakteri denetlemek için: `powershell -File tools\check-character.ps1 <klasör adı>`.
+
+Karakterinizi bu depoya göndermek istiyorsanız adım adım anlatım [CONTRIBUTING.tr.md](../../CONTRIBUTING.tr.md) dosyasındadır.
 
 ## Sprite sheet
 
@@ -10,25 +12,34 @@ Eşit boyutlu karelerden oluşan bir PNG ızgarasıdır. Her satır bir animasyo
 
 ## pet.ini
 
-UTF-8 olarak kaydedilir. Ondalık ayırıcı her zaman noktadır.
+UTF-8 olarak kaydedilir. Ondalık ayırıcı her zaman noktadır. Notlar `;` ile başlayan ayrı bir satıra yazılır; değerin arkasına yazılan not değerin parçası olur.
 
 ```ini
 [pet]
-name=Kedi          ; menüde görünen ad
-sheet=sheet.png    ; varsayılan: sheet.png
-frameWidth=96      ; zorunlu, bir karenin genişliği (piksel)
-frameHeight=96     ; zorunlu
-facing=right       ; çizimin baktığı yön: right (varsayılan) veya left
-walkSpeed=70       ; %100 boyutta ekranda saniyede piksel, varsayılan 60
-footOffset=6       ; karenin altında, ayakların altında kalan boş satır sayısı
-scale=1            ; bu karaktere özel ek ölçek
-pixelArt=0         ; 1 ise ölçeklerken yumuşatma yapılmaz
+; menüde görünen ad
+name=Kedi
+; varsayılan: sheet.png (katalogdaki karakterlerde hep bu olmalı)
+sheet=sheet.png
+; zorunlu: bir karenin genişliği ve yüksekliği (piksel)
+frameWidth=96
+frameHeight=96
+; çizimin baktığı yön: right (varsayılan) veya left
+facing=right
+; %100 boyutta ekranda saniyede piksel, varsayılan 60
+walkSpeed=70
+; karenin altında, ayakların altında kalan boş satır sayısı
+footOffset=6
+; bu karaktere özel ek ölçek
+scale=1
+; 1 ise ölçeklerken yumuşatma yapılmaz
+pixelArt=0
 
 [animations]
 ; ad = satır, kare sayısı, saniyedeki kare
-idle=0,4,3         ; zorunlu
-walk=1,6,10        ; zorunlu
-sit=2,2,1.5        ; isteğe bağlı; yoksa idle oynar
+; idle ve walk zorunludur; diğerleri yoksa idle oynar
+idle=0,4,3
+walk=1,6,10
+sit=2,2,1.5
 sleep=3,2,1
 drag=4,2,6
 fall=5,2,8
@@ -88,8 +99,7 @@ Karakter listesindeki arama kutusu adı, kategoriyi, `[personality]` tanımını
 
 ## İkinci dil (İngilizce)
 
-Uygulama İngilizce kullanılırken karakterin adı, kategorisi ve etiketleri [pet] bölümündeki 
-ame.en=, category.en= ve 	ags.en= satırlarından, replikleri [lines.en], hatırlatmaları [reminders.en] bölümünden okunur. Bunlar yoksa asıl metinler gösterilir. Hazır replik paketinin İngilizcesi lines.en.json dosyasıdır (MakeLinePacks komutuna sayıdan sonra en yazılarak üretilir). Toplu yazım için 	ools\character-texts.en.json ve 	ools\apply-character-texts.ps1 -Language en kullanılır.
+Uygulama İngilizce kullanılırken karakterin adı, kategorisi ve etiketleri `[pet]` bölümündeki `name.en=`, `category.en=` ve `tags.en=` satırlarından, replikleri `[lines.en]`, hatırlatmaları `[reminders.en]` bölümünden okunur. Bunlar yoksa asıl metinler gösterilir. Hazır replik paketinin İngilizcesi `lines.en.json` dosyasıdır (`MakeLinePacks` komutuna sayıdan sonra `en` yazılarak üretilir). Toplu yazım için `tools\character-texts.en.json` ve `tools\apply-character-texts.ps1 -Language en` kullanılır.
 
 ## Hazır replik paketi (lines.json)
 

@@ -54,6 +54,8 @@ When publishing a release, tag it `vX.Y.Z` and change the version in both `insta
 
 A character is a folder with a sprite sheet (`sheet.png`) and a description (`pet.ini`). Drop one into `assets\characters` and it is picked up while the application runs. The format, the download catalog and the line packs are described in [assets/characters/README.md](assets/characters/README.md) (in Turkish).
 
+To share yours with everybody, follow [CONTRIBUTING.md](CONTRIBUTING.md); it has a template and a script that checks your work.
+
 ## License
 
 [MIT](LICENSE)
