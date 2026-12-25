@@ -5,7 +5,7 @@
 ; Yönetici hakkı istemez; yalnızca kuran kullanıcı için kurulur.
 
 #define AppName "Chico"
-#define AppVersion "1.2.0"
+#define AppVersion "1.3.0"
 
 [Setup]
 AppId={{6C2B8E5A-3F0D-4E57-9A41-7C1D5B8E2F90}
