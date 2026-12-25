@@ -24,6 +24,9 @@ type
     FActivity: Integer;
     FHeld: Boolean;
     FAsleep: Boolean;
+    FHeading: Boolean;     // walking to FTargetX, not just strolling
+    FTargetX: Double;
+    FPace: Double;
     procedure Enter(AState: TPetState);
     procedure ChooseNext;
     procedure SetAsleep(AValue: Boolean);
@@ -42,6 +45,11 @@ type
     /// A small jump on the spot, AHeight pixels high. Returns False when the
     /// character is not standing on the ground or is asleep.
     function Hop(AHeight: Double): Boolean;
+    /// Walks to AX at APace times its usual speed and stops there. Ignored
+    /// while it is asleep, held, dragged or in the air.
+    procedure WalkTo(AX, APace: Double);
+    /// Turns to face right (1) or left (-1) while standing or sitting.
+    procedure Face(ADirection: Integer);
     /// True while the position changes every frame.
     function IsMoving: Boolean;
     property State: TPetState read FState;
@@ -49,6 +57,8 @@ type
     property Y: Double read FY;
     /// 1 when facing right, -1 when facing left.
     property Direction: Integer read FDirection;
+    /// True while it is on its way to the spot given to WalkTo.
+    property Heading: Boolean read FHeading;
     property WalkSpeed: Double read FWalkSpeed write FWalkSpeed;
     property Gravity: Double read FGravity write FGravity;
     /// How often it goes for a walk: 0 rarely, 1 normally, 2 often.
@@ -132,6 +142,7 @@ var
   Margin: Double;
 begin
   FState := AState;
+  FHeading := False;
   case AState of
     psIdle:
       FTimeLeft := RandomBetween(IdleMin[FActivity], IdleMax[FActivity]);
@@ -184,6 +195,8 @@ begin
 end;
 
 procedure TPetBehavior.Update(ADelta: Double);
+var
+  Step: Double;
 begin
   case FState of
     psDrag:
@@ -214,7 +227,19 @@ begin
     Exit;
   end;
 
-  if FState = psWalk then
+  if (FState = psWalk) and FHeading then
+  begin
+    Step := FWalkSpeed * FPace * ADelta;
+    if Abs(FTargetX - FX) <= Step then
+    begin
+      FX := FTargetX;
+      Enter(psIdle);
+      Exit;
+    end;
+    FDirection := Sign(FTargetX - FX);
+    FX := FX + FDirection * Step;
+  end
+  else if FState = psWalk then
   begin
     FX := FX + FDirection * FWalkSpeed * ADelta;
     if FX <= FMinX then
@@ -262,6 +287,30 @@ begin
   end
   else
     Enter(psFall);
+end;
+
+procedure TPetBehavior.WalkTo(AX, APace: Double);
+begin
+  if not (FState in [psIdle, psWalk, psSit]) or FAsleep or FHeld then
+    Exit;
+  AX := EnsureRange(AX, FMinX, FMaxX);
+  if Abs(AX - FX) < 1 then
+    Exit;
+  if not FHeading then
+  begin
+    FState := psWalk;
+    FTimeLeft := 8; // gives up if it never gets there
+  end;
+  FHeading := True;
+  FTargetX := AX;
+  FPace := Max(APace, 0.1);
+  FDirection := Sign(AX - FX);
+end;
+
+procedure TPetBehavior.Face(ADirection: Integer);
+begin
+  if (FState in [psIdle, psSit]) and not FAsleep and (ADirection <> 0) then
+    FDirection := Sign(ADirection);
 end;
 
 function TPetBehavior.Hop(AHeight: Double): Boolean;

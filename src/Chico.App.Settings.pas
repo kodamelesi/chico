@@ -5,7 +5,21 @@ interface
 uses
   System.Generics.Collections;
 
+const
+  MaxOwnReminders = 20;
+
 type
+  /// Something the user asked to be reminded of at a time of day.
+  TOwnReminder = record
+    Minute: Integer;  // of the day
+    Daily: Boolean;
+    /// yyyy-mm-dd. For a daily one, the day it last went off; for one that
+    /// goes off once, the day it is due.
+    Day: string;
+    Text: string;
+    function TimeText: string;
+  end;
+
   TSettings = class
   private
     FFileName: string;
@@ -27,6 +41,7 @@ type
     FTalkSeconds: Integer;
     FLanguage: string;
     FPetNames: TDictionary<string, string>;
+    FOwn: TArray<TOwnReminder>;
   public
     constructor Create(const AFileName: string);
     destructor Destroy; override;
@@ -37,6 +52,16 @@ type
     /// An empty name, or one equal to ADefault, removes the user's choice.
     procedure SetPetName(const AId, AName, ADefault: string);
     property CharacterId: string read FCharacterId write FCharacterId;
+    /// The user's own reminders, the earliest time of day first.
+    property OwnReminders: TArray<TOwnReminder> read FOwn;
+    /// One that goes off once is due today if its time is still ahead,
+    /// otherwise tomorrow. False when the list is full or the text empty.
+    function AddOwnReminder(AMinute: Integer; ADaily: Boolean; const AText: string; ANow: TDateTime): Boolean;
+    procedure DeleteOwnReminder(AIndex: Integer);
+    /// Index of a reminder whose time has come, or -1.
+    function DueOwnReminder(ANow: TDateTime): Integer;
+    /// It has been shown: a daily one waits for tomorrow, the other is removed.
+    procedure OwnReminderShown(AIndex: Integer; ANow: TDateTime);
     /// The characters used lately, the latest first.
     property Recent: TArray<string> read FRecent;
     /// Puts AId at the front of Recent.
@@ -72,13 +97,124 @@ type
     property TalkSeconds: Integer read FTalkSeconds;
   end;
 
+/// Reads a time of day as people type it: 15:00, 15.00, 1500, 9.
+function TryParseClock(const AText: string; out AMinute: Integer): Boolean;
+
 implementation
 
 uses
-  System.SysUtils, System.Classes, System.Math, System.IniFiles;
+  System.SysUtils, System.Classes, System.Math, System.IniFiles, System.DateUtils;
 
 const
   NamesSection = 'names';
+  OwnSection = 'own';
+  DayFormat = 'yyyy-mm-dd';
+
+function TryParseClock(const AText: string; out AMinute: Integer): Boolean;
+var
+  Text: string;
+  Parts: TArray<string>;
+  Hour, Minute: Integer;
+begin
+  Result := False;
+  Text := Trim(AText).Replace('.', ':').Replace(' ', '');
+  Minute := 0;
+  if Text.Contains(':') then
+  begin
+    Parts := Text.Split([':']);
+    if (Length(Parts) <> 2) or not TryStrToInt(Parts[0], Hour) or not TryStrToInt(Parts[1], Minute) then
+      Exit;
+  end
+  else if (Length(Text) in [1, 2]) and TryStrToInt(Text, Hour) then
+    // just the hour
+  else if (Length(Text) in [3, 4]) and TryStrToInt(Text, Hour) then
+  begin
+    Minute := Hour mod 100;
+    Hour := Hour div 100;
+  end
+  else
+    Exit;
+  if (Hour < 0) or (Hour > 23) or (Minute < 0) or (Minute > 59) then
+    Exit;
+  AMinute := Hour * 60 + Minute;
+  Result := True;
+end;
+
+function MinuteOfDay(ANow: TDateTime): Integer;
+begin
+  Result := HourOf(ANow) * 60 + MinuteOf(ANow);
+end;
+
+function TOwnReminder.TimeText: string;
+begin
+  Result := Format('%.2d:%.2d', [Minute div 60, Minute mod 60]);
+end;
+
+function TSettings.AddOwnReminder(AMinute: Integer; ADaily: Boolean; const AText: string; ANow: TDateTime): Boolean;
+var
+  Item: TOwnReminder;
+  At: Integer;
+begin
+  Result := (Length(FOwn) < MaxOwnReminders) and (Trim(AText) <> '') and (AMinute >= 0) and (AMinute < 24 * 60);
+  if not Result then
+    Exit;
+  Item.Minute := AMinute;
+  Item.Daily := ADaily;
+  Item.Text := Trim(AText);
+  if AMinute > MinuteOfDay(ANow) then
+  begin
+    // Still ahead today.
+    if ADaily then
+      Item.Day := ''
+    else
+      Item.Day := FormatDateTime(DayFormat, ANow);
+  end
+  else if ADaily then
+    Item.Day := FormatDateTime(DayFormat, ANow) // starts tomorrow
+  else
+    Item.Day := FormatDateTime(DayFormat, IncDay(ANow));
+  At := Length(FOwn);
+  while (At > 0) and (FOwn[At - 1].Minute > AMinute) do
+    Dec(At);
+  Insert(Item, FOwn, At);
+end;
+
+procedure TSettings.DeleteOwnReminder(AIndex: Integer);
+begin
+  if (AIndex >= 0) and (AIndex < Length(FOwn)) then
+    Delete(FOwn, AIndex, 1);
+end;
+
+function TSettings.DueOwnReminder(ANow: TDateTime): Integer;
+var
+  I: Integer;
+  Today: string;
+  Late: Boolean;
+begin
+  Today := FormatDateTime(DayFormat, ANow);
+  for I := 0 to High(FOwn) do
+  begin
+    Late := MinuteOfDay(ANow) >= FOwn[I].Minute;
+    if FOwn[I].Daily then
+    begin
+      if Late and (FOwn[I].Day < Today) then
+        Exit(I);
+    end
+    else if (FOwn[I].Day < Today) or ((FOwn[I].Day = Today) and Late) then
+      Exit(I);
+  end;
+  Result := -1;
+end;
+
+procedure TSettings.OwnReminderShown(AIndex: Integer; ANow: TDateTime);
+begin
+  if (AIndex < 0) or (AIndex >= Length(FOwn)) then
+    Exit;
+  if FOwn[AIndex].Daily then
+    FOwn[AIndex].Day := FormatDateTime(DayFormat, ANow)
+  else
+    Delete(FOwn, AIndex, 1);
+end;
 
 constructor TSettings.Create(const AFileName: string);
 begin
@@ -119,7 +255,10 @@ var
   Entry: string;
   Ini: TMemIniFile;
   Values: TStringList;
-  I: Integer;
+  I, Bar: Integer;
+  Rest: string;
+  Parts: TArray<string>;
+  Item: TOwnReminder;
 begin
   if not FileExists(FFileName) then
     Exit;
@@ -152,6 +291,31 @@ begin
     for I := 0 to Values.Count - 1 do
       if Trim(Values.ValueFromIndex[I]) <> '' then
         FPetNames.AddOrSetValue(LowerCase(Trim(Values.Names[I])), Trim(Values.ValueFromIndex[I]));
+
+    // time|daily|day|text; the text may hold bars of its own.
+    FOwn := nil;
+    Values.Clear;
+    Ini.ReadSectionValues(OwnSection, Values);
+    for I := 0 to Values.Count - 1 do
+    begin
+      Rest := Values.ValueFromIndex[I];
+      Parts := nil;
+      while Length(Parts) < 3 do
+      begin
+        Bar := Pos('|', Rest);
+        if Bar = 0 then
+          Break;
+        Parts := Parts + [Copy(Rest, 1, Bar - 1)];
+        Delete(Rest, 1, Bar);
+      end;
+      if (Length(Parts) < 3) or (Trim(Rest) = '') or not TryParseClock(Parts[0], Item.Minute) or
+        (Length(FOwn) >= MaxOwnReminders) then
+        Continue;
+      Item.Daily := Trim(Parts[1]) = '1';
+      Item.Day := Trim(Parts[2]);
+      Item.Text := Trim(Rest);
+      FOwn := FOwn + [Item];
+    end;
   finally
     Values.Free;
     Ini.Free;
@@ -162,6 +326,7 @@ procedure TSettings.Save;
 var
   Ini: TMemIniFile;
   Pair: TPair<string, string>;
+  I: Integer;
 begin
   ForceDirectories(ExtractFileDir(FFileName));
   Ini := TMemIniFile.Create(FFileName, TEncoding.UTF8);
@@ -184,6 +349,10 @@ begin
     Ini.EraseSection(NamesSection);
     for Pair in FPetNames do
       Ini.WriteString(NamesSection, Pair.Key, Pair.Value);
+    Ini.EraseSection(OwnSection);
+    for I := 0 to High(FOwn) do
+      Ini.WriteString(OwnSection, IntToStr(I + 1),
+        Format('%s|%d|%s|%s', [FOwn[I].TimeText, Ord(FOwn[I].Daily), FOwn[I].Day, FOwn[I].Text]));
     Ini.UpdateFile;
   finally
     Ini.Free;

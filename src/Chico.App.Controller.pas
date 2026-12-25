@@ -51,6 +51,12 @@ type
     FHovering: Boolean;
     FDragging: Boolean;
     FTapped: Boolean;      // hopping after a click; speaks when it lands
+    FCursor: TPoint;       // where the mouse was on the last tick
+    FCursorKnown: Boolean;
+    FCursorZone: Integer;  // 0 far away, 1 in sight, 2 close
+    FFollowing: Boolean;
+    FFollowLeft: Double;
+    FCursorRest: Double;   // seconds until it may follow or run again
     FBubbleTimed: Boolean;
     FBubbleTimeLeft: Double;
     FSinceHousekeeping: Double;
@@ -69,6 +75,7 @@ type
     FShownValid: Boolean;
     procedure Tick(Sender: TObject);
     procedure Housekeep(AElapsed: Double);
+    procedure WatchCursor(ADelta: Double);
     procedure ApplyGround(const AGround: TGround);
     procedure UpdateBounds;
     procedure RebuildSheet;
@@ -149,7 +156,21 @@ const
   IdlePauseSeconds = 60; // without keyboard or mouse, the character rests
   MaxDeltaSeconds = 2.0; // after sleep or a stalled message loop
   TimedBubbleSeconds = 8.0;
+  OwnReminderSeconds = 20.0; // the user's own reminders stay up longer
   HopHeight = 0.45; // of the character's own height
+  // The mouse, measured in character widths from the character's middle.
+  SightWidths = 7.0;    // may walk over to the mouse from this far
+  CloseWidths = 2.5;    // turns to look at it
+  BesideWidths = 0.9;   // stops this far from it
+  FleeWidths = 5.0;     // how far it runs when startled
+  FollowChance = 0.4;
+  FleeChance = 0.5;
+  FollowSeconds = 8.0;
+  FollowPace = 1.3;
+  FleePace = 2.4;
+  StartleSpeed = 1500.0; // mouse speed that startles it, pixels a second at 100%
+  CursorRestSeconds = 12.0;
+  WatchInterval = 80;
   GravityAt100Percent = 2400.0;
 
 constructor TAppController.Create(AWindow: TPetWindow);
@@ -276,6 +297,7 @@ begin
 
     // The character stands still while it has the user's attention.
     FBehavior.Held := FHovering or FBubble.IsShowing;
+    WatchCursor(Delta);
     FBehavior.Update(Delta);
     SyncAnimation;
     FAnimator.Advance(Delta);
@@ -297,10 +319,84 @@ begin
   FTimer.Enabled := True;
 end;
 
+procedure TAppController.WatchCursor(ADelta: Double);
+var
+  Cursor: TPoint;
+  Width, Height, Middle, Across, Above, Speed: Double;
+  Zone, Side: Integer;
+begin
+  if not GetCursorPos(Cursor) then
+    Exit;
+  Speed := 0;
+  if FCursorKnown and (ADelta > 0) then
+    Speed := Cursor.Distance(FCursor) / ADelta;
+  FCursor := Cursor;
+  FCursorKnown := True;
+  FCursorRest := Max(0, FCursorRest - ADelta);
+
+  Width := FSheet.CellWidth;
+  Height := FSheet.CellHeight;
+  Middle := FBehavior.X + Width / 2;
+  Across := Cursor.X - Middle;
+  Above := FBehavior.Y - Cursor.Y;
+  Side := Sign(Across);
+
+  // Only a mouse down by the taskbar counts, not one anywhere above it.
+  Zone := 0;
+  if (Above > -1.5 * Height) and (Above < 2.5 * Height) then
+    if Abs(Across) < CloseWidths * Width then
+      Zone := 2
+    else if Abs(Across) < SightWidths * Width then
+      Zone := 1;
+
+  if FPaused or FIdlePaused or FDragging or FTapped or FBehavior.Held or
+    not (FBehavior.State in [psIdle, psWalk, psSit]) then
+  begin
+    FFollowing := False;
+    FCursorZone := Zone;
+    Exit;
+  end;
+
+  if (Zone > FCursorZone) and (FCursorRest = 0) and not FFollowing then
+    if (Zone = 2) and (Speed > StartleSpeed * FGround.Dpi / 96) then
+    begin
+      // The mouse came rushing at it.
+      if Random < FleeChance then
+      begin
+        FBehavior.WalkTo(FBehavior.X - Side * FleeWidths * Width, FleePace);
+        FCursorRest := CursorRestSeconds;
+      end;
+    end
+    else if (FCursorZone = 0) and (Random < FollowChance) then
+    begin
+      FFollowing := True;
+      FFollowLeft := FollowSeconds;
+    end;
+  FCursorZone := Zone;
+
+  if FFollowing then
+  begin
+    FFollowLeft := FFollowLeft - ADelta;
+    if (Zone = 0) or (FFollowLeft <= 0) then
+    begin
+      FFollowing := False;
+      FCursorRest := CursorRestSeconds;
+    end
+    else if Abs(Across) > BesideWidths * Width * 1.3 then
+      FBehavior.WalkTo(Cursor.X - Side * BesideWidths * Width - Width / 2, FollowPace);
+  end;
+
+  // Looks at a mouse that is close by.
+  if (Zone = 2) and not FBehavior.Heading and (Abs(Across) > Width * 0.3) then
+    FBehavior.Face(Side);
+end;
+
 procedure TAppController.Housekeep(AElapsed: Double);
 var
   Ground: TGround;
   Away: Boolean;
+  Due: Integer;
+  Own: TOwnReminder;
 begin
   // Polled as well as event-driven: not every taskbar change is announced.
   Ground := QueryGround;
@@ -376,6 +472,22 @@ begin
     begin
       FSinceReminder := 0;
       ShowBubble(FHints.NextTimedText, TimedBubbleSeconds);
+    end;
+  end;
+
+  // What the user asked to be reminded of. It waits until they are there
+  // to see it, and is said even while the character is paused.
+  if not FAway and not FIdlePaused and not FDragging and not FTapped and FShownValid and
+    (FBehavior.State <> psFall) then
+  begin
+    Due := FSettings.DueOwnReminder(Now);
+    if Due >= 0 then
+    begin
+      Own := FSettings.OwnReminders[Due];
+      FSettings.OwnReminderShown(Due, Now);
+      FSettings.Save;
+      ShowBubble(Own.TimeText + ' '#$00B7' ' + Own.Text, OwnReminderSeconds);
+      RefreshUI;
     end;
   end;
 end;
@@ -534,6 +646,8 @@ begin
   Result := FAnimator.FrameInterval;
   if Result = 0 then
     Result := RestInterval;
+  if FCursorZone > 0 then
+    Result := Min(Result, WatchInterval);
   if FBubble.IsShowing and FBubbleTimed then
     Result := Min(Result, 250);
   Result := EnsureRange(Result, MotionInterval, RestInterval);

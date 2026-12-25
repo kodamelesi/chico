@@ -29,7 +29,7 @@ type
     FSelected: Integer;
     FAvatars: TArray<TChicoAvatar>;
     FTabs: TChicoSegmented;
-    FPages: array[0..2] of TWinControl;
+    FPages: array[0..3] of TWinControl;
     FScroll: TScrollBox;
     FUserName: TChicoEdit;
     FPetName: TChicoEdit;
@@ -38,6 +38,14 @@ type
     FSizeValue: TLabel;
     FReminders: TChicoToggle;
     FInterval: TChicoSegmented;
+    FOwnTime: TChicoEdit;
+    FOwnText: TChicoEdit;
+    FOwnRepeat: TChicoSegmented;
+    FOwnStatus: TLabel;
+    FOwnScroll: TScrollBox;
+    FOwnNone: TLabel;
+    FOwnRows: TArray<TControl>;
+    FOwnShown: string;
     FAutostart: TChicoToggle;
     FAutoUpdate: TChicoToggle;
     FUpdateStatus: TLabel;
@@ -69,6 +77,11 @@ type
     procedure SizeChange(Sender: TObject);
     procedure RemindersChange(Sender: TObject);
     procedure IntervalChange(Sender: TObject);
+    function OwnKey: string;
+    procedure FillReminders;
+    procedure QueueFillReminders;
+    procedure OwnAddClick(Sender: TObject);
+    procedure OwnDeleteClick(Sender: TObject);
     procedure AutostartChange(Sender: TObject);
     procedure AutoUpdateChange(Sender: TObject);
     procedure UpdateClick(Sender: TObject);
@@ -80,6 +93,7 @@ type
     procedure CreateParams(var Params: TCreateParams); override;
     procedure CreateWnd; override;
     procedure KeyDown(var Key: Word; Shift: TShiftState); override;
+    procedure KeyPress(var Key: Char); override;
   public
     constructor CreateWindow(ASettings: TSettings; ACatalog: TCharacterCatalog;
       AThumbnails: TCharacterThumbnails);
@@ -117,6 +131,10 @@ const
   TestButtonWidth = 132;
   MoreButtonWidth = 168;
   StatusHeight = 34;
+  OwnTimeWidth = 84;
+  OwnRowHeight = 32;
+  MaxOwnLength = 80;
+  RemindersPage = 2;
   AvatarRows = 2; // rows of characters seen at once; more are scrolled to
   FilterSpace = ControlHeight + Gap; // the category selector above the characters
   SearchSpace = ControlHeight + Gap;
@@ -139,7 +157,7 @@ constructor TSettingsWindow.CreateWindow(ASettings: TSettings; ACatalog: TCharac
 var
   I, Y, Half, PageTop, ListHeight, FilterPx: Integer;
   Labels: TArray<string>;
-  CloseButton, TestButton: TChicoButton;
+  CloseButton, TestButton, AddButton: TChicoButton;
   Page: TWinControl;
 
   procedure Place(AControl: TControl; AParent: TWinControl; ALeft, ATop, AWidth, AHeight: Integer);
@@ -182,7 +200,7 @@ begin
   // The window keeps one size however many characters there are: three
   // pages behind a row of tabs, and a character list that scrolls.
   FTabs := TChicoSegmented.Create(Self);
-  FTabs.Items := [SMenuCharacter, SSettingsBehavior, SSettingsAI];
+  FTabs.Items := [SMenuCharacter, SSettingsBehavior, SMenuReminders, SSettingsAI];
   FTabs.Underlined := True;
   FTabs.OnChange := TabChange;
   Place(FTabs, Self, Pad, Pad - 4, InnerWidth, ControlHeight);
@@ -290,22 +308,6 @@ begin
   Place(FSize, Page, 0, Y, InnerWidth, 28);
   Inc(Y, 28 + SectionGap);
 
-  AddHeading(Page, SMenuReminders, Y);
-  Inc(Y, HeadingHeight);
-  FReminders := TChicoToggle.Create(Self);
-  FReminders.Caption := SSettingsReminders;
-  FReminders.OnChange := RemindersChange;
-  Place(FReminders, Page, 0, Y, InnerWidth, ControlHeight);
-  Inc(Y, ControlHeight + 4);
-  FInterval := TChicoSegmented.Create(Self);
-  SetLength(Labels, Length(Intervals));
-  for I := 0 to High(Intervals) do
-    Labels[I] := Format(SMinutesFmt, [Intervals[I]]);
-  FInterval.Items := Labels;
-  FInterval.OnChange := IntervalChange;
-  Place(FInterval, Page, 0, Y, InnerWidth, ControlHeight);
-  Inc(Y, ControlHeight + SectionGap);
-
   FAutostart := TChicoToggle.Create(Self);
   FAutostart.Caption := SSettingsAutostart;
   FAutostart.OnChange := AutostartChange;
@@ -325,9 +327,67 @@ begin
   FUpdateButton.OnClick := UpdateClick;
   Place(FUpdateButton, Page, InnerWidth - TestButtonWidth, Y, TestButtonWidth, ControlHeight);
 
-  // Page 3: lines written by Claude.
+  // Page 3: the reminders, the usual ones and the user's own.
   Page := AddPage;
-  FPages[2] := Page;
+  FPages[RemindersPage] := Page;
+  Y := 0;
+  FReminders := TChicoToggle.Create(Self);
+  FReminders.Caption := SSettingsReminders;
+  FReminders.OnChange := RemindersChange;
+  Place(FReminders, Page, 0, Y, InnerWidth, ControlHeight);
+  Inc(Y, ControlHeight + 4);
+  FInterval := TChicoSegmented.Create(Self);
+  SetLength(Labels, Length(Intervals));
+  for I := 0 to High(Intervals) do
+    Labels[I] := Format(SMinutesFmt, [Intervals[I]]);
+  FInterval.Items := Labels;
+  FInterval.OnChange := IntervalChange;
+  Place(FInterval, Page, 0, Y, InnerWidth, ControlHeight);
+  Inc(Y, ControlHeight + SectionGap);
+
+  AddHeading(Page, SOwnHeading, Y);
+  FOwnStatus := AddHeading(Page, '', Y);
+  FOwnStatus.Alignment := taRightJustify;
+  FOwnStatus.Font.Name := 'Segoe UI';
+  Inc(Y, HeadingHeight);
+  FOwnTime := TChicoEdit.Create(Self);
+  FOwnTime.MaxLength := 5;
+  FOwnTime.SetPlaceholder('15:00');
+  Place(FOwnTime, Page, 0, Y, OwnTimeWidth, ControlHeight);
+  FOwnText := TChicoEdit.Create(Self);
+  FOwnText.MaxLength := MaxOwnLength;
+  FOwnText.SetPlaceholder(SOwnTextHint);
+  Place(FOwnText, Page, OwnTimeWidth + Gap, Y, InnerWidth - OwnTimeWidth - Gap, ControlHeight);
+  Inc(Y, ControlHeight + Gap);
+  FOwnRepeat := TChicoSegmented.Create(Self);
+  FOwnRepeat.Items := [SOwnOnce, SOwnDaily];
+  FOwnRepeat.ItemIndex := 0;
+  Place(FOwnRepeat, Page, 0, Y, Half, ControlHeight);
+  AddButton := TChicoButton.Create(Self);
+  AddButton.Caption := SOwnAdd;
+  AddButton.OnClick := OwnAddClick;
+  Place(AddButton, Page, InnerWidth - TestButtonWidth, Y, TestButtonWidth, ControlHeight);
+  Inc(Y, ControlHeight + Gap);
+  FOwnScroll := TScrollBox.Create(Self);
+  FOwnScroll.BorderStyle := bsNone;
+  FOwnScroll.ParentBackground := False;
+  FOwnScroll.Color := Color;
+  FOwnScroll.HorzScrollBar.Visible := False;
+  FOwnScroll.VertScrollBar.Tracking := True;
+  FOwnScroll.VertScrollBar.Increment := UiPx(OwnRowHeight);
+  FOwnScroll.UseWheelForScrolling := True;
+  Place(FOwnScroll, Page, 0, Y, InnerWidth + Pad, PageHeight - Y);
+  FOwnNone := TLabel.Create(Self);
+  FOwnNone.Parent := FOwnScroll;
+  FOwnNone.Caption := SOwnNone;
+  FOwnNone.Font.Color := ToVclColor(FTheme.TextDim);
+  FOwnNone.Transparent := True;
+  FOwnNone.SetBounds(0, UiPx(8), UiPx(InnerWidth), UiPx(20));
+  FillReminders;
+
+  // Page 4: lines written by Claude.
+  Page := AddPage;
+  FPages[3] := Page;
   Y := 0;
   FAIEnabled := TChicoToggle.Create(Self);
   FAIEnabled.Caption := SSettingsAIEnabled;
@@ -565,6 +625,9 @@ begin
   FReminders.Checked := FSettings.RemindersEnabled;
   FInterval.ItemIndex := Nearest(Intervals, FSettings.ReminderMinutes);
   FInterval.Enabled := FSettings.RemindersEnabled;
+  // One may have gone off, or the day may have turned.
+  if OwnKey <> FOwnShown then
+    QueueFillReminders;
   FAutostart.Checked := IsAutostartEnabled;
   FAutoUpdate.Checked := FSettings.UpdateAuto;
   FAIEnabled.Checked := FSettings.AIEnabled;
@@ -630,6 +693,114 @@ begin
   Changed;
 end;
 
+function TSettingsWindow.OwnKey: string;
+var
+  Item: TOwnReminder;
+begin
+  Result := FormatDateTime('yyyy-mm-dd', Date);
+  for Item in FSettings.OwnReminders do
+    Result := Result + Format(#10'%d|%d|%s|%s', [Item.Minute, Ord(Item.Daily), Item.Day, Item.Text]);
+end;
+
+procedure TSettingsWindow.FillReminders;
+var
+  I, Top: Integer;
+  Item: TOwnReminder;
+  Control: TControl;
+  Row: TLabel;
+  Remove: TChicoButton;
+  When, Today, Tomorrow: string;
+begin
+  for Control in FOwnRows do
+    Control.Free;
+  FOwnRows := nil;
+  FOwnShown := OwnKey;
+  FOwnScroll.VertScrollBar.Position := 0;
+  Today := FormatDateTime('yyyy-mm-dd', Date);
+  Tomorrow := FormatDateTime('yyyy-mm-dd', Date + 1);
+  for I := 0 to High(FSettings.OwnReminders) do
+  begin
+    Item := FSettings.OwnReminders[I];
+    if Item.Daily then
+      When := SOwnDaily
+    else if Item.Day <= Today then
+      When := SOwnToday
+    else if Item.Day = Tomorrow then
+      When := SOwnTomorrow
+    else
+      When := Item.Day;
+    Top := I * UiPx(OwnRowHeight + 4);
+    Row := TLabel.Create(Self);
+    Row.Parent := FOwnScroll;
+    Row.AutoSize := False;
+    Row.ShowAccelChar := False;
+    Row.Transparent := True;
+    Row.Layout := tlCenter;
+    Row.EllipsisPosition := epEndEllipsis;
+    Row.Font.Color := ToVclColor(FTheme.Text);
+    Row.Caption := Item.TimeText + '  '#$00B7'  ' + When + '  '#$00B7'  ' + Item.Text;
+    Row.SetBounds(0, Top, UiPx(InnerWidth - OwnRowHeight - Gap), UiPx(OwnRowHeight));
+    Remove := TChicoButton.Create(Self);
+    Remove.Parent := FOwnScroll;
+    Remove.Caption := #$00D7;
+    Remove.Tag := I;
+    Remove.OnClick := OwnDeleteClick;
+    Remove.SetBounds(UiPx(InnerWidth - OwnRowHeight), Top, UiPx(OwnRowHeight), UiPx(OwnRowHeight));
+    FOwnRows := FOwnRows + [Row, Remove];
+  end;
+  FOwnNone.Visible := Length(FOwnRows) = 0;
+end;
+
+procedure TSettingsWindow.QueueFillReminders;
+var
+  Alive: IAliveFlag;
+begin
+  // Not at once: this may be running inside a click on one of the rows.
+  FOwnShown := OwnKey;
+  Alive := FAlive;
+  TThread.ForceQueue(nil,
+    procedure
+    begin
+      if Alive.Alive then
+        FillReminders;
+    end);
+end;
+
+procedure TSettingsWindow.OwnAddClick(Sender: TObject);
+var
+  Minute: Integer;
+begin
+  FOwnStatus.Caption := '';
+  if not TryParseClock(FOwnTime.Text, Minute) then
+  begin
+    FOwnStatus.Caption := SOwnBadTime;
+    FOwnTime.FocusText;
+    Exit;
+  end;
+  if Trim(FOwnText.Text) = '' then
+  begin
+    FOwnText.FocusText;
+    Exit;
+  end;
+  if not FSettings.AddOwnReminder(Minute, FOwnRepeat.ItemIndex = 1, FOwnText.Text, Now) then
+  begin
+    FOwnStatus.Caption := SOwnFull;
+    Exit;
+  end;
+  FOwnTime.Text := '';
+  FOwnText.Text := '';
+  QueueFillReminders;
+  Changed;
+  FOwnTime.FocusText;
+end;
+
+procedure TSettingsWindow.OwnDeleteClick(Sender: TObject);
+begin
+  FSettings.DeleteOwnReminder((Sender as TControl).Tag);
+  QueueFillReminders;
+  Changed;
+end;
+
 procedure TSettingsWindow.AutostartChange(Sender: TObject);
 begin
   SetAutostart(FAutostart.Checked);
@@ -680,6 +851,17 @@ end;
 procedure TSettingsWindow.CloseClick(Sender: TObject);
 begin
   Close;
+end;
+
+procedure TSettingsWindow.KeyPress(var Key: Char);
+begin
+  inherited;
+  // Enter adds the reminder being typed; without this the box would beep.
+  if (Key = #13) and (FTabs.ItemIndex = RemindersPage) then
+  begin
+    Key := #0;
+    OwnAddClick(Self);
+  end;
 end;
 
 procedure TSettingsWindow.KeyDown(var Key: Word; Shift: TShiftState);

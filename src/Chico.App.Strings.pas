@@ -25,6 +25,9 @@ var
   SSettingsReminders, SMinutesFmt, SSettingsAutostart, SClose, SSettingsUserName, SSettingsPetName,
   SSettingsLanguage: string;
 
+  SOwnHeading, SOwnTextHint, SOwnOnce, SOwnDaily, SOwnAdd, SOwnNone, SOwnBadTime, SOwnFull, SOwnToday,
+  SOwnTomorrow: string;
+
   SWizardLanguage, SWizardCharacter, SWizardCharacterHint, SBack, SNext: string;
 
   SWelcomeTitle, SWelcomeHelloFmt, SWelcomeAsk, SWelcomePetName, SWelcomeStart, SNiceToMeetYou,
@@ -103,6 +106,16 @@ begin
   SMenuCharacter := 'Karakter';
   SMenuPause := 'Duraklat';
   SMenuReminders := 'Hatırlatmalar';
+  SOwnHeading := 'Kendi hatırlatmaların';
+  SOwnTextHint := 'Ne hatırlatayım?';
+  SOwnOnce := 'Bir kez';
+  SOwnDaily := 'Her gün';
+  SOwnAdd := 'Ekle';
+  SOwnNone := 'Henüz hatırlatma yok.';
+  SOwnBadTime := 'Saati 15:00 gibi yaz.';
+  SOwnFull := 'Liste dolu.';
+  SOwnToday := 'Bugün';
+  SOwnTomorrow := 'Yarın';
   SMenuSettings := 'Ayarlar';
   SMenuExit := 'Çıkış';
 
@@ -206,6 +219,16 @@ begin
   SMenuCharacter := 'Character';
   SMenuPause := 'Pause';
   SMenuReminders := 'Reminders';
+  SOwnHeading := 'Your own reminders';
+  SOwnTextHint := 'What should I remind you of?';
+  SOwnOnce := 'Once';
+  SOwnDaily := 'Every day';
+  SOwnAdd := 'Add';
+  SOwnNone := 'No reminders yet.';
+  SOwnBadTime := 'Write the time like 15:00.';
+  SOwnFull := 'The list is full.';
+  SOwnToday := 'Today';
+  SOwnTomorrow := 'Tomorrow';
   SMenuSettings := 'Settings';
   SMenuExit := 'Quit';
 
