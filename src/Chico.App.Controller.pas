@@ -9,7 +9,7 @@ uses
   Chico.App.Settings, Chico.App.Pet, Chico.Characters.Pack,
   Chico.Characters.Thumbnails, Chico.Characters.Importer, Chico.Shell.Taskbar, Chico.Shell.Tray,
   Chico.UI.PetWindow, Chico.UI.HintBubble, Chico.UI.QuickPanel, Chico.UI.SettingsForm,
-  Chico.UI.WelcomeForm, Chico.UI.StoreForm, Chico.AI.LineGenerator, Chico.AI.Client, Chico.App.Updater;
+  Chico.UI.WelcomeForm, Chico.UI.StoreForm, Chico.UI.ChatForm, Chico.AI.LineGenerator, Chico.AI.Client, Chico.App.Updater;
 
 type
   /// Ties everything together: owns the character and the windows around
@@ -32,6 +32,7 @@ type
     FPanel: TQuickPanel;
     FSettingsWindow: TSettingsWindow;
     FStoreWindow: TStoreWindow;
+    FChatWindow: TChatWindow;
     FWelcome: TWelcomeWindow;
     FPanelPos: TPoint;
     FImporter: TCharacterImporter;
@@ -119,6 +120,7 @@ type
     procedure PanelSelectCharacter(const AId: string);
     procedure PanelTogglePause(Sender: TObject);
     procedure PanelToggleReminders(Sender: TObject);
+    procedure PanelChat(Sender: TObject);
     procedure PanelSettings(Sender: TObject);
     procedure PanelExit(Sender: TObject);
     procedure SettingsChanged(Sender: TObject);
@@ -133,7 +135,7 @@ implementation
 
 uses
   System.Math, System.IOUtils, System.Threading, System.DateUtils, Vcl.Forms,
-  Chico.App.Paths, Chico.App.Strings, Chico.Shell.Fullscreen, Chico.Characters.Store;
+  Chico.App.Paths, Chico.App.Strings, Chico.Shell.Fullscreen, Chico.Characters.Store, Chico.AI.KeyStore;
 
 const
   MotionInterval = 16;
@@ -185,6 +187,7 @@ begin
   // The windows themselves belong to Application and outlive GDI+, so
   // everything drawn with GDI+ is released here.
   FWelcome.Free;
+  FChatWindow.Free;
   FStoreWindow.Free;
   FSettingsWindow.Free;
   FPanel.Free;
@@ -1024,14 +1027,18 @@ end;
 procedure TAppController.ShowPanel(const AScreenPos: TPoint);
 begin
   FPanelPet.Hush;
+  // Talking needs a key, which may have been given since the last time.
+  if Assigned(FPanel) and (FPanel.HasChat <> HasApiKey) then
+    FreeAndNil(FPanel);
   if not Assigned(FPanel) then
   begin
-    FPanel := TQuickPanel.CreatePanel(FSettings, PanelCharacters, FThumbnails);
+    FPanel := TQuickPanel.CreatePanel(FSettings, PanelCharacters, FThumbnails, HasApiKey);
     FPanel.OnSelectCharacter := PanelSelectCharacter;
     FPanel.OnTogglePause := PanelTogglePause;
     FPanel.OnToggleReminders := PanelToggleReminders;
     FPanel.OnTogglePomodoro := PanelTogglePomodoro;
     FPanel.OnLanguage := PanelLanguage;
+    FPanel.OnChat := PanelChat;
     FPanel.OnSettings := PanelSettings;
     FPanel.OnExit := PanelExit;
   end;
@@ -1217,6 +1224,18 @@ begin
   SettingsChanged(Sender);
 end;
 
+procedure TAppController.PanelChat(Sender: TObject);
+begin
+  // One conversation at a time: another character starts a new one.
+  if Assigned(FChatWindow) and not SameText(FChatWindow.CharacterId, FPanelPet.Pack.Id) then
+    FreeAndNil(FChatWindow);
+  if not Assigned(FChatWindow) then
+    FChatWindow := TChatWindow.CreateWindow(FPanelPet.Pack, FPanelPet.DisplayName, FSettings.AIModel,
+      LanguageCodes[CurrentLanguage]);
+  FChatWindow.Icon.Handle := FPanelPet.CreateIcon(GetSystemMetrics(SM_CXICON));
+  FChatWindow.Open;
+end;
+
 procedure TAppController.PanelSettings(Sender: TObject);
 begin
   if not Assigned(FSettingsWindow) then
@@ -1310,6 +1329,7 @@ var
 begin
   // Windows read their texts when they are made, so they are made again.
   FreeAndNil(FPanel);
+  FreeAndNil(FChatWindow);
   FreeAndNil(FStoreWindow);
   Open := Assigned(FSettingsWindow) and FSettingsWindow.Visible;
   Tab := 0;

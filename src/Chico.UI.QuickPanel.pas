@@ -12,7 +12,7 @@ type
   TCharacterEvent = procedure(const AId: string) of object;
 
   /// The card that opens when the character or the tray icon is clicked:
-  /// pick a character, pause, switch reminders, open settings, quit. It
+  /// pick a character, talk with it, pause, switch reminders, open settings, quit. It
   /// closes by itself as soon as the user clicks anywhere else.
   TQuickPanel = class(TForm)
   private
@@ -31,6 +31,8 @@ type
     FOnSelectCharacter: TCharacterEvent;
     FOnTogglePause: TNotifyEvent;
     FOnToggleReminders: TNotifyEvent;
+    FHasChat: Boolean;
+    FOnChat: TNotifyEvent;
     FOnSettings: TNotifyEvent;
     FOnExit: TNotifyEvent;
     procedure AvatarClick(Sender: TObject);
@@ -39,6 +41,7 @@ type
     procedure PomodoroChange(Sender: TObject);
     procedure LanguageChange(Sender: TObject);
     function GetLanguage: TLanguage;
+    procedure ChatClick(Sender: TObject);
     procedure SettingsClick(Sender: TObject);
     procedure ExitClick(Sender: TObject);
     procedure WatchUser(Sender: TObject);
@@ -49,9 +52,9 @@ type
     procedure DoHide; override;
   public
     /// AShown: the characters offered here, a handful at most; the full
-    /// list is in the settings window.
+    /// list is in the settings window. AHasChat: offer to talk with it.
     constructor CreatePanel(ASettings: TSettings; const AShown: TArray<TCharacterPack>;
-      AThumbnails: TCharacterThumbnails);
+      AThumbnails: TCharacterThumbnails; AHasChat: Boolean);
     /// APomodoro: what the pomodoro row says; APomodoroOn: whether it runs.
     procedure SetState(const ACharacterId: string; APaused, AReminders: Boolean; const APomodoro: string;
       APomodoroOn: Boolean);
@@ -64,6 +67,8 @@ type
     /// The language picked in the panel; OnLanguage fires when it changes.
     property Language: TLanguage read GetLanguage;
     property OnLanguage: TNotifyEvent read FOnLanguage write FOnLanguage;
+    property HasChat: Boolean read FHasChat;
+    property OnChat: TNotifyEvent read FOnChat write FOnChat;
     property OnSettings: TNotifyEvent read FOnSettings write FOnSettings;
     property OnExit: TNotifyEvent read FOnExit write FOnExit;
   end;
@@ -85,10 +90,10 @@ const
   IgnoreClicksMs = 200;
 
 constructor TQuickPanel.CreatePanel(ASettings: TSettings; const AShown: TArray<TCharacterPack>;
-  AThumbnails: TCharacterThumbnails);
+  AThumbnails: TCharacterThumbnails; AHasChat: Boolean);
 var
   I, Columns, Rows, InnerWidth, Y, Half: Integer;
-  Settings, Quit: TChicoButton;
+  Chat, Settings, Quit: TChicoButton;
 
   procedure Place(AControl: TControl; ALeft, ATop, AWidth, AHeight: Integer);
   begin
@@ -98,6 +103,7 @@ var
 
 begin
   CreateNew(nil);
+  FHasChat := AHasChat;
   FTheme := CurrentTheme;
   Scaled := False;
   BorderStyle := bsNone;
@@ -130,6 +136,16 @@ begin
       Pad + (I div AvatarsPerRow) * (AvatarHeight + Gap), AvatarWidth, AvatarHeight);
   end;
   Y := Pad + Rows * (AvatarHeight + Gap) + 2;
+
+  if FHasChat then
+  begin
+    Chat := TChicoButton.Create(Self);
+    Chat.Caption := SChat;
+    Chat.Accent := True;
+    Chat.OnClick := ChatClick;
+    Place(Chat, Pad, Y, InnerWidth, ButtonHeight);
+    Inc(Y, ButtonHeight + Gap);
+  end;
 
   FPause := TChicoToggle.Create(Self);
   FPause.Caption := SMenuPause;
@@ -295,6 +311,13 @@ end;
 function TQuickPanel.GetLanguage: TLanguage;
 begin
   Result := TLanguage(FLanguage.ItemIndex);
+end;
+
+procedure TQuickPanel.ChatClick(Sender: TObject);
+begin
+  Hide;
+  if Assigned(FOnChat) then
+    FOnChat(Self);
 end;
 
 procedure TQuickPanel.SettingsClick(Sender: TObject);

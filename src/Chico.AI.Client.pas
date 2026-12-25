@@ -27,6 +27,13 @@ type
     OutputTokens: Integer;
   end;
 
+  /// One message of a conversation.
+  TChatTurn = record
+    FromUser: Boolean;
+    Text: string;
+    constructor Create(AFromUser: Boolean; const AText: string);
+  end;
+
   /// Lets work that finishes on a background thread find out that whoever
   /// asked for it is gone. The asker holds one and clears Alive when freed.
   IAliveFlag = interface
@@ -42,6 +49,15 @@ const
 /// ASystem may be empty. With ASchema (a JSON Schema as text) the answer is
 /// JSON of that shape; without it, free text.
 function AskClaude(const AKey, AModel, ASystem, AUser, ASchema: string; AMaxTokens: Integer): TAIResult;
+/// The next answer in a conversation, as free text. ATurns alternate and
+/// begin and end with the user's. Only the text of earlier answers is sent
+/// back, never their thinking blocks, so old turns may be left out.
+function ChatWithClaude(const AKey, AModel, ASystem: string; const ATurns: TArray<TChatTurn>;
+  AMaxTokens: Integer): TAIResult;
+
+var
+  /// Where requests go; only a test points it elsewhere.
+  ClaudeEndpoint: string = 'https://api.anthropic.com/v1/messages';
 
 implementation
 
@@ -50,7 +66,6 @@ uses
   System.Net.URLClient;
 
 const
-  Endpoint = 'https://api.anthropic.com/v1/messages';
   ApiVersion = '2026-10-21';
   // Lets the API hand a declined request to another model by itself.
   FallbackBeta = 'server-side-fallback-2026-07-01';
@@ -66,6 +81,12 @@ type
     function Alive: Boolean;
     procedure Die;
   end;
+
+constructor TChatTurn.Create(AFromUser: Boolean; const AText: string);
+begin
+  FromUser := AFromUser;
+  Text := AText;
+end;
 
 constructor TAliveFlag.Create;
 begin
@@ -88,11 +109,13 @@ begin
   Result := TAliveFlag.Create;
 end;
 
-function BuildBody(const AModel, ASystem, AUser, ASchema: string; AMaxTokens: Integer): string;
+function BuildBody(const AModel, ASystem: string; const ATurns: TArray<TChatTurn>; const ASchema: string;
+  AMaxTokens: Integer): string;
 var
   Body, Message, OutputConfig, Format: TJSONObject;
   Messages: TJSONArray;
   Schema: TJSONValue;
+  Turn: TChatTurn;
 begin
   Body := TJSONObject.Create;
   try
@@ -102,7 +125,7 @@ begin
     if ASystem <> '' then
       Body.AddPair('system', ASystem);
 
-    // These are one-line remarks, not problems to think hard about.
+    // These are short remarks, not problems to think hard about.
     OutputConfig := TJSONObject.Create;
     Body.AddPair('output_config', OutputConfig);
     OutputConfig.AddPair('effort', 'low');
@@ -119,10 +142,16 @@ begin
 
     Messages := TJSONArray.Create;
     Body.AddPair('messages', Messages);
-    Message := TJSONObject.Create;
-    Messages.AddElement(Message);
-    Message.AddPair('role', 'user');
-    Message.AddPair('content', AUser);
+    for Turn in ATurns do
+    begin
+      Message := TJSONObject.Create;
+      Messages.AddElement(Message);
+      if Turn.FromUser then
+        Message.AddPair('role', 'user')
+      else
+        Message.AddPair('role', 'assistant');
+      Message.AddPair('content', Turn.Text);
+    end;
 
     Result := Body.ToJSON;
   finally
@@ -163,7 +192,8 @@ begin
   end;
 end;
 
-function AskClaude(const AKey, AModel, ASystem, AUser, ASchema: string; AMaxTokens: Integer): TAIResult;
+function Ask(const AKey, AModel, ASystem: string; const ATurns: TArray<TChatTurn>; const ASchema: string;
+  AMaxTokens: Integer): TAIResult;
 var
   Client: THTTPClient;
   Request: TStringStream;
@@ -180,12 +210,12 @@ begin
   end;
 
   Client := THTTPClient.Create;
-  Request := TStringStream.Create(BuildBody(AModel, ASystem, AUser, ASchema, AMaxTokens), TEncoding.UTF8);
+  Request := TStringStream.Create(BuildBody(AModel, ASystem, ATurns, ASchema, AMaxTokens), TEncoding.UTF8);
   try
     Client.ConnectionTimeout := ConnectTimeoutMs;
     Client.ResponseTimeout := ResponseTimeoutMs;
     try
-      Response := Client.Post(Endpoint, Request, nil, [
+      Response := Client.Post(ClaudeEndpoint, Request, nil, [
         TNetHeader.Create('content-type', 'application/json'),
         TNetHeader.Create('x-api-key', Trim(AKey)),
         TNetHeader.Create('anthropic-version', ApiVersion),
@@ -254,6 +284,17 @@ begin
   finally
     Json.Free;
   end;
+end;
+
+function AskClaude(const AKey, AModel, ASystem, AUser, ASchema: string; AMaxTokens: Integer): TAIResult;
+begin
+  Result := Ask(AKey, AModel, ASystem, [TChatTurn.Create(True, AUser)], ASchema, AMaxTokens);
+end;
+
+function ChatWithClaude(const AKey, AModel, ASystem: string; const ATurns: TArray<TChatTurn>;
+  AMaxTokens: Integer): TAIResult;
+begin
+  Result := Ask(AKey, AModel, ASystem, ATurns, '', AMaxTokens);
 end;
 
 end.

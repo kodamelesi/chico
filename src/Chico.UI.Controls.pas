@@ -182,7 +182,9 @@ type
   private
     FEdit: TEdit;
     FOnChange: TNotifyEvent;
+    FOnSubmit: TNotifyEvent;
     procedure EditChange(Sender: TObject);
+    procedure EditKeyPress(Sender: TObject; var Key: Char);
     function GetText: string;
     procedure SetText(const AValue: string);
     function GetMaxLength: Integer;
@@ -202,6 +204,8 @@ type
     /// Grey text shown while the box is empty.
     procedure SetPlaceholder(const AText: string);
     property OnChange: TNotifyEvent read FOnChange write FOnChange;
+    /// Enter was pressed.
+    property OnSubmit: TNotifyEvent read FOnSubmit write FOnSubmit;
   end;
 
 implementation
@@ -931,6 +935,7 @@ begin
   FEdit.Font.Height := -Round(Px(13));
   FEdit.Font.Color := ToVclColor(Theme.Text);
   FEdit.OnChange := EditChange;
+  FEdit.OnKeyPress := EditKeyPress;
 end;
 
 procedure TChicoEdit.Draw(AGraphics: TGPGraphics);
@@ -965,6 +970,14 @@ procedure TChicoEdit.EditChange(Sender: TObject);
 begin
   if Assigned(FOnChange) then
     FOnChange(Self);
+end;
+
+procedure TChicoEdit.EditKeyPress(Sender: TObject; var Key: Char);
+begin
+  if (Key <> #13) or not Assigned(FOnSubmit) then
+    Exit;
+  Key := #0; // Windows would beep
+  FOnSubmit(Self);
 end;
 
 function TChicoEdit.GetText: string;

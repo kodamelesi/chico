@@ -31,11 +31,13 @@ Kendi Anthropic API anahtarınızı girerseniz karakter arka planda yeni replikl
 
 - Anahtar Windows hesabınıza özel olarak şifrelenmiş saklanır (DPAPI), düz metin olarak tutulmaz.
 - Adınız gönderilmez: repliklerde bir yer tutucu bulunur ve bilgisayarınızda doldurulur.
-- Günde en çok beş istek yapılır.
+- Replikler için günde en çok beş istek yapılır.
+
+Anahtar kayıtlıyken karaktere tıkladığınızda açılan panelde bir de **Sohbet et** düğmesi bulunur. Yazdıklarınız, karakterin adı ve kişiliğiyle birlikte Claude'a gönderilir. Chico adınızı eklemez, sohbeti diske yazmaz. Her mesaj bir istektir ve API hesabınızdan ücretlendirilir; günlük sınır yoktur.
 
 ## Gizlilik
 
-Chico yalnızca şunlar için ağa çıkar: günde bir kez GitHub'da güncelleme denetimi, açtığınızda karakter kataloğu ve açarsanız Claude API'si. Hiçbir veri toplamaz.
+Chico yalnızca şunlar için ağa çıkar: günde bir kez GitHub'da güncelleme denetimi, açtığınızda karakter kataloğu ve replikler ya da sohbet için kullanırsanız Claude API'si. Hiçbir veri toplamaz.
 
 ## Derleme
 

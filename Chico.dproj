@@ -114,6 +114,8 @@
         <DCCReference Include="src\Chico.Hints.Provider.pas"/>
         <DCCReference Include="src\Chico.Characters.Store.pas"/>
         <DCCReference Include="src\Chico.UI.StoreForm.pas"/>
+        <DCCReference Include="src\Chico.AI.Chat.pas"/>
+        <DCCReference Include="src\Chico.UI.ChatForm.pas"/>
         <DCCReference Include="src\Chico.AI.KeyStore.pas"/>
         <DCCReference Include="src\Chico.AI.Client.pas"/>
         <DCCReference Include="src\Chico.AI.LineGenerator.pas"/>

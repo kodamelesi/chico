@@ -23,6 +23,8 @@ uses
   Chico.Hints.Provider in 'src\Chico.Hints.Provider.pas',
   Chico.Characters.Store in 'src\Chico.Characters.Store.pas',
   Chico.UI.StoreForm in 'src\Chico.UI.StoreForm.pas',
+  Chico.AI.Chat in 'src\Chico.AI.Chat.pas',
+  Chico.UI.ChatForm in 'src\Chico.UI.ChatForm.pas',
   Chico.AI.KeyStore in 'src\Chico.AI.KeyStore.pas',
   Chico.AI.Client in 'src\Chico.AI.Client.pas',
   Chico.AI.LineGenerator in 'src\Chico.AI.LineGenerator.pas',

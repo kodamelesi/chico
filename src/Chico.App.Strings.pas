@@ -54,6 +54,9 @@ var
   SSettingsAIEnabled, SSettingsAITest, SAIKeyHint, SAIKeyStored, SAINoKey, SAITesting, SAIOk,
   SAIUnauthorized, SAINoCredit, SAIRateLimited, SAINetwork, SAIFailed: string;
 
+  SChat, SChatTitleFmt, SChatHelloFmt, SChatHint, SChatSend, SChatNote, SChatTypingFmt, SChatNoKey,
+  SChatRefused: string;
+
   SNewCharacterFmt, SImportFailedFmt: string;
 
   // Default wording of the reminders. A character pack may replace any of
@@ -217,12 +220,22 @@ begin
   SAIKeyStored := 'Kayıtlı bir anahtar var. Değiştirmek için yenisini yazın.';
   SAINoKey := 'Anahtar girilmedi; karakter kendi hazır replikleriyle konuşur.';
   SAITesting := 'Deneniyor...';
-  SAIOk := 'Bağlantı çalışıyor.';
+  SAIOk := 'Bağlantı çalışıyor. Karaktere tıklayıp sohbet de edebilirsin.';
   SAIUnauthorized := 'Anahtar kabul edilmedi.';
   SAINoCredit := 'Bu anahtarın hesabında kullanılabilir kredi yok.';
   SAIRateLimited := 'Çok sık istek gönderildi; biraz sonra yeniden deneyin.';
   SAINetwork := 'Bağlantı kurulamadı.';
   SAIFailed := 'İstek başarısız oldu.';
+
+  SChat := 'Sohbet et';
+  SChatTitleFmt := '%s ile sohbet';
+  SChatHelloFmt := 'Merhaba, ben %s! Ne konuşalım?';
+  SChatHint := 'Bir şey yaz...';
+  SChatSend := 'Gönder';
+  SChatNote := 'Yazdıkların Claude''a gönderilir; bu bilgisayarda saklanmaz.';
+  SChatTypingFmt := '%s düşünüyor...';
+  SChatNoKey := 'Claude API anahtarı bulunamadı; ayarlardan girebilirsin.';
+  SChatRefused := 'Bu konuda konuşamam; başka bir şey sorabilirsin.';
 
   SNewCharacterFmt := 'Yeni arkadaş geldi: %s';
   SImportFailedFmt := '"%s" klasöründeki çizimi karaktere çeviremedim.';
@@ -353,12 +366,22 @@ begin
   SAIKeyStored := 'A key is stored. Type a new one to replace it.';
   SAINoKey := 'No key entered; the character speaks its ready-made lines.';
   SAITesting := 'Testing...';
-  SAIOk := 'The connection works.';
+  SAIOk := 'The connection works. Click the character to chat with it, too.';
   SAIUnauthorized := 'The key was not accepted.';
   SAINoCredit := 'This key''s account has no credit to use.';
   SAIRateLimited := 'Too many requests; try again in a little while.';
   SAINetwork := 'Could not connect.';
   SAIFailed := 'The request failed.';
+
+  SChat := 'Chat';
+  SChatTitleFmt := 'Chat with %s';
+  SChatHelloFmt := 'Hello, I''m %s! What shall we talk about?';
+  SChatHint := 'Write something...';
+  SChatSend := 'Send';
+  SChatNote := 'What you write is sent to Claude; it is not kept on this computer.';
+  SChatTypingFmt := '%s is thinking...';
+  SChatNoKey := 'No Claude API key found; you can enter one in the settings.';
+  SChatRefused := 'I cannot talk about that; ask me something else.';
 
   SNewCharacterFmt := 'A new friend arrived: %s';
   SImportFailedFmt := 'I could not turn the drawing in "%s" into a character.';

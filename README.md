@@ -32,11 +32,13 @@ With your own Anthropic API key, the character orders new lines in the backgroun
 
 - The key is stored encrypted for your Windows account (DPAPI), never in plain text.
 - Your name is not sent: lines carry a placeholder that is filled in on your computer.
-- At most five requests a day are made.
+- At most five requests a day are made for lines.
+
+With a key stored, the panel that opens when you click the character also has a **Chat** button. What you write is sent to Claude together with the character's name and personality. Chico does not add your name and does not write the chat to disk. Each message is one request, charged to your API account; there is no daily limit.
 
 ## Privacy
 
-Chico makes network requests only for these: a daily update check against GitHub, the character catalog when you open it, and the Claude API if you turn that on. It collects nothing.
+Chico makes network requests only for these: a daily update check against GitHub, the character catalog when you open it, and the Claude API if you use it for lines or chat. It collects nothing.
 
 ## Build
 
