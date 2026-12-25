@@ -11,5 +11,8 @@ if (-not ($bytes[0] -eq 0xEF -and $bytes[1] -eq 0xBB -and $bytes[2] -eq 0xBF)) {
 # The command-line compiler does not build .rc files named in {$R}; the IDE does.
 brcc32 '-fores\Chico.Manifest.res' 'res\Chico.Manifest.rc' | Out-Null
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+# The application's icon; res\Chico.ico is made by tools\make-icon.ps1.
+brcc32 '-fores\Chico.Icon.res' 'res\Chico.Icon.rc' | Out-Null
+if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 dcc64 -B -Q -Ebin -NUdcu Chico.dpr
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

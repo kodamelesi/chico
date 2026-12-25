@@ -24,6 +24,7 @@ Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
 UninstallDisplayIcon={app}\Chico.exe
+SetupIconFile=..\res\Chico.ico
 ; Kurulum ve kaldırma, çalışan Chico'nun kapatılmasını ister.
 AppMutex=Local\Chico.SingleInstance
 

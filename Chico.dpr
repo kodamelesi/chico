@@ -1,6 +1,7 @@
 program Chico;
 
 {$R 'res\Chico.Manifest.res' 'res\Chico.Manifest.rc'}
+{$R 'res\Chico.Icon.res' 'res\Chico.Icon.rc'}
 
 uses
   Winapi.Windows,
