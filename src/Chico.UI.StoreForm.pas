@@ -73,6 +73,10 @@ type
     destructor Destroy; override;
   end;
 
+/// A picture that no longer needs the bytes it came from; nil when they
+/// are not a picture.
+function BitmapFromBytes(const ABytes: TBytes): TGPBitmap;
+
 implementation
 
 uses
@@ -100,7 +104,6 @@ const
   DownloadWidth = 124;
   CloseWidth = 88;
 
-/// A picture that no longer needs the bytes it came from.
 function BitmapFromBytes(const ABytes: TBytes): TGPBitmap;
 var
   Stream: IStream;

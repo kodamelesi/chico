@@ -147,11 +147,15 @@ type
   private
     FImage: TGPBitmap;
     FSelected: Boolean;
+    FBadge: string;
     procedure SetSelected(AValue: Boolean);
+    procedure SetBadge(const AValue: string);
   protected
     procedure Draw(AGraphics: TGPGraphics); override;
   public
     property Caption;
+    /// A sign in the top right corner, a character or two; empty for none.
+    property Badge: string read FBadge write SetBadge;
     /// Not owned; must outlive the control.
     property Image: TGPBitmap read FImage write FImage;
     property Selected: Boolean read FSelected write SetSelected;
@@ -843,6 +847,21 @@ begin
   if Caption <> '' then
     DrawLabel(AGraphics, Caption, RectF(Px(2), Height - CaptionHeight - Px(4), Width - Px(4), CaptionHeight),
       Pick(FSelected, FTheme.Text, FTheme.TextDim), StringAlignmentCenter, 12, FSelected);
+
+  if FBadge <> '' then
+  begin
+    Picture := RectF(Width - Px(24), Px(6), Px(18), Px(18));
+    FillRound(AGraphics, Picture, Px(9), FTheme.Accent);
+    DrawLabel(AGraphics, FBadge, Picture, FTheme.OnAccent, StringAlignmentCenter, 11, True);
+  end;
+end;
+
+procedure TChicoAvatar.SetBadge(const AValue: string);
+begin
+  if FBadge = AValue then
+    Exit;
+  FBadge := AValue;
+  Invalidate;
 end;
 
 { TChicoSpinner }

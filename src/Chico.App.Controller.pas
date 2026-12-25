@@ -167,6 +167,7 @@ const
   TimedBubbleSeconds = 8.0;
   OwnReminderSeconds = 20.0; // the user's own reminders stay up longer
   HopHeight = 0.45; // of the character's own height
+  DefaultCharacter = 'cat';
   // The mouse, measured in character widths from the character's middle.
   SightWidths = 7.0;    // may walk over to the mouse from this far
   CloseWidths = 2.5;    // turns to look at it
@@ -260,6 +261,9 @@ begin
   FAppliedReminders := ReminderKey;
   FGround := QueryGround;
 
+  // Until the user picks one, the character of the application's icon.
+  if (FSettings.CharacterId = '') and (FCatalog.Find(DefaultCharacter) <> nil) then
+    FSettings.CharacterId := DefaultCharacter;
   SelectCharacter(FSettings.CharacterId);
   FBehavior.PlaceRandomly;
 
@@ -920,10 +924,15 @@ end;
 { First run }
 
 procedure TAppController.ShowWelcome;
+var
+  Source: string;
 begin
   if not Assigned(FWelcome) then
   begin
-    FWelcome := TWelcomeWindow.CreateWindow(FSettings, FCatalog, FThumbnails, FPack.Id);
+    Source := FSettings.StoreIndex;
+    if Source = '' then
+      Source := DefaultStoreIndex;
+    FWelcome := TWelcomeWindow.CreateWindow(FSettings, FCatalog, FThumbnails, FPack.Id, Source, UserCharactersDir);
     FWelcome.OnLanguage := WelcomeLanguage;
     FWelcome.OnDone := WelcomeDone;
   end;
@@ -939,6 +948,12 @@ begin
   if FWelcome.Accepted then
   begin
     try
+      // One picked from the catalog has just been downloaded.
+      if FCatalog.Find(FWelcome.CharacterId) = nil then
+      begin
+        FCatalogSignature := CatalogSignature;
+        ReloadCatalog;
+      end;
       SelectCharacter(FWelcome.CharacterId);
     except
       on E: Exception do

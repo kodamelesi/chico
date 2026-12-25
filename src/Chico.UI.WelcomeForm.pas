@@ -3,11 +3,22 @@ unit Chico.UI.WelcomeForm;
 interface
 
 uses
-  Winapi.Windows, System.Classes, Vcl.Controls, Vcl.Forms, Vcl.StdCtrls,
+  Winapi.Windows, System.Classes, System.SysUtils, System.Generics.Collections, Vcl.Controls, Vcl.Forms, Vcl.StdCtrls,
+  Winapi.GDIPOBJ,
   Chico.App.Settings, Chico.App.Strings, Chico.Characters.Pack, Chico.Characters.Thumbnails,
-  Chico.UI.Theme, Chico.UI.Controls;
+  Chico.Characters.Store, Chico.UI.Theme, Chico.UI.Controls, Chico.AI.Client;
 
 type
+  /// A character offered in the second step: one already on this computer,
+  /// or one of the catalog that is downloaded when it is chosen.
+  TWizardItem = record
+    Id, Name, Key: string;
+    Pack: TCharacterPack; // nil for one from the catalog
+    Image: TGPBitmap;     // not owned by the item
+    Remote: Boolean;      // still to be downloaded
+    Entry: TStoreEntry;
+  end;
+
   /// Shown once, the first time the application runs: three steps that
   /// set the language, pick the character and ask for the two names.
   TWelcomeWindow = class(TForm)
@@ -23,7 +34,18 @@ type
     FPage: Integer;
     FCharacterId: string;
     FNamedFor: string;
-    FFound: TArray<TCharacterPack>;
+    FLocal, FRemote: TArray<TWizardItem>;
+    FFound: TArray<TWizardItem>;
+    FSource, FTargetRoot: string;
+    FAlive: IAliveFlag;
+    FImages: TObjectList<TGPBitmap>;          // the catalog's pictures
+    FPictures: TDictionary<string, TGPBitmap>; // the same, by character
+    FDownloaded: TArray<string>;
+    FLoadRun: Integer;       // which reading of the catalog is current
+    FLoadedFor: string;      // the language it was read in
+    FLoading: Boolean;
+    FDownloading: Boolean;
+    FWorking: TChicoSpinner;
     FGridPage: Integer;
     FTitle, FSubtitle, FStep, FGridStep, FNoResult, FPetLabel: TLabel;
     FPicture: TChicoAvatar;
@@ -36,11 +58,18 @@ type
     FOnLanguage: TNotifyEvent;
     FOnDone: TNotifyEvent;
     function AddLabel(ATop, AHeight: Integer; ABold: Boolean): TLabel;
-    function Chosen: TCharacterPack;
+    function Chosen: TWizardItem;
+    procedure ListLocal;
+    procedure LoadCatalog;
+    procedure CatalogItem(ARun: Integer; const AEntry: TStoreEntry; const ABytes: TBytes);
+    procedure CatalogDone(ARun: Integer);
+    procedure Download(const AItem: TWizardItem);
+    procedure Downloaded(const AId, AError: string);
+    procedure SetWorking;
     function GridPages: Integer;
     procedure ShowPage(APage: Integer);
     procedure ApplyTexts;
-    procedure Search;
+    procedure Search(AKeepPage: Boolean = False);
     procedure FillGrid;
     procedure LanguageChange(Sender: TObject);
     procedure SearchChange(Sender: TObject);
@@ -57,8 +86,11 @@ type
     procedure DoClose(var Action: TCloseAction); override;
   public
     /// Nothing passed in is owned; all of it must outlive the window.
+    /// ASource: the catalog of characters to download, empty for none;
+    /// ATargetRoot: where a downloaded one is put.
     constructor CreateWindow(ASettings: TSettings; ACatalog: TCharacterCatalog;
-      AThumbnails: TCharacterThumbnails; const ACharacterId: string);
+      AThumbnails: TCharacterThumbnails; const ACharacterId, ASource, ATargetRoot: string);
+    destructor Destroy; override;
     /// False when the window was closed before the last step was done.
     property Accepted: Boolean read FAccepted;
     property CharacterId: string read FCharacterId;
@@ -75,7 +107,7 @@ type
 implementation
 
 uses
-  System.SysUtils, System.Math, Vcl.Graphics;
+  System.Math, System.Threading, Vcl.Graphics, Chico.UI.StoreForm;
 
 const
   Pad = 24;
@@ -90,7 +122,7 @@ const
   MaxNameLength = 24;
 
 constructor TWelcomeWindow.CreateWindow(ASettings: TSettings; ACatalog: TCharacterCatalog;
-  AThumbnails: TCharacterThumbnails; const ACharacterId: string);
+  AThumbnails: TCharacterThumbnails; const ACharacterId, ASource, ATargetRoot: string);
 var
   I, Y: Integer;
 
@@ -114,6 +146,11 @@ begin
   FCatalog := ACatalog;
   FThumbnails := AThumbnails;
   FCharacterId := ACharacterId;
+  FSource := ASource;
+  FTargetRoot := ATargetRoot;
+  FAlive := NewAliveFlag;
+  FImages := TObjectList<TGPBitmap>.Create(True);
+  FPictures := TDictionary<string, TGPBitmap>.Create;
   Scaled := False;
   BorderStyle := bsSingle;
   BorderIcons := [biSystemMenu];
@@ -164,6 +201,9 @@ begin
   FFollowing.Caption := #$203A;
   FGridStep := AddLabel(Y + 10, 20, False);
   FGridStep.Alignment := taCenter;
+  // Turns while the catalog is on its way or a character is being fetched.
+  FWorking := TChicoSpinner.Create(Self);
+  Place(FWorking, Pad + InnerWidth - 22, Y + 9, 20, 20);
 
   // Step 3: the names.
   Y := BodyTop + PictureSize + 16;
@@ -189,8 +229,22 @@ begin
   ClientWidth := UiPx(InnerWidth + 2 * Pad);
   ClientHeight := UiPx(Y + FieldHeight + Pad);
 
+  ListLocal;
   Search;
   ShowPage(0);
+end;
+
+destructor TWelcomeWindow.Destroy;
+var
+  Cell: TChicoAvatar;
+begin
+  FAlive.Die; // what is still on its way reports to nobody
+  for Cell in FCells do
+    Cell.Image := nil;
+  FPicture.Image := nil;
+  FPictures.Free;
+  FImages.Free;
+  inherited;
 end;
 
 procedure TWelcomeWindow.CreateParams(var Params: TCreateParams);
@@ -224,11 +278,226 @@ begin
     Result.Font.Color := ToVclColor(FTheme.TextDim);
 end;
 
-function TWelcomeWindow.Chosen: TCharacterPack;
+function TWelcomeWindow.Chosen: TWizardItem;
+var
+  Item: TWizardItem;
 begin
-  Result := FCatalog.Find(FCharacterId);
-  if Result = nil then
-    Result := FCatalog[0];
+  for Item in FLocal do
+    if SameText(Item.Id, FCharacterId) then
+      Exit(Item);
+  for Item in FRemote do
+    if SameText(Item.Id, FCharacterId) then
+      Exit(Item);
+  Result := FLocal[0];
+end;
+
+procedure TWelcomeWindow.ListLocal;
+var
+  I: Integer;
+  Pack: TCharacterPack;
+  Item: TWizardItem;
+begin
+  // Read again after a change of language: names and tags follow it.
+  FLocal := nil;
+  for I := 0 to FCatalog.Count - 1 do
+  begin
+    Pack := FCatalog[I];
+    Item := Default(TWizardItem);
+    Item.Id := Pack.Id;
+    Item.Name := Pack.Name;
+    Item.Key := SearchKey([Pack.Id, Pack.Name, Pack.Category, Pack.Tags]);
+    Item.Pack := Pack;
+    Item.Image := FThumbnails.Get(Pack);
+    FLocal := FLocal + [Item];
+  end;
+end;
+
+procedure TWelcomeWindow.SetWorking;
+begin
+  FWorking.Active := (FPage = 1) and (FLoading or FDownloading);
+end;
+
+procedure TWelcomeWindow.LoadCatalog;
+var
+  Source: string;
+  Known, Have: TArray<string>;
+  Item: TWizardItem;
+  Id: string;
+  Run: Integer;
+  Alive: IAliveFlag;
+begin
+  // Once per language; a catalog that cannot be reached is simply left out.
+  if (FSource = '') or (FLoadedFor = LanguageCodes[CurrentLanguage]) then
+    Exit;
+  FLoadedFor := LanguageCodes[CurrentLanguage];
+  Inc(FLoadRun);
+  FRemote := nil;
+  FLoading := True;
+  SetWorking;
+  Source := FSource;
+  for Item in FLocal do
+    Known := Known + [Item.Id];
+  for Id in FPictures.Keys do
+    Have := Have + [Id];
+  Run := FLoadRun;
+  Alive := FAlive;
+  TTask.Run(
+    procedure
+    var
+      All: TArray<TStoreEntry>;
+      Entry: TStoreEntry;
+      Seen, Cached: Boolean;
+      Other: string;
+    begin
+      try
+        All := LoadStoreIndex(Source);
+      except
+        All := nil;
+      end;
+      for Entry in All do
+      begin
+        if not Alive.Alive then
+          Exit;
+        Seen := False;
+        for Other in Known do
+          if SameText(Other, Entry.Id) then
+            Seen := True;
+        if Seen then
+          Continue;
+        Cached := False;
+        for Other in Have do
+          if SameText(Other, Entry.Id) then
+            Cached := True;
+        (procedure(AEntry: TStoreEntry; ABytes: TBytes)
+        begin
+          TThread.Queue(nil,
+            procedure
+            begin
+              if Alive.Alive then
+                CatalogItem(Run, AEntry, ABytes);
+            end);
+        end)(Entry, TFunc<TBytes>(
+          function: TBytes
+          begin
+            if Cached then
+              Result := nil
+            else
+              Result := LoadStoreThumbnail(Entry);
+          end)());
+      end;
+      TThread.Queue(nil,
+        procedure
+        begin
+          if Alive.Alive then
+            CatalogDone(Run);
+        end);
+    end);
+end;
+
+procedure TWelcomeWindow.CatalogItem(ARun: Integer; const AEntry: TStoreEntry; const ABytes: TBytes);
+var
+  Item: TWizardItem;
+  Image: TGPBitmap;
+  Id: string;
+begin
+  if ARun <> FLoadRun then
+    Exit; // read in a language that has been left since
+  if not FPictures.TryGetValue(LowerCase(AEntry.Id), Image) then
+  begin
+    Image := BitmapFromBytes(ABytes);
+    if Assigned(Image) then
+    begin
+      FImages.Add(Image);
+      FPictures.Add(LowerCase(AEntry.Id), Image);
+    end;
+  end;
+  Item := Default(TWizardItem);
+  Item.Id := AEntry.Id;
+  Item.Name := AEntry.Name;
+  Item.Key := SearchKey([AEntry.Id, AEntry.Name, AEntry.Category, AEntry.Tags, AEntry.Description]);
+  Item.Image := Image;
+  Item.Entry := AEntry;
+  Item.Remote := True;
+  for Id in FDownloaded do
+    if SameText(Id, AEntry.Id) then
+      Item.Remote := False;
+  FRemote := FRemote + [Item];
+  Search(True);
+  if FPage = 1 then
+    FillGrid;
+end;
+
+procedure TWelcomeWindow.CatalogDone(ARun: Integer);
+begin
+  if ARun <> FLoadRun then
+    Exit;
+  FLoading := False;
+  SetWorking;
+end;
+
+procedure TWelcomeWindow.Download(const AItem: TWizardItem);
+var
+  Entry: TStoreEntry;
+  Root, Id: string;
+  Alive: IAliveFlag;
+begin
+  FDownloading := True;
+  FNext.Enabled := False;
+  FBack.Enabled := False;
+  FSubtitle.Caption := Format(SStoreDownloadingFmt, [AItem.Name]);
+  SetWorking;
+  Entry := AItem.Entry;
+  Id := AItem.Id;
+  Root := FTargetRoot;
+  Alive := FAlive;
+  TTask.Run(
+    procedure
+    var
+      Problem: string;
+    begin
+      Problem := '';
+      try
+        InstallStoreEntry(Entry, Root);
+      except
+        on E: Exception do
+          Problem := E.Message;
+      end;
+      TThread.Queue(nil,
+        procedure
+        begin
+          if Alive.Alive then
+            Downloaded(Id, Problem);
+        end);
+    end);
+end;
+
+procedure TWelcomeWindow.Downloaded(const AId, AError: string);
+var
+  I: Integer;
+  Name: string;
+begin
+  FDownloading := False;
+  FNext.Enabled := True;
+  FBack.Enabled := True;
+  SetWorking;
+  Name := AId;
+  for I := 0 to High(FRemote) do
+    if SameText(FRemote[I].Id, AId) then
+    begin
+      Name := FRemote[I].Name;
+      if AError = '' then
+        FRemote[I].Remote := False;
+    end;
+  if AError <> '' then
+  begin
+    // Stays on this step; another character can be picked, or this one tried again.
+    FSubtitle.Caption := Format(SStoreDownloadFailedFmt, [Name]);
+    Exit;
+  end;
+  FDownloaded := FDownloaded + [AId];
+  Search(True);
+  if SameText(AId, FCharacterId) and (FPage = 1) then
+    ShowPage(2);
 end;
 
 function TWelcomeWindow.GridPages: Integer;
@@ -256,12 +525,14 @@ begin
   FPetName.Visible := FPage = 2;
   FBack.Visible := FPage > 0;
 
-  FPicture.Image := FThumbnails.Get(Chosen);
+  FPicture.Image := Chosen.Image;
   FPicture.Invalidate;
   ApplyTexts;
+  SetWorking;
   case FPage of
     1:
       begin
+        LoadCatalog;
         FillGrid;
         if Visible then
           FSearch.FocusText;
@@ -278,6 +549,8 @@ var
 begin
   Name := FSettings.PetName(Chosen.Id, Chosen.Name);
   Caption := SWelcomeTitle;
+  if FDownloading then
+    Exit; // the line under the heading says what is being fetched
   case FPage of
     0:
       begin
@@ -313,18 +586,21 @@ begin
   end;
 end;
 
-procedure TWelcomeWindow.Search;
+procedure TWelcomeWindow.Search(AKeepPage: Boolean);
 var
   I: Integer;
-  Pack: TCharacterPack;
+  Item: TWizardItem;
 begin
+  // The ones on this computer first, then the catalog's as they arrive.
   FFound := nil;
-  for I := 0 to FCatalog.Count - 1 do
-  begin
-    Pack := FCatalog[I];
-    if MatchesSearch(SearchKey([Pack.Id, Pack.Name, Pack.Category, Pack.Tags]), FSearch.Text) then
-      FFound := FFound + [Pack];
-  end;
+  for Item in FLocal do
+    if MatchesSearch(Item.Key, FSearch.Text) then
+      FFound := FFound + [Item];
+  for Item in FRemote do
+    if MatchesSearch(Item.Key, FSearch.Text) then
+      FFound := FFound + [Item];
+  if AKeepPage then
+    Exit;
   // Opens on the screenful that holds the character in use.
   FGridPage := 0;
   for I := 0 to High(FFound) do
@@ -344,7 +620,12 @@ begin
     if not FCells[I].Visible then
       Continue;
     FCells[I].Caption := FFound[Index].Name;
-    FCells[I].Image := FThumbnails.Get(FFound[Index]);
+    FCells[I].Image := FFound[Index].Image;
+    // An arrow marks the ones that are downloaded when chosen.
+    if FFound[Index].Remote then
+      FCells[I].Badge := #$2193
+    else
+      FCells[I].Badge := '';
     FCells[I].Selected := SameText(FFound[Index].Id, FCharacterId);
     FCells[I].Invalidate;
   end;
@@ -360,6 +641,14 @@ begin
   if Assigned(FOnLanguage) then
     FOnLanguage(Self);
   // Names, categories and tags are in the other language now.
+  ListLocal;
+  FRemote := nil;
+  if FLoadedFor <> '' then
+  begin
+    FLoadedFor := '';
+    Inc(FLoadRun);
+    FLoading := False;
+  end;
   Search;
   ApplyTexts;
 end;
@@ -373,6 +662,8 @@ end;
 
 procedure TWelcomeWindow.CellClick(Sender: TObject);
 begin
+  if FDownloading then
+    Exit;
   FCharacterId := FFound[FGridPage * Length(FCells) + (Sender as TControl).Tag].Id;
   FillGrid;
 end;
@@ -388,12 +679,19 @@ end;
 
 procedure TWelcomeWindow.BackClick(Sender: TObject);
 begin
+  if FDownloading then
+    Exit;
   ShowPage(FPage - 1);
 end;
 
 procedure TWelcomeWindow.NextClick(Sender: TObject);
 begin
-  if FPage < PageCount - 1 then
+  if FDownloading then
+    Exit;
+  // A character from the catalog is fetched before going on.
+  if (FPage = 1) and Chosen.Remote then
+    Download(Chosen)
+  else if FPage < PageCount - 1 then
     ShowPage(FPage + 1)
   else
   begin
