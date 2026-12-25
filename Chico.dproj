@@ -118,6 +118,7 @@
         <DCCReference Include="src\Chico.AI.Client.pas"/>
         <DCCReference Include="src\Chico.AI.LineGenerator.pas"/>
         <DCCReference Include="src\Chico.Shell.Taskbar.pas"/>
+        <DCCReference Include="src\Chico.Shell.WindowTops.pas"/>
         <DCCReference Include="src\Chico.Shell.Fullscreen.pas"/>
         <DCCReference Include="src\Chico.Shell.Autostart.pas"/>
         <DCCReference Include="src\Chico.Shell.Tray.pas"/>

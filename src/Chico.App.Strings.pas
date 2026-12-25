@@ -26,7 +26,7 @@ var
 
   SSettingsTitle, SSettingsActivity, SActivityRare, SActivityNormal, SActivityOften, SSettingsSize,
   SSettingsReminders, SMinutesFmt, SSettingsAutostart, SClose, SSettingsUserName, SSettingsPetName,
-  SSettingsLanguage: string;
+  SSettingsLanguage, SSettingsOnWindows: string;
 
   SOwnHeading, SOwnTextHint, SOwnOnce, SOwnDaily, SOwnAdd, SOwnNone, SOwnBadTime, SOwnFull, SOwnToday,
   SOwnTomorrow: string;
@@ -145,6 +145,7 @@ begin
   SActivityRare := 'Seyrek';
   SActivityNormal := 'Normal';
   SActivityOften := 'Sık';
+  SSettingsOnWindows := 'Pencerelerin üstüne çıksın';
   SSettingsSize := 'Boyut';
   SSettingsReminders := 'Hatırlatmaları göster';
   SMinutesFmt := '%d dk';
@@ -280,6 +281,7 @@ begin
   SActivityRare := 'Rarely';
   SActivityNormal := 'Normal';
   SActivityOften := 'Often';
+  SSettingsOnWindows := 'Climb onto windows';
   SSettingsSize := 'Size';
   SSettingsReminders := 'Show reminders';
   SMinutesFmt := '%d min';

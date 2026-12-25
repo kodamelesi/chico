@@ -6,11 +6,12 @@ uses
   Winapi.Windows, System.Classes, System.SysUtils, System.Types,
   Chico.App.Settings, Chico.Characters.Pack, Chico.Graphics.SpriteSheet,
   Chico.Graphics.Animator, Chico.Behavior.StateMachine, Chico.Hints.Provider,
-  Chico.Shell.Taskbar, Chico.UI.PetWindow, Chico.UI.HintBubble;
+  Chico.Shell.Taskbar, Chico.Shell.WindowTops, Chico.UI.PetWindow, Chico.UI.HintBubble;
 
 type
   TPet = class;
   TPetTextEvent = function: string of object;
+  TPetCountEvent = function(APet: TPet; AWindow: HWND): Integer of object;
   TPetPointEvent = procedure(APet: TPet; const AScreenPos: TPoint) of object;
 
   /// One character on screen: its window and bubble, its drawings, how it
@@ -28,6 +29,19 @@ type
     FBehavior: TPetBehavior;
     FHints: THintProvider;
     FGround: TGround;
+    FPerch: TLedge;        // the window top it is on, or falling onto; Window is 0 on the taskbar
+    FPerchBounds: TRect;   // that window, when it was last looked at
+    FPerchAge: Double;     // seconds since its top was last looked at
+    FPerchHidden: Double;  // seconds the spot it stands on has been covered
+    FRideLeft: Double;     // the window moved just now: follow it closely
+    FDropping: Boolean;    // in free fall: lands on the first thing below
+    FLeapWait: Double;     // seconds until it wants to be somewhere else
+    FLeapPlanned: Boolean; // walking to where it will leap from
+    FLeapLeft: Double;     // seconds until it gives that up
+    FLeapFromX: Double;
+    FLeapToX: Double;
+    FLeapTo: HWND;         // the window it is going to; 0 for the taskbar
+    FLeftBehind: HWND;     // the window it leapt off, not landed on again
     FScale: Double;
     FTopInset: Integer;
     FAppliedSize: Integer;
@@ -59,12 +73,25 @@ type
     FOnContextMenu: TPetPointEvent;
     FOnEnvironmentChanged: TNotifyEvent;
     FOnHoverText: TPetTextEvent;
+    FOnCountOthers: TPetCountEvent;
     procedure Wake;
     procedure UpdateBounds;
     procedure RebuildSheet;
     procedure SyncAnimation;
     procedure Render;
     procedure WatchCursor(ADelta: Double);
+    procedure WatchPerch(ADelta: Double);
+    function PerchRange(const ALedge: TLedge; out AMin, AMax: Double): Boolean;
+    function VisibleLedges: TArray<TLedge>;
+    function RefreshPerch: Boolean;
+    procedure CatchPerch(ATolerance: Double);
+    procedure LosePerch;
+    procedure Settle;
+    procedure Wander(ADelta: Double);
+    function LeapPause: Double;
+    function PlanLeap: Boolean;
+    procedure Leap;
+    function BubbleAnchor: TPoint;
     function TalkPause: Double;
     function GetSpeaking: Boolean;
     function GetFalling: Boolean;
@@ -111,6 +138,10 @@ type
     /// Free to stop for another character: on the ground, awake and not
     /// busy with the user or with something it is saying.
     function CanMeet: Boolean;
+    /// On the same taskbar or the same window as AOther.
+    function StandsWith(AOther: TPet): Boolean;
+    /// On AWindow, or on its way there.
+    function UsesWindow(AWindow: HWND): Boolean;
     /// Walks over to AOther, to stand beside it.
     procedure Visit(AOther: TPet);
     /// Turns to AOther and stands there for ASeconds.
@@ -151,6 +182,8 @@ type
     property OnEnvironmentChanged: TNotifyEvent read FOnEnvironmentChanged write FOnEnvironmentChanged;
     /// What to say when the mouse rests on it; empty for a line of its own.
     property OnHoverText: TPetTextEvent read FOnHoverText write FOnHoverText;
+    /// How many other characters use a window; it leaves crowded ones alone.
+    property OnCountOthers: TPetCountEvent read FOnCountOthers write FOnCountOthers;
   end;
 
 const
@@ -184,6 +217,24 @@ const
   VisitWidths = 0.9;    // stops this far from a character it walks over to
   VisitPace = 1.2;
   GravityAt100Percent = 2400.0;
+  // Standing on another application's window.
+  PerchMinWidths = 1.5;     // the least room to walk, in character widths
+  PerchOverhang = 0.25;     // how much of its drawing may stick out at the ends
+  PerchDropTolerance = 0.3; // dropped this far below the edge, in heights, still counts
+  PerchScanSeconds = 0.1;
+  PerchHiddenSeconds = 0.4; // a menu or tooltip passing over does not topple it
+  PerchRideSeconds = 0.5;
+  PerchInterval = 50;
+  // Leaping from one to another, or to the taskbar and back.
+  LeapMin: array[0..2] of Double = (120, 45, 15); // seconds, by activity setting
+  LeapMax: array[0..2] of Double = (300, 120, 45);
+  LeapRetrySeconds = 5.0;
+  LeapPlanSeconds = 30.0;
+  LeapDownChance = 0.4;    // to the taskbar, when there are windows to go to as well
+  LeapClearance = 0.35;    // height of the arc above the higher end, in heights
+  LeapAcrossWidths = 4.0;  // the farthest it leaps sideways
+  LeapRunWidths = 1.5;     // how far to the side it likes to start
+  LeapPace = 1.3;
 
 constructor TPet.Create(AWindow: TPetWindow; ASettings: TSettings);
 begin
@@ -257,9 +308,324 @@ begin
 end;
 
 procedure TPet.UpdateBounds;
+var
+  MinX, MaxX: Double;
 begin
-  if Assigned(FSheet) then
+  if not Assigned(FSheet) then
+    Exit;
+  if (FPerch.Window <> 0) and PerchRange(FPerch, MinX, MaxX) then
+    FBehavior.SetGround(MinX, MaxX, FPerch.Y)
+  else
     FBehavior.SetGround(FGround.Left, FGround.Right - FSheet.CellWidth, FGround.Y);
+end;
+
+{ Standing on windows }
+
+/// Where the character can be on a ledge. Its drawing has empty space on
+/// both sides, so it may stick out a little.
+function TPet.PerchRange(const ALedge: TLedge; out AMin, AMax: Double): Boolean;
+var
+  Width: Integer;
+begin
+  Width := FSheet.CellWidth;
+  AMin := Max(FGround.Left, ALedge.Left - PerchOverhang * Width);
+  AMax := Min(FGround.Right - Width, ALedge.Right - (1 - PerchOverhang) * Width);
+  Result := AMin <= AMax;
+end;
+
+function TPet.VisibleLedges: TArray<TLedge>;
+begin
+  if not FSettings.OnWindows then
+    Exit(nil);
+  Result := QueryLedges(Round(PerchMinWidths * FSheet.CellWidth), FSheet.CellHeight - FTopInset);
+end;
+
+/// Lands on the highest window top below the feet, or on the taskbar when
+/// there is none.
+procedure TPet.CatchPerch(ATolerance: Double);
+var
+  Ledge: TLedge;
+  MinX, MaxX: Double;
+begin
+  FPerch := Default(TLedge);
+  for Ledge in VisibleLedges do
+    if (Ledge.Window <> FLeftBehind) and (Ledge.Y >= FBehavior.Y - ATolerance) and (Ledge.Y < FGround.Y) and
+      PerchRange(Ledge, MinX, MaxX) and (FBehavior.X >= MinX) and (FBehavior.X <= MaxX) and
+      ((FPerch.Window = 0) or (Ledge.Y < FPerch.Y)) then
+      FPerch := Ledge;
+  if (FPerch.Window <> 0) and not QueryWindowBounds(FPerch.Window, FPerchBounds) then
+    FPerch := Default(TLedge);
+  FPerchAge := 0;
+  FPerchHidden := 0;
+  UpdateBounds;
+end;
+
+procedure TPet.LosePerch;
+begin
+  FDropping := True;
+  CatchPerch(0);
+  // The window may have gone full screen: have that looked at now.
+  if Assigned(FOnEnvironmentChanged) then
+    FOnEnvironmentChanged(Self);
+end;
+
+/// After a time out of sight: whatever happened to its window meanwhile,
+/// it is found standing somewhere, not falling out of the sky.
+procedure TPet.Settle;
+begin
+  if FDragging or not Assigned(FSheet) then
+    Exit;
+  FPerchAge := PerchScanSeconds;
+  FPerchHidden := PerchHiddenSeconds;
+  WatchPerch(0);
+  if FBehavior.State = psFall then
+  begin
+    if FDropping then
+      CatchPerch(0);
+    FBehavior.Land;
+  end;
+  SyncAnimation;
+end;
+
+/// Looks up the stretch of its window the character is on. At the end of
+/// one that has become shorter it is pushed along; False when there is
+/// nothing left to stand on.
+function TPet.RefreshPerch: Boolean;
+var
+  Ledge, Best: TLedge;
+  MinX, MaxX, Distance, BestDistance: Double;
+begin
+  Best := Default(TLedge);
+  BestDistance := FSheet.CellWidth / 2;
+  for Ledge in VisibleLedges do
+    if (Ledge.Window = FPerch.Window) and PerchRange(Ledge, MinX, MaxX) then
+    begin
+      Distance := Max(0, Max(MinX - FBehavior.X, FBehavior.X - MaxX));
+      if Distance < BestDistance then
+      begin
+        Best := Ledge;
+        BestDistance := Distance;
+      end;
+    end;
+  Result := Best.Window <> 0;
+  if Result then
+  begin
+    FPerch := Best;
+    UpdateBounds;
+  end;
+end;
+
+procedure TPet.WatchPerch(ADelta: Double);
+var
+  Bounds: TRect;
+  Shift: TPoint;
+  Moved, Gone: Boolean;
+begin
+  FRideLeft := Max(0, FRideLeft - ADelta);
+  if FDragging then
+    Exit;
+  if FDropping then
+  begin
+    if FBehavior.State = psFall then
+    begin
+      // Windows may come and go below it while it falls.
+      if not FBehavior.Rising then
+        CatchPerch(0);
+      Exit;
+    end;
+    FDropping := False;
+    FLeftBehind := 0;
+  end;
+  if FPerch.Window = 0 then
+    Exit;
+
+  if not QueryWindowBounds(FPerch.Window, Bounds) then
+  begin
+    LosePerch;
+    Exit;
+  end;
+  FPerchAge := FPerchAge + ADelta;
+  Moved := Bounds <> FPerchBounds;
+  if not Moved and (FPerchAge < PerchScanSeconds) then
+    Exit;
+
+  Gone := False;
+  if Moved then
+  begin
+    // Rides along when the window is moved; when it is resized only the
+    // height of its top matters.
+    Shift := Bounds.TopLeft - FPerchBounds.TopLeft;
+    if Bounds.Width <> FPerchBounds.Width then
+      Shift.X := 0;
+    FBehavior.Carry(Shift.X, Shift.Y);
+    FPerch.Left := FPerch.Left + Shift.X;
+    FPerch.Right := FPerch.Right + Shift.X;
+    FPerch.Y := Bounds.Top;
+    // Maximized, pulled out from under it, or moved where there is no room.
+    Gone := (Bounds.Width <> FPerchBounds.Width) or (Bounds.Top >= FGround.Y) or
+      (Bounds.Top - Screen.WorkAreaTop < FSheet.CellHeight - FTopInset) or
+      (FPerch.Right <= FGround.Left) or (FPerch.Left >= FGround.Right);
+    FPerchBounds := Bounds;
+    FRideLeft := PerchRideSeconds;
+  end;
+
+  if RefreshPerch then
+    FPerchHidden := 0
+  else
+  begin
+    FPerchHidden := FPerchHidden + FPerchAge;
+    if Gone or (FPerchHidden >= PerchHiddenSeconds) then
+      LosePerch
+    else
+      UpdateBounds;
+  end;
+  FPerchAge := 0;
+end;
+
+function TPet.LeapPause: Double;
+var
+  Pace: Integer;
+begin
+  Pace := EnsureRange(FSettings.Activity, 0, 2);
+  Result := LeapMin[Pace] + Random * (LeapMax[Pace] - LeapMin[Pace]);
+end;
+
+/// Now and then goes from the taskbar to a window, from one window to
+/// another, or back down.
+procedure TPet.Wander(ADelta: Double);
+begin
+  if FLeapWait = 0 then
+    FLeapWait := LeapPause;
+  FLeapWait := Max(0.001, FLeapWait - ADelta);
+
+  if FResting or FFocused or FDragging or FDropping or FTapped or FFollowing or FVisiting or
+    FBehavior.Held or not (FBehavior.State in [psIdle, psWalk, psSit]) then
+  begin
+    FLeapPlanned := False;
+    Exit;
+  end;
+
+  if not FLeapPlanned then
+  begin
+    // Running from the mouse comes first.
+    if (FLeapWait > 0.001) or FBehavior.Heading then
+      Exit;
+    if not PlanLeap then
+    begin
+      FLeapWait := LeapRetrySeconds;
+      Exit;
+    end;
+  end;
+
+  FLeapLeft := FLeapLeft - ADelta;
+  if Abs(FBehavior.X - FLeapFromX) < 2 then
+    Leap
+  else if FLeapLeft <= 0 then
+  begin
+    FLeapPlanned := False;
+    FLeapWait := LeapRetrySeconds;
+  end
+  else if not FBehavior.Heading then
+    FBehavior.WalkTo(FLeapFromX, LeapPace);
+end;
+
+/// Picks somewhere else to be, a spot to land on there and one to leap from.
+function TPet.PlanLeap: Boolean;
+var
+  Ledge: TLedge;
+  Targets: TArray<TLedge>;
+  Target: TLedge;
+  HereMin, HereMax, MinX, MaxX, Reach, Run: Double;
+  Others: Integer;
+begin
+  Result := False;
+  if (FPerch.Window = 0) or not PerchRange(FPerch, HereMin, HereMax) then
+  begin
+    HereMin := FGround.Left;
+    HereMax := FGround.Right - FSheet.CellWidth;
+  end;
+  Reach := LeapAcrossWidths * FSheet.CellWidth;
+
+  Targets := nil;
+  for Ledge in VisibleLedges do
+    if (Ledge.Window <> FPerch.Window) and (Ledge.Y < FGround.Y) and PerchRange(Ledge, MinX, MaxX) and
+      (MinX <= HereMax + Reach) and (MaxX >= HereMin - Reach) then
+    begin
+      Others := 0;
+      if Assigned(FOnCountOthers) then
+        Others := FOnCountOthers(Self, Ledge.Window);
+      if Ledge.Right - Ledge.Left >= (Others + 1) * PerchMinWidths * FSheet.CellWidth then
+        Targets := Targets + [Ledge];
+    end;
+
+  if (FPerch.Window <> 0) and ((Targets = nil) or (Random < LeapDownChance)) then
+  begin
+    Target := Default(TLedge);
+    MinX := FGround.Left;
+    MaxX := FGround.Right - FSheet.CellWidth;
+  end
+  else if Targets <> nil then
+  begin
+    Target := Targets[Random(Length(Targets))];
+    PerchRange(Target, MinX, MaxX);
+  end
+  else
+    Exit;
+
+  MinX := Max(MinX, HereMin - Reach);
+  MaxX := Min(MaxX, HereMax + Reach);
+  // Not on the very edge, where the slightest movement would make it miss.
+  Run := (MaxX - MinX) * 0.15;
+  FLeapToX := MinX + Run + Random * (MaxX - MinX - 2 * Run);
+  Run := LeapRunWidths * FSheet.CellWidth;
+  if FLeapToX < FBehavior.X then
+    Run := -Run;
+  FLeapFromX := EnsureRange(FLeapToX - Run, HereMin, HereMax);
+  FLeapTo := Target.Window;
+  FLeapLeft := LeapPlanSeconds;
+  FLeapPlanned := True;
+  Result := True;
+end;
+
+procedure TPet.Leap;
+var
+  Ledge: TLedge;
+  MinX, MaxX: Double;
+  Y: Integer;
+  Found: Boolean;
+begin
+  FLeapPlanned := False;
+  FLeapWait := LeapRetrySeconds;
+  // The window may have been moved or closed since it set off.
+  Y := FGround.Y;
+  Found := FLeapTo = 0;
+  if not Found then
+    for Ledge in VisibleLedges do
+      if (Ledge.Window = FLeapTo) and PerchRange(Ledge, MinX, MaxX) and
+        (FLeapToX >= MinX) and (FLeapToX <= MaxX) then
+      begin
+        Y := Ledge.Y;
+        Found := True;
+      end;
+  if not Found or not FBehavior.LeapTo(FLeapToX, Y, LeapClearance * (FSheet.CellHeight - FTopInset)) then
+    Exit;
+
+  FLeapWait := LeapPause;
+  FLeftBehind := FPerch.Window;
+  FPerch := Default(TLedge);
+  FDropping := True;
+  UpdateBounds;
+end;
+
+function TPet.UsesWindow(AWindow: HWND): Boolean;
+begin
+  Result := (FPerch.Window = AWindow) or
+    ((FLeapPlanned or FDropping) and (FLeapTo = AWindow));
+end;
+
+function TPet.StandsWith(AOther: TPet): Boolean;
+begin
+  Result := FPerch.Window = AOther.FPerch.Window;
 end;
 
 procedure TPet.SetAway(AValue: Boolean);
@@ -272,6 +638,7 @@ begin
   end
   else
   begin
+    Settle;
     FShownValid := False;
     Render;
     FWindow.ShowNoActivate;
@@ -367,6 +734,12 @@ begin
   FBehavior.Activity := FSettings.Activity;
   if FSettings.SizePercent <> FAppliedSize then
     RebuildSheet;
+  if not FSettings.OnWindows then
+  begin
+    FLeapPlanned := False;
+    if FPerch.Window <> 0 then
+      LosePerch;
+  end;
 end;
 
 function TPet.DisplayName: string;
@@ -396,11 +769,13 @@ begin
       Hush;
   end;
 
+  WatchPerch(ADelta);
   FWaitLeft := Max(0, FWaitLeft - ADelta);
   // The character stands still while it has the user's attention, or
   // another character's.
   FBehavior.Held := FHovering or FBubble.IsShowing or (FWaitLeft > 0);
   WatchCursor(ADelta);
+  Wander(ADelta);
   FBehavior.Update(ADelta);
   if not FBehavior.Heading then
     FVisiting := False;
@@ -424,13 +799,16 @@ function TPet.NextInterval: Integer;
 begin
   // Fast only while something on screen is changing; a resting character
   // costs a wake-up per animation frame at most.
-  if FBehavior.IsMoving then
+  if FBehavior.IsMoving or (FRideLeft > 0) then
     Exit(MotionInterval);
   Result := FAnimator.FrameInterval;
   if Result = 0 then
     Result := RestInterval;
   if FCursorZone > 0 then
     Result := Min(Result, WatchInterval);
+  // The window under it may be moved at any time.
+  if FPerch.Window <> 0 then
+    Result := Min(Result, PerchInterval);
   if (FBubble.IsShowing and FBubbleTimed) or (FWaitLeft > 0) then
     Result := Min(Result, 250);
   Result := EnsureRange(Result, MotionInterval, RestInterval);
@@ -480,6 +858,7 @@ begin
       // The mouse came rushing at it.
       if Random < FleeChance then
       begin
+        FLeapPlanned := False;
         FBehavior.WalkTo(FBehavior.X - Side * FleeWidths * Width, FleePace);
         FCursorRest := CursorRestSeconds;
       end;
@@ -539,14 +918,16 @@ begin
   FSinceTalk := 0;
 end;
 
+function TPet.BubbleAnchor: TPoint;
+begin
+  Result := Point(FShownPos.X + FSheet.CellWidth div 2, FShownPos.Y + FTopInset);
+end;
+
 procedure TPet.Say(const AText: string; ASeconds: Double);
-var
-  Anchor: TPoint;
 begin
   if (AText = '') or not FShownValid then
     Exit;
-  Anchor := Point(FShownPos.X + FSheet.CellWidth div 2, FShownPos.Y + FTopInset);
-  FBubble.ShowText(AText, Anchor, FGround.Dpi, FGround.Left, FGround.Right);
+  FBubble.ShowText(AText, BubbleAnchor, FGround.Dpi, FGround.Left, FGround.Right, Screen.WorkAreaTop);
   FBubbleTimed := ASeconds > 0;
   FBubbleTimeLeft := ASeconds;
   Wake;
@@ -635,6 +1016,11 @@ begin
   if FShownValid and (Position = FShownPos) and (Source = FShownSource) then
     Exit;
   FWindow.PresentSurface(FSheet.Atlas, Source, Position);
+  if FBubble.IsShowing and (Position <> FShownPos) then
+  begin
+    FShownPos := Position;
+    FBubble.Follow(BubbleAnchor);
+  end;
   FShownPos := Position;
   FShownSource := Source;
   FShownValid := True;
@@ -650,6 +1036,11 @@ begin
   Hush;
   FDragOffset := AScreenPos - FShownPos;
   FBehavior.BeginDrag;
+  FDropping := False;
+  FLeapPlanned := False;
+  FLeftBehind := 0;
+  FPerch := Default(TLedge);
+  UpdateBounds;
   Wake;
 end;
 
@@ -667,6 +1058,11 @@ procedure TPet.WindowDragEnd(Sender: TObject);
 begin
   FDragging := False;
   FBehavior.EndDrag;
+  if FBehavior.State = psFall then
+  begin
+    FDropping := True;
+    CatchPerch(PerchDropTolerance * FSheet.CellHeight);
+  end;
   Wake;
 end;
 

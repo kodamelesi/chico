@@ -27,6 +27,7 @@ uses
   Chico.AI.Client in 'src\Chico.AI.Client.pas',
   Chico.AI.LineGenerator in 'src\Chico.AI.LineGenerator.pas',
   Chico.Shell.Taskbar in 'src\Chico.Shell.Taskbar.pas',
+  Chico.Shell.WindowTops in 'src\Chico.Shell.WindowTops.pas',
   Chico.Shell.Fullscreen in 'src\Chico.Shell.Fullscreen.pas',
   Chico.Shell.Autostart in 'src\Chico.Shell.Autostart.pas',
   Chico.Shell.Tray in 'src\Chico.Shell.Tray.pas',

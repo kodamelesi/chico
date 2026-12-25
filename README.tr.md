@@ -8,7 +8,7 @@ Windows için bir masaüstü arkadaşı: görev çubuğunun üstünde yürüyen,
 
 ## Neler yapar
 
-- **Görev çubuğunda yaşar.** Yürür, oturur, uyur; fareyle tutulup bırakılabilir ve bir uygulama tam ekran olunca aradan çekilir.
+- **Görev çubuğunda yaşar.** Yürür, oturur, uyur; ara sıra açık pencerelerin üstüne zıplar (ayarlardan kapatılabilir); fareyle tutulup bırakılabilir ve bir uygulama tam ekran olunca aradan çekilir.
 - **53 karakter**, beş kategoride (hayvanlar, meslekler, fantastik, nesneler, maceracılar). Ada, kategoriye ya da bir özelliğe göre aranabilir; yenileri uygulamanın içinden indirilebilir.
 - **Konuşur.** Her karakterin kendine ait 200 repliği vardır: sabaha, gece geç saate, hafta sonuna ve uzun çalışmaya özel olanlar dahil. Size adınızla seslenebilir, karaktere de istediğiniz adı verebilirsiniz.
 - **Hatırlatır.** İsterseniz su içmeyi ve mola vermeyi hatırlatır.

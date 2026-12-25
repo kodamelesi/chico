@@ -12,11 +12,16 @@ type
   TBubbleWindow = class(TLayeredForm)
   private
     FSurface: TLayeredSurface;
+    FOffset: TPoint; // of the window from the anchor
+    FMinY: Integer;
   public
     constructor Create(AOwner: TComponent); override;
     /// Shows AText in a bubble whose tail points at AAnchor (the top centre
-    /// of the character, in screen pixels), kept between AMinX and AMaxX.
-    procedure ShowText(const AText: string; const AAnchor: TPoint; ADpi, AMinX, AMaxX: Integer);
+    /// of the character, in screen pixels), kept between AMinX and AMaxX
+    /// and below AMinY.
+    procedure ShowText(const AText: string; const AAnchor: TPoint; ADpi, AMinX, AMaxX, AMinY: Integer);
+    /// Keeps a bubble that is showing with the character as it moves.
+    procedure Follow(const AAnchor: TPoint);
     procedure HideBubble;
   end;
 
@@ -32,7 +37,7 @@ begin
 end;
 
 procedure TBubbleWindow.ShowText(const AText: string; const AAnchor: TPoint;
-  ADpi, AMinX, AMaxX: Integer);
+  ADpi, AMinX, AMaxX, AMinY: Integer);
 var
   Scale, MaxTextWidth, Zero, Tall: Single;
   X0, Y0, X1, Y1, Diameter, TailCenter, TailHalf, TailTip: Single;
@@ -143,8 +148,17 @@ begin
     Family.Free;
   end;
 
-  PresentSurface(FSurface, Rect(0, 0, Width, Height), Point(Left, Top));
+  FOffset := Point(Left, Top) - AAnchor;
+  FMinY := AMinY;
+  PresentSurface(FSurface, Rect(0, 0, Width, Height), Point(Left, Max(Top, FMinY)));
   ShowNoActivate;
+end;
+
+procedure TBubbleWindow.Follow(const AAnchor: TPoint);
+begin
+  if IsShowing then
+    SetWindowPos(Handle, 0, AAnchor.X + FOffset.X, Max(AAnchor.Y + FOffset.Y, FMinY), 0, 0,
+      SWP_NOSIZE or SWP_NOZORDER or SWP_NOACTIVATE or SWP_NOOWNERZORDER);
 end;
 
 procedure TBubbleWindow.HideBubble;

@@ -8,7 +8,7 @@ A desktop pet for Windows: a small character that walks along the top of your ta
 
 ## What it does
 
-- **Lives on the taskbar.** It walks, sits, sleeps, can be picked up with the mouse and dropped, and gets out of the way when an application goes full screen.
+- **Lives on the taskbar.** It walks, sits, sleeps, now and then leaps onto your open windows (this can be switched off in the settings), can be picked up with the mouse and dropped, and gets out of the way when an application goes full screen.
 - **53 characters** in five categories (animals, professions, fantasy, objects, adventurers). Search by name, category or a trait; more can be downloaded from inside the application.
 - **Talks.** Every character ships with 200 lines of its own, for mornings, late nights, weekends and long working stretches. It can call you by your name and you can rename the character.
 - **Reminds.** Optional nudges to drink water and take a break.

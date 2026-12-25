@@ -40,6 +40,7 @@ type
     FUserName: TChicoEdit;
     FPetName: TChicoEdit;
     FActivity: TChicoSegmented;
+    FOnWindows: TChicoToggle;
     FSize: TChicoSlider;
     FSizeValue: TLabel;
     FReminders: TChicoToggle;
@@ -86,6 +87,7 @@ type
     procedure UserNameChange(Sender: TObject);
     procedure PetNameChange(Sender: TObject);
     procedure ActivityChange(Sender: TObject);
+    procedure OnWindowsChange(Sender: TObject);
     procedure SizeChange(Sender: TObject);
     procedure RemindersChange(Sender: TObject);
     procedure IntervalChange(Sender: TObject);
@@ -323,6 +325,11 @@ begin
   FActivity.Items := [SActivityRare, SActivityNormal, SActivityOften];
   FActivity.OnChange := ActivityChange;
   Place(FActivity, Page, 0, Y, InnerWidth, ControlHeight);
+  Inc(Y, ControlHeight + 4);
+  FOnWindows := TChicoToggle.Create(Self);
+  FOnWindows.Caption := SSettingsOnWindows;
+  FOnWindows.OnChange := OnWindowsChange;
+  Place(FOnWindows, Page, 0, Y, InnerWidth, ControlHeight);
   Inc(Y, ControlHeight + SectionGap);
 
   AddHeading(Page, SSettingsSize, Y);
@@ -713,6 +720,7 @@ begin
   if Trim(FUserName.Text) <> FSettings.UserName then
     FUserName.Text := FSettings.UserName;
   FActivity.ItemIndex := EnsureRange(FSettings.Activity, 0, 2);
+  FOnWindows.Checked := FSettings.OnWindows;
   FSize.Value := FSettings.SizePercent;
   FSizeValue.Caption := Format('%%%d', [FSettings.SizePercent]);
   FReminders.Checked := FSettings.RemindersEnabled;
@@ -765,6 +773,12 @@ end;
 procedure TSettingsWindow.ActivityChange(Sender: TObject);
 begin
   FSettings.Activity := FActivity.ItemIndex;
+  Changed;
+end;
+
+procedure TSettingsWindow.OnWindowsChange(Sender: TObject);
+begin
+  FSettings.OnWindows := FOnWindows.Checked;
   Changed;
 end;
 

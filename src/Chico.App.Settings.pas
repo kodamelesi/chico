@@ -29,6 +29,7 @@ type
     FRecent: TArray<string>;
     FActivity: Integer;
     FSizePercent: Integer;
+    FOnWindows: Boolean;
     FRemindersEnabled: Boolean;
     FReminderMinutes: Integer;
     FUserName: string;
@@ -88,6 +89,8 @@ type
     /// How often the character walks: 0 rarely, 1 normally, 2 often.
     property Activity: Integer read FActivity write FActivity;
     property SizePercent: Integer read FSizePercent write FSizePercent;
+    /// Whether it climbs onto the windows of other applications.
+    property OnWindows: Boolean read FOnWindows write FOnWindows;
     property RemindersEnabled: Boolean read FRemindersEnabled write FRemindersEnabled;
     property ReminderMinutes: Integer read FReminderMinutes write FReminderMinutes;
     /// What the character calls the user; empty when not given.
@@ -264,6 +267,7 @@ begin
   FFileName := AFileName;
   FActivity := 1;
   FSizePercent := 100;
+  FOnWindows := True;
   FRemindersEnabled := True;
   FReminderMinutes := 60;
   FPomodoroWork := 25;
@@ -322,6 +326,7 @@ begin
         FRecent := FRecent + [Trim(Entry)];
     FActivity := EnsureRange(Ini.ReadInteger('pet', 'activity', FActivity), 0, 2);
     FSizePercent := EnsureRange(Ini.ReadInteger('pet', 'size', FSizePercent), 25, 400);
+    FOnWindows := Ini.ReadBool('pet', 'onWindows', FOnWindows);
     FRemindersEnabled := Ini.ReadBool('reminders', 'enabled', FRemindersEnabled);
     FReminderMinutes := EnsureRange(Ini.ReadInteger('reminders', 'minutes', FReminderMinutes), 1, 24 * 60);
     FUserName := Trim(Ini.ReadString('user', 'name', ''));
@@ -394,6 +399,7 @@ begin
     Ini.WriteString('pet', 'recent', string.Join(',', FRecent));
     Ini.WriteInteger('pet', 'activity', FActivity);
     Ini.WriteInteger('pet', 'size', FSizePercent);
+    Ini.WriteBool('pet', 'onWindows', FOnWindows);
     Ini.WriteBool('reminders', 'enabled', FRemindersEnabled);
     Ini.WriteInteger('reminders', 'minutes', FReminderMinutes);
     Ini.WriteString('user', 'name', FUserName);

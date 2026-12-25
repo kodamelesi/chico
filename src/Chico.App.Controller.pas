@@ -78,6 +78,7 @@ type
     procedure MeetPets(ADelta: Double);
     function MeetPause: Double;
     procedure WirePet(APet: TPet);
+    function CountOthers(APet: TPet; AWindow: HWND): Integer;
     procedure SettingsPlace(ASlot: Integer; const AId: string);
     function NextInterval: Integer;
     procedure WakeTimer;
@@ -612,11 +613,22 @@ begin
       Result := True;
 end;
 
+function TAppController.CountOthers(APet: TPet; AWindow: HWND): Integer;
+var
+  Pet: TPet;
+begin
+  Result := 0;
+  for Pet in FPets do
+    if (Pet <> APet) and Pet.UsesWindow(AWindow) then
+      Inc(Result);
+end;
+
 procedure TAppController.WirePet(APet: TPet);
 begin
   APet.OnWake := PetWake;
   APet.OnLook := PetLook;
   APet.OnHoverText := PetHoverText;
+  APet.OnCountOthers := CountOthers;
   APet.OnContextMenu := PetContextMenu;
   APet.OnEnvironmentChanged := PetEnvironmentChanged;
 end;
@@ -698,7 +710,7 @@ begin
     begin
       First := FPets[I];
       Second := FPets[J];
-      if not First.CanMeet or not Second.CanMeet or
+      if not First.CanMeet or not Second.CanMeet or not First.StandsWith(Second) or
         (Abs(First.Middle - Second.Middle) > MeetWidths * (First.Width + Second.Width) / 2) then
         Continue;
       if Random < 0.5 then
@@ -722,7 +734,7 @@ begin
   begin
     First := FPets[Random(FPets.Count)];
     Second := FPets[Random(FPets.Count)];
-    if (First <> Second) and First.CanMeet and Second.CanMeet then
+    if (First <> Second) and First.CanMeet and Second.CanMeet and First.StandsWith(Second) then
       First.Visit(Second);
   end;
 end;

@@ -18,6 +18,7 @@ type
     FMaxX: Double;
     FGroundY: Double;
     FTimeLeft: Double;
+    FVelocityX: Double;    // in the air only
     FVelocityY: Double;
     FWalkSpeed: Double;
     FGravity: Double;
@@ -33,11 +34,15 @@ type
     procedure SetAsleep(AValue: Boolean);
     procedure SetActivity(AValue: Integer);
     procedure SetFocused(AValue: Boolean);
+    function GetRising: Boolean;
   public
     constructor Create;
     /// The strip the character may walk on. Called again whenever the
     /// taskbar, the resolution or the character's size changes.
     procedure SetGround(AMinX, AMaxX, AGroundY: Double);
+    /// Moves the character along with what it stands on. SetGround follows
+    /// with the new place of the ground.
+    procedure Carry(ADeltaX, ADeltaY: Double);
     /// Puts the character on the ground at a random spot.
     procedure PlaceRandomly;
     procedure Update(ADelta: Double);
@@ -47,6 +52,12 @@ type
     /// A small jump on the spot, AHeight pixels high. Returns False when the
     /// character is not standing on the ground or is asleep.
     function Hop(AHeight: Double): Boolean;
+    /// Leaps in an arc that comes down at AX, AY, rising AClearance above
+    /// the higher of the two ends. Where it lands is up to SetGround, which
+    /// may be called on the way. Returns False when it cannot jump now.
+    function LeapTo(AX, AY, AClearance: Double): Boolean;
+    /// Ends a fall or a leap at once, on the ground.
+    procedure Land;
     /// Walks to AX at APace times its usual speed and stops there. Ignored
     /// while it is asleep, held, dragged or in the air.
     procedure WalkTo(AX, APace: Double);
@@ -55,6 +66,8 @@ type
     /// True while the position changes every frame.
     function IsMoving: Boolean;
     property State: TPetState read FState;
+    /// In the air and still on the way up.
+    property Rising: Boolean read GetRising;
     property X: Double read FX;
     property Y: Double read FY;
     /// 1 when facing right, -1 when facing left.
@@ -147,13 +160,25 @@ begin
   FMinX := AMinX;
   FMaxX := Max(AMinX, AMaxX);
   FGroundY := AGroundY;
+  FTargetX := EnsureRange(FTargetX, FMinX, FMaxX);
   if FState = psDrag then
     Exit;
   FX := EnsureRange(FX, FMinX, FMaxX);
+  if GetRising then
+    Exit; // a leap starts below the ground it is meant for
   if FY > FGroundY then
     FY := FGroundY // the ground rose: step up onto it
   else if (FY < FGroundY) and (FState <> psFall) then
     Enter(psFall); // the ground dropped away
+end;
+
+procedure TPetBehavior.Carry(ADeltaX, ADeltaY: Double);
+begin
+  if FState = psDrag then
+    Exit;
+  FX := FX + ADeltaX;
+  FY := FY + ADeltaY;
+  FTargetX := FTargetX + ADeltaX;
 end;
 
 procedure TPetBehavior.PlaceRandomly;
@@ -191,7 +216,10 @@ begin
     psSleep:
       FTimeLeft := RandomBetween(20, 60);
     psFall:
-      FVelocityY := 0;
+      begin
+        FVelocityX := 0;
+        FVelocityY := 0;
+      end;
   end;
 end;
 
@@ -235,15 +263,10 @@ begin
     psFall:
       begin
         FVelocityY := FVelocityY + FGravity * ADelta;
+        FX := FX + FVelocityX * ADelta;
         FY := FY + FVelocityY * ADelta;
-        if FY >= FGroundY then
-        begin
-          FY := FGroundY;
-          if FAsleep then
-            Enter(psSleep)
-          else
-            Enter(psIdle);
-        end;
+        if (FY >= FGroundY) and (FVelocityY >= 0) then
+          Land;
         Exit;
       end;
   end;
@@ -358,6 +381,41 @@ begin
     Exit;
   Enter(psFall);
   FVelocityY := -Sqrt(2 * FGravity * AHeight);
+end;
+
+function TPetBehavior.LeapTo(AX, AY, AClearance: Double): Boolean;
+var
+  Apex, Rise, Drop: Double;
+begin
+  Result := (FState in [psIdle, psWalk, psSit]) and not FAsleep and not FHeld and
+    (AClearance > 0) and (FGravity > 0);
+  if not Result then
+    Exit;
+  Apex := Min(FY, AY) - AClearance;
+  Rise := Sqrt(2 * (FY - Apex) / FGravity);
+  Drop := Sqrt(2 * (AY - Apex) / FGravity);
+  if Abs(AX - FX) >= 1 then
+    FDirection := Sign(AX - FX);
+  Enter(psFall);
+  FVelocityY := -FGravity * Rise;
+  FVelocityX := (AX - FX) / (Rise + Drop);
+end;
+
+procedure TPetBehavior.Land;
+begin
+  if FState <> psFall then
+    Exit;
+  FX := EnsureRange(FX, FMinX, FMaxX);
+  FY := FGroundY;
+  if FAsleep then
+    Enter(psSleep)
+  else
+    Enter(psIdle);
+end;
+
+function TPetBehavior.GetRising: Boolean;
+begin
+  Result := (FState = psFall) and (FVelocityY < 0);
 end;
 
 function TPetBehavior.IsMoving: Boolean;
