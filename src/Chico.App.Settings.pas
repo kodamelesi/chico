@@ -7,6 +7,7 @@ uses
 
 const
   MaxOwnReminders = 20;
+  MaxCompanions = 2; // characters on screen beside the first
 
 type
   /// Something the user asked to be reminded of at a time of day.
@@ -24,6 +25,7 @@ type
   private
     FFileName: string;
     FCharacterId: string;
+    FCompanions: TArray<string>;
     FRecent: TArray<string>;
     FActivity: Integer;
     FSizePercent: Integer;
@@ -57,6 +59,8 @@ type
     /// An empty name, or one equal to ADefault, removes the user's choice.
     procedure SetPetName(const AId, AName, ADefault: string);
     property CharacterId: string read FCharacterId write FCharacterId;
+    /// The other characters on screen beside that one, MaxCompanions at most.
+    property Companions: TArray<string> read FCompanions write FCompanions;
     /// Minutes of work and of rest in one pomodoro round.
     property PomodoroWork: Integer read FPomodoroWork;
     property PomodoroBreak: Integer read FPomodoroBreak;
@@ -304,6 +308,10 @@ begin
   Values := TStringList.Create;
   try
     FCharacterId := Ini.ReadString('pet', 'character', FCharacterId);
+    FCompanions := nil;
+    for Entry in Ini.ReadString('pet', 'companions', '').Split([',']) do
+      if (Trim(Entry) <> '') and (Length(FCompanions) < MaxCompanions) then
+        FCompanions := FCompanions + [Trim(Entry)];
     FRecent := nil;
     for Entry in Ini.ReadString('pet', 'recent', '').Split([',']) do
       if Trim(Entry) <> '' then
@@ -377,6 +385,7 @@ begin
   Ini := TMemIniFile.Create(FFileName, TEncoding.UTF8);
   try
     Ini.WriteString('pet', 'character', FCharacterId);
+    Ini.WriteString('pet', 'companions', string.Join(',', FCompanions));
     Ini.WriteString('pet', 'recent', string.Join(',', FRecent));
     Ini.WriteInteger('pet', 'activity', FActivity);
     Ini.WriteInteger('pet', 'size', FSizePercent);

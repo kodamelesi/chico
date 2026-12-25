@@ -10,6 +10,7 @@ uses
   Chico.App.Strings in 'src\Chico.App.Strings.pas',
   Chico.App.Paths in 'src\Chico.App.Paths.pas',
   Chico.App.Settings in 'src\Chico.App.Settings.pas',
+  Chico.App.Pet in 'src\Chico.App.Pet.pas',
   Chico.App.Controller in 'src\Chico.App.Controller.pas',
   Chico.App.Updater in 'src\Chico.App.Updater.pas',
   Chico.Graphics.LayeredSurface in 'src\Chico.Graphics.LayeredSurface.pas',

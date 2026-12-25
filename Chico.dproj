@@ -101,6 +101,7 @@
         <DCCReference Include="src\Chico.App.Strings.pas"/>
         <DCCReference Include="src\Chico.App.Paths.pas"/>
         <DCCReference Include="src\Chico.App.Settings.pas"/>
+        <DCCReference Include="src\Chico.App.Pet.pas"/>
         <DCCReference Include="src\Chico.App.Controller.pas"/>
         <DCCReference Include="src\Chico.App.Updater.pas"/>
         <DCCReference Include="src\Chico.Graphics.LayeredSurface.pas"/>

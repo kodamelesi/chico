@@ -8,6 +8,8 @@ uses
   Chico.UI.Theme, Chico.UI.Controls, Chico.UI.QuickPanel, Chico.AI.Client;
 
 type
+  TPlaceEvent = procedure(ASlot: Integer; const AId: string) of object;
+
   /// The settings window. There is no OK or Cancel: every change is written
   /// to the TSettings object at once and announced through OnChanged, so the
   /// character on the taskbar reacts while the window is still open.
@@ -27,6 +29,10 @@ type
     FMore: TChicoButton;
     FLanguage: TChicoSegmented;
     FSelected: Integer;
+    FSlots: TChicoSegmented;   // the characters on screen; the grid fills the chosen one
+    FRemove: TChicoButton;
+    FSlot: Integer;
+    FOnScreen: TArray<string>;
     FAvatars: TArray<TChicoAvatar>;
     FTabs: TChicoSegmented;
     FPages: array[0..3] of TWinControl;
@@ -58,7 +64,7 @@ type
     FAIKey: TChicoEdit;
     FAIStatus: TLabel;
     FAlive: IAliveFlag;
-    FOnSelectCharacter: TCharacterEvent;
+    FOnPlace: TPlaceEvent;
     FOnChanged: TNotifyEvent;
     FOnMoreCharacters: TNotifyEvent;
     procedure MoreClick(Sender: TObject);
@@ -74,6 +80,9 @@ type
     procedure UpdateSearchKey(AIndex: Integer);
     procedure Changed;
     procedure AvatarClick(Sender: TObject);
+    procedure SlotChange(Sender: TObject);
+    procedure RemoveClick(Sender: TObject);
+    procedure ShowSlot;
     procedure UserNameChange(Sender: TObject);
     procedure PetNameChange(Sender: TObject);
     procedure ActivityChange(Sender: TObject);
@@ -103,12 +112,15 @@ type
       AThumbnails: TCharacterThumbnails);
     destructor Destroy; override;
     /// Makes the controls show what the settings currently hold.
-    procedure Sync(const ACharacterId: string);
+    /// ACharacters: the characters on screen, the first one first.
+    procedure Sync(const ACharacters: TArray<string>);
     /// What the update row says and what its button offers.
     procedure SetUpdateState(const AText, AButton: string; AEnabled: Boolean);
     property OnUpdateClick: TNotifyEvent read FOnUpdateClick write FOnUpdateClick;
     property ActiveTab: Integer read GetActiveTab write SetActiveTab;
-    property OnSelectCharacter: TCharacterEvent read FOnSelectCharacter write FOnSelectCharacter;
+    /// A character was picked for a place on screen (0 is the first), or,
+    /// with an empty id, the friend in that place was sent away.
+    property OnPlace: TPlaceEvent read FOnPlace write FOnPlace;
     property OnChanged: TNotifyEvent read FOnChanged write FOnChanged;
     /// The user asked for the characters that can be downloaded.
     property OnMoreCharacters: TNotifyEvent read FOnMoreCharacters write FOnMoreCharacters;
@@ -143,7 +155,9 @@ const
   AvatarRows = 2; // rows of characters seen at once; more are scrolled to
   FilterSpace = ControlHeight + Gap; // the category selector above the characters
   SearchSpace = ControlHeight + Gap;
-  PageHeight = SearchSpace + FilterSpace + AvatarRows * (AvatarHeight + Gap) - Gap + SectionGap + HeadingHeight + ControlHeight;
+  FriendsSpace = HeadingHeight + ControlHeight + SectionGap; // who is on screen, above the list
+  RemoveWidth = 92;
+  PageHeight = FriendsSpace + SearchSpace + FilterSpace + AvatarRows * (AvatarHeight + Gap) - Gap + SectionGap + HeadingHeight + ControlHeight;
 
 /// Index of the entry closest to AValue, so a hand-edited setting still
 /// selects something sensible.
@@ -211,9 +225,18 @@ begin
   Place(FTabs, Self, Pad, Pad - 4, InnerWidth, ControlHeight);
   PageTop := Pad - 4 + ControlHeight + SectionGap;
 
-  // Page 1: the characters and the two names.
+  // Page 1: who is on screen, the characters to choose from and the two names.
   Page := AddPage;
   FPages[0] := Page;
+  AddHeading(Page, SFriends, 0);
+  FSlots := TChicoSegmented.Create(Self);
+  FSlots.Items := [SFriendAdd, SFriendAdd, SFriendAdd];
+  FSlots.OnChange := SlotChange;
+  Place(FSlots, Page, 0, HeadingHeight, InnerWidth - RemoveWidth - Gap, ControlHeight);
+  FRemove := TChicoButton.Create(Self);
+  FRemove.Caption := SFriendRemove;
+  FRemove.OnClick := RemoveClick;
+  Place(FRemove, Page, InnerWidth - RemoveWidth, HeadingHeight, RemoveWidth, ControlHeight);
   FScroll := TScrollBox.Create(Self);
   FScroll.BorderStyle := bsNone;
   FScroll.ParentBackground := False;
@@ -257,15 +280,15 @@ begin
   FSearch := TChicoEdit.Create(Self);
   FSearch.SetPlaceholder(SSearchHint);
   FSearch.OnChange := SearchChange;
-  Place(FSearch, Page, 0, 0, InnerWidth, ControlHeight);
-  FilterPx := UiPx(SearchSpace);
+  Place(FSearch, Page, 0, FriendsSpace, InnerWidth, ControlHeight);
+  FilterPx := UiPx(FriendsSpace + SearchSpace);
   FFilter.Visible := Length(FFilterItems) > 1;
   if FFilter.Visible then
   begin
     FFilter.SetBounds(0, FilterPx, UiPx(InnerWidth), FFilter.HeightFor(UiPx(InnerWidth)));
     Inc(FilterPx, FFilter.Height + UiPx(Gap));
   end;
-  FScroll.SetBounds(0, FilterPx, UiPx(InnerWidth + Pad), UiPx(SearchSpace + FilterSpace + ListHeight) - FilterPx);
+  FScroll.SetBounds(0, FilterPx, UiPx(InnerWidth + Pad), UiPx(FriendsSpace + SearchSpace + FilterSpace + ListHeight) - FilterPx);
   FNoResult := TLabel.Create(Self);
   FNoResult.Parent := FScroll;
   FNoResult.Caption := SSearchNone;
@@ -275,7 +298,7 @@ begin
   FNoResult.Visible := False;
   FFilter.ItemIndex := 0;
   ArrangeAvatars;
-  Y := SearchSpace + FilterSpace + ListHeight + SectionGap;
+  Y := FriendsSpace + SearchSpace + FilterSpace + ListHeight + SectionGap;
 
   Half := (InnerWidth - Gap) div 2;
   AddHeading(Page, SSettingsPetName, Y);
@@ -622,22 +645,71 @@ begin
   Result.Transparent := True;
 end;
 
-procedure TSettingsWindow.Sync(const ACharacterId: string);
+procedure TSettingsWindow.ShowSlot;
 var
-  I: Integer;
+  I, J, Place: Integer;
+  Names: TArray<string>;
+  Wanted: string;
 begin
+  // A place past the first free one is the first free one.
+  FSlot := EnsureRange(FSlot, 0, Min(Length(FOnScreen), MaxCompanions));
+  SetLength(Names, MaxCompanions + 1);
+  for I := 0 to High(Names) do
+    Names[I] := SFriendAdd;
   FSelected := -1;
   for I := 0 to High(FAvatars) do
   begin
-    FAvatars[I].Selected := SameText(FIds[I], ACharacterId);
+    Place := -1;
+    for J := 0 to High(FOnScreen) do
+      if SameText(FIds[I], FOnScreen[J]) then
+        Place := J;
+    if (Place >= 0) and (Place <= High(Names)) then
+      Names[Place] := FSettings.PetName(FIds[I], FDefaultNames[I]);
+    // The grid marks the one in the chosen place, and numbers them all
+    // once there is more than one.
+    FAvatars[I].Selected := Place = FSlot;
+    if (Place >= 0) and (Length(FOnScreen) > 1) then
+      FAvatars[I].Badge := IntToStr(Place + 1)
+    else
+      FAvatars[I].Badge := '';
     if FAvatars[I].Selected then
       FSelected := I;
   end;
+  FSlots.Items := Names;
+  FSlots.ItemIndex := FSlot;
+  FRemove.Enabled := (FSlot > 0) and (FSlot < Length(FOnScreen));
   if (FSelected >= 0) and FAvatars[FSelected].Visible then
     FScroll.ScrollInView(FAvatars[FSelected]);
   // Left alone while being typed in, or the caret would jump.
-  if (FSelected >= 0) and (Trim(FPetName.Text) <> FSettings.PetName(FIds[FSelected], FDefaultNames[FSelected])) then
-    FPetName.Text := FSettings.PetName(FIds[FSelected], FDefaultNames[FSelected]);
+  Wanted := '';
+  if FSelected >= 0 then
+    Wanted := FSettings.PetName(FIds[FSelected], FDefaultNames[FSelected]);
+  if Trim(FPetName.Text) <> Wanted then
+    FPetName.Text := Wanted;
+end;
+
+procedure TSettingsWindow.SlotChange(Sender: TObject);
+begin
+  FSlot := FSlots.ItemIndex;
+  ShowSlot;
+end;
+
+procedure TSettingsWindow.RemoveClick(Sender: TObject);
+var
+  Slot: Integer;
+begin
+  if (FSlot < 1) or (FSlot >= Length(FOnScreen)) then
+    Exit;
+  Slot := FSlot;
+  FSlot := 0;
+  if Assigned(FOnPlace) then
+    FOnPlace(Slot, '');
+end;
+
+procedure TSettingsWindow.Sync(const ACharacters: TArray<string>);
+begin
+  FOnScreen := ACharacters;
+  ShowSlot;
   if Trim(FUserName.Text) <> FSettings.UserName then
     FUserName.Text := FSettings.UserName;
   FActivity.ItemIndex := EnsureRange(FSettings.Activity, 0, 2);
@@ -669,8 +741,8 @@ end;
 
 procedure TSettingsWindow.AvatarClick(Sender: TObject);
 begin
-  if Assigned(FOnSelectCharacter) then
-    FOnSelectCharacter(FIds[(Sender as TControl).Tag]);
+  if Assigned(FOnPlace) then
+    FOnPlace(FSlot, FIds[(Sender as TControl).Tag]);
 end;
 
 procedure TSettingsWindow.UserNameChange(Sender: TObject);
@@ -686,6 +758,7 @@ begin
   FSettings.SetPetName(FIds[FSelected], FPetName.Text, FDefaultNames[FSelected]);
   FAvatars[FSelected].Caption := FSettings.PetName(FIds[FSelected], FDefaultNames[FSelected]);
   UpdateSearchKey(FSelected);
+  ShowSlot;
   Changed;
 end;
 

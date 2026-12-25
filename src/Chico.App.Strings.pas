@@ -19,6 +19,7 @@ const
   LanguageNames: array[TLanguage] of string = ('Türkçe', 'English');
 
 var
+  SFriends, SFriendAdd, SFriendRemove: string;
   SMenuCharacter, SMenuPause, SMenuReminders, SMenuSettings, SMenuExit: string;
 
   SSettingsTitle, SSettingsActivity, SActivityRare, SActivityNormal, SActivityOften, SSettingsSize,
@@ -108,6 +109,9 @@ end;
 procedure UseTurkish;
 begin
   SMenuCharacter := 'Karakter';
+  SFriends := 'Ekrandaki arkadaşlar';
+  SFriendAdd := '+ Ekle';
+  SFriendRemove := 'Kaldır';
   SMenuPause := 'Duraklat';
   SMenuReminders := 'Hatırlatmalar';
   SPomodoro := 'Pomodoro';
@@ -236,6 +240,9 @@ end;
 procedure UseEnglish;
 begin
   SMenuCharacter := 'Character';
+  SFriends := 'Friends on screen';
+  SFriendAdd := '+ Add';
+  SFriendRemove := 'Remove';
   SMenuPause := 'Pause';
   SMenuReminders := 'Reminders';
   SPomodoro := 'Pomodoro';

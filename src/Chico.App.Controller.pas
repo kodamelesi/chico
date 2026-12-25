@@ -4,27 +4,25 @@ interface
 
 uses
   Winapi.Windows, System.Classes, System.SysUtils, System.Types, System.Diagnostics,
+  System.Generics.Collections,
   Vcl.ExtCtrls,
-  Chico.App.Settings, Chico.Characters.Pack, Chico.Graphics.SpriteSheet,
-  Chico.Graphics.Animator, Chico.Behavior.StateMachine, Chico.Hints.Provider,
+  Chico.App.Settings, Chico.App.Pet, Chico.Characters.Pack,
   Chico.Characters.Thumbnails, Chico.Characters.Importer, Chico.Shell.Taskbar, Chico.Shell.Tray,
   Chico.UI.PetWindow, Chico.UI.HintBubble, Chico.UI.QuickPanel, Chico.UI.SettingsForm,
   Chico.UI.WelcomeForm, Chico.UI.StoreForm, Chico.AI.LineGenerator, Chico.AI.Client, Chico.App.Updater;
 
 type
-  /// Ties everything together: owns the character's state and, on a timer,
-  /// advances it and shows the result in the pet window.
+  /// Ties everything together: owns the character and the windows around
+  /// it, keeps the clocks (reminders, pomodoro, updates) and, on a timer,
+  /// gives the character its next step.
   TAppController = class
   private
     FWindow: TPetWindow;
-    FBubble: TBubbleWindow;
+    FPets: TObjectList<TPet>; // the characters on screen
+    FPet: TPet;               // the first of them, which does the announcing
+    FPanelPet: TPet;          // the one the panel was opened on
     FSettings: TSettings;
     FCatalog: TCharacterCatalog;
-    FPack: TCharacterPack;
-    FSheet: TSpriteSheet;
-    FAnimator: TAnimator;
-    FBehavior: TPetBehavior;
-    FHints: THintProvider;
     FTray: TTray;
     FThumbnails: TCharacterThumbnails;
     FPanel: TQuickPanel;
@@ -38,47 +36,26 @@ type
     FGreeted: Boolean;
     FCatalogSignature: string;
     FSinceScan: Double;
-    FAppliedSize: Integer;
     FAppliedReminders: Integer;
     FTimer: TTimer;
     FClock: TStopwatch;
     FGround: TGround;
-    FScale: Double;
-    FTopInset: Integer;
     FAway: Boolean;
     FPaused: Boolean;      // paused by the user; stays until they undo it
     FIdlePaused: Boolean;  // paused because nobody is at the computer
-    FHovering: Boolean;
-    FDragging: Boolean;
-    FTapped: Boolean;      // hopping after a click; speaks when it lands
     FPomodoro: Boolean;    // the pomodoro clock is running
     FPomodoroWork: Boolean; // in a round of work, not a break
     FPomodoroEnds: TDateTime;
-    FCursor: TPoint;       // where the mouse was on the last tick
-    FCursorKnown: Boolean;
-    FCursorZone: Integer;  // 0 far away, 1 in sight, 2 close
-    FFollowing: Boolean;
-    FFollowLeft: Double;
-    FCursorRest: Double;   // seconds until it may follow or run again
-    FBubbleTimed: Boolean;
-    FBubbleTimeLeft: Double;
     FSinceHousekeeping: Double;
     FSinceReminder: Double;
-    FSinceTalk: Double;
-    FNextTalk: Double;
     FAlive: IAliveFlag;
     FUpdate: TUpdateInfo;
     FUpdateFound: Boolean;
     FUpdateBusy: Boolean;
     FUpdateAsked: Boolean;
     FUpdateText: string;
-    FDragOffset: TPoint;
-    FShownPos: TPoint;
-    FShownSource: TRect;
-    FShownValid: Boolean;
     procedure Tick(Sender: TObject);
     procedure Housekeep(AElapsed: Double);
-    procedure WatchCursor(ADelta: Double);
     procedure PomodoroPhase(AWork: Boolean; const ATextFmt: string);
     function PomodoroMinutesLeft: Integer;
     function PomodoroStatus: string;
@@ -86,21 +63,24 @@ type
     function Focusing: Boolean;
     procedure PanelTogglePomodoro(Sender: TObject);
     procedure ApplyGround(const AGround: TGround);
-    procedure UpdateBounds;
-    procedure RebuildSheet;
     procedure SelectCharacter(const AId: string);
-    procedure SyncAnimation;
-    procedure Render;
+    procedure SelectFor(APet: TPet; const AId: string);
+    function PetWith(const AId: string; AExcept: TPet = nil): TPet;
+    function PetIds: TArray<string>;
+    function AnyDragging: Boolean;
+    procedure AddPet(APack: TCharacterPack);
+    procedure RemovePet(AIndex: Integer);
+    procedure StoreCast;
+    procedure WirePet(APet: TPet);
+    procedure SettingsPlace(ASlot: Integer; const AId: string);
     function NextInterval: Integer;
     procedure WakeTimer;
     procedure SetAway(AValue: Boolean);
     procedure ShowBubble(const AText: string; ASeconds: Double);
-    procedure HideBubble;
     procedure RefreshUI;
     procedure UpdateSettingsIcon;
     procedure ShowPanel(const AScreenPos: TPoint);
     function ReminderKey: Integer;
-    function DisplayName(APack: TCharacterPack): string;
     procedure ApplyNames;
     function CatalogSignature: string;
     procedure ScanCharacters;
@@ -110,7 +90,6 @@ type
     procedure SettingsMoreCharacters(Sender: TObject);
     function PanelCharacters: TArray<TCharacterPack>;
     procedure GreetOncePerDay;
-    function TalkPause: Double;
     procedure CheckForUpdate(AManual: Boolean);
     procedure UpdateChecked(AManual, AFound, AFailed: Boolean; const AInfo: TUpdateInfo);
     procedure InstallUpdate;
@@ -122,15 +101,13 @@ type
     procedure UseLanguage(const ACode: string);
     procedure PanelLanguage(Sender: TObject);
     procedure WelcomeLanguage(Sender: TObject);
-    // Pet window events
-    procedure WindowDragBegin(const AScreenPos: TPoint);
-    procedure WindowDragMove(const AScreenPos: TPoint);
-    procedure WindowDragEnd(Sender: TObject);
-    procedure WindowHover(AHovering: Boolean);
-    procedure WindowTap(Sender: TObject);
-    procedure WindowContextMenu(const AScreenPos: TPoint);
-    procedure WindowEnvironmentChanged(Sender: TObject);
-    procedure WindowHandleRecreated(Sender: TObject);
+    // The character's events
+    procedure PetWake(Sender: TObject);
+    procedure PetLook(Sender: TObject);
+    function PetHoverText: string;
+    procedure PetContextMenu(APet: TPet; const AScreenPos: TPoint);
+    procedure TrayClick(const AScreenPos: TPoint);
+    procedure PetEnvironmentChanged(Sender: TObject);
     // Panel and settings window events
     procedure PanelSelectCharacter(const AId: string);
     procedure PanelTogglePause(Sender: TObject);
@@ -158,56 +135,29 @@ const
   ScanSeconds = 3.0; // how often the characters folder is looked at
   GreetAfterSeconds = 4.0;
   UpdateCheckAfterSeconds = 30.0;
-  // Seconds between the character's own remarks, by activity setting.
-  TalkMin: array[0..2] of Double = (20 * 60, 8 * 60, 3 * 60);
-  TalkMax: array[0..2] of Double = (35 * 60, 15 * 60, 7 * 60);
   PanelCharacterCount = 4; // one row of the panel
   IdlePauseSeconds = 60; // without keyboard or mouse, the character rests
   MaxDeltaSeconds = 2.0; // after sleep or a stalled message loop
-  TimedBubbleSeconds = 8.0;
   OwnReminderSeconds = 20.0; // the user's own reminders stay up longer
-  HopHeight = 0.45; // of the character's own height
   DefaultCharacter = 'cat';
-  // The mouse, measured in character widths from the character's middle.
-  SightWidths = 7.0;    // may walk over to the mouse from this far
-  CloseWidths = 2.5;    // turns to look at it
-  BesideWidths = 0.9;   // stops this far from it
-  FleeWidths = 5.0;     // how far it runs when startled
-  FollowChance = 0.4;
-  FleeChance = 0.5;
-  FollowSeconds = 8.0;
-  FollowPace = 1.3;
-  FleePace = 2.4;
-  StartleSpeed = 1500.0; // mouse speed that startles it, pixels a second at 100%
-  CursorRestSeconds = 12.0;
-  WatchInterval = 80;
-  GravityAt100Percent = 2400.0;
 
 constructor TAppController.Create(AWindow: TPetWindow);
 begin
   inherited Create;
   FWindow := AWindow;
-  FWindow.OnDragBegin := WindowDragBegin;
-  FWindow.OnDragMove := WindowDragMove;
-  FWindow.OnDragEnd := WindowDragEnd;
-  FWindow.OnHover := WindowHover;
-  FWindow.OnTap := WindowTap;
-  FWindow.OnContextMenu := WindowContextMenu;
-  FWindow.OnEnvironmentChanged := WindowEnvironmentChanged;
-  FWindow.OnHandleRecreated := WindowHandleRecreated;
-
-  FBubble := TBubbleWindow.Create(Application);
   FSettings := TSettings.Create(SettingsFile);
-  FAnimator := TAnimator.Create;
-  FBehavior := TPetBehavior.Create;
-  FHints := THintProvider.Create;
+  FPets := TObjectList<TPet>.Create(True);
+  FPet := TPet.Create(FWindow, FSettings);
+  FPets.Add(FPet);
+  FPanelPet := FPet;
+  WirePet(FPet);
   FGenerator := TLineGenerator.Create;
   FAlive := NewAliveFlag;
 
   FThumbnails := TCharacterThumbnails.Create;
   FImporter := TCharacterImporter.Create(CharactersDir);
   FTray := TTray.Create;
-  FTray.OnClick := ShowPanel;
+  FTray.OnClick := TrayClick;
 
   FTimer := TTimer.Create(nil);
   FTimer.Enabled := False;
@@ -217,17 +167,8 @@ end;
 destructor TAppController.Destroy;
 begin
   FTimer.Free;
-  FWindow.OnHandleRecreated := nil;
-  FWindow.OnEnvironmentChanged := nil;
-  FWindow.OnHover := nil;
-  FWindow.OnTap := nil;
-  FWindow.OnDragBegin := nil;
-  FWindow.OnDragMove := nil;
-  FWindow.OnDragEnd := nil;
-  FWindow.OnContextMenu := nil;
   // The windows themselves belong to Application and outlive GDI+, so
   // everything drawn with GDI+ is released here.
-  FBubble.HideBubble;
   FWelcome.Free;
   FStoreWindow.Free;
   FSettingsWindow.Free;
@@ -235,18 +176,18 @@ begin
   FThumbnails.Free;
   FImporter.Free;
   FTray.Free;
-  FSheet.Free;
-  FHints.Free;
+  FPets.Free;
   FAlive.Die; // an update check still running reports to nobody
   FGenerator.Free;
-  FBehavior.Free;
-  FAnimator.Free;
   FCatalog.Free;
   FSettings.Free;
   inherited;
 end;
 
 procedure TAppController.Start;
+var
+  Id: string;
+  Friends: TArray<string>;
 begin
   FSettings.Load;
   ApplyLanguage;
@@ -257,19 +198,27 @@ begin
   if FCatalog.Count = 0 then
     raise Exception.Create(SNoCharacters + sLineBreak + FCatalog.Errors.Text);
 
-  FBehavior.Activity := FSettings.Activity;
   FAppliedReminders := ReminderKey;
   FGround := QueryGround;
+  FPet.SetGround(FGround);
 
   // Until the user picks one, the character of the application's icon.
   if (FSettings.CharacterId = '') and (FCatalog.Find(DefaultCharacter) <> nil) then
     FSettings.CharacterId := DefaultCharacter;
+  // Read before the first character is settled, which writes who is on screen.
+  Friends := FSettings.Companions;
   SelectCharacter(FSettings.CharacterId);
-  FBehavior.PlaceRandomly;
-
-  SyncAnimation;
-  Render;
-  FWindow.ShowNoActivate;
+  FPet.Appear;
+  // The friends that were on screen last time; one that no longer works
+  // is left out.
+  for Id in Friends do
+    if (FPets.Count <= MaxCompanions) and Assigned(FCatalog.Find(Id)) and (PetWith(Id) = nil) then
+      try
+        AddPet(FCatalog.Find(Id));
+      except
+        on ECharacterPack do ;
+      end;
+  StoreCast;
 
   FClock := TStopwatch.StartNew;
   FTimer.Interval := MotionInterval;
@@ -284,6 +233,7 @@ end;
 procedure TAppController.Tick(Sender: TObject);
 var
   Delta: Double;
+  Pet: TPet;
 begin
   // Left disabled if anything below raises, so a fault is reported once
   // instead of on every tick.
@@ -300,108 +250,11 @@ begin
   end;
 
   if not FAway then
-  begin
-    if FBubble.IsShowing and FBubbleTimed then
-    begin
-      FBubbleTimeLeft := FBubbleTimeLeft - Delta;
-      if FBubbleTimeLeft <= 0 then
-        HideBubble;
-    end;
-
-    // The character stands still while it has the user's attention.
-    FBehavior.Held := FHovering or FBubble.IsShowing;
-    WatchCursor(Delta);
-    FBehavior.Update(Delta);
-    SyncAnimation;
-    FAnimator.Advance(Delta);
-    Render;
-
-    // Back on the ground after a click: now it says its line.
-    if FTapped and (FBehavior.State <> psFall) then
-    begin
-      FTapped := False;
-      FSinceTalk := 0;
-      if FHovering then
-        ShowBubble(FHints.NextHoverText, 0)
-      else
-        ShowBubble(FHints.NextHoverText, TimedBubbleSeconds);
-    end;
-  end;
+    for Pet in FPets do
+      Pet.Update(Delta);
 
   FTimer.Interval := NextInterval;
   FTimer.Enabled := True;
-end;
-
-procedure TAppController.WatchCursor(ADelta: Double);
-var
-  Cursor: TPoint;
-  Width, Height, Middle, Across, Above, Speed: Double;
-  Zone, Side: Integer;
-begin
-  if not GetCursorPos(Cursor) then
-    Exit;
-  Speed := 0;
-  if FCursorKnown and (ADelta > 0) then
-    Speed := Cursor.Distance(FCursor) / ADelta;
-  FCursor := Cursor;
-  FCursorKnown := True;
-  FCursorRest := Max(0, FCursorRest - ADelta);
-
-  Width := FSheet.CellWidth;
-  Height := FSheet.CellHeight;
-  Middle := FBehavior.X + Width / 2;
-  Across := Cursor.X - Middle;
-  Above := FBehavior.Y - Cursor.Y;
-  Side := Sign(Across);
-
-  // Only a mouse down by the taskbar counts, not one anywhere above it.
-  Zone := 0;
-  if (Above > -1.5 * Height) and (Above < 2.5 * Height) then
-    if Abs(Across) < CloseWidths * Width then
-      Zone := 2
-    else if Abs(Across) < SightWidths * Width then
-      Zone := 1;
-
-  if FPaused or FIdlePaused or FDragging or FTapped or FBehavior.Held or Focusing or
-    not (FBehavior.State in [psIdle, psWalk, psSit]) then
-  begin
-    FFollowing := False;
-    FCursorZone := Zone;
-    Exit;
-  end;
-
-  if (Zone > FCursorZone) and (FCursorRest = 0) and not FFollowing then
-    if (Zone = 2) and (Speed > StartleSpeed * FGround.Dpi / 96) then
-    begin
-      // The mouse came rushing at it.
-      if Random < FleeChance then
-      begin
-        FBehavior.WalkTo(FBehavior.X - Side * FleeWidths * Width, FleePace);
-        FCursorRest := CursorRestSeconds;
-      end;
-    end
-    else if (FCursorZone = 0) and (Random < FollowChance) then
-    begin
-      FFollowing := True;
-      FFollowLeft := FollowSeconds;
-    end;
-  FCursorZone := Zone;
-
-  if FFollowing then
-  begin
-    FFollowLeft := FFollowLeft - ADelta;
-    if (Zone = 0) or (FFollowLeft <= 0) then
-    begin
-      FFollowing := False;
-      FCursorRest := CursorRestSeconds;
-    end
-    else if Abs(Across) > BesideWidths * Width * 1.3 then
-      FBehavior.WalkTo(Cursor.X - Side * BesideWidths * Width - Width / 2, FollowPace);
-  end;
-
-  // Looks at a mouse that is close by.
-  if (Zone = 2) and not FBehavior.Heading and (Abs(Across) > Width * 0.3) then
-    FBehavior.Face(Side);
 end;
 
 procedure TAppController.Housekeep(AElapsed: Double);
@@ -411,6 +264,7 @@ var
   Due: Integer;
   Own: TOwnReminder;
   Quiet: Boolean;
+  Pet: TPet;
 begin
   // Polled as well as event-driven: not every taskbar change is announced.
   Ground := QueryGround;
@@ -421,26 +275,30 @@ begin
   if Away <> FAway then
     SetAway(Away);
 
-  FHints.NoteIdle(IdleSeconds);
+  for Pet in FPets do
+    Pet.Hints.NoteIdle(IdleSeconds);
 
   // Rests while nobody is there and carries on at the first key or mouse
   // move. A pause the user asked for is not touched by this.
   if (IdleSeconds >= IdlePauseSeconds) <> FIdlePaused then
   begin
     FIdlePaused := not FIdlePaused;
-    FBehavior.Asleep := FPaused or FIdlePaused;
-    if FIdlePaused then
-      HideBubble;
+    for Pet in FPets do
+    begin
+      Pet.Resting := FPaused or FIdlePaused;
+      if FIdlePaused then
+        Pet.Hush;
+    end;
     WakeTimer;
   end;
 
   // Lines from Claude: the pack that came with the character is always
   // used; while the setting is on, fresh ones are ordered in the
   // background and said first.
-  FHints.Generator := FGenerator;
+  FPet.Hints.Generator := FGenerator;
   FGenerator.Live := FSettings.AIEnabled;
   if FSettings.AIEnabled then
-    FGenerator.Maintain(FPack, FSettings.AIModel);
+    FGenerator.Maintain(FPet.Pack, FSettings.AIModel);
 
   FSinceStart := FSinceStart + AElapsed;
   if not FGreeted and (FSinceStart >= GreetAfterSeconds) then
@@ -454,7 +312,8 @@ begin
   end;
 
   if not FAway then
-    FWindow.BringToTop;
+    for Pet in FPets do
+      Pet.BringToTop;
 
   if not FUpdateAsked and (FSinceStart >= UpdateCheckAfterSeconds) then
   begin
@@ -476,35 +335,26 @@ begin
   // Now and then it says something without being asked; not in the quiet
   // hours and not while the user is working against the clock.
   Quiet := Focusing or FSettings.IsQuiet(Now);
+  // Each has its own mind about when.
   if not FPaused and not FIdlePaused and not Quiet then
-  begin
-    if FNextTalk = 0 then
-      FNextTalk := TalkPause;
-    FSinceTalk := FSinceTalk + AElapsed;
-    if (FSinceTalk >= FNextTalk) and not FAway and not FDragging and (FBehavior.State <> psFall) and
-      not FBubble.IsShowing and not FHovering then
-    begin
-      FSinceTalk := 0;
-      FNextTalk := TalkPause;
-      ShowBubble(FHints.NextSpokenText, TimedBubbleSeconds);
-    end;
-  end;
+    for Pet in FPets do
+      Pet.Chatter(AElapsed);
 
   if FSettings.RemindersEnabled and not FPaused and not FIdlePaused and not Quiet then
   begin
     FSinceReminder := FSinceReminder + AElapsed;
-    if (FSinceReminder >= FSettings.ReminderMinutes * 60) and not FAway and not FDragging and
-      (FBehavior.State <> psFall) and not FBubble.IsShowing then
+    if (FSinceReminder >= FSettings.ReminderMinutes * 60) and not FAway and not FPet.Dragging and
+      not FPet.Falling and not FPet.Speaking then
     begin
       FSinceReminder := 0;
-      ShowBubble(FHints.NextTimedText, TimedBubbleSeconds);
+      ShowBubble(FPet.Hints.NextTimedText, TimedBubbleSeconds);
     end;
   end;
 
   // What the user asked to be reminded of. It waits until they are there
   // to see it, and is said even while the character is paused.
-  if not FAway and not FIdlePaused and not FDragging and not FTapped and FShownValid and
-    (FBehavior.State <> psFall) then
+  if not FAway and not FIdlePaused and not FPet.Dragging and not FPet.Tapped and FPet.Shown and
+    not FPet.Falling then
   begin
     Due := FSettings.DueOwnReminder(Now);
     if Due >= 0 then
@@ -516,16 +366,6 @@ begin
       RefreshUI;
     end;
   end;
-end;
-
-function TAppController.TalkPause: Double;
-var
-  Pace: Integer;
-begin
-  if FSettings.TalkSeconds > 0 then
-    Exit(FSettings.TalkSeconds);
-  Pace := EnsureRange(FSettings.Activity, 0, 2);
-  Result := TalkMin[Pace] + Random * (TalkMax[Pace] - TalkMin[Pace]);
 end;
 
 { Updates }
@@ -662,21 +502,13 @@ begin
 end;
 
 function TAppController.NextInterval: Integer;
+var
+  Pet: TPet;
 begin
-  // The timer only runs fast while something on screen is changing; a
-  // resting character costs a wake-up per animation frame at most.
-  if FAway then
-    Exit(RestInterval);
-  if FBehavior.IsMoving then
-    Exit(MotionInterval);
-  Result := FAnimator.FrameInterval;
-  if Result = 0 then
-    Result := RestInterval;
-  if FCursorZone > 0 then
-    Result := Min(Result, WatchInterval);
-  if FBubble.IsShowing and FBubbleTimed then
-    Result := Min(Result, 250);
-  Result := EnsureRange(Result, MotionInterval, RestInterval);
+  Result := RestInterval;
+  if not FAway then
+    for Pet in FPets do
+      Result := Min(Result, Pet.NextInterval);
 end;
 
 procedure TAppController.WakeTimer;
@@ -689,109 +521,148 @@ end;
 
 procedure TAppController.ApplyGround(const AGround: TGround);
 var
-  DpiChanged: Boolean;
+  Pet: TPet;
 begin
-  DpiChanged := AGround.Dpi <> FGround.Dpi;
   FGround := AGround;
-  if DpiChanged and Assigned(FPack) then
-    RebuildSheet
-  else
-    UpdateBounds;
-end;
-
-procedure TAppController.UpdateBounds;
-begin
-  if Assigned(FSheet) then
-    FBehavior.SetGround(FGround.Left, FGround.Right - FSheet.CellWidth, FGround.Y);
+  for Pet in FPets do
+    Pet.SetGround(AGround);
 end;
 
 procedure TAppController.SetAway(AValue: Boolean);
+var
+  Pet: TPet;
 begin
   FAway := AValue;
-  if FAway then
-  begin
-    HideBubble;
-    FWindow.HideWindow;
-  end
-  else
-  begin
-    FShownValid := False;
-    Render;
-    FWindow.ShowNoActivate;
-  end;
+  for Pet in FPets do
+    Pet.Away := AValue;
 end;
 
 { Character }
 
-procedure TAppController.RebuildSheet;
-var
-  Idle: TAnimDef;
-  UserScale: Double;
+procedure TAppController.SelectCharacter(const AId: string);
 begin
-  HideBubble;
-  FreeAndNil(FSheet);
-  // The pack's own scale only says how large its drawings are; speeds are
-  // given for the size the character ends up on screen.
-  UserScale := FGround.Dpi / 96 * FSettings.SizePercent / 100;
-  FScale := UserScale * FPack.Scale;
-  FAppliedSize := FSettings.SizePercent;
-  FSheet := TSpriteSheet.Create(FPack.SheetFile, FPack.FrameWidth, FPack.FrameHeight,
-    FScale, FPack.PixelArt);
-
-  Idle := FPack.Animation(akIdle);
-  if (Idle.Row >= FSheet.Rows) or (FPack.Animation(akWalk).Row >= FSheet.Rows) then
-    raise ECharacterPack.Create('the sprite sheet has fewer rows than pet.ini refers to');
-
-  FTopInset := FSheet.TopInset(Idle.Row, 0);
-  FBehavior.WalkSpeed := FPack.WalkSpeed * UserScale;
-  FBehavior.Gravity := GravityAt100Percent * UserScale;
-  UpdateBounds;
-
-  FAnimator.Reset;
-  FShownValid := False;
-  FTray.SetIcon(FSheet.CreateIcon(Idle.Row, 0, GetSystemMetrics(SM_CXSMICON)),
-    SAppName + ' - ' + DisplayName(FPack));
-  UpdateSettingsIcon;
+  SelectFor(FPet, AId);
+  StoreCast;
+  ApplyNames;
+  RefreshUI;
 end;
 
-procedure TAppController.SelectCharacter(const AId: string);
+procedure TAppController.SelectFor(APet: TPet; const AId: string);
 var
-  Previous, Chosen: TCharacterPack;
+  Chosen, Old: TCharacterPack;
+  Other: TPet;
 begin
   Chosen := FCatalog.Find(AId);
   if Chosen = nil then
     Chosen := FCatalog[0];
+  if APet.Pack = Chosen then
+    Exit;
+  // No character is on screen twice: one that is there already changes
+  // places with this one.
+  Other := PetWith(Chosen.Id, APet);
+  Old := APet.Pack;
+  APet.SetPack(Chosen);
+  if Assigned(Other) and Assigned(Old) then
+    Other.SetPack(Old);
+end;
 
-  Previous := FPack;
-  FPack := Chosen;
+function TAppController.PetWith(const AId: string; AExcept: TPet): TPet;
+var
+  Pet: TPet;
+begin
+  Result := nil;
+  for Pet in FPets do
+    if (Pet <> AExcept) and Assigned(Pet.Pack) and SameText(Pet.Pack.Id, AId) then
+      Result := Pet;
+end;
+
+function TAppController.PetIds: TArray<string>;
+var
+  Pet: TPet;
+begin
+  Result := nil;
+  for Pet in FPets do
+    Result := Result + [Pet.Pack.Id];
+end;
+
+function TAppController.AnyDragging: Boolean;
+var
+  Pet: TPet;
+begin
+  Result := False;
+  for Pet in FPets do
+    if Pet.Dragging then
+      Result := True;
+end;
+
+procedure TAppController.WirePet(APet: TPet);
+begin
+  APet.OnWake := PetWake;
+  APet.OnLook := PetLook;
+  APet.OnHoverText := PetHoverText;
+  APet.OnContextMenu := PetContextMenu;
+  APet.OnEnvironmentChanged := PetEnvironmentChanged;
+end;
+
+procedure TAppController.AddPet(APack: TCharacterPack);
+var
+  Pet: TPet;
+begin
+  Pet := TPet.CreateBeside(FSettings);
   try
-    RebuildSheet;
+    WirePet(Pet);
+    Pet.SetGround(FGround);
+    Pet.SetPack(APack);
+    Pet.Resting := FPaused or FIdlePaused;
+    Pet.Focused := Focusing;
+    Pet.Appear;
+    if FAway then
+      Pet.Away := True;
   except
-    // A pack that passes pet.ini checks can still have an unusable image.
-    // Go back to the character that was working.
-    FPack := Previous;
-    if Assigned(FPack) then
-      RebuildSheet;
+    Pet.Free;
     raise;
   end;
+  FPets.Add(Pet);
+end;
 
-  FHints.SetPack(FPack);
-  ApplyNames;
-  if not SameText(FSettings.CharacterId, FPack.Id) then
+procedure TAppController.RemovePet(AIndex: Integer);
+begin
+  // Never the first one.
+  if (AIndex < 1) or (AIndex >= FPets.Count) then
+    Exit;
+  if FPanelPet = FPets[AIndex] then
   begin
-    FSettings.CharacterId := FPack.Id;
-    FSettings.NoteRecent(FPack.Id);
-    FSettings.Save;
+    FPanelPet := FPet;
+    FreeAndNil(FPanel);
   end;
-  RefreshUI;
+  FPets.Delete(AIndex);
+end;
+
+procedure TAppController.StoreCast;
+var
+  Ids, Friends: TArray<string>;
+begin
+  // Who is on screen, for the next start.
+  Ids := PetIds;
+  Friends := Copy(Ids, 1);
+  if SameText(FSettings.CharacterId, Ids[0]) and
+    SameText(string.Join(',', FSettings.Companions), string.Join(',', Friends)) then
+    Exit;
+  if not SameText(FSettings.CharacterId, Ids[0]) then
+  begin
+    FSettings.CharacterId := Ids[0];
+    FSettings.NoteRecent(Ids[0]);
+  end;
+  FSettings.Companions := Friends;
+  FSettings.Save;
 end;
 
 procedure TAppController.RefreshUI;
 begin
   if Assigned(FPanel) then
-    FPanel.SetState(FPack.Id, FPaused, FSettings.RemindersEnabled, PomodoroCaption, FPomodoro);
+    FPanel.SetState(FPanelPet.Pack.Id, FPaused, FSettings.RemindersEnabled, PomodoroCaption, FPomodoro);
   if Assigned(FSettingsWindow) then
-    FSettingsWindow.Sync(FPack.Id);
+    FSettingsWindow.Sync(PetIds);
 end;
 
 procedure TAppController.UpdateSettingsIcon;
@@ -800,21 +671,18 @@ var
 begin
   if not Assigned(FSettingsWindow) then
     Exit;
-  Icon := FSheet.CreateIcon(FPack.Animation(akIdle).Row, 0, GetSystemMetrics(SM_CXICON));
+  Icon := FPet.CreateIcon(GetSystemMetrics(SM_CXICON));
   if Icon <> 0 then
     FSettingsWindow.Icon.Handle := Icon;
 end;
 
-function TAppController.DisplayName(APack: TCharacterPack): string;
-begin
-  Result := FSettings.PetName(APack.Id, APack.Name);
-end;
-
 procedure TAppController.ApplyNames;
+var
+  Pet: TPet;
 begin
-  FHints.UserName := FSettings.UserName;
-  FHints.PetName := DisplayName(FPack);
-  FTray.SetIcon(0, SAppName + ' - ' + DisplayName(FPack));
+  for Pet in FPets do
+    Pet.ApplyNames;
+  FTray.SetIcon(0, SAppName + ' - ' + FPet.DisplayName);
   // The panel is rebuilt with the new names the next time it opens.
   if Assigned(FPanel) and not FPanel.Visible then
     FreeAndNil(FPanel);
@@ -853,11 +721,11 @@ var
 begin
   // Not while the user is in the middle of something that shows the
   // current characters.
-  if FDragging or (Assigned(FPanel) and FPanel.Visible) or (Assigned(FWelcome) and FWelcome.Visible) then
+  if AnyDragging or (Assigned(FPanel) and FPanel.Visible) or (Assigned(FWelcome) and FWelcome.Visible) then
     Exit;
 
   FImporter.Scan;
-  if (FImporter.Errors.Count > 0) and not FBubble.IsShowing and not FAway then
+  if (FImporter.Errors.Count > 0) and not FPet.Speaking and not FAway then
   begin
     Problem := FImporter.Errors[0];
     ShowBubble(Format(SImportFailedFmt, [Copy(Problem, 1, Pos(':', Problem) - 1)]), TimedBubbleSeconds);
@@ -874,8 +742,9 @@ end;
 procedure TAppController.ReloadCatalog;
 var
   Fresh, Old: TCharacterCatalog;
-  Current, Arrived: string;
-  SettingsWereOpen: Boolean;
+  Arrived: string;
+  Cast: TArray<string>;
+  SettingsWereOpen, Kept: Boolean;
   I: Integer;
 begin
   Fresh := TCharacterCatalog.Create(CharacterRoots);
@@ -896,20 +765,37 @@ begin
   FreeAndNil(FPanel);
   FThumbnails.Clear;
 
-  Current := FPack.Id;
+  Cast := PetIds;
   Old := FCatalog;
   FCatalog := Fresh;
-  FPack := nil;
+  for I := 0 to FPets.Count - 1 do
+    FPets[I].DropPack;
   try
     try
-      SelectCharacter(Current);
+      SelectFor(FPet, Cast[0]);
     except
       // The character on screen was the one that changed, and for the worse.
-      SelectCharacter(FCatalog[0].Id);
+      SelectFor(FPet, FCatalog[0].Id);
+    end;
+    // A friend that is gone, or no longer works, leaves the screen.
+    for I := FPets.Count - 1 downto 1 do
+    begin
+      Kept := Assigned(FCatalog.Find(Cast[I])) and (PetWith(Cast[I]) = nil);
+      if Kept then
+        try
+          FPets[I].SetPack(FCatalog.Find(Cast[I]));
+        except
+          Kept := False;
+        end;
+      if not Kept then
+        RemovePet(I);
     end;
   finally
     Old.Free;
   end;
+  StoreCast;
+  ApplyNames;
+  RefreshUI;
 
   if SettingsWereOpen then
     PanelSettings(Self);
@@ -932,7 +818,7 @@ begin
     Source := FSettings.StoreIndex;
     if Source = '' then
       Source := DefaultStoreIndex;
-    FWelcome := TWelcomeWindow.CreateWindow(FSettings, FCatalog, FThumbnails, FPack.Id, Source, UserCharactersDir);
+    FWelcome := TWelcomeWindow.CreateWindow(FSettings, FCatalog, FThumbnails, FPet.Pack.Id, Source, UserCharactersDir);
     FWelcome.OnLanguage := WelcomeLanguage;
     FWelcome.OnDone := WelcomeDone;
   end;
@@ -961,7 +847,7 @@ begin
           MB_OK or MB_ICONWARNING);
     end;
     FSettings.UserName := FWelcome.UserName;
-    FSettings.SetPetName(FPack.Id, FWelcome.PetName, FPack.Name);
+    FSettings.SetPetName(FPet.Pack.Id, FWelcome.PetName, FPet.Pack.Name);
   end;
   FSettings.Save;
   ApplyNames;
@@ -972,7 +858,7 @@ begin
     FGreeted := True;
     FSettings.LastGreeting := FormatDateTime('yyyy-mm-dd', Date);
     FSettings.Save;
-    ShowBubble(FHints.Personalize(SNiceToMeetYou), TimedBubbleSeconds);
+    ShowBubble(FPet.Hints.Personalize(SNiceToMeetYou), TimedBubbleSeconds);
   end;
 end;
 
@@ -982,7 +868,7 @@ var
 begin
   // Put off while the user is being asked their name or is busy with the
   // character; tried again on the next pass.
-  if FAway or FDragging or FBubble.IsShowing or not FSettings.NameAsked or FSettings.IsQuiet(Now) or
+  if FAway or FPet.Dragging or FPet.Speaking or not FSettings.NameAsked or FSettings.IsQuiet(Now) or
     (Assigned(FWelcome) and FWelcome.Visible) or (Assigned(FPanel) and FPanel.Visible) then
     Exit;
   FGreeted := True;
@@ -991,7 +877,7 @@ begin
     Exit;
   FSettings.LastGreeting := Today;
   FSettings.Save;
-  ShowBubble(FHints.Greeting, TimedBubbleSeconds);
+  ShowBubble(FPet.Hints.Greeting, TimedBubbleSeconds);
 end;
 
 function TAppController.ReminderKey: Integer;
@@ -1018,10 +904,10 @@ var
   end;
 
 begin
-  // The panel is for switching quickly: the character on screen and the
+  // The panel is for switching quickly: the character it was opened on and the
   // ones used lately, topped up from the start of the list. They keep the
   // order of the full list, so each stays where the user last saw it.
-  Wanted := [FPack.Id];
+  Wanted := [FPanelPet.Pack.Id];
   for Id in FSettings.Recent do
     if (Length(Wanted) < PanelCharacterCount) and not IsWanted(Id) and Assigned(FCatalog.Find(Id)) then
       Wanted := Wanted + [Id];
@@ -1036,7 +922,7 @@ end;
 
 procedure TAppController.ShowPanel(const AScreenPos: TPoint);
 begin
-  HideBubble;
+  FPanelPet.Hush;
   if not Assigned(FPanel) then
   begin
     FPanel := TQuickPanel.CreatePanel(FSettings, PanelCharacters, FThumbnails);
@@ -1055,124 +941,53 @@ end;
 
 { Drawing }
 
-procedure TAppController.SyncAnimation;
-const
-  KindOf: array[TPetState] of TAnimKind = (akIdle, akWalk, akSit, akSleep, akDrag, akFall);
-var
-  Animation: TAnimDef;
-begin
-  Animation := FPack.Animation(KindOf[FBehavior.State]);
-  // Rows and frame counts come from pet.ini; never read outside the sheet.
-  if Animation.Row >= FSheet.Rows then
-    Animation := FPack.Animation(akIdle);
-  Animation.Frames := Min(Animation.Frames, FSheet.Columns);
-  FAnimator.Play(Animation);
-end;
-
-procedure TAppController.Render;
-var
-  Source: TRect;
-  Position: TPoint;
-  Mirrored: Boolean;
-begin
-  Mirrored := (FBehavior.Direction < 0) <> FPack.FacesLeft;
-  Source := FSheet.FrameRect(FAnimator.Animation.Row, FAnimator.Frame, Mirrored);
-  Position.X := Round(FBehavior.X);
-  Position.Y := Round(FBehavior.Y) - FSheet.CellHeight + Round(FPack.FootOffset * FScale);
-
-  if FShownValid and (Position = FShownPos) and (Source = FShownSource) then
-    Exit;
-  FWindow.PresentSurface(FSheet.Atlas, Source, Position);
-  FShownPos := Position;
-  FShownSource := Source;
-  FShownValid := True;
-end;
-
 procedure TAppController.ShowBubble(const AText: string; ASeconds: Double);
-var
-  Anchor: TPoint;
 begin
-  if (AText = '') or not FShownValid then
+  FPet.Say(AText, ASeconds);
+end;
+
+{ The character's events }
+
+procedure TAppController.PetWake(Sender: TObject);
+begin
+  WakeTimer;
+end;
+
+procedure TAppController.PetLook(Sender: TObject);
+begin
+  // The icons show the first character.
+  if Sender <> FPet then
     Exit;
-  Anchor := Point(FShownPos.X + FSheet.CellWidth div 2, FShownPos.Y + FTopInset);
-  FBubble.ShowText(AText, Anchor, FGround.Dpi, FGround.Left, FGround.Right);
-  FBubbleTimed := ASeconds > 0;
-  FBubbleTimeLeft := ASeconds;
-  WakeTimer;
+  FTray.SetIcon(FPet.CreateIcon(GetSystemMetrics(SM_CXSMICON)), SAppName + ' - ' + FPet.DisplayName);
+  UpdateSettingsIcon;
 end;
 
-procedure TAppController.HideBubble;
+function TAppController.PetHoverText: string;
 begin
-  FBubble.HideBubble;
-  FBubbleTimed := False;
+  // While the clock runs, it says how long is left.
+  if FPomodoro then
+    Result := PomodoroStatus
+  else
+    Result := '';
 end;
 
-{ Pet window events }
-
-procedure TAppController.WindowDragBegin(const AScreenPos: TPoint);
+procedure TAppController.PetContextMenu(APet: TPet; const AScreenPos: TPoint);
 begin
-  FDragging := True;
-  FTapped := False;
-  FHovering := False;
-  HideBubble;
-  FDragOffset := AScreenPos - FShownPos;
-  FBehavior.BeginDrag;
-  WakeTimer;
-end;
-
-procedure TAppController.WindowDragMove(const AScreenPos: TPoint);
-begin
-  // Drawn at once, not on the next tick, so the character keeps up with
-  // the mouse.
-  FBehavior.DragTo(AScreenPos.X - FDragOffset.X,
-    AScreenPos.Y - FDragOffset.Y + FSheet.CellHeight - Round(FPack.FootOffset * FScale));
-  SyncAnimation;
-  Render;
-end;
-
-procedure TAppController.WindowDragEnd(Sender: TObject);
-begin
-  FDragging := False;
-  FBehavior.EndDrag;
-  WakeTimer;
-end;
-
-procedure TAppController.WindowHover(AHovering: Boolean);
-begin
-  FHovering := AHovering and not FDragging;
-  if FHovering then
+  // The panel is about the character that was clicked.
+  if APet <> FPanelPet then
   begin
-    // A reminder that is already up is left alone.
-    if not FBubble.IsShowing and (FBehavior.State <> psFall) and not FTapped then
-      if FPomodoro then
-        ShowBubble(PomodoroStatus, 0)
-      else
-        ShowBubble(FHints.NextHoverText, 0);
-  end
-  else if FBubble.IsShowing and not FBubbleTimed then
-    HideBubble;
-  WakeTimer;
-end;
-
-procedure TAppController.WindowTap(Sender: TObject);
-begin
-  // A click makes it hop; the line follows when it lands, so the bubble
-  // is not in the way of the jump.
-  if FAway or FDragging or not FShownValid then
-    Exit;
-  if not FBehavior.Hop((FSheet.CellHeight - FTopInset) * HopHeight) then
-    Exit;
-  FTapped := True;
-  HideBubble;
-  WakeTimer;
-end;
-
-procedure TAppController.WindowContextMenu(const AScreenPos: TPoint);
-begin
+    FPanelPet := APet;
+    FreeAndNil(FPanel);
+  end;
   ShowPanel(AScreenPos);
 end;
 
-procedure TAppController.WindowEnvironmentChanged(Sender: TObject);
+procedure TAppController.TrayClick(const AScreenPos: TPoint);
+begin
+  PetContextMenu(FPet, AScreenPos);
+end;
+
+procedure TAppController.PetEnvironmentChanged(Sender: TObject);
 begin
   // The new work area is not always in place when the message arrives, so
   // it is picked up by the next housekeeping pass, brought forward to now.
@@ -1180,33 +995,45 @@ begin
   WakeTimer;
 end;
 
-procedure TAppController.WindowHandleRecreated(Sender: TObject);
-begin
-  FShownValid := False;
-  if Assigned(FSheet) and FTimer.Enabled then
-    Render;
-end;
-
 { Panel and settings window events }
 
 procedure TAppController.PanelSelectCharacter(const AId: string);
 begin
+  SettingsPlace(FPets.IndexOf(FPanelPet), AId);
+end;
+
+procedure TAppController.SettingsPlace(ASlot: Integer; const AId: string);
+begin
+  // Slot 0 is the first character; an empty AId takes a friend off screen.
   try
-    SelectCharacter(AId);
+    if AId = '' then
+      RemovePet(ASlot)
+    else if (ASlot >= 0) and (ASlot < FPets.Count) then
+      SelectFor(FPets[ASlot], AId)
+    else if (FPets.Count <= MaxCompanions) and (PetWith(AId) = nil) and Assigned(FCatalog.Find(AId)) then
+      AddPet(FCatalog.Find(AId));
   except
     on E: Exception do
       MessageBox(0, PChar(Format(SCharacterFailedFmt, [AId, E.Message])), PChar(SAppName),
         MB_OK or MB_ICONWARNING or MB_SETFOREGROUND);
   end;
+  StoreCast;
+  ApplyNames;
+  RefreshUI;
   WakeTimer;
 end;
 
 procedure TAppController.PanelTogglePause(Sender: TObject);
+var
+  Pet: TPet;
 begin
   FPaused := not FPaused;
-  FBehavior.Asleep := FPaused or FIdlePaused;
-  if FPaused then
-    HideBubble;
+  for Pet in FPets do
+  begin
+    Pet.Resting := FPaused or FIdlePaused;
+    if FPaused then
+      Pet.Hush;
+  end;
   FSinceReminder := 0;
   RefreshUI;
   WakeTimer;
@@ -1222,6 +1049,7 @@ end;
 procedure TAppController.PomodoroPhase(AWork: Boolean; const ATextFmt: string);
 var
   Minutes: Integer;
+  Pet: TPet;
 begin
   FPomodoroWork := AWork;
   if AWork then
@@ -1230,8 +1058,11 @@ begin
     Minutes := FSettings.PomodoroBreak;
   FPomodoroEnds := IncMinute(Now, Minutes);
   // Sits and waits through the work, wanders about in the break.
-  FBehavior.Focused := AWork;
-  FSinceTalk := 0;
+  for Pet in FPets do
+  begin
+    Pet.Focused := AWork;
+    Pet.ResetTalk;
+  end;
   if not FAway then
     ShowBubble(Format(ATextFmt, [Minutes]), OwnReminderSeconds);
   RefreshUI;
@@ -1261,14 +1092,19 @@ begin
 end;
 
 procedure TAppController.PanelTogglePomodoro(Sender: TObject);
+var
+  Pet: TPet;
 begin
   FPomodoro := not FPomodoro;
   if FPomodoro then
     PomodoroPhase(True, SPomoStart)
   else
   begin
-    FBehavior.Focused := False;
-    HideBubble;
+    for Pet in FPets do
+    begin
+      Pet.Focused := False;
+      Pet.Hush;
+    end;
     RefreshUI;
     WakeTimer;
   end;
@@ -1285,7 +1121,7 @@ begin
   if not Assigned(FSettingsWindow) then
   begin
     FSettingsWindow := TSettingsWindow.CreateWindow(FSettings, FCatalog, FThumbnails);
-    FSettingsWindow.OnSelectCharacter := PanelSelectCharacter;
+    FSettingsWindow.OnPlace := SettingsPlace;
     FSettingsWindow.OnChanged := SettingsChanged;
     FSettingsWindow.OnMoreCharacters := SettingsMoreCharacters;
     FSettingsWindow.OnUpdateClick := SettingsUpdateClick;
@@ -1333,12 +1169,17 @@ begin
 end;
 
 procedure TAppController.UseLanguage(const ACode: string);
+var
+  Pet: TPet;
 begin
   FSettings.Language := ACode;
   FSettings.Save;
   ApplyLanguage;
-  FHints.SetPack(FPack);
-  HideBubble;
+  for Pet in FPets do
+  begin
+    Pet.Hints.SetPack(Pet.Pack);
+    Pet.Hush;
+  end;
   ApplyNames;
 end;
 
@@ -1382,21 +1223,25 @@ begin
 end;
 
 procedure TAppController.SettingsChanged(Sender: TObject);
+var
+  Pet: TPet;
 begin
   // The settings object already holds the new values; put them to work.
   FSettings.Save;
   if LanguageFromCode(FSettings.Language) <> CurrentLanguage then
   begin
     ApplyLanguage;
-    FHints.SetPack(FPack);
-    HideBubble;
+    for Pet in FPets do
+    begin
+      Pet.Hints.SetPack(Pet.Pack);
+      Pet.Hush;
+    end;
     // Not from inside an event of the window that is about to be freed.
     TThread.ForceQueue(nil, RebuildWindows);
   end;
   ApplyNames;
-  FBehavior.Activity := FSettings.Activity;
-  if FSettings.SizePercent <> FAppliedSize then
-    RebuildSheet;
+  for Pet in FPets do
+    Pet.ApplySettings;
   if ReminderKey <> FAppliedReminders then
   begin
     FAppliedReminders := ReminderKey;
