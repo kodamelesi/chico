@@ -24,6 +24,7 @@ type
     FOnDragMove: TScreenPointEvent;
     FOnDragEnd: TNotifyEvent;
     FOnHover: THoverEvent;
+    FOnTap: TNotifyEvent;
     FOnContextMenu: TScreenPointEvent;
     FOnEnvironmentChanged: TNotifyEvent;
     procedure EndDrag;
@@ -31,6 +32,7 @@ type
     procedure WMMouseHover(var Message: TMessage); message WM_MOUSEHOVER;
     procedure WMMouseLeave(var Message: TMessage); message WM_MOUSELEAVE;
     procedure WMCaptureChanged(var Message: TMessage); message WM_CAPTURECHANGED;
+    procedure WMLButtonUp(var Message: TWMLButtonUp); message WM_LBUTTONUP;
   protected
     procedure WndProc(var Message: TMessage); override;
     procedure MouseDown(Button: TMouseButton; Shift: TShiftState; X, Y: Integer); override;
@@ -45,6 +47,8 @@ type
     property OnDragEnd: TNotifyEvent read FOnDragEnd write FOnDragEnd;
     /// The mouse came to rest on the character, or left it.
     property OnHover: THoverEvent read FOnHover write FOnHover;
+    /// The left button was pressed and let go without a drag in between.
+    property OnTap: TNotifyEvent read FOnTap write FOnTap;
     property OnContextMenu: TScreenPointEvent read FOnContextMenu write FOnContextMenu;
     /// The taskbar, the resolution or the display scale may have changed.
     property OnEnvironmentChanged: TNotifyEvent read FOnEnvironmentChanged write FOnEnvironmentChanged;
@@ -117,6 +121,18 @@ begin
     Track.dwHoverTime := HOVER_DEFAULT;
     FTracking := TrackMouseEvent(Track);
   end;
+end;
+
+procedure TPetWindow.WMLButtonUp(var Message: TWMLButtonUp);
+var
+  Tapped: Boolean;
+begin
+  // Decided before the button is handled: letting go of the mouse capture
+  // clears FPressed on the way.
+  Tapped := FPressed and not FDragging;
+  inherited;
+  if Tapped and Assigned(FOnTap) then
+    FOnTap(Self);
 end;
 
 procedure TPetWindow.MouseUp(Button: TMouseButton; Shift: TShiftState; X, Y: Integer);

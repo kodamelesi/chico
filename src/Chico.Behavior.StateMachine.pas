@@ -39,6 +39,9 @@ type
     procedure BeginDrag;
     procedure DragTo(AX, AY: Double);
     procedure EndDrag;
+    /// A small jump on the spot, AHeight pixels high. Returns False when the
+    /// character is not standing on the ground or is asleep.
+    function Hop(AHeight: Double): Boolean;
     /// True while the position changes every frame.
     function IsMoving: Boolean;
     property State: TPetState read FState;
@@ -259,6 +262,15 @@ begin
   end
   else
     Enter(psFall);
+end;
+
+function TPetBehavior.Hop(AHeight: Double): Boolean;
+begin
+  Result := (FState in [psIdle, psWalk, psSit]) and not FAsleep and (AHeight > 0) and (FGravity > 0);
+  if not Result then
+    Exit;
+  Enter(psFall);
+  FVelocityY := -Sqrt(2 * FGravity * AHeight);
 end;
 
 function TPetBehavior.IsMoving: Boolean;

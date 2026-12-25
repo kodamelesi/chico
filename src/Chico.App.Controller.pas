@@ -50,6 +50,7 @@ type
     FIdlePaused: Boolean;  // paused because nobody is at the computer
     FHovering: Boolean;
     FDragging: Boolean;
+    FTapped: Boolean;      // hopping after a click; speaks when it lands
     FBubbleTimed: Boolean;
     FBubbleTimeLeft: Double;
     FSinceHousekeeping: Double;
@@ -110,6 +111,7 @@ type
     procedure WindowDragMove(const AScreenPos: TPoint);
     procedure WindowDragEnd(Sender: TObject);
     procedure WindowHover(AHovering: Boolean);
+    procedure WindowTap(Sender: TObject);
     procedure WindowContextMenu(const AScreenPos: TPoint);
     procedure WindowEnvironmentChanged(Sender: TObject);
     procedure WindowHandleRecreated(Sender: TObject);
@@ -147,6 +149,7 @@ const
   IdlePauseSeconds = 60; // without keyboard or mouse, the character rests
   MaxDeltaSeconds = 2.0; // after sleep or a stalled message loop
   TimedBubbleSeconds = 8.0;
+  HopHeight = 0.45; // of the character's own height
   GravityAt100Percent = 2400.0;
 
 constructor TAppController.Create(AWindow: TPetWindow);
@@ -157,6 +160,7 @@ begin
   FWindow.OnDragMove := WindowDragMove;
   FWindow.OnDragEnd := WindowDragEnd;
   FWindow.OnHover := WindowHover;
+  FWindow.OnTap := WindowTap;
   FWindow.OnContextMenu := WindowContextMenu;
   FWindow.OnEnvironmentChanged := WindowEnvironmentChanged;
   FWindow.OnHandleRecreated := WindowHandleRecreated;
@@ -185,6 +189,7 @@ begin
   FWindow.OnHandleRecreated := nil;
   FWindow.OnEnvironmentChanged := nil;
   FWindow.OnHover := nil;
+  FWindow.OnTap := nil;
   FWindow.OnDragBegin := nil;
   FWindow.OnDragMove := nil;
   FWindow.OnDragEnd := nil;
@@ -275,6 +280,17 @@ begin
     SyncAnimation;
     FAnimator.Advance(Delta);
     Render;
+
+    // Back on the ground after a click: now it says its line.
+    if FTapped and (FBehavior.State <> psFall) then
+    begin
+      FTapped := False;
+      FSinceTalk := 0;
+      if FHovering then
+        ShowBubble(FHints.NextHoverText, 0)
+      else
+        ShowBubble(FHints.NextHoverText, TimedBubbleSeconds);
+    end;
   end;
 
   FTimer.Interval := NextInterval;
@@ -944,6 +960,7 @@ end;
 procedure TAppController.WindowDragBegin(const AScreenPos: TPoint);
 begin
   FDragging := True;
+  FTapped := False;
   FHovering := False;
   HideBubble;
   FDragOffset := AScreenPos - FShownPos;
@@ -974,11 +991,24 @@ begin
   if FHovering then
   begin
     // A reminder that is already up is left alone.
-    if not FBubble.IsShowing and (FBehavior.State <> psFall) then
+    if not FBubble.IsShowing and (FBehavior.State <> psFall) and not FTapped then
       ShowBubble(FHints.NextHoverText, 0);
   end
   else if FBubble.IsShowing and not FBubbleTimed then
     HideBubble;
+  WakeTimer;
+end;
+
+procedure TAppController.WindowTap(Sender: TObject);
+begin
+  // A click makes it hop; the line follows when it lands, so the bubble
+  // is not in the way of the jump.
+  if FAway or FDragging or not FShownValid then
+    Exit;
+  if not FBehavior.Hop((FSheet.CellHeight - FTopInset) * HopHeight) then
+    Exit;
+  FTapped := True;
+  HideBubble;
   WakeTimer;
 end;
 
