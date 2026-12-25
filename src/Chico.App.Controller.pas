@@ -21,6 +21,10 @@ type
     FPets: TObjectList<TPet>; // the characters on screen
     FPet: TPet;               // the first of them, which does the announcing
     FPanelPet: TPet;          // the one the panel was opened on
+    FMeetRest: Double;        // seconds until two of them may greet each other again
+    FReplier: TPet;           // owes an answer to a greeting
+    FReplyTo: string;
+    FReplyIn: Double;
     FSettings: TSettings;
     FCatalog: TCharacterCatalog;
     FTray: TTray;
@@ -71,6 +75,8 @@ type
     procedure AddPet(APack: TCharacterPack);
     procedure RemovePet(AIndex: Integer);
     procedure StoreCast;
+    procedure MeetPets(ADelta: Double);
+    function MeetPause: Double;
     procedure WirePet(APet: TPet);
     procedure SettingsPlace(ASlot: Integer; const AId: string);
     function NextInterval: Integer;
@@ -140,6 +146,14 @@ const
   MaxDeltaSeconds = 2.0; // after sleep or a stalled message loop
   OwnReminderSeconds = 20.0; // the user's own reminders stay up longer
   DefaultCharacter = 'cat';
+  // Characters that meet.
+  MeetWidths = 1.1;         // this close, in character widths
+  MeetFirstSeconds = 20.0;  // none right after the start
+  MeetMinSeconds = 120.0;   // and then not too often
+  MeetMaxSeconds = 300.0;
+  MeetLineSeconds = 3.5;
+  MeetGapSeconds = 0.4;
+  VisitEverySeconds = 15.0; // how long, about, until one sets off to see another
 
 constructor TAppController.Create(AWindow: TPetWindow);
 begin
@@ -250,8 +264,11 @@ begin
   end;
 
   if not FAway then
+  begin
     for Pet in FPets do
       Pet.Update(Delta);
+    MeetPets(Delta);
+  end;
 
   FTimer.Interval := NextInterval;
   FTimer.Enabled := True;
@@ -630,12 +647,84 @@ begin
   // Never the first one.
   if (AIndex < 1) or (AIndex >= FPets.Count) then
     Exit;
+  if FReplier = FPets[AIndex] then
+    FReplier := nil;
   if FPanelPet = FPets[AIndex] then
   begin
     FPanelPet := FPet;
     FreeAndNil(FPanel);
   end;
   FPets.Delete(AIndex);
+end;
+
+function TAppController.MeetPause: Double;
+begin
+  if FSettings.MeetSeconds > 0 then
+    Exit(FSettings.MeetSeconds);
+  Result := MeetMinSeconds + Random * (MeetMaxSeconds - MeetMinSeconds);
+end;
+
+procedure TAppController.MeetPets(ADelta: Double);
+var
+  I, J: Integer;
+  First, Second: TPet;
+begin
+  // The answer to a greeting comes once the greeting has been read.
+  if Assigned(FReplier) then
+  begin
+    FReplyIn := FReplyIn - ADelta;
+    if FReplyIn <= 0 then
+    begin
+      if not FReplier.Dragging and not FReplier.Falling and not FReplier.Speaking then
+        FReplier.Say(Format(SMeetReplies[Random(Length(SMeetReplies))], [FReplyTo]), MeetLineSeconds);
+      FReplier := nil;
+    end;
+    Exit;
+  end;
+
+  if FMeetRest = 0 then
+    FMeetRest := MeetFirstSeconds;
+  FMeetRest := FMeetRest - ADelta;
+  if (FMeetRest > 0) or (FPets.Count < 2) or FPaused or FIdlePaused or Focusing or FSettings.IsQuiet(Now) then
+  begin
+    FMeetRest := Max(FMeetRest, 0.001);
+    Exit;
+  end;
+
+  // Two that come close stop, turn to each other and say hello: one
+  // first, then the other, so the bubbles are not on top of each other.
+  for I := 0 to FPets.Count - 2 do
+    for J := I + 1 to FPets.Count - 1 do
+    begin
+      First := FPets[I];
+      Second := FPets[J];
+      if not First.CanMeet or not Second.CanMeet or
+        (Abs(First.Middle - Second.Middle) > MeetWidths * (First.Width + Second.Width) / 2) then
+        Continue;
+      if Random < 0.5 then
+      begin
+        First := FPets[J];
+        Second := FPets[I];
+      end;
+      First.TurnTo(Second, MeetLineSeconds);
+      Second.TurnTo(First, MeetLineSeconds + MeetGapSeconds);
+      First.Say(Format(SMeetLines[Random(Length(SMeetLines))], [Second.DisplayName]), MeetLineSeconds);
+      FReplier := Second;
+      FReplyTo := First.DisplayName;
+      FReplyIn := MeetLineSeconds + MeetGapSeconds;
+      FMeetRest := MeetPause;
+      Exit;
+    end;
+  // Nobody close enough: now and then one walks over to another, and
+  // the next steps look again.
+  FMeetRest := 0.001;
+  if Random < ADelta / VisitEverySeconds then
+  begin
+    First := FPets[Random(FPets.Count)];
+    Second := FPets[Random(FPets.Count)];
+    if (First <> Second) and First.CanMeet and Second.CanMeet then
+      First.Visit(Second);
+  end;
 end;
 
 procedure TAppController.StoreCast;

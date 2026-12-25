@@ -68,6 +68,8 @@ type
     /// While held the character stands still and stays in its state; used
     /// while the mouse is over it or it is saying something.
     property Held: Boolean read FHeld write FHeld;
+    /// Stops walking and looks the given way (1 right, -1 left).
+    procedure StopAndFace(ADirection: Integer);
     /// While focused it sits and waits instead of wandering about; used
     /// while the user is working against the clock.
     property Focused: Boolean read FFocused write SetFocused;
@@ -334,6 +336,13 @@ begin
   FTargetX := AX;
   FPace := Max(APace, 0.1);
   FDirection := Sign(AX - FX);
+end;
+
+procedure TPetBehavior.StopAndFace(ADirection: Integer);
+begin
+  if FState = psWalk then
+    Enter(psIdle);
+  Face(ADirection);
 end;
 
 procedure TPetBehavior.Face(ADirection: Integer);

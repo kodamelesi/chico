@@ -41,6 +41,7 @@ type
     FUpdateChecked: string;
     FUpdateSource: string;
     FTalkSeconds: Integer;
+    FMeetSeconds: Integer;
     FLanguage: string;
     FPetNames: TDictionary<string, string>;
     FOwn: TArray<TOwnReminder>;
@@ -113,6 +114,9 @@ type
     /// For trying things out: seconds between the character's own remarks
     /// instead of the pace its activity sets. Not saved.
     property TalkSeconds: Integer read FTalkSeconds;
+    /// Seconds between two greetings of characters that meet; 0 for the
+    /// usual pause. Only read, for trying things out.
+    property MeetSeconds: Integer read FMeetSeconds;
   end;
 
 /// A minute of the day as 15:00.
@@ -330,6 +334,7 @@ begin
     FUpdateChecked := Ini.ReadString('update', 'checked', '');
     FUpdateSource := Trim(Ini.ReadString('update', 'source', ''));
     FTalkSeconds := Ini.ReadInteger('pet', 'talkSeconds', 0);
+    FMeetSeconds := Ini.ReadInteger('pet', 'meetSeconds', 0);
     FLanguage := LowerCase(Trim(Ini.ReadString('app', 'language', '')));
     FPomodoroWork := EnsureRange(Ini.ReadInteger('pomodoro', 'work', FPomodoroWork), 1, 180);
     FPomodoroBreak := EnsureRange(Ini.ReadInteger('pomodoro', 'break', FPomodoroBreak), 1, 60);

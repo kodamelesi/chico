@@ -46,6 +46,8 @@ type
     FCursorRest: Double;   // seconds until it may follow or run again
     FBubbleTimed: Boolean;
     FBubbleTimeLeft: Double;
+    FWaitLeft: Double;     // stands still this long, listening to another
+    FVisiting: Boolean;    // walking over to another character
     FSinceTalk: Double;
     FNextTalk: Double;
     FDragOffset: TPoint;
@@ -66,6 +68,8 @@ type
     function TalkPause: Double;
     function GetSpeaking: Boolean;
     function GetFalling: Boolean;
+    function GetMiddle: Double;
+    function GetWidth: Integer;
     procedure SetAway(AValue: Boolean);
     procedure SetResting(AValue: Boolean);
     procedure SetFocused(AValue: Boolean);
@@ -104,6 +108,13 @@ type
     /// Shows a bubble; for ASeconds, or until hidden when that is zero.
     procedure Say(const AText: string; ASeconds: Double);
     procedure Hush;
+    /// Free to stop for another character: on the ground, awake and not
+    /// busy with the user or with something it is saying.
+    function CanMeet: Boolean;
+    /// Walks over to AOther, to stand beside it.
+    procedure Visit(AOther: TPet);
+    /// Turns to AOther and stands there for ASeconds.
+    procedure TurnTo(AOther: TPet; ASeconds: Double);
     /// The size and liveliness in the settings have changed.
     procedure ApplySettings;
     /// The names in the settings have changed.
@@ -128,6 +139,9 @@ type
     property Falling: Boolean read GetFalling;
     /// It has been drawn, so there is a place for a bubble to point at.
     property Shown: Boolean read FShownValid;
+    /// Where it stands, in screen pixels.
+    property Middle: Double read GetMiddle;
+    property Width: Integer read GetWidth;
 
     /// Something changed that needs the next step soon.
     property OnWake: TNotifyEvent read FOnWake write FOnWake;
@@ -167,6 +181,8 @@ const
   StartleSpeed = 1500.0; // mouse speed that startles it, pixels a second at 100%
   CursorRestSeconds = 12.0;
   WatchInterval = 80;
+  VisitWidths = 0.9;    // stops this far from a character it walks over to
+  VisitPace = 1.2;
   GravityAt100Percent = 2400.0;
 
 constructor TPet.Create(AWindow: TPetWindow; ASettings: TSettings);
@@ -380,10 +396,14 @@ begin
       Hush;
   end;
 
-  // The character stands still while it has the user's attention.
-  FBehavior.Held := FHovering or FBubble.IsShowing;
+  FWaitLeft := Max(0, FWaitLeft - ADelta);
+  // The character stands still while it has the user's attention, or
+  // another character's.
+  FBehavior.Held := FHovering or FBubble.IsShowing or (FWaitLeft > 0);
   WatchCursor(ADelta);
   FBehavior.Update(ADelta);
+  if not FBehavior.Heading then
+    FVisiting := False;
   SyncAnimation;
   FAnimator.Advance(ADelta);
   Render;
@@ -411,7 +431,7 @@ begin
     Result := RestInterval;
   if FCursorZone > 0 then
     Result := Min(Result, WatchInterval);
-  if FBubble.IsShowing and FBubbleTimed then
+  if (FBubble.IsShowing and FBubbleTimed) or (FWaitLeft > 0) then
     Result := Min(Result, 250);
   Result := EnsureRange(Result, MotionInterval, RestInterval);
 end;
@@ -536,6 +556,43 @@ procedure TPet.Hush;
 begin
   FBubble.HideBubble;
   FBubbleTimed := False;
+end;
+
+function TPet.CanMeet: Boolean;
+begin
+  Result := FShownValid and not FAway and not FResting and not FFocused and not FDragging and
+    not FTapped and not FHovering and not FFollowing and not FBubble.IsShowing and (FWaitLeft <= 0) and
+    (FBehavior.State in [psIdle, psWalk, psSit]) and (FVisiting or not FBehavior.Heading);
+end;
+
+procedure TPet.Visit(AOther: TPet);
+var
+  Side: Integer;
+begin
+  Side := Sign(AOther.Middle - Middle);
+  if Side = 0 then
+    Exit;
+  FBehavior.WalkTo(AOther.Middle - Side * VisitWidths * FSheet.CellWidth - FSheet.CellWidth / 2, VisitPace);
+  FVisiting := FBehavior.Heading;
+end;
+
+procedure TPet.TurnTo(AOther: TPet; ASeconds: Double);
+begin
+  FVisiting := False;
+  FBehavior.StopAndFace(Sign(AOther.Middle - Middle));
+  FWaitLeft := ASeconds;
+  FBehavior.Held := True;
+  Wake;
+end;
+
+function TPet.GetMiddle: Double;
+begin
+  Result := FBehavior.X + FSheet.CellWidth / 2;
+end;
+
+function TPet.GetWidth: Integer;
+begin
+  Result := FSheet.CellWidth;
 end;
 
 function TPet.GetSpeaking: Boolean;

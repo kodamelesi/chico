@@ -20,6 +20,8 @@ const
 
 var
   SFriends, SFriendAdd, SFriendRemove: string;
+  // What two characters say when they meet; %s is the other one's name.
+  SMeetLines, SMeetReplies: TArray<string>;
   SMenuCharacter, SMenuPause, SMenuReminders, SMenuSettings, SMenuExit: string;
 
   SSettingsTitle, SSettingsActivity, SActivityRare, SActivityNormal, SActivityOften, SSettingsSize,
@@ -112,6 +114,10 @@ begin
   SFriends := 'Ekrandaki arkadaşlar';
   SFriendAdd := '+ Ekle';
   SFriendRemove := 'Kaldır';
+  SMeetLines := ['Selam %s!', 'Oo %s, sen de mi buradasın?', '%s! Nereye böyle?', 'Naber %s?',
+    'Hey %s, bir şey buldun mu?', '%s, bugün nasılsın?', 'Yine mi karşılaştık %s?'];
+  SMeetReplies := ['Selam %s!', 'İyidir %s, dolaşıyorum.', 'Öylesine geziyorum, sen?', 'Sana da selam %s!',
+    'Görüşürüz %s, işim var.', 'Buralar hep benim yolum.'];
   SMenuPause := 'Duraklat';
   SMenuReminders := 'Hatırlatmalar';
   SPomodoro := 'Pomodoro';
@@ -243,6 +249,10 @@ begin
   SFriends := 'Friends on screen';
   SFriendAdd := '+ Add';
   SFriendRemove := 'Remove';
+  SMeetLines := ['Hi %s!', 'Oh %s, you are here too?', '%s! Where are you off to?', 'What''s up, %s?',
+    'Hey %s, found anything?', '%s, how is your day?', 'We meet again, %s.'];
+  SMeetReplies := ['Hi %s!', 'All good, %s, just strolling.', 'Just wandering. You?', 'Hello to you too, %s!',
+    'See you, %s, I am busy.', 'This is my usual route.'];
   SMenuPause := 'Pause';
   SMenuReminders := 'Reminders';
   SPomodoro := 'Pomodoro';
