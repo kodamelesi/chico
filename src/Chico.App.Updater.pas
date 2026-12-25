@@ -44,6 +44,8 @@ function IsNewerVersion(const ACandidate, ACurrent: string): Boolean;
 function FindUpdate(const ASource: string; out AInfo: TUpdateInfo): Boolean;
 /// Fetches and checks the installer; returns where it was put.
 function DownloadInstaller(const AInfo: TUpdateInfo): string;
+/// Removes installers left behind by earlier updates.
+procedure ClearDownloads;
 /// Starts the installer without questions. The application must quit next.
 procedure RunInstaller(const AFile: string);
 procedure OpenUpdatePage(const AInfo: TUpdateInfo);
@@ -55,6 +57,7 @@ uses
   System.Net.HttpClient, System.Net.URLClient;
 
 const
+  DownloadFolder = 'ChicoUpdate';
   LatestRelease = 'https://api.github.com/repos/kodamelesi/chico/releases/latest';
   DownloadPrefix = RepositoryUrl + '/releases/download/';
   InstallerPrefix = 'ChicoSetup-';
@@ -191,6 +194,23 @@ begin
   Result := IsNewerVersion(AInfo.Version, AppVersion);
 end;
 
+procedure ClearDownloads;
+var
+  Folder, Name: string;
+begin
+  try
+    Folder := TPath.Combine(TPath.GetTempPath, DownloadFolder);
+    if not TDirectory.Exists(Folder) then
+      Exit;
+    for Name in TDirectory.GetFiles(Folder, InstallerPrefix + '*.exe') do
+      System.SysUtils.DeleteFile(Name);
+    // Goes only if nothing else is in it.
+    Winapi.Windows.RemoveDirectory(PChar(Folder));
+  except
+    // Tidying up is never worth an error.
+  end;
+end;
+
 function DownloadInstaller(const AInfo: TUpdateInfo): string;
 var
   Folder: string;
@@ -201,7 +221,7 @@ var
 begin
   if not AInfo.CanInstall or not IsPlainVersion(AInfo.Version) then
     raise EUpdate.Create('this release cannot be installed from here');
-  Folder := TPath.Combine(TPath.GetTempPath, 'ChicoUpdate');
+  Folder := TPath.Combine(TPath.GetTempPath, DownloadFolder);
   ForceDirectories(Folder);
   Result := TPath.Combine(Folder, InstallerPrefix + AInfo.Version + '.exe');
   if FileExists(Result) then

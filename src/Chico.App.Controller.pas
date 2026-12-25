@@ -51,6 +51,9 @@ type
     FHovering: Boolean;
     FDragging: Boolean;
     FTapped: Boolean;      // hopping after a click; speaks when it lands
+    FPomodoro: Boolean;    // the pomodoro clock is running
+    FPomodoroWork: Boolean; // in a round of work, not a break
+    FPomodoroEnds: TDateTime;
     FCursor: TPoint;       // where the mouse was on the last tick
     FCursorKnown: Boolean;
     FCursorZone: Integer;  // 0 far away, 1 in sight, 2 close
@@ -76,6 +79,12 @@ type
     procedure Tick(Sender: TObject);
     procedure Housekeep(AElapsed: Double);
     procedure WatchCursor(ADelta: Double);
+    procedure PomodoroPhase(AWork: Boolean; const ATextFmt: string);
+    function PomodoroMinutesLeft: Integer;
+    function PomodoroStatus: string;
+    function PomodoroCaption: string;
+    function Focusing: Boolean;
+    procedure PanelTogglePomodoro(Sender: TObject);
     procedure ApplyGround(const AGround: TGround);
     procedure UpdateBounds;
     procedure RebuildSheet;
@@ -139,7 +148,7 @@ type
 implementation
 
 uses
-  System.Math, System.IOUtils, System.Threading, Vcl.Forms,
+  System.Math, System.IOUtils, System.Threading, System.DateUtils, Vcl.Forms,
   Chico.App.Paths, Chico.App.Strings, Chico.Shell.Fullscreen, Chico.Characters.Store;
 
 const
@@ -349,7 +358,7 @@ begin
     else if Abs(Across) < SightWidths * Width then
       Zone := 1;
 
-  if FPaused or FIdlePaused or FDragging or FTapped or FBehavior.Held or
+  if FPaused or FIdlePaused or FDragging or FTapped or FBehavior.Held or Focusing or
     not (FBehavior.State in [psIdle, psWalk, psSit]) then
   begin
     FFollowing := False;
@@ -397,6 +406,7 @@ var
   Away: Boolean;
   Due: Integer;
   Own: TOwnReminder;
+  Quiet: Boolean;
 begin
   // Polled as well as event-driven: not every taskbar change is announced.
   Ground := QueryGround;
@@ -442,15 +452,27 @@ begin
   if not FAway then
     FWindow.BringToTop;
 
-  if not FUpdateAsked and FSettings.UpdateAuto and (FSinceStart >= UpdateCheckAfterSeconds) then
+  if not FUpdateAsked and (FSinceStart >= UpdateCheckAfterSeconds) then
   begin
     FUpdateAsked := True;
-    if FSettings.UpdateChecked <> FormatDateTime('yyyy-mm-dd', Date) then
+    // The installer that brought this version, if there was one, is done by now.
+    if not FUpdateBusy then
+      ClearDownloads;
+    if FSettings.UpdateAuto and (FSettings.UpdateChecked <> FormatDateTime('yyyy-mm-dd', Date)) then
       CheckForUpdate(False);
   end;
 
-  // Now and then it says something without being asked.
-  if not FPaused and not FIdlePaused then
+  // The pomodoro clock: work, break, work, ... until it is switched off.
+  if FPomodoro and (Now >= FPomodoroEnds) then
+    if FPomodoroWork then
+      PomodoroPhase(False, SPomoBreak)
+    else
+      PomodoroPhase(True, SPomoBack);
+
+  // Now and then it says something without being asked; not in the quiet
+  // hours and not while the user is working against the clock.
+  Quiet := Focusing or FSettings.IsQuiet(Now);
+  if not FPaused and not FIdlePaused and not Quiet then
   begin
     if FNextTalk = 0 then
       FNextTalk := TalkPause;
@@ -464,7 +486,7 @@ begin
     end;
   end;
 
-  if FSettings.RemindersEnabled and not FPaused and not FIdlePaused then
+  if FSettings.RemindersEnabled and not FPaused and not FIdlePaused and not Quiet then
   begin
     FSinceReminder := FSinceReminder + AElapsed;
     if (FSinceReminder >= FSettings.ReminderMinutes * 60) and not FAway and not FDragging and
@@ -763,7 +785,7 @@ end;
 procedure TAppController.RefreshUI;
 begin
   if Assigned(FPanel) then
-    FPanel.SetState(FPack.Id, FPaused, FSettings.RemindersEnabled);
+    FPanel.SetState(FPack.Id, FPaused, FSettings.RemindersEnabled, PomodoroCaption, FPomodoro);
   if Assigned(FSettingsWindow) then
     FSettingsWindow.Sync(FPack.Id);
 end;
@@ -945,7 +967,7 @@ var
 begin
   // Put off while the user is being asked their name or is busy with the
   // character; tried again on the next pass.
-  if FAway or FDragging or FBubble.IsShowing or not FSettings.NameAsked or
+  if FAway or FDragging or FBubble.IsShowing or not FSettings.NameAsked or FSettings.IsQuiet(Now) or
     (Assigned(FWelcome) and FWelcome.Visible) or (Assigned(FPanel) and FPanel.Visible) then
     Exit;
   FGreeted := True;
@@ -1006,6 +1028,7 @@ begin
     FPanel.OnSelectCharacter := PanelSelectCharacter;
     FPanel.OnTogglePause := PanelTogglePause;
     FPanel.OnToggleReminders := PanelToggleReminders;
+    FPanel.OnTogglePomodoro := PanelTogglePomodoro;
     FPanel.OnLanguage := PanelLanguage;
     FPanel.OnSettings := PanelSettings;
     FPanel.OnExit := PanelExit;
@@ -1106,7 +1129,10 @@ begin
   begin
     // A reminder that is already up is left alone.
     if not FBubble.IsShowing and (FBehavior.State <> psFall) and not FTapped then
-      ShowBubble(FHints.NextHoverText, 0);
+      if FPomodoro then
+        ShowBubble(PomodoroStatus, 0)
+      else
+        ShowBubble(FHints.NextHoverText, 0);
   end
   else if FBubble.IsShowing and not FBubbleTimed then
     HideBubble;
@@ -1169,6 +1195,68 @@ begin
   FSinceReminder := 0;
   RefreshUI;
   WakeTimer;
+end;
+
+{ Pomodoro }
+
+function TAppController.Focusing: Boolean;
+begin
+  Result := FPomodoro and FPomodoroWork;
+end;
+
+procedure TAppController.PomodoroPhase(AWork: Boolean; const ATextFmt: string);
+var
+  Minutes: Integer;
+begin
+  FPomodoroWork := AWork;
+  if AWork then
+    Minutes := FSettings.PomodoroWork
+  else
+    Minutes := FSettings.PomodoroBreak;
+  FPomodoroEnds := IncMinute(Now, Minutes);
+  // Sits and waits through the work, wanders about in the break.
+  FBehavior.Focused := AWork;
+  FSinceTalk := 0;
+  if not FAway then
+    ShowBubble(Format(ATextFmt, [Minutes]), OwnReminderSeconds);
+  RefreshUI;
+  WakeTimer;
+end;
+
+function TAppController.PomodoroMinutesLeft: Integer;
+begin
+  Result := Max(1, Ceil(SecondSpan(Now, FPomodoroEnds) / 60));
+  if Now >= FPomodoroEnds then
+    Result := 0;
+end;
+
+function TAppController.PomodoroStatus: string;
+begin
+  if FPomodoroWork then
+    Result := Format(SPomoWorkLeft, [PomodoroMinutesLeft])
+  else
+    Result := Format(SPomoBreakLeft, [PomodoroMinutesLeft]);
+end;
+
+function TAppController.PomodoroCaption: string;
+begin
+  Result := SPomodoro;
+  if FPomodoro then
+    Result := Result + ' '#$00B7' ' + Format(SMinutesFmt, [PomodoroMinutesLeft]);
+end;
+
+procedure TAppController.PanelTogglePomodoro(Sender: TObject);
+begin
+  FPomodoro := not FPomodoro;
+  if FPomodoro then
+    PomodoroPhase(True, SPomoStart)
+  else
+  begin
+    FBehavior.Focused := False;
+    HideBubble;
+    RefreshUI;
+    WakeTimer;
+  end;
 end;
 
 procedure TAppController.PanelToggleReminders(Sender: TObject);

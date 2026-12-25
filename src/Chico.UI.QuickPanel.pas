@@ -21,6 +21,8 @@ type
     FAvatars: TArray<TChicoAvatar>;
     FPause: TChicoToggle;
     FReminders: TChicoToggle;
+    FPomodoro: TChicoToggle;
+    FOnTogglePomodoro: TNotifyEvent;
     FLanguage: TChicoSegmented;
     FOnLanguage: TNotifyEvent;
     FWatch: TTimer;
@@ -34,6 +36,7 @@ type
     procedure AvatarClick(Sender: TObject);
     procedure PauseChange(Sender: TObject);
     procedure RemindersChange(Sender: TObject);
+    procedure PomodoroChange(Sender: TObject);
     procedure LanguageChange(Sender: TObject);
     function GetLanguage: TLanguage;
     procedure SettingsClick(Sender: TObject);
@@ -49,12 +52,15 @@ type
     /// list is in the settings window.
     constructor CreatePanel(ASettings: TSettings; const AShown: TArray<TCharacterPack>;
       AThumbnails: TCharacterThumbnails);
-    procedure SetState(const ACharacterId: string; APaused, AReminders: Boolean);
+    /// APomodoro: what the pomodoro row says; APomodoroOn: whether it runs.
+    procedure SetState(const ACharacterId: string; APaused, AReminders: Boolean; const APomodoro: string;
+      APomodoroOn: Boolean);
     /// Opens next to AScreenPos, kept inside that monitor's work area.
     procedure PopupAt(const AScreenPos: TPoint);
     property OnSelectCharacter: TCharacterEvent read FOnSelectCharacter write FOnSelectCharacter;
     property OnTogglePause: TNotifyEvent read FOnTogglePause write FOnTogglePause;
     property OnToggleReminders: TNotifyEvent read FOnToggleReminders write FOnToggleReminders;
+    property OnTogglePomodoro: TNotifyEvent read FOnTogglePomodoro write FOnTogglePomodoro;
     /// The language picked in the panel; OnLanguage fires when it changes.
     property Language: TLanguage read GetLanguage;
     property OnLanguage: TNotifyEvent read FOnLanguage write FOnLanguage;
@@ -135,6 +141,12 @@ begin
   FReminders.Caption := SMenuReminders;
   FReminders.OnChange := RemindersChange;
   Place(FReminders, Pad, Y, InnerWidth, RowHeight);
+  Inc(Y, RowHeight);
+
+  FPomodoro := TChicoToggle.Create(Self);
+  FPomodoro.Caption := SPomodoro;
+  FPomodoro.OnChange := PomodoroChange;
+  Place(FPomodoro, Pad, Y, InnerWidth, RowHeight);
   Inc(Y, RowHeight + Gap);
 
   FLanguage := TChicoSegmented.Create(Self);
@@ -174,7 +186,14 @@ begin
   ApplyWindowChrome(Handle, FTheme);
 end;
 
-procedure TQuickPanel.SetState(const ACharacterId: string; APaused, AReminders: Boolean);
+procedure TQuickPanel.PomodoroChange(Sender: TObject);
+begin
+  if Assigned(FOnTogglePomodoro) then
+    FOnTogglePomodoro(Self);
+end;
+
+procedure TQuickPanel.SetState(const ACharacterId: string; APaused, AReminders: Boolean; const APomodoro: string;
+  APomodoroOn: Boolean);
 var
   I: Integer;
 begin
@@ -182,6 +201,8 @@ begin
     FAvatars[I].Selected := SameText(FIds[I], ACharacterId);
   FPause.Checked := APaused;
   FReminders.Checked := AReminders;
+  FPomodoro.Caption := APomodoro;
+  FPomodoro.Checked := APomodoroOn;
 end;
 
 procedure TQuickPanel.PopupAt(const AScreenPos: TPoint);

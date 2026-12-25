@@ -8,7 +8,7 @@ interface
 
 uses
   Winapi.Windows, Winapi.Messages, System.Classes, System.SysUtils, System.Types, System.UITypes,
-  Vcl.Controls, Vcl.StdCtrls, Winapi.GDIPAPI, Winapi.GDIPOBJ,
+  Vcl.Controls, Vcl.StdCtrls, Vcl.ExtCtrls, Winapi.GDIPAPI, Winapi.GDIPOBJ,
   Chico.UI.Theme;
 
 type
@@ -155,6 +155,22 @@ type
     /// Not owned; must outlive the control.
     property Image: TGPBitmap read FImage write FImage;
     property Selected: Boolean read FSelected write SetSelected;
+  end;
+
+  /// A ring that turns while something is being waited for. It shows only
+  /// while Active.
+  TChicoSpinner = class(TPaintedControl)
+  private
+    FTimer: TTimer;
+    FAngle: Single;
+    procedure Turn(Sender: TObject);
+    function GetActive: Boolean;
+    procedure SetActive(AValue: Boolean);
+  protected
+    procedure Draw(AGraphics: TGPGraphics); override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    property Active: Boolean read GetActive write SetActive;
   end;
 
   /// A one-line text box on a rounded card.
@@ -369,6 +385,12 @@ begin
   begin
     Fill := Pick(Hot, FTheme.CardHover, FTheme.Card);
     Ink := FTheme.Text;
+  end;
+  // Greyed out while there is nothing for it to do.
+  if not Enabled then
+  begin
+    Fill := FTheme.Card;
+    Ink := FTheme.TextDim;
   end;
   FillRound(AGraphics, Area, Px(8), Fill);
   DrawLabel(AGraphics, Caption, Area, Ink, StringAlignmentCenter, 13, FAccent);
@@ -821,6 +843,59 @@ begin
   if Caption <> '' then
     DrawLabel(AGraphics, Caption, RectF(Px(2), Height - CaptionHeight - Px(4), Width - Px(4), CaptionHeight),
       Pick(FSelected, FTheme.Text, FTheme.TextDim), StringAlignmentCenter, 12, FSelected);
+end;
+
+{ TChicoSpinner }
+
+constructor TChicoSpinner.Create(AOwner: TComponent);
+begin
+  inherited;
+  DoubleBuffered := True;
+  Visible := False;
+  FTimer := TTimer.Create(Self);
+  FTimer.Enabled := False;
+  FTimer.Interval := 40;
+  FTimer.OnTimer := Turn;
+end;
+
+procedure TChicoSpinner.Turn(Sender: TObject);
+begin
+  FAngle := FAngle + 14;
+  if FAngle >= 360 then
+    FAngle := FAngle - 360;
+  Invalidate;
+end;
+
+function TChicoSpinner.GetActive: Boolean;
+begin
+  Result := FTimer.Enabled;
+end;
+
+procedure TChicoSpinner.SetActive(AValue: Boolean);
+begin
+  FTimer.Enabled := AValue;
+  Visible := AValue;
+end;
+
+procedure TChicoSpinner.Draw(AGraphics: TGPGraphics);
+var
+  Pen: TGPPen;
+  Thick, Side: Single;
+  Ring: TGPRectF;
+begin
+  Side := Min(Width, Height);
+  Thick := Max(Px(2), Side / 9);
+  Ring := RectF((Width - Side) / 2 + Thick, (Height - Side) / 2 + Thick, Side - 2 * Thick, Side - 2 * Thick);
+  Pen := TGPPen.Create(FTheme.Track, Thick);
+  try
+    AGraphics.DrawEllipse(Pen, Ring);
+    Pen.SetColor(FTheme.Accent);
+    Pen.SetStartCap(LineCapRound);
+    Pen.SetEndCap(LineCapRound);
+    AGraphics.DrawArc(Pen, Ring, FAngle, 100);
+  finally
+    Pen.Free;
+  end;
 end;
 
 { TChicoEdit }

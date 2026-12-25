@@ -27,10 +27,12 @@ type
     FHeading: Boolean;     // walking to FTargetX, not just strolling
     FTargetX: Double;
     FPace: Double;
+    FFocused: Boolean;
     procedure Enter(AState: TPetState);
     procedure ChooseNext;
     procedure SetAsleep(AValue: Boolean);
     procedure SetActivity(AValue: Integer);
+    procedure SetFocused(AValue: Boolean);
   public
     constructor Create;
     /// The strip the character may walk on. Called again whenever the
@@ -66,6 +68,9 @@ type
     /// While held the character stands still and stays in its state; used
     /// while the mouse is over it or it is saying something.
     property Held: Boolean read FHeld write FHeld;
+    /// While focused it sits and waits instead of wandering about; used
+    /// while the user is working against the clock.
+    property Focused: Boolean read FFocused write SetFocused;
     /// While asleep the character sleeps until woken; used for "pause".
     property Asleep: Boolean read FAsleep write SetAsleep;
   end;
@@ -113,7 +118,26 @@ begin
       Enter(psSleep);
   end
   else if FState = psSleep then
-    Enter(psIdle);
+    if FFocused then
+      Enter(psSit)
+    else
+      Enter(psIdle);
+end;
+
+procedure TPetBehavior.SetFocused(AValue: Boolean);
+begin
+  if FFocused = AValue then
+    Exit;
+  FFocused := AValue;
+  if FAsleep then
+    Exit;
+  if FFocused then
+  begin
+    if FState in [psIdle, psWalk] then
+      Enter(psSit);
+  end
+  else if FState = psSit then
+    Enter(psWalk); // stretches its legs
 end;
 
 procedure TPetBehavior.SetGround(AMinX, AMaxX, AGroundY: Double);
@@ -173,6 +197,11 @@ procedure TPetBehavior.ChooseNext;
 var
   Roll: Double;
 begin
+  if FFocused then
+  begin
+    Enter(psSit);
+    Exit;
+  end;
   case FState of
     psIdle:
       begin

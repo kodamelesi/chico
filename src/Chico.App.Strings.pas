@@ -28,6 +28,8 @@ var
   SOwnHeading, SOwnTextHint, SOwnOnce, SOwnDaily, SOwnAdd, SOwnNone, SOwnBadTime, SOwnFull, SOwnToday,
   SOwnTomorrow: string;
 
+  SPomodoro, SPomoStart, SPomoBreak, SPomoBack, SPomoWorkLeft, SPomoBreakLeft, SQuietHours: string;
+
   SWizardLanguage, SWizardCharacter, SWizardCharacterHint, SBack, SNext: string;
 
   SWelcomeTitle, SWelcomeHelloFmt, SWelcomeAsk, SWelcomePetName, SWelcomeStart, SNiceToMeetYou,
@@ -42,7 +44,9 @@ var
   SUpdateBubbleFmt: string;
 
   SStoreTitle, SStoreLoading, SStorePick, SStoreEmpty, SStoreFailed, SStoreNotConfigured,
-  SStoreDownloadingFmt, SStoreInstalledFmt, SStoreDownloadFailedFmt: string;
+  SStoreDownloadingFmt, SStoreInstalledFmt, SStoreDownloadFailedFmt, SStoreShowingFmt, SStoreSelectAll,
+  SStoreSelectNone, SStoreDownload, SStoreDownloadCountFmt, SStoreProgressFmt, SStoreDoneFmt,
+  SStoreDoneFailedFmt: string;
 
   SSettingsAIEnabled, SSettingsAITest, SAIKeyHint, SAIKeyStored, SAINoKey, SAITesting, SAIOk,
   SAIUnauthorized, SAINoCredit, SAIRateLimited, SAINetwork, SAIFailed: string;
@@ -106,6 +110,13 @@ begin
   SMenuCharacter := 'Karakter';
   SMenuPause := 'Duraklat';
   SMenuReminders := 'Hatırlatmalar';
+  SPomodoro := 'Pomodoro';
+  SPomoStart := 'Odaklanma başladı: %d dakika. Kolay gelsin!';
+  SPomoBreak := 'Mola zamanı! %d dakika dinlen.';
+  SPomoBack := 'Mola bitti. %d dakikalık yeni tur başladı.';
+  SPomoWorkLeft := 'Odaklanma: %d dk kaldı.';
+  SPomoBreakLeft := 'Mola: %d dk kaldı.';
+  SQuietHours := 'Sessiz saatler';
   SOwnHeading := 'Kendi hatırlatmaların';
   SOwnTextHint := 'Ne hatırlatayım?';
   SOwnOnce := 'Bir kez';
@@ -173,7 +184,15 @@ begin
 
   SStoreTitle := 'Daha fazla karakter';
   SStoreLoading := 'Katalog alınıyor...';
-  SStorePick := 'İndirmek istediğin karaktere tıkla.';
+  SStorePick := 'Seçmek için tıkla, hemen indirmek için çift tıkla.';
+  SStoreShowingFmt := 'Karakterler geliyor... %d / %d';
+  SStoreSelectAll := 'Tümünü seç';
+  SStoreSelectNone := 'Seçimi kaldır';
+  SStoreDownload := 'İndir';
+  SStoreDownloadCountFmt := 'İndir (%d)';
+  SStoreProgressFmt := '%s indiriliyor... (%d / %d)';
+  SStoreDoneFmt := '%d karakter indirildi.';
+  SStoreDoneFailedFmt := '%d karakter indirildi, %d indirilemedi.';
   SStoreEmpty := 'Katalogdaki bütün karakterler zaten sende var.';
   SStoreFailed := 'Katalog alınamadı. Bağlantını kontrol edip yeniden dene.';
   SStoreNotConfigured := 'Katalog adresi henüz ayarlanmadı.';
@@ -219,6 +238,13 @@ begin
   SMenuCharacter := 'Character';
   SMenuPause := 'Pause';
   SMenuReminders := 'Reminders';
+  SPomodoro := 'Pomodoro';
+  SPomoStart := 'Focus time: %d minutes. You can do it!';
+  SPomoBreak := 'Break time! Rest for %d minutes.';
+  SPomoBack := 'Break is over. A new %d-minute round has started.';
+  SPomoWorkLeft := 'Focus: %d min left.';
+  SPomoBreakLeft := 'Break: %d min left.';
+  SQuietHours := 'Quiet hours';
   SOwnHeading := 'Your own reminders';
   SOwnTextHint := 'What should I remind you of?';
   SOwnOnce := 'Once';
@@ -286,7 +312,15 @@ begin
 
   SStoreTitle := 'More characters';
   SStoreLoading := 'Getting the catalog...';
-  SStorePick := 'Click a character to download it.';
+  SStorePick := 'Click to select, double-click to download at once.';
+  SStoreShowingFmt := 'Characters are arriving... %d / %d';
+  SStoreSelectAll := 'Select all';
+  SStoreSelectNone := 'Clear selection';
+  SStoreDownload := 'Download';
+  SStoreDownloadCountFmt := 'Download (%d)';
+  SStoreProgressFmt := 'Downloading %s... (%d / %d)';
+  SStoreDoneFmt := '%d characters downloaded.';
+  SStoreDoneFailedFmt := '%d characters downloaded, %d failed.';
   SStoreEmpty := 'You already have every character in the catalog.';
   SStoreFailed := 'The catalog could not be reached. Check your connection and try again.';
   SStoreNotConfigured := 'The catalog address is not set yet.';

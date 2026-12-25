@@ -42,6 +42,11 @@ type
     FLanguage: string;
     FPetNames: TDictionary<string, string>;
     FOwn: TArray<TOwnReminder>;
+    FPomodoroWork: Integer;
+    FPomodoroBreak: Integer;
+    FQuietEnabled: Boolean;
+    FQuietFrom: Integer;
+    FQuietTo: Integer;
   public
     constructor Create(const AFileName: string);
     destructor Destroy; override;
@@ -52,6 +57,15 @@ type
     /// An empty name, or one equal to ADefault, removes the user's choice.
     procedure SetPetName(const AId, AName, ADefault: string);
     property CharacterId: string read FCharacterId write FCharacterId;
+    /// Minutes of work and of rest in one pomodoro round.
+    property PomodoroWork: Integer read FPomodoroWork;
+    property PomodoroBreak: Integer read FPomodoroBreak;
+    /// Hours in which the character says nothing by itself. From and To
+    /// are minutes of the day; From after To means across midnight.
+    property QuietEnabled: Boolean read FQuietEnabled write FQuietEnabled;
+    property QuietFrom: Integer read FQuietFrom write FQuietFrom;
+    property QuietTo: Integer read FQuietTo write FQuietTo;
+    function IsQuiet(ANow: TDateTime): Boolean;
     /// The user's own reminders, the earliest time of day first.
     property OwnReminders: TArray<TOwnReminder> read FOwn;
     /// One that goes off once is due today if its time is still ahead,
@@ -97,6 +111,8 @@ type
     property TalkSeconds: Integer read FTalkSeconds;
   end;
 
+/// A minute of the day as 15:00.
+function ClockText(AMinute: Integer): string;
 /// Reads a time of day as people type it: 15:00, 15.00, 1500, 9.
 function TryParseClock(const AText: string; out AMinute: Integer): Boolean;
 
@@ -145,9 +161,27 @@ begin
   Result := HourOf(ANow) * 60 + MinuteOf(ANow);
 end;
 
+function ClockText(AMinute: Integer): string;
+begin
+  Result := Format('%.2d:%.2d', [AMinute div 60, AMinute mod 60]);
+end;
+
 function TOwnReminder.TimeText: string;
 begin
-  Result := Format('%.2d:%.2d', [Minute div 60, Minute mod 60]);
+  Result := ClockText(Minute);
+end;
+
+function TSettings.IsQuiet(ANow: TDateTime): Boolean;
+var
+  Minute: Integer;
+begin
+  Minute := MinuteOfDay(ANow);
+  if not FQuietEnabled or (FQuietFrom = FQuietTo) then
+    Result := False
+  else if FQuietFrom < FQuietTo then
+    Result := (Minute >= FQuietFrom) and (Minute < FQuietTo)
+  else
+    Result := (Minute >= FQuietFrom) or (Minute < FQuietTo);
 end;
 
 function TSettings.AddOwnReminder(AMinute: Integer; ADaily: Boolean; const AText: string; ANow: TDateTime): Boolean;
@@ -224,6 +258,10 @@ begin
   FSizePercent := 100;
   FRemindersEnabled := True;
   FReminderMinutes := 60;
+  FPomodoroWork := 25;
+  FPomodoroBreak := 5;
+  FQuietFrom := 22 * 60;
+  FQuietTo := 8 * 60;
   FPetNames := TDictionary<string, string>.Create;
 end;
 
@@ -285,6 +323,13 @@ begin
     FUpdateSource := Trim(Ini.ReadString('update', 'source', ''));
     FTalkSeconds := Ini.ReadInteger('pet', 'talkSeconds', 0);
     FLanguage := LowerCase(Trim(Ini.ReadString('app', 'language', '')));
+    FPomodoroWork := EnsureRange(Ini.ReadInteger('pomodoro', 'work', FPomodoroWork), 1, 180);
+    FPomodoroBreak := EnsureRange(Ini.ReadInteger('pomodoro', 'break', FPomodoroBreak), 1, 60);
+    FQuietEnabled := Ini.ReadBool('quiet', 'enabled', False);
+    if not TryParseClock(Ini.ReadString('quiet', 'from', ''), FQuietFrom) then
+      FQuietFrom := 22 * 60;
+    if not TryParseClock(Ini.ReadString('quiet', 'to', ''), FQuietTo) then
+      FQuietTo := 8 * 60;
 
     FPetNames.Clear;
     Ini.ReadSectionValues(NamesSection, Values);
@@ -345,6 +390,11 @@ begin
     Ini.WriteString('store', 'index', FStoreIndex);
     Ini.WriteBool('update', 'auto', FUpdateAuto);
     Ini.WriteString('app', 'language', FLanguage);
+    Ini.WriteInteger('pomodoro', 'work', FPomodoroWork);
+    Ini.WriteInteger('pomodoro', 'break', FPomodoroBreak);
+    Ini.WriteBool('quiet', 'enabled', FQuietEnabled);
+    Ini.WriteString('quiet', 'from', ClockText(FQuietFrom));
+    Ini.WriteString('quiet', 'to', ClockText(FQuietTo));
     Ini.WriteString('update', 'checked', FUpdateChecked);
     Ini.EraseSection(NamesSection);
     for Pair in FPetNames do

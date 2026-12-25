@@ -38,6 +38,9 @@ type
     FSizeValue: TLabel;
     FReminders: TChicoToggle;
     FInterval: TChicoSegmented;
+    FQuiet: TChicoToggle;
+    FQuietFrom: TChicoEdit;
+    FQuietTo: TChicoEdit;
     FOwnTime: TChicoEdit;
     FOwnText: TChicoEdit;
     FOwnRepeat: TChicoSegmented;
@@ -77,6 +80,7 @@ type
     procedure SizeChange(Sender: TObject);
     procedure RemindersChange(Sender: TObject);
     procedure IntervalChange(Sender: TObject);
+    procedure QuietChange(Sender: TObject);
     function OwnKey: string;
     procedure FillReminders;
     procedure QueueFillReminders;
@@ -132,6 +136,7 @@ const
   MoreButtonWidth = 168;
   StatusHeight = 34;
   OwnTimeWidth = 84;
+  QuietTimeWidth = 72;
   OwnRowHeight = 32;
   MaxOwnLength = 80;
   RemindersPage = 2;
@@ -343,6 +348,22 @@ begin
   FInterval.Items := Labels;
   FInterval.OnChange := IntervalChange;
   Place(FInterval, Page, 0, Y, InnerWidth, ControlHeight);
+  Inc(Y, ControlHeight + 4);
+  // Hours in which it says nothing by itself: from, to.
+  FQuiet := TChicoToggle.Create(Self);
+  FQuiet.Caption := SQuietHours;
+  FQuiet.OnChange := QuietChange;
+  Place(FQuiet, Page, 0, Y, InnerWidth - 2 * (QuietTimeWidth + Gap), ControlHeight);
+  FQuietFrom := TChicoEdit.Create(Self);
+  FQuietFrom.MaxLength := 5;
+  FQuietFrom.Text := ClockText(FSettings.QuietFrom);
+  FQuietFrom.OnChange := QuietChange;
+  Place(FQuietFrom, Page, InnerWidth - 2 * QuietTimeWidth - Gap, Y, QuietTimeWidth, ControlHeight);
+  FQuietTo := TChicoEdit.Create(Self);
+  FQuietTo.MaxLength := 5;
+  FQuietTo.Text := ClockText(FSettings.QuietTo);
+  FQuietTo.OnChange := QuietChange;
+  Place(FQuietTo, Page, InnerWidth - QuietTimeWidth, Y, QuietTimeWidth, ControlHeight);
   Inc(Y, ControlHeight + SectionGap);
 
   AddHeading(Page, SOwnHeading, Y);
@@ -625,6 +646,7 @@ begin
   FReminders.Checked := FSettings.RemindersEnabled;
   FInterval.ItemIndex := Nearest(Intervals, FSettings.ReminderMinutes);
   FInterval.Enabled := FSettings.RemindersEnabled;
+  FQuiet.Checked := FSettings.QuietEnabled;
   // One may have gone off, or the day may have turned.
   if OwnKey <> FOwnShown then
     QueueFillReminders;
@@ -690,6 +712,19 @@ end;
 procedure TSettingsWindow.IntervalChange(Sender: TObject);
 begin
   FSettings.ReminderMinutes := Intervals[FInterval.ItemIndex];
+  Changed;
+end;
+
+procedure TSettingsWindow.QuietChange(Sender: TObject);
+var
+  From, Till: Integer;
+begin
+  FSettings.QuietEnabled := FQuiet.Checked;
+  // A time half typed is left alone until it reads as one.
+  if TryParseClock(FQuietFrom.Text, From) then
+    FSettings.QuietFrom := From;
+  if TryParseClock(FQuietTo.Text, Till) then
+    FSettings.QuietTo := Till;
   Changed;
 end;
 
@@ -857,7 +892,8 @@ procedure TSettingsWindow.KeyPress(var Key: Char);
 begin
   inherited;
   // Enter adds the reminder being typed; without this the box would beep.
-  if (Key = #13) and (FTabs.ItemIndex = RemindersPage) then
+  if (Key = #13) and (FTabs.ItemIndex = RemindersPage) and
+    not (FQuietFrom.ContainsControl(ActiveControl) or FQuietTo.ContainsControl(ActiveControl)) then
   begin
     Key := #0;
     OwnAddClick(Self);

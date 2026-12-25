@@ -8,9 +8,11 @@ uses
   Chico.UI.Theme, Chico.UI.Controls, Chico.Characters.Store, Chico.AI.Client;
 
 type
-  /// Shows the characters of the catalog that are not on this computer yet;
-  /// a click downloads one. The window never waits for the network: the
-  /// catalog and each download run in the background.
+  /// Shows the characters of the catalog that are not on this computer yet.
+  /// A click picks one, a double click downloads it at once, and the button
+  /// downloads everything picked, one after the other. The window never
+  /// waits for the network: the catalog, the pictures and each download run
+  /// in the background, and the characters show up as their pictures arrive.
   ///
   /// A downloaded character lands in ATargetRoot, where the application
   /// finds it by itself.
@@ -20,22 +22,45 @@ type
     FSource: string;
     FTargetRoot: string;
     FEntries: TArray<TStoreEntry>;
-    FAvatars: TArray<TChicoAvatar>;
-    FGone: TArray<Boolean>; // downloaded in this window
+    FAvatars: TArray<TChicoAvatar>; // nil until the picture has arrived
+    FGone: TArray<Boolean>;   // downloaded in this window
+    FQueued: TArray<Boolean>; // waiting for its download, or in it
+    FQueue: TList<Integer>;
     FFilter: TChicoChips;
     FFilterItems: TArray<string>;
     FSearch: TChicoEdit;
     FSearchKeys: TArray<string>;
     FImages: TObjectList<TGPBitmap>;
     FScroll: TScrollBox;
+    FWait: TChicoSpinner;     // in the middle, while there is nothing to show yet
+    FWaitText: TLabel;
+    FWorking: TChicoSpinner;  // beside the status line
     FStatus: TLabel;
+    FSelectAll: TChicoButton;
+    FDownload: TChicoButton;
     FAlive: IAliveFlag;
     FBusy: Boolean;
+    FArrived: Integer;
+    FPicturesDone: Boolean;
+    FBatchTotal: Integer;
+    FBatchDone: Integer;
+    FBatchFailed: Integer;
+    FLastName: string;
     procedure IndexArrived(const AEntries: TArray<TStoreEntry>; const AError: string);
-    procedure Arrange;
+    procedure PictureArrived(AIndex: Integer; const ABytes: TBytes);
+    procedure PicturesDone;
+    procedure Arrange(AToTop: Boolean);
+    procedure SetStatus(const AText: string);
+    procedure UpdateButtons;
+    function Offered(AIndex: Integer): Boolean;
+    procedure Enqueue(const AIndexes: TArray<Integer>);
+    procedure StartNext;
     procedure FilterChange(Sender: TObject);
     procedure SearchChange(Sender: TObject);
     procedure AvatarClick(Sender: TObject);
+    procedure AvatarDblClick(Sender: TObject);
+    procedure SelectAllClick(Sender: TObject);
+    procedure DownloadClick(Sender: TObject);
     procedure InstallDone(AIndex: Integer; const AError: string);
     procedure CloseClick(Sender: TObject);
   protected
@@ -54,6 +79,9 @@ uses
   System.Threading, Winapi.ActiveX, Winapi.GDIPAPI, Winapi.UxTheme, Vcl.Graphics,
   Chico.App.Strings, Chico.Characters.Pack;
 
+type
+  TControlEvents = class(TControl); // reaches OnDblClick
+
 const
   Pad = 20;
   Gap = 10;
@@ -63,9 +91,14 @@ const
   AvatarRows = 2;
   InnerWidth = AvatarsPerRow * AvatarWidth + (AvatarsPerRow - 1) * Gap;
   ControlHeight = 36;
-  StatusHeight = 36;
+  StatusHeight = 20;
   SectionGap = 14;
   FilterSpace = ControlHeight + Gap;
+  WaitSize = 40;
+  WorkingSize = 16;
+  SelectWidth = 132;
+  DownloadWidth = 124;
+  CloseWidth = 88;
 
 /// A picture that no longer needs the bytes it came from.
 function BitmapFromBytes(const ABytes: TBytes): TGPBitmap;
@@ -96,7 +129,7 @@ end;
 
 constructor TStoreWindow.CreateWindow(const ASource, ATargetRoot: string; const AInstalled: TArray<string>);
 var
-  Y: Integer;
+  Y, ListTop, ListHeight: Integer;
   CloseButton: TChicoButton;
   Source: string;
   Installed: TArray<string>;
@@ -105,6 +138,7 @@ begin
   CreateNew(nil);
   FAlive := NewAliveFlag;
   FImages := TObjectList<TGPBitmap>.Create(True);
+  FQueue := TList<Integer>.Create;
   FSource := ASource;
   FTargetRoot := ATargetRoot;
   FTheme := CurrentTheme;
@@ -132,6 +166,8 @@ begin
   FFilter.SetBounds(UiPx(Pad), UiPx(Y), UiPx(InnerWidth), UiPx(ControlHeight));
   FFilter.Visible := False;
   Inc(Y, FilterSpace);
+  ListTop := Y;
+  ListHeight := AvatarRows * (AvatarHeight + Gap) - Gap;
   FScroll := TScrollBox.Create(Self);
   FScroll.Parent := Self;
   FScroll.BorderStyle := bsNone;
@@ -141,45 +177,76 @@ begin
   FScroll.VertScrollBar.Tracking := True;
   FScroll.VertScrollBar.Increment := UiPx(AvatarHeight + Gap) div 2;
   FScroll.UseWheelForScrolling := True;
-  FScroll.SetBounds(UiPx(Pad), UiPx(Y), UiPx(InnerWidth + Pad), UiPx(AvatarRows * (AvatarHeight + Gap) - Gap));
-  Inc(Y, AvatarRows * (AvatarHeight + Gap) - Gap + SectionGap);
+  FScroll.SetBounds(UiPx(Pad), UiPx(Y), UiPx(InnerWidth + Pad), UiPx(ListHeight));
+  Inc(Y, ListHeight + SectionGap);
 
+  // Shown in the middle of the empty list until the catalog is there.
+  FWait := TChicoSpinner.Create(Self);
+  FWait.Parent := FScroll;
+  FWait.SetBounds(UiPx((InnerWidth - WaitSize) div 2), UiPx(ListHeight div 2 - WaitSize), UiPx(WaitSize), UiPx(WaitSize));
+  FWaitText := TLabel.Create(Self);
+  FWaitText.Parent := FScroll;
+  FWaitText.AutoSize := False;
+  FWaitText.Alignment := taCenter;
+  FWaitText.Transparent := True;
+  FWaitText.Font.Color := ToVclColor(FTheme.TextDim);
+  FWaitText.Caption := SStoreLoading;
+  FWaitText.SetBounds(0, UiPx(ListHeight div 2 + 12), UiPx(InnerWidth), UiPx(20));
+  FWaitText.Visible := False;
+  FWorking := TChicoSpinner.Create(Self);
+  FWorking.Parent := Self;
+  FWorking.SetBounds(UiPx(Pad), UiPx(Y + (StatusHeight - WorkingSize) div 2), UiPx(WorkingSize), UiPx(WorkingSize));
   FStatus := TLabel.Create(Self);
   FStatus.Parent := Self;
   FStatus.AutoSize := False;
-  FStatus.WordWrap := True;
   FStatus.Transparent := True;
+  FStatus.EllipsisPosition := epEndEllipsis;
+  FStatus.Layout := tlCenter;
   FStatus.Font.Color := ToVclColor(FTheme.TextDim);
-  FStatus.SetBounds(UiPx(Pad), UiPx(Y), UiPx(InnerWidth - 104 - Gap), UiPx(StatusHeight));
+  FStatus.SetBounds(UiPx(Pad), UiPx(Y), UiPx(InnerWidth), UiPx(StatusHeight));
+  Inc(Y, StatusHeight + Gap);
 
+  FSelectAll := TChicoButton.Create(Self);
+  FSelectAll.Parent := Self;
+  FSelectAll.Caption := SStoreSelectAll;
+  FSelectAll.OnClick := SelectAllClick;
+  FSelectAll.SetBounds(UiPx(Pad), UiPx(Y), UiPx(SelectWidth), UiPx(ControlHeight));
+  FDownload := TChicoButton.Create(Self);
+  FDownload.Parent := Self;
+  FDownload.Accent := True;
+  FDownload.OnClick := DownloadClick;
+  FDownload.SetBounds(UiPx(Pad + InnerWidth - CloseWidth - Gap - DownloadWidth), UiPx(Y), UiPx(DownloadWidth),
+    UiPx(ControlHeight));
   CloseButton := TChicoButton.Create(Self);
   CloseButton.Parent := Self;
   CloseButton.Caption := SClose;
-  CloseButton.Accent := True;
   CloseButton.OnClick := CloseClick;
-  CloseButton.SetBounds(UiPx(Pad + InnerWidth - 104), UiPx(Y), UiPx(104), UiPx(ControlHeight));
+  CloseButton.SetBounds(UiPx(Pad + InnerWidth - CloseWidth), UiPx(Y), UiPx(CloseWidth), UiPx(ControlHeight));
   Inc(Y, ControlHeight);
 
   ClientWidth := UiPx(InnerWidth + 2 * Pad);
   ClientHeight := UiPx(Y + Pad);
+  UpdateButtons;
 
   if FSource = '' then
   begin
-    FStatus.Caption := SStoreNotConfigured;
+    SetStatus(SStoreNotConfigured);
     Exit;
   end;
 
-  FStatus.Caption := SStoreLoading;
+  FWait.Active := True;
+  FWaitText.Visible := True;
   Source := FSource;
   Installed := Copy(AInstalled);
   Alive := FAlive;
   TTask.Run(
     procedure
     var
-      All, Offered: TArray<TStoreEntry>;
+      All, Wanted: TArray<TStoreEntry>;
       Entry: TStoreEntry;
       Id, Problem: string;
       Known: Boolean;
+      I: Integer;
     begin
       Problem := '';
       try
@@ -191,10 +258,8 @@ begin
             if SameText(Id, Entry.Id) then
               Known := True;
           if not Known then
-            Offered := Offered + [Entry];
+            Wanted := Wanted + [Entry];
         end;
-        for var I := 0 to High(Offered) do
-          Offered[I].Thumbnail := LoadStoreThumbnail(Offered[I]);
       except
         on E: Exception do
           Problem := E.Message;
@@ -203,7 +268,31 @@ begin
         procedure
         begin
           if Alive.Alive then
-            IndexArrived(Offered, Problem);
+            IndexArrived(Wanted, Problem);
+        end);
+      if Problem <> '' then
+        Exit;
+
+      // The pictures follow one by one, each shown as soon as it is here.
+      for I := 0 to High(Wanted) do
+      begin
+        if not Alive.Alive then
+          Exit;
+        (procedure(AIndex: Integer; ABytes: TBytes)
+        begin
+          TThread.Queue(nil,
+            procedure
+            begin
+              if Alive.Alive then
+                PictureArrived(AIndex, ABytes);
+            end);
+        end)(I, LoadStoreThumbnail(Wanted[I]));
+      end;
+      TThread.Queue(nil,
+        procedure
+        begin
+          if Alive.Alive then
+            PicturesDone;
         end);
     end);
 end;
@@ -214,8 +303,10 @@ var
 begin
   FAlive.Die; // a download still running reports to nobody
   for Avatar in FAvatars do
-    Avatar.Image := nil;
+    if Assigned(Avatar) then
+      Avatar.Image := nil;
   FImages.Free;
+  FQueue.Free;
   inherited;
 end;
 
@@ -234,21 +325,77 @@ begin
     SetWindowTheme(FScroll.Handle, 'DarkMode_Explorer', nil);
 end;
 
+procedure TStoreWindow.SetStatus(const AText: string);
+var
+  Shift: Integer;
+begin
+  // The small ring turns beside the text while something is on its way.
+  FWorking.Active := FBusy or (Length(FEntries) > 0) and not FPicturesDone;
+  Shift := 0;
+  if FWorking.Active then
+    Shift := UiPx(WorkingSize + 8);
+  FStatus.SetBounds(UiPx(Pad) + Shift, FStatus.Top, UiPx(InnerWidth) - Shift, FStatus.Height);
+  FStatus.Caption := AText;
+end;
+
+function TStoreWindow.Offered(AIndex: Integer): Boolean;
+begin
+  Result := Assigned(FAvatars[AIndex]) and not FGone[AIndex];
+end;
+
+procedure TStoreWindow.UpdateButtons;
+var
+  I, Picked, Showing, PickedShowing: Integer;
+begin
+  Picked := 0;
+  Showing := 0;
+  PickedShowing := 0;
+  for I := 0 to High(FAvatars) do
+    if Offered(I) and not FQueued[I] then
+    begin
+      if FAvatars[I].Selected then
+        Inc(Picked);
+      if FAvatars[I].Visible then
+      begin
+        Inc(Showing);
+        if FAvatars[I].Selected then
+          Inc(PickedShowing);
+      end;
+    end;
+  if Picked > 0 then
+    FDownload.Caption := Format(SStoreDownloadCountFmt, [Picked])
+  else
+    FDownload.Caption := SStoreDownload;
+  FDownload.Enabled := Picked > 0;
+  // Once everything in sight is picked, the same button lets go of it.
+  if (Showing > 0) and (PickedShowing = Showing) then
+    FSelectAll.Caption := SStoreSelectNone
+  else
+    FSelectAll.Caption := SStoreSelectAll;
+  FSelectAll.Enabled := Showing > 0;
+end;
+
 procedure TStoreWindow.IndexArrived(const AEntries: TArray<TStoreEntry>; const AError: string);
 var
   I: Integer;
-  Image: TGPBitmap;
   Categories: TArray<string>;
   ListTop, ListBottom: Integer;
 begin
-  if AError <> '' then
+  if (AError <> '') or (Length(AEntries) = 0) then
   begin
-    FStatus.Caption := SStoreFailed;
+    FWait.Active := False;
+    FWaitText.Visible := False;
+    FPicturesDone := True;
+    if AError <> '' then
+      SetStatus(SStoreFailed)
+    else
+      SetStatus(SStoreEmpty);
     Exit;
   end;
   FEntries := AEntries;
   SetLength(FAvatars, Length(FEntries));
   SetLength(FGone, Length(FEntries));
+  SetLength(FQueued, Length(FEntries));
   SetLength(Categories, Length(FEntries));
   SetLength(FSearchKeys, Length(FEntries));
   for I := 0 to High(FEntries) do
@@ -256,15 +403,6 @@ begin
     Categories[I] := FEntries[I].Category;
     FSearchKeys[I] := SearchKey([FEntries[I].Id, FEntries[I].Name, FEntries[I].Category, FEntries[I].Tags,
       FEntries[I].Description]);
-    Image := BitmapFromBytes(FEntries[I].Thumbnail);
-    if Assigned(Image) then
-      FImages.Add(Image);
-    FAvatars[I] := TChicoAvatar.Create(Self);
-    FAvatars[I].Parent := FScroll;
-    FAvatars[I].Caption := FEntries[I].Name;
-    FAvatars[I].Image := Image;
-    FAvatars[I].Tag := I;
-    FAvatars[I].OnClick := AvatarClick;
   end;
   FFilterItems := CategoryTabs(Categories, SCategoryAll, SCategoryOther);
   FFilter.Items := FFilterItems;
@@ -279,24 +417,62 @@ begin
     ListTop := FFilter.Top + FFilter.Height + UiPx(Gap);
   end;
   FScroll.SetBounds(FScroll.Left, ListTop, FScroll.Width, ListBottom - ListTop);
-  Arrange;
-  if Length(FEntries) = 0 then
-    FStatus.Caption := SStoreEmpty
-  else
-    FStatus.Caption := SStorePick;
+  // The ring stays in the middle until the first picture is there.
+  FWait.Top := (FScroll.Height - FWait.Height) div 2 - UiPx(14);
+  FWaitText.Top := FWait.Top + FWait.Height + UiPx(10);
+  SetStatus(Format(SStoreShowingFmt, [0, Length(FEntries)]));
 end;
 
-procedure TStoreWindow.Arrange;
+procedure TStoreWindow.PictureArrived(AIndex: Integer; const ABytes: TBytes);
+var
+  Image: TGPBitmap;
+  Avatar: TChicoAvatar;
+begin
+  if (AIndex < 0) or (AIndex > High(FEntries)) or Assigned(FAvatars[AIndex]) then
+    Exit;
+  FWait.Active := False;
+  FWaitText.Visible := False;
+  Image := BitmapFromBytes(ABytes);
+  if Assigned(Image) then
+    FImages.Add(Image);
+  Avatar := TChicoAvatar.Create(Self);
+  Avatar.Visible := False;
+  Avatar.Parent := FScroll;
+  Avatar.Caption := FEntries[AIndex].Name;
+  Avatar.Image := Image;
+  Avatar.Tag := AIndex;
+  Avatar.OnClick := AvatarClick;
+  TControlEvents(Avatar).OnDblClick := AvatarDblClick;
+  FAvatars[AIndex] := Avatar;
+  Inc(FArrived);
+  Arrange(False);
+  if not FBusy then
+    SetStatus(Format(SStoreShowingFmt, [FArrived, Length(FEntries)]));
+end;
+
+procedure TStoreWindow.PicturesDone;
+begin
+  FPicturesDone := True;
+  if not FBusy then
+    SetStatus(SStorePick);
+end;
+
+procedure TStoreWindow.Arrange(AToTop: Boolean);
 var
   Avatar: TChicoAvatar;
-  I, Shown: Integer;
+  I, Shown, Scrolled: Integer;
 begin
-  // The ones still on offer close ranks after each download.
-  FScroll.VertScrollBar.Position := 0;
+  // The ones on offer close ranks after each download. Where the list is
+  // scrolled to is kept unless what it shows has changed altogether.
+  if AToTop then
+    FScroll.VertScrollBar.Position := 0;
+  Scrolled := FScroll.VertScrollBar.Position;
   Shown := 0;
   for I := 0 to High(FAvatars) do
   begin
     Avatar := FAvatars[I];
+    if not Assigned(Avatar) then
+      Continue;
     if Trim(FSearch.Text) <> '' then
       Avatar.Visible := not FGone[I] and MatchesSearch(FSearchKeys[I], FSearch.Text)
     else
@@ -305,10 +481,11 @@ begin
     if Avatar.Visible then
     begin
       Avatar.SetBounds(UiPx((Shown mod AvatarsPerRow) * (AvatarWidth + Gap)),
-        UiPx((Shown div AvatarsPerRow) * (AvatarHeight + Gap)), UiPx(AvatarWidth), UiPx(AvatarHeight));
+        UiPx((Shown div AvatarsPerRow) * (AvatarHeight + Gap)) - Scrolled, UiPx(AvatarWidth), UiPx(AvatarHeight));
       Inc(Shown);
     end;
   end;
+  UpdateButtons;
 end;
 
 procedure TStoreWindow.FilterChange(Sender: TObject);
@@ -316,7 +493,7 @@ begin
   // Picking a category ends a search.
   if Trim(FSearch.Text) <> '' then
     FSearch.Text := '';
-  Arrange;
+  Arrange(True);
 end;
 
 procedure TStoreWindow.SearchChange(Sender: TObject);
@@ -325,24 +502,109 @@ begin
     Exit;
   if Trim(FSearch.Text) <> '' then
     FFilter.ItemIndex := 0;
-  Arrange;
+  Arrange(True);
 end;
 
 procedure TStoreWindow.AvatarClick(Sender: TObject);
 var
   Index: Integer;
+begin
+  Index := (Sender as TControl).Tag;
+  if FQueued[Index] then
+    Exit; // already on its way
+  FAvatars[Index].Selected := not FAvatars[Index].Selected;
+  UpdateButtons;
+end;
+
+procedure TStoreWindow.AvatarDblClick(Sender: TObject);
+begin
+  // Just this one, at once, whatever else is picked.
+  Enqueue([(Sender as TControl).Tag]);
+end;
+
+procedure TStoreWindow.SelectAllClick(Sender: TObject);
+var
+  I: Integer;
+  Pick: Boolean;
+begin
+  Pick := FSelectAll.Caption = SStoreSelectAll;
+  for I := 0 to High(FAvatars) do
+    if Offered(I) and not FQueued[I] and FAvatars[I].Visible then
+      FAvatars[I].Selected := Pick;
+  UpdateButtons;
+end;
+
+procedure TStoreWindow.DownloadClick(Sender: TObject);
+var
+  I: Integer;
+  Picked: TArray<Integer>;
+begin
+  for I := 0 to High(FAvatars) do
+    if Offered(I) and not FQueued[I] and FAvatars[I].Selected then
+      Picked := Picked + [I];
+  Enqueue(Picked);
+end;
+
+procedure TStoreWindow.Enqueue(const AIndexes: TArray<Integer>);
+var
+  Index: Integer;
+begin
+  for Index in AIndexes do
+    if Offered(Index) and not FQueued[Index] then
+    begin
+      FQueued[Index] := True;
+      FAvatars[Index].Selected := True; // stays marked while it waits
+      FQueue.Add(Index);
+      Inc(FBatchTotal);
+    end;
+  UpdateButtons;
+  if not FBusy then
+    StartNext;
+end;
+
+procedure TStoreWindow.StartNext;
+var
+  Index, Done, Failed: Integer;
   Entry: TStoreEntry;
   Root: string;
   Alive: IAliveFlag;
 begin
-  if FBusy then
-    Exit; // one at a time
-  Index := (Sender as TControl).Tag;
+  if FQueue.Count = 0 then
+  begin
+    // The batch is over: say how it went.
+    FBusy := False;
+    Done := FBatchDone;
+    Failed := FBatchFailed;
+    FBatchTotal := 0;
+    FBatchDone := 0;
+    FBatchFailed := 0;
+    if Done + Failed = 0 then
+      Exit;
+    if Failed = 0 then
+    begin
+      if Done = 1 then
+        SetStatus(Format(SStoreInstalledFmt, [FLastName]))
+      else
+        SetStatus(Format(SStoreDoneFmt, [Done]));
+    end
+    else if Done + Failed = 1 then
+      SetStatus(Format(SStoreDownloadFailedFmt, [FLastName]))
+    else
+      SetStatus(Format(SStoreDoneFailedFmt, [Done, Failed]));
+    Exit;
+  end;
+
+  Index := FQueue[0];
+  FQueue.Delete(0);
   Entry := FEntries[Index];
   Root := FTargetRoot;
   Alive := FAlive;
   FBusy := True;
-  FStatus.Caption := Format(SStoreDownloadingFmt, [Entry.Name]);
+  FLastName := Entry.Name;
+  if FBatchTotal > 1 then
+    SetStatus(Format(SStoreProgressFmt, [Entry.Name, FBatchDone + FBatchFailed + 1, FBatchTotal]))
+  else
+    SetStatus(Format(SStoreDownloadingFmt, [Entry.Name]));
   TTask.Run(
     procedure
     var
@@ -366,15 +628,21 @@ end;
 
 procedure TStoreWindow.InstallDone(AIndex: Integer; const AError: string);
 begin
-  FBusy := False;
+  FQueued[AIndex] := False;
   if AError <> '' then
   begin
-    FStatus.Caption := Format(SStoreDownloadFailedFmt, [FEntries[AIndex].Name]);
-    Exit;
+    // Stays in the list, no longer marked, so it can be tried again.
+    Inc(FBatchFailed);
+    FAvatars[AIndex].Selected := False;
+  end
+  else
+  begin
+    Inc(FBatchDone);
+    FGone[AIndex] := True;
+    FAvatars[AIndex].Selected := False;
   end;
-  FGone[AIndex] := True;
-  Arrange;
-  FStatus.Caption := Format(SStoreInstalledFmt, [FEntries[AIndex].Name]);
+  Arrange(False);
+  StartNext;
 end;
 
 procedure TStoreWindow.CloseClick(Sender: TObject);
