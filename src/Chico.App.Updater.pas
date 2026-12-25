@@ -15,7 +15,7 @@ uses
 
 const
   /// Keep in step with AppVersion in installer\Chico.iss.
-  AppVersion = '1.4.0';
+  AppVersion = '1.5.0';
   RepositoryUrl = 'https://github.com/kodamelesi/chico';
 
 type

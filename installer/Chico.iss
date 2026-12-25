@@ -5,7 +5,7 @@
 ; Yönetici hakkı istemez; yalnızca kuran kullanıcı için kurulur.
 
 #define AppName "Chico"
-#define AppVersion "1.4.0"
+#define AppVersion "1.5.0"
 ; Where the built program is; ISCC /DExeDir=... picks another folder, for
 ; packaging while the one in bin is running.
 #ifndef ExeDir
