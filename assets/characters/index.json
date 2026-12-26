@@ -1124,6 +1124,29 @@
                                      ]
                        },
                        {
+                           "id":  "nori",
+                           "name":  "Nori",
+                           "category":  "Nesneler",
+                           "tags":  "konteyner, kargo, paket, kutu, yük, maskot, norma, turuncu",
+                           "name_en":  "Nori",
+                           "category_en":  "Objects",
+                           "tags_en":  "container, cargo, parcel, box, freight, mascot, norma, orange",
+                           "description":  "NORMA projesinin maskotu; ekranlı yüzü ve turuncu şeridi olan küçük, neşeli bir yük konteyneri. Düzeni, etiketi tam paketleri ve zamanında teslimi sever; her işi taşınacak bir yük gibi görür ve sahibinin yükünü hafifletmeye çalışır.",
+                           "thumbnail":  "nori/thumb.png",
+                           "files":  [
+                                         {
+                                             "name":  "sheet.png",
+                                             "path":  "nori/sheet.png",
+                                             "sha256":  "6cfee2be49e11fb2307367eba63f48424ec65004b5eb48987e34ca0150338522"
+                                         },
+                                         {
+                                             "name":  "pet.ini",
+                                             "path":  "nori/pet.ini",
+                                             "sha256":  "7cf7d7953aa0091c26fd42797d72a96e1ef5408f2218e2d422d96c049fe22162"
+                                         }
+                                     ]
+                       },
+                       {
                            "id":  "nurse",
                            "name":  "Hemşire",
                            "category":  "Meslekler",

@@ -4,6 +4,9 @@
 #
 #   powershell -File tools\make-store-index.ps1
 #
+# A character folder that git ignores (.gitignore or .git\info\exclude) is
+# left out of the catalog.
+#
 # The application reads index.json from the address in
 # src\Chico.Characters.Store.pas (DefaultStoreIndex) or, for trying things
 # out, from the [store] index= entry of %APPDATA%\Chico\settings.ini.
@@ -37,6 +40,9 @@ foreach ($dir in Get-ChildItem $Root -Directory | Sort-Object Name) {
   $ini = Join-Path $dir.FullName 'pet.ini'
   $sheet = Join-Path $dir.FullName 'sheet.png'
   if (-not (Test-Path $ini) -or -not (Test-Path $sheet)) { Write-Host "skipped $($dir.Name): pet.ini or sheet.png missing"; continue }
+  # A folder git ignores is kept on this computer only and is not offered to others.
+  & git -C $Root check-ignore -q $dir.FullName 2>$null
+  if ($LASTEXITCODE -eq 0) { Write-Host "skipped $($dir.Name): not part of the repository"; continue }
   if ($dir.Name -cnotmatch '^[a-z0-9_-]{1,40}$') { Write-Host "skipped $($dir.Name): folder name must be lower-case letters, digits, - or _"; continue }
 
   $text = [IO.File]::ReadAllText($ini, $utf8)
